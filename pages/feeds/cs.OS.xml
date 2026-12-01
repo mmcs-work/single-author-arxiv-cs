@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Taming AI Agents with seL4</title>
+      <link>http://arxiv.org/abs/2611.38113v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.38113v1</guid>
+      <pubDate>Fri, 27 Nov 2026 07:25:09 +0000</pubDate>
+      <description>Every limit on what an AI agent can do is only as strong as the code that enforces it. Today that code includes an operating system kernel, a container runtime and the proxies around them, too much to verify and with a long record of escapes. We explore enforcing these limits with seL4, a small, formally verified capability-based microkernel. Each agent and tool runs in its own protection domain, where an agent can call a tool or hand work to another agent only through a granted capability. These capabilities can be fixed before the system boots, which enables checking what a whole team of agents can do before it runs, and finding risks that checking one agent at a time misses. On the AgentDojo benchmark, we demonstrate that limiting agents through capabilities enforced by the seL4 kernel cuts successful prompt-injection attacks from 48% to 7%, while agents still complete their tasks.</description>
+    </item>
+    <item>
+      <title>Resolving an Idle-Time Accounting Hazard in Linux Load Balancing</title>
+      <link>http://arxiv.org/abs/2611.35429v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.35429v1</guid>
+      <pubDate>Thu, 26 Nov 2026 02:23:11 +0000</pubDate>
+      <description>The Linux kernel scheduler uses per-runqueue idle-time history (avg_idle) to decide whether searching other CPUs for runnable work justifies its execution overhead. This estimate is an active input to new-idle load balancing, helping determine whether a search continues across scheduling domains. This operational study presents the design and subsequent hardening of idle-time accounting through two upstream patch series. The original wakeup-side accounting missed legitimate idle exits associated with task creation, exec-related placement paths, and load-balancing migration. Introducing update_rq_avg_idle() and moving accounting to idle-task switch-out broadened coverage beyond wakeup-specific arrival paths. However, the broader consumer could also reach histories without a valid start timestamp. Subtracting zero from the runqueue clock constructs a sample unrelated to the measured idle interval and can rapidly saturate the bounded estimator, weakening new-idle balance cost gating. We describe the accounting redesign and its refinement using public development archives, patch iterations (v1-v8 and v1-v3), runtime tracing, independent review, and upstream integration records. A configuration-independent ttwu_pending history reaches the relocated consumer without a compatible measurement start. Core Scheduling force-idling and proxy execution further show why mechanically symmetric idle-entry timestamping is insufficient. From this incident and two retrospective scheduler cases, we extract a state-lifetime audit organized around missing establishment, premature consumption, and stale consumption. We distinguish these correctness findings from performance attribution, for which a controlled three-variant experiment remains necessary.</description>
+    </item>
+    <item>
       <title>Benchmarking Linux CGroup and Schedule Idle</title>
       <link>http://arxiv.org/abs/2611.23655v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.23655v1</guid>

@@ -5,6 +5,97 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Superadditivity of Entanglement Distillation with Limited Forward Classical Communication</title>
+      <link>http://arxiv.org/abs/2611.40660v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.40660v1</guid>
+      <pubDate>Mon, 30 Nov 2026 08:23:10 +0000</pubDate>
+      <description>We present a degradable state for which pairing copies improves Bell-pair yield with limited forward bits, despite separate processing reaching the same maximum at the same minimum cost. Part of our protocol uses a state with zero one-way distillable entanglement, which supplies a memory whose noise the receiver partly knows. We use Bloch-sphere geometry to argue that erasing a coin flip record can hide more about a signal's label than it hides about the signal itself, yielding a mixed quantum memory which outscores every flagged pure preparation in any finite dimension. We generalize our argument to prove that every collective gain on independent inputs yields a one-input test in which erasing a classical key raises the information bottleneck score.</description>
+    </item>
+    <item>
+      <title>Optimal Matrix Completion</title>
+      <link>http://arxiv.org/abs/2611.40571v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.40571v1</guid>
+      <pubDate>Mon, 30 Nov 2026 06:54:49 +0000</pubDate>
+      <description>Convex relaxation achieves the information-theoretic sampling rate for exact matrix completion. Under standard incoherence and independent Bernoulli sampling, we prove that nuclear-norm minimization attains the minimax rate of $Θ(μr n\log n)$ expected observations for $n\times n$ matrices of rank $r$ and incoherence at most $μ$ when $μr\log n=o(n)$. Our upper bound also applies to rectangular matrices. Nuclear-norm minimization exactly recovers any fixed real $n_1\times n_2$ matrix of rank $r$ and incoherence at most $μ$ with high probability from $O(μr\max\{n_1,n_2\}\log(n_1+n_2))$ expected observations. In the square case, this removes the extra $\log(μr)$ factor in Ding and Chen's guarantee. The proof uses trace moments on a single observation mask to control both the tangent-space sampling error and a finite polynomial certificate. For the lower bound, we adapt Candès and Tao's missed-row argument to give a matching bound for every randomized estimator. Both bounds are verified in Lean, with the proofs and audit scripts available on GitHub (https://github.com/ehariri/optimal-matrix-completion/tree/v1.0.0). The formalization and this paper were developed with assistance from GPT 6.2 Astra, Claude Fable 5.2, and Gemini 4 (Carbon and Neon).</description>
+    </item>
+    <item>
+      <title>Absolute monotonicity of Topsøe's entropy ratio</title>
+      <link>http://arxiv.org/abs/2611.40367v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.40367v1</guid>
+      <pubDate>Mon, 30 Nov 2026 03:56:19 +0000</pubDate>
+      <description>For $p\in(0,1)$, let $H(p):=-p\ln p-(1-p)\ln(1-p)$ and consider Topsøe's entropy ratio $$ R(p):=\frac{\ln\bigl(H(p)/\ln 2\bigr)}{\ln\bigl(4p(1-p)\bigr)}, $$ with $R(1/2)$ interpreted by continuity. We show that all coefficients in the even-power expansion of $R(p)$ about its symmetry point $p=1/2$ are strictly positive. This implies the absolute monotonicity of $R(p)$ in the variable $x=1-2p\in[0,1)$, as well as Topsøe's conjectured convexity of $R$. The proof is an elementary alternative to van de Graaf's recent proof of a strengthening of Topsøe's conjecture using a Pick-function representation.</description>
+    </item>
+    <item>
+      <title>Exact Storage--Repair-Bandwidth Tradeoff for $(n,k,d=k)$ Exact-Repair Regenerating Codes</title>
+      <link>http://arxiv.org/abs/2611.40189v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.40189v1</guid>
+      <pubDate>Mon, 30 Nov 2026 00:12:48 +0000</pubDate>
+      <description>For every $n\ge2$, we establish an information-theoretic converse for the tradeoff between storage per node and repair bandwidth in exact-repair regenerating codes with $k=d=n-1$. The layered codes of Tian et al., together with space sharing, attain this bound. Thus, no nonlinear code can use less repair bandwidth at the same storage budget. The converse uses conditional copies of selected collections of node contents. Bounding what these copies jointly reveal about the file yields an induction along the segment index at fixed $n$. Applying the converse to $k+1$ nodes of an $(n,k,d=k)$ system establishes the information-theoretic optimality of the determinant codes of Elyasi and Mohajer for every $1\le k&lt;n$.</description>
+    </item>
+    <item>
+      <title>Learning the topology of tree tensor networks with optimal copy complexity</title>
+      <link>http://arxiv.org/abs/2611.38807v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.38807v1</guid>
+      <pubDate>Sat, 28 Nov 2026 13:12:44 +0000</pubDate>
+      <description>How many copies of an unknown quantum state are needed to learn the tree on which it is a tree tensor network? We study exact pure states of $n$ qudits with Schmidt rank at most $χ$ across every internal edge of an unknown tree of arbitrary degree, under a known gap $\varepsilon_0$ across every wrong merge of at most $s$ clusters. Such a gap determines the tree among the trees with at most one vertex of degree above $s+1$. On the resulting class, $Θ(\log(n/δ)/\varepsilon_0)$ copies are necessary and sufficient for success probability $1-δ$, for fixed $d$, $χ$ and $s$ with $2\leχ\le d^2-1$, $δ\le 1/3$ and $\varepsilon_0$ below a constant. For $d^2\leχ\le d^3-1$ the learnable object is a coarsening of the tree, and the same rate holds for prime $d$, $s\ge4$ and $n\ge16$ divisible by four.</description>
+    </item>
+    <item>
+      <title>Degrees of Freedom of Planar Holographic MIMO Systems</title>
+      <link>http://arxiv.org/abs/2611.38736v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.38736v1</guid>
+      <pubDate>Sat, 28 Nov 2026 11:00:04 +0000</pubDate>
+      <description>This paper presents a closed-form deterministic framework for scalar and vector spatial degrees of freedom (DoF) in planar holographic MIMO systems with arbitrary 3D placement and orientation. Using two continuous rectangular surfaces radiating into forward half-spaces, a geometric clipping algorithm classifies mutual visibility, extracts clipped convex apertures, and computes their effective areas and shifted centroids. A double-sided quadratic Taylor expansion anchored to these centroids reduces phase truncation and DoF leakage in near-field and heavily clipped conditions. From the continuous spatial channel kernel, we extract a geometric projection matrix whose determinant equals the cosine product of surface tilt angles relative to the effective propagation path. This quantifies orientation-induced skewing of spatial coherence cells, explains fractional DoF, and inherently avoids grazing-incidence singularities. Under partial visibility, Green's and Parseval's theorems show scalar DoF is shape-agnostic, scaling with effective visible area, centroid distance, and projection determinant. Extending to dual-polarized fields via the radiative dyadic Green's function yields a Kronecker-factored tensor kernel and explicit vector DoF for geometry-dependent polarization gains.</description>
+    </item>
+    <item>
+      <title>Square-Wrapped Lattice Quantization for Rate-Distortion-Perception under Limited Common Randomness</title>
+      <link>http://arxiv.org/abs/2611.38320v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.38320v1</guid>
+      <pubDate>Fri, 27 Nov 2026 22:02:58 +0000</pubDate>
+      <description>We study rate-distortion-perception coding of two independent unit-circle source samples using exact square-wrapped lattice quantizers in the latent angular space, while the distortion is measured in the original feature space. The construction uses a fine wrapped lattice for the perception distribution matching and a compatible similar coarse sublattice for conditional quantization. We derive explicit expressions for the communication and common-randomness rates, the distortion anchor, and an explicit coupling-based perception certificate. Three features distinguish the lattice-sublattice construction from scalar quantization. First, rotation of the coarse sublattice preserves Euclidean geometry in the angular latent space but can change distortion in the original feature space where the distortion is measured. Second, the exact Wasserstein perception anchor leads to a multidimensional semi-discrete optimal-transport problem, motivating an explicit coupling-based certificate. Third, space-filling gain enters the distortion anchor and this explicit perception certificate differently. At high rates, the distortion-anchor improvement approaches the classical hexagonal factor $κ=5/(3\sqrt{3})$, whereas the improvement in the explicit perception certificate varies between $κ$ and $κ^2$, depending on the relative scaling of communication and common-randomness rates.</description>
+    </item>
+    <item>
+      <title>An Information Theoretic View of Overlapped Arithmetic Code</title>
+      <link>http://arxiv.org/abs/2611.37407v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.37407v1</guid>
+      <pubDate>Fri, 27 Nov 2026 13:06:03 +0000</pubDate>
+      <description>Overlapped arithmetic codes offer a flexible implementation for Slepian-Wolf coding. In this paper, we present a comprehensive information-theoretic view of overlapped arithmetic codes. First, two refinements of net arithmetic codes, which are a class of non-prefix codes, are proposed. We prove that the refined net arithmetic codes not only shorten codeword lengths but also remove minor inverse unidirectional edges from codes' directed bipartite graphs. Especially, for uniformly distributed sources, the refined net arithmetic codes reduce the directed bipartite graphs to a clean, bidirectional many-to-one coset partitioning of source space. Second, we resolve a long-standing open problem regarding compression limits, proving that net arithmetic codes achieve a saving of approximately $3$ bits over conventional prefix arithmetic codes, which translates to a saving of near $2$ bits over source entropy, leaving aside auxiliary codeword length information. Third, by utilizing Coset Cardinality Spectrum (CCS), we derive both block-wise redundancy and symbol-wise redundancy of overlapped arithmetic codes for roundup mapping. Finally, we propose a novel fourth-generation (4G) breadth-first sequential decoder for overlapped arithmetic codes. Detailed architectural layouts and C-language designs are provided. Simulation results confirm that our 4G decoder achieves significant gains compared to state-of-the-art ancestral decoders.</description>
+    </item>
+    <item>
+      <title>Effective Stabilization of Shortest Addition Chains under Repeated Doubling</title>
+      <link>http://arxiv.org/abs/2611.37265v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.37265v1</guid>
+      <pubDate>Fri, 27 Nov 2026 11:06:32 +0000</pubDate>
+      <description>Squaring extends an exponentiation plan for $n$ to one for $2n$, but a different plan may avoid the additional multiplication. We give a computable stopping rule for the sequence $\ell(2^tn)-t$, where $\ell$ is the shortest addition-chain length. The proof examines a shortest chain at the first shift meeting a prescribed excess budget. A sufficiently wide gap between run endpoints would allow the same budget to be met one shift earlier. Bounding the width and number of these gaps gives an explicit horizon. Two paths sharing no doubling gate sharpen it to $\lfloor\log_2 n\rfloor+O_a(1)$ for a single target at fixed excess budget $a$. We also give a fixed-parameter algorithm that constructs a compressed chain from the positions of the set bits. Assuming completeness of the published classifications through four small steps, we prove the sharp bound $k\le\lfloor\log_2 m\rfloor-8$ for a drop from more than four to four small steps at shift $k\ge1$ from an odd base $m$, and characterize both equality families. For a fixed set of distinct targets, paths ending at different outputs yield a refined carry bound and an effective joint stabilization horizon. Transposition then extends stabilization to every prescribed positive symbol-count vector and gives an eventually linear penalty for ordering the symbols in separate blocks. The dyadic-ladder case retains a scalar formula.</description>
+    </item>
+    <item>
+      <title>Two conjectures of Liu on self-orthogonal MDS codes</title>
+      <link>http://arxiv.org/abs/2611.38114v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.38114v1</guid>
+      <pubDate>Fri, 27 Nov 2026 07:38:12 +0000</pubDate>
+      <description>Shu Liu recently studied for which parameters $q$-ary self-orthogonal MDS codes exist, and made two conjectures. Conjecture 1 states that there is no $[q+2,3]$ self-orthogonal MDS code for even $q\ge4$. Assuming the Main MDS Conjecture, this is the only case left open in his classification for even $q$, and he proved it for $q=4$. We show that Conjecture 1 also holds for $q=8$ and fails for every even $q\ge16$. For $q=2^m$ with $m=5$ or $m\ge7$ the counterexamples form an explicit family: if $2\le i\le m-2$, $\gcd(i,m)=1$ and $c\in\mathbb{F}_q$ has absolute trace 1, then the matrix with columns $(c+t^{-1}+t^{-2^i})(1,t,t^{2^i})^T$ for $t\in\mathbb{F}_q$ (where $0^{-1}=0$), $(0,1,0)^T$ and $(0,0,1)^T$ generates a self-orthogonal $[q+2,3,q]$ MDS code. For $q=16$ and $q=64$ we give explicit codes. Conjecture 2 states that there is no $[q+1,(q-1)/2]$ self-orthogonal MDS code for odd $q$; Liu proved it for $q=3$ and $q=5$. We prove it for every prime $q$ and for $q=9$. By theorems of Ball and of Segre, every such MDS code is then, up to the order of the coordinates, a doubly extended generalized Reed-Solomon code, and we show that no such Reed-Solomon code is self-orthogonal, for any odd $q$. So for the remaining odd $q$, Conjecture 2 would follow from the conjecture that all arcs of size $q+1$ in these dimensions are normal rational curves.</description>
+    </item>
+    <item>
+      <title>Foundations of Generative Solvability: Common-Success Coverage and Joint Resource Frontiers</title>
+      <link>http://arxiv.org/abs/2611.37024v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.37024v1</guid>
+      <pubDate>Fri, 27 Nov 2026 07:31:00 +0000</pubDate>
+      <description>We develop a theory of how finite experience, frozen knowledge, external evidence, computation, candidate generation and verification jointly determine whether a task can be solved. The central object is \emph{common-success coverage}: every resource-bounded program succeeds on a set of worlds, and a learner must separate only those worlds that remain plausible together yet share no addressable successful program. For finite world families and program menus, a reliability exponent $γ$ is achievable with $M$ addressable frozen states if and only if $M\ge K_γ$, the least number of programs whose success regions cover every world set of multivariate Chernoff information below $γ$; thus $\lceil\log_2K_γ\rceil$ bits are necessary and sufficient. Structurally different problems instantiate this principle with closed-form coverage quantities: a continuous covering margin $d_*=(Mw-1)/(M-1)$ with exact exponent $d_*^2/(8σ^2)$, a discrete covering order defined by covering designs, and a resource-conversion threshold $D_{\mathcal{A}}(F)\leq 2τ\min(g,v+1)$ for programs with increasing differences. In an end-to-end model, a learner sees noisy single primitives and must solve unseen nonlinear combinations with fresh facts under comparison feedback. We determine its exact frontier at sufficient capacity, a critical resolution scale $s_*$ computable before training, a two-point sandwich at every sample size, second-order sample complexity, and frozen codes of $d\pm O(\log d)$ bits. The theorems yield seven laws of solvability, each tied to its assumptions.</description>
+    </item>
+    <item>
+      <title>Unimodality of the $q$-super Catalan polynomials</title>
+      <link>http://arxiv.org/abs/2611.38062v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.38062v1</guid>
+      <pubDate>Thu, 26 Nov 2026 04:46:52 +0000</pubDate>
+      <description>We prove Allen's conjecture that the $q$-super Catalan polynomial $A_{m,n}(q)=[2m]_q![2n]_q!/([m]_q![n]_q![m+n]_q!)$ is unimodal for all nonnegative integers $m,n$. If $N=\max(m,n)\ge1000$, its coefficients increase strictly from degree $N$ to $\lfloor(m^2+n^2-mn)/2\rfloor$. The proof combines a positive recurrence with uniform Fourier estimates for adjacent coefficient differences and exact finite calculations.</description>
+    </item>
+    <item>
+      <title>Typical Permutation Automorphism Groups of Simple-Root Cyclic Codes</title>
+      <link>http://arxiv.org/abs/2611.35449v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.35449v1</guid>
+      <pubDate>Thu, 26 Nov 2026 03:00:14 +0000</pubDate>
+      <description>The automorphism group of a cyclic code measures the coordinate symmetries that remain after its cyclic constituents have been selected. We study simple-root cyclic codes sampled uniformly among all labelled cyclic subspaces, allowing arbitrary sums of irreducible constituents. For each fixed prime characteristic, we prove that the probability of having automorphisms beyond the shift and Frobenius multiplier tends to zero in length average, uniformly over all extension alphabets, with the field supremum taken before the average. A separate arithmetic criterion gives pointwise convergence when the length retains a sufficiently large prime divisor on which the order of the characteristic equals its order modulo the length. At lengths $q^m-1$, Stewart's theorem gives an exceptional probability $o(m^{-A})$ for every fixed alphabet $q$ and every fixed $A&gt;0$, as $m$ tends to infinity through the positive integers. These results also hold after conditioning on full shift period, and the pointwise result persists in every fixed positive-width rate window about one half. The proof combines exact cyclic-core descent, counts of actual coordinate actions, local group-algebra operators, and composition-length bounds. An exact distribution at prime-power lengths shows the necessary limit of such statements: for binary length $3^j$, the largest probability of any prescribed subgroup of the labelled symmetric group is $2^{1-j}$. Thus no deterministic group can be a pointwise target along all simple-root lengths.</description>
+    </item>
+    <item>
       <title>Bound Entanglement with Negative Partial Transpose Exists</title>
       <link>http://arxiv.org/abs/2611.34921v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.34921v1</guid>
@@ -6912,97 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2503.14682</guid>
       <pubDate>Mon, 08 Dec 2025 00:00:00 -0000</pubDate>
       <description>Information-theoretically secure Symmetric Private Information Retrieval (SPIR) is known to be infeasible over noiseless channels with a single server. Known solutions to overcome this infeasibility involve additional resources such as database replication, shared randomness, or noisy channels. In this paper, we propose an alternative approach for achieving SPIR with information-theoretic security guarantees, without relying on shared randomness, noisy channels, or data replication. Specifically, we demonstrate that it is sufficient to use a noiseless binary adder multiple-access channel, where inputs are controlled by two non-colluding servers and the output is observed by the client, alongside a public noiseless communication channel between the client and the servers. Furthermore, in this setting, we characterize the optimal file rates, i.e., the file lengths normalized by the number of channel uses, that can be transferred.</description>
-    </item>
-    <item>
-      <title>On codes induced from Hadamard matrices</title>
-      <link>https://arxiv.org/abs/2410.24027</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2410.24027</guid>
-      <pubDate>Sun, 07 Dec 2025 00:00:00 -0000</pubDate>
-      <description>Unit derived schemes applied to Hadamard matrices are used to construct and analyse linear block and convolutional codes. Codes are constructed to prescribed types, lengths and rates and multiple series of self-dual, dual-containing, linear complementary dual and quantum error-correcting of both linear block {\em and} convolutional codes are derived.</description>
-    </item>
-    <item>
-      <title>Interpretive Efficiency: Information-Geometric Foundations of Data Usefulness</title>
-      <link>https://arxiv.org/abs/2512.06341</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.06341</guid>
-      <pubDate>Sat, 06 Dec 2025 00:00:00 -0000</pubDate>
-      <description>Interpretability is central to trustworthy machine learning, yet existing metrics rarely quantify how effectively data support an interpretive representation. We propose Interpretive Efficiency, a normalized, task-aware functional that measures the fraction of task-relevant information transmitted through an interpretive channel. The definition is grounded in five axioms ensuring boundedness, Blackwell-style monotonicity, data-processing stability, admissible invariance, and asymptotic consistency. We relate the functional to mutual information and derive a local Fisher-geometric expansion, then establish asymptotic and finite-sample estimation guarantees using standard empirical-process tools. Experiments on controlled image and signal tasks demonstrate that the measure recovers theoretical orderings, exposes representational redundancy masked by accuracy, and correlates with robustness, making it a practical, theory-backed diagnostic for representation design.</description>
-    </item>
-    <item>
-      <title>A note on the Artstein-Avidan-Milman's generalized Legendre transforms</title>
-      <link>https://arxiv.org/abs/2507.20577</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2507.20577</guid>
-      <pubDate>Fri, 05 Dec 2025 00:00:00 -0000</pubDate>
-      <description>Artstein-Avidan and Milman [Annals of mathematics (2009), (169):661-674] characterized invertible reverse-ordering transforms on the space of lower semi-continuous extended real-valued convex functions as affine deformations of the ordinary Legendre transform. In this work, we first prove that all those generalized Legendre transforms on functions correspond to the ordinary Legendre transform on dually corresponding affine-deformed functions: In short, generalized convex conjugates are ordinary convex conjugates of dually affine-deformed functions. Second, we explain how these generalized Legendre transforms can be derived from the dual Hessian structures of information geometry.</description>
-    </item>
-    <item>
-      <title>Learning Causality for Longitudinal Data</title>
-      <link>https://arxiv.org/abs/2512.04980</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.04980</guid>
-      <pubDate>Thu, 04 Dec 2025 00:00:00 -0000</pubDate>
-      <description>This thesis develops methods for causal inference and causal representation learning (CRL) in high-dimensional, time-varying data. The first contribution introduces the Causal Dynamic Variational Autoencoder (CDVAE), a model for estimating Individual Treatment Effects (ITEs) by capturing unobserved heterogeneity in treatment response driven by latent risk factors that affect only outcomes. CDVAE comes with theoretical guarantees on valid latent adjustment and generalization bounds for ITE error. Experiments on synthetic and real datasets show that CDVAE outperforms baselines, and that state-of-the-art models greatly improve when augmented with its latent substitutes, approaching oracle performance without access to true adjustment variables. The second contribution proposes an efficient framework for long-term counterfactual regression based on RNNs enhanced with Contrastive Predictive Coding (CPC) and InfoMax. It captures long-range dependencies under time-varying confounding while avoiding the computational cost of transformers, achieving state-of-the-art results and introducing CPC into causal inference. The third contribution advances CRL by addressing how latent causes manifest in observed variables. We introduce a model-agnostic interpretability layer based on the geometry of the decoder Jacobian. A sparse self-expression prior induces modular, possibly overlapping groups of observed features aligned with shared latent influences. We provide recovery guarantees in both disjoint and overlapping settings and show that meaningful latent-to-observed structure can be recovered without anchor features or single-parent assumptions. Scalable Jacobian-based regularization techniques are also developed.</description>
-    </item>
-    <item>
-      <title>Mutual Information Bounds for Lossy Common Information</title>
-      <link>https://arxiv.org/abs/2507.04209</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2507.04209</guid>
-      <pubDate>Wed, 03 Dec 2025 00:00:00 -0000</pubDate>
-      <description>We show the mutual information between the targets in a Gray-Wyner Network as a bound that separates Wyner's lossy common information and Gács-Körner lossy common information. The results are a generalization of the lossless case presented by Wyner (1975).</description>
-    </item>
-    <item>
-      <title>Degradedness Under Cooperation</title>
-      <link>https://arxiv.org/abs/2501.08987</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2501.08987</guid>
-      <pubDate>Wed, 03 Dec 2025 00:00:00 -0000</pubDate>
-      <description>We study cooperation problems in broadcast and relay networks, where the receivers do not satisfy the classical physical degradedness assumptions. New notions of degradedness, \emph{strongly less noisy} and \emph{strongly more capable} are introduced. We show that under these conditions, decode and forward (D\&amp;F) is optimal for classes of cooperative systems with limited conference rates, thus yielding new capacity results for these systems. In particular, we derive bounds on the capacity region of a class of broadcast channels with cooperation, that are tight on part of the capacity region. It is shown that the cut-set bound is tight for classes of primitive relay and diamond channels, beyond the physically or stochastically degraded models.</description>
-    </item>
-    <item>
-      <title>Qudits offer no advantages over dits for sending random messages</title>
-      <link>https://arxiv.org/abs/2512.02477</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.02477</guid>
-      <pubDate>Tue, 02 Dec 2025 00:00:00 -0000</pubDate>
-      <description>We consider the following simple scenario: Alice has one of many possible messages, drawn from a known distribution, and wants to maximize the probability that Bob guesses her message correctly. We prove that if Alice can send only a qudit to Bob, without preshared entanglement, there is never any advantage over sending him a classical dit. This result was previously known only for a uniform distribution. We also prove a mixed-state generalization of this result in the form of an upper bound on the success probability of discriminating between mixed quantum states with a single measurement. This bound is based solely on the dimension, probability distribution, and eigenvalues of the states and is sharp among such bounds.</description>
-    </item>
-    <item>
-      <title>Super-Linear Growth of the Capacity-Achieving Input Support for the Amplitude-Constrained AWGN Channel</title>
-      <link>https://arxiv.org/abs/2510.20723</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2510.20723</guid>
-      <pubDate>Tue, 02 Dec 2025 00:00:00 -0000</pubDate>
-      <description>We study the growth of the support size of the capacity-achieving input distribution for the amplitude-constrained additive white Gaussian noise (AWGN) channel. While it is known since Smith (1971) that the optimal input is discrete with finitely many mass points, tight bounds on the number of support points $K_A$ as the amplitude constraint $A$ increases remain open. Not much is known until recently, when Dytso et al. (2019) proved that $K_A$ grows at least linearly and at most quadratically in $A$. Here, we provide a novel method, building on Ma et al. (2024); Zhang (1994), to derive the first non-trivial lower bound showing that KA grows super-linearly in A.</description>
-    </item>
-    <item>
-      <title>A Classification of Elements of Sequence Space $Seq(\mathbb{R})$</title>
-      <link>https://arxiv.org/abs/2511.21751</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.21751</guid>
-      <pubDate>Mon, 01 Dec 2025 00:00:00 -0000</pubDate>
-      <description>The sequence space of all real-valued sequences, denoted $Seq(\mathbb{R})$, is typically investigated through the lens of infinite-dimensional vector spaces, utilizing Banach space norms or Schauder bases. This work proposes a complementary, constructive classification based instead on the asymptotic limit profile encoded by the pair $(\liminf a_n, \limsup a_n)$. We demonstrate that this perspective naturally partitions $Seq(\mathbb{R})$ into seven mutually disjoint macroscale blocks, covering behaviors from finite convergence to bounded and unbounded oscillation. For each block, we provide explicit closed-form representative sequences and establish that every constituent class possesses the cardinality of the continuum. Furthermore, we investigate the structural relationships between these blocks at two distinct levels of granularity. At the macroscale, we employ injective mappings to define an idealized connectivity graph, while at the microscale, we introduce a connection relation governed by the Hadamard (pointwise) product. This dual analysis reveals a rich directed graph structure where the block of finite convergent sequences functions both as the only block subspace and as a global attractor with no outgoing connections. Statistical comparisons between the idealized and realized adjacency matrices indicate that the pointwise product structure realizes approximately two-thirds of the theoretically possible macroscale relations. Ultimately, this partition-based framework endows the seemingly chaotic space $Seq(\mathbb{R})$ with a transparent, geometrically interpretable internal structure.</description>
-    </item>
-    <item>
-      <title>Families of costs with zero and nonnegative MTW tensor in optimal transport and the c-divergences</title>
-      <link>https://arxiv.org/abs/2401.00953</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.00953</guid>
-      <pubDate>Mon, 01 Dec 2025 00:00:00 -0000</pubDate>
-      <description>We study the information geometry of $\bcc$-divergences from families of costs of the form $\mathsf{c}(x, \barx) =\mathsf{u}(x^{\mathfrak{t}}\barx)$ through the optimal transport point of view. Here, $\mathsf{u}$ is a scalar function with inverse $\mathsf{s}$, $x^{\ft}\barx$ is a nondegenerate bilinear pairing of vectors $x, \barx$ belonging to an open subset of $\mathbb{R}^n$. We compute explicitly the MTW tensor (or cross curvature) for the optimal transport problem on $\mathbb{R}^n$ with this cost. The condition that the MTW-tensor vanishes on null vectors under the Kim-McCann metric is a fourth-order nonlinear ODE, which could be reduced to a linear ODE of the form $\mathsf{s}^{(2)} - S\mathsf{s}^{(1)} + P\mathsf{s} = 0$ with constant coefficients $P$ and $S$. The resulting inverse functions include {\it Lambert} and {\it generalized inverse hyperbolic\slash trigonometric} functions. The square Euclidean metric and $\log$-type costs are equivalent to instances of these solutions. The optimal map may be written explicitly in terms of the potential function. For cost functions of a similar form on a hyperboloid model of the hyperbolic space and unit sphere, we also express this tensor in terms of algebraic expressions in derivatives of $\mathsf{s}$ using the Gauss-Codazzi equation, obtaining new families of strictly regular costs for these manifolds, including new families of {\it power function costs}. We express the divergence geometry of the $\mathsf{c}$-divergence in terms of the Kim-McCann metric, including a $\mathsf{c}$-Crouzeix identity and a formula for the primal connection. We analyze the $\sinh$-type hyperbolic cost, providing examples of $\mathsf{c}$-convex functions, which are used to construct a new \emph{local form} of the $α$-divergences on probability simplices. We apply the optimal maps to sample the multivariate $t$-distribution.</description>
-    </item>
-    <item>
-      <title>Associative Syntax and Maximal Repetitions reveal context-dependent complexity in fruit bat communication</title>
-      <link>https://arxiv.org/abs/2512.01033</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.01033</guid>
-      <pubDate>Sun, 30 Nov 2025 00:00:00 -0000</pubDate>
-      <description>This study presents an unsupervised method to infer discreteness, syntax and temporal structures of fruit-bats vocalizations, as a case study of graded vocal systems, and evaluates the complexity of communication patterns in relation with behavioral context. The method improved the baseline for unsupervised labeling of vocal units (i.e. syllables) through manifold learning, by investigating how dimensionality reduction on mel-spectrograms affects labeling, and comparing it with unsupervised labels based on acoustic similarity. We then encoded vocalizations as syllabic sequences to analyze the type of syntax, and extracted the Maximal Repetitions (MRs) to evaluate syntactical structures. We found evidence for: i) associative syntax, rather than combinatorial (context classification is unaffected by permutation of sequences, F 1 &gt; 0.9); ii) context-dependent use of syllables (Wilcoxon rank-sum tests, p-value &lt; 0.05); iii) heavy-tail distribution of MRs (truncated power-law, exponent α &lt; 2), indicative of mechanism encoding combinatorial complexity. Analysis of MRs and syllabic transition networks revealed that mother-pupil interactions were characterized by repetitions, while communication in conflict-contexts exhibited higher complexity (longer MRs and more interconnected vocal sequences) than non-agonistic contexts. We propose that communicative complexity is higher in scenarios of disagreement, reflecting lower compressibility of information.</description>
-    </item>
-    <item>
-      <title>Holographic MIMO Empowered NOMA-ISAC for 6G: Rate-Splitting Enhanced Near-Field Modeling, Multi-Objective Optimization, and Statistical Performance Validation</title>
-      <link>https://arxiv.org/abs/2512.19699</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.19699</guid>
-      <pubDate>Sat, 29 Nov 2025 00:00:00 -0000</pubDate>
-      <description>Holographic multiple-input multiple-output (MIMO) systems with extremely large apertures enable transformational capabilities for sixth-generation (6G) integrated sensing and communications (ISAC). However, existing non-orthogonal multiple access (NOMA) ISAC works inadequately address: (i) holographic near-field propagation with sub-wavelength antenna spacing; (ii) rate-splitting multiple access (RSMA) integration for interference management; (iii) statistical validation under realistic impairments. This paper presents a comprehensive holographic MIMO NOMA-ISAC framework featuring: \textbf{(1)} Unified near-field modeling incorporating spatially-correlated Rayleigh fading, spherical wavefront propagation, and sub-wavelength antenna coupling effects; \textbf{(2)} Novel rate-splitting enhanced NOMA (RS-NOMA) architecture enabling flexible interference management between sensing and communication; \textbf{(3)} Multi-objective optimization suite comparing hybrid alternating optimization with successive convex approximation (HAO-SCA), weighted minimum mean square error (WMMSE), semidefinite relaxation (SDR), fractional programming (FP), and deep reinforcement learning (DRL); \textbf{(4)} Rigorous statistical validation over 5000 Monte Carlo runs with significance testing across massive MIMO scenarios (up to 1024 antennas). Results demonstrate that RS-NOMA achieves \SI{11.7}{\percent} higher sum-rate than conventional NOMA and \SI{18.8}{\percent} over WMMSE at matched sensing utility. Sensing CRLB improvements of \SI{2.4}{\decibel} are confirmed with 99\% statistical confidence. The framework establishes rigorous foundations for practical 6G holographic MIMO ISAC deployment.</description>
-    </item>
-    <item>
-      <title>A Unified Framework for Constructing Information-Theoretic Private Information Retrieval</title>
-      <link>https://arxiv.org/abs/2512.00480</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.00480</guid>
-      <pubDate>Sat, 29 Nov 2025 00:00:00 -0000</pubDate>
-      <description>Retrieving up-to-date information from a publicly accessible database poses significant threats to the user's privacy. {\em Private information retrieval} (PIR) protocols allow a user to retrieve any entry from a database, without revealing the identity of the entry being retrieved to the server(s). Such protocols have found numerous applications in both theoretical studies and real-life scenarios. The existing PIR constructions mainly give multi-server {\em information-theoretic} PIR (IT-PIR) protocols or single-server computational PIR (CPIR) protocols. Compared with CPIR, IT-PIR protocols are computationally more efficient and secure in the presence of unbounded servers. The most classical and challenging problem in the realm of IT-PIR is constructing protocols with lower {\em communication complexity}. In this review, we introduce a new discrete structure called {\em families of orthogonal arrays with span capability} (FOASC) and propose a unified framework for constructing IT-PIR protocols. We show how the most influential IT-PIR protocols in the literature can be captured by the framework. We also put forward several interesting open problems concerning FOASC, whose solutions may result in innovative IT-PIR protocols.</description>
     </item>
   </channel>
 </rss>

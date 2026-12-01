@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>You Don't Need Long Context, You Need the Record</title>
+      <link>http://arxiv.org/abs/2611.39334v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.39334v1</guid>
+      <pubDate>Sun, 29 Nov 2026 04:46:06 +0000</pubDate>
+      <description>Frequent compaction keeps long-horizon agents accurate on task benchmarks while their context stays short (arXiv:2611.05306). We measure what that short context loses about the agent's own past. At real compaction points in four engineers' coding-agent sessions, the post-compaction context contained 6% exact answers and 40% gist answers. Agents with only that context scored 22-35% on questions about earlier work. On 50 questions, a baseline given the history since the previous compaction scored 56%, versus 90% with search. With the full record in CtrlB Recall and a one-line instruction to search it, four models in two families scored 81-94%. Plain transcript files searched with grep scored 77-94% and were lower on gist questions in three of the four models. In a synthetic scale test at 100 times the record, the grep calls that completed took minutes, whereas CtrlB stayed near 1 second. Without the instruction, agents often did not search. CtrlB Recall also answered questions about the team's earlier sessions that no summary addressed. With a searchable record, compaction can be lighter: removing the summary preserved observed recall in the tested configurations, at lower cost.</description>
+    </item>
+    <item>
+      <title>A Categorical Description of Hierarchical Topic Modelling</title>
+      <link>http://arxiv.org/abs/2611.38519v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.38519v1</guid>
+      <pubDate>Sat, 28 Nov 2026 04:46:01 +0000</pubDate>
+      <description>This paper describes a hierarchical topic model of a dataset as a cluster functor from a poset of topics to the poset of fuzzy subsets of the dataset. This presents a hierarchical topic model as a categorical database used to store the dataset. We construct a topic functor that maps fuzzy sets of data to their topics, and show it is a left adjoint to the clustering functor. We also describe data migration between the hierarchical topic model and databases storing metadata about the topics and samples. Finally we discuss implementation details and show examples of the database operations on real-world datasets.</description>
+    </item>
+    <item>
+      <title>Reliable Agentic Data Systems: Challenges, Principles, and a Research Agenda</title>
+      <link>http://arxiv.org/abs/2611.36738v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.36738v1</guid>
+      <pubDate>Fri, 27 Nov 2026 00:03:18 +0000</pubDate>
+      <description>Large language model (LLM) agents increasingly query, transform, remember, and act on data. Their failures are often silent: an operation executes, its output looks plausible, and the resulting claim or action is still unsupported. We argue that reliability in an agentic data system is therefore an end-to-end systems property, not merely a property of the model. Many facts needed to judge an agent's output-which state was read, whether a result is complete, what evidence supports it, and whether its inputs have changed-originate inside the data system and should not be reconstructed by the model after the fact. We develop a reliability framework around obligations carried by agent answers and actions, identify root causes that explain why those obligations fail, and derive system guardrails that place checks where the relevant information exists. The resulting design principle is simple: record the conditions under which a result is valid, enforce what can be checked deterministically, preserve lineage and time for state that outlives a request, and expose uncertainty that cannot be discharged mechanically. This perspective leads to a research agenda around intent, composable evidence, checkable claims, freshness of derived artifacts, transactional agent actions, and independent assurance. The goal is not an infallible agent, but a data system in which unsupported claims are difficult to release silently and the remaining uncertainty is visible to whoever must act on it.</description>
+    </item>
+    <item>
       <title>Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation</title>
       <link>http://arxiv.org/abs/2611.34870v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.34870v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1211.2354</guid>
       <pubDate>Sat, 10 Nov 2012 00:00:00 -0000</pubDate>
       <description>Releasing Web query logs which contain valuable information for research or marketing, can breach the privacy of search engine users. Therefore rendering query logs to limit linking a query to an individual while preserving the data usefulness for analysis, is an important research problem. This survey provides an overview and discussion on the recent studies on this direction.</description>
-    </item>
-    <item>
-      <title>Pipelined Workflow in Hybrid MPI/Pthread runtime for External Memory Graph Construction</title>
-      <link>https://arxiv.org/abs/1210.8242</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1210.8242</guid>
-      <pubDate>Wed, 31 Oct 2012 00:00:00 -0000</pubDate>
-      <description>Graph construction from a given set of edges is a data-intensive operator that appears in social network analysis, ontology enabled databases, and, other analytics processing. The operator represents an edge list to compressed sparse row (CSR) representation (or sometimes in adjacency list, or as clustered B-Tree storage). In this work, we show how to scale CSR construction to massive scale on SSD-enabled supercomputers such as Gordon using pipelined processing. We develop several abstraction and operations for external memory and parallel edge list and integer array processing that are utilized towards building a scalable algorithm for creating CSR representation. Our experiments demonstrate that this scheme is four to six times faster than currently available implementation. Moreover, our scheme can handle up to 8 billion edges (128GB) by using external memory as compared to prior schemes where performance degrades considerably for edge list size 26 million and beyond.</description>
-    </item>
-    <item>
-      <title>Learning Onto-Relational Rules with Inductive Logic Programming</title>
-      <link>https://arxiv.org/abs/1210.2984</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1210.2984</guid>
-      <pubDate>Mon, 29 Oct 2012 00:00:00 -0000</pubDate>
-      <description>Rules complement and extend ontologies on the Semantic Web. We refer to these rules as onto-relational since they combine DL-based ontology languages and Knowledge Representation formalisms supporting the relational data model within the tradition of Logic Programming and Deductive Databases. Rule authoring is a very demanding Knowledge Engineering task which can be automated though partially by applying Machine Learning algorithms. In this chapter we show how Inductive Logic Programming (ILP), born at the intersection of Machine Learning and Logic Programming and considered as a major approach to Relational Learning, can be adapted to Onto-Relational Learning. For the sake of illustration, we provide details of a specific Onto-Relational Learning solution to the problem of learning rule-based definitions of DL concepts and roles with ILP.</description>
-    </item>
-    <item>
-      <title>Enhancing Algebraic Query Relaxation with Semantic Similarity</title>
-      <link>https://arxiv.org/abs/1210.6242</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1210.6242</guid>
-      <pubDate>Tue, 23 Oct 2012 00:00:00 -0000</pubDate>
-      <description>Cooperative database systems support a database user by searching for answers that are closely related to his query and hence are informative answers. Common operators to relax the user query are Dropping Condition, Anti-Instantiation and Goal Replacement. In this article, we provide an algebraic version of these operators. Moreover we propose some heuristics to assign a degree of similarity to each tuple of an answer table; this degree can help the user to determine whether this answer is relevant for him or not.</description>
     </item>
   </channel>
 </rss>

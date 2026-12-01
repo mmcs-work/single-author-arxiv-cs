@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Metewand: Reproducible Computational Benchmarks Across Languages</title>
+      <link>http://arxiv.org/abs/2611.40969v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.40969v1</guid>
+      <pubDate>Mon, 30 Nov 2026 11:49:46 +0000</pubDate>
+      <description>Metewand is a framework and command-line tool for benchmarking computational methods across programming languages. To set up a benchmark, the researcher specifies which methods to run on which data and supplies an independent evaluator that checks the answers. Metewand then runs each method in a separate process and records how long it took, how well its answer met the evaluation criteria, and whether the run failed. It also records which data, code, and settings produced each measurement. This makes it possible to compare both speed and accuracy in problems such as numerical optimization and statistical estimation. The command-line tool runs on Linux, macOS, and Windows. The project also includes small Python and R packages that make it easier to write benchmarks in those languages. Metewand is open source under either the MIT License or the Apache License, Version 2.0. Its documentation is available at metewand.org.</description>
+    </item>
+    <item>
+      <title>Fast matrix multiplication: mixing fast, accurate schemes over a vendor GEMM, chosen by a calibrated planner</title>
+      <link>http://arxiv.org/abs/2611.38484v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.38484v1</guid>
+      <pubDate>Sat, 28 Nov 2026 03:42:54 +0000</pubDate>
+      <description>Fast matrix multiplication is in practice a few levels of a Strassen-like scheme over a vendor's General Matrix Multiplication (GEMM) routine. We treat each scheme as an operator that takes a problem one level down, and let every level of a plan use a different one. On Apple's M4 Pro, over Accelerate's GEMM, a calibrated planner chooses among accurate forms of the $\langle 2\times2\times2:7\rangle$, $\langle 4\times4\times4:48\rangle$ and $\langle 3\times3\times6:40\rangle$ schemes. A level runs as three fused passes over memory, so its cost is the blocks it moves, not its arithmetic. At $n=13824$ the plans run $1.71\times$ (f32) and $1.88\times$ (f64) faster than Accelerate's GEMM with 0.38 and 0.50 of its error on well-scaled inputs. At 6912 and 13824 they are 5-16% faster than the best plans built from the $\langle 4\times4\times4:48\rangle$ scheme alone, with 0.57-0.75 of their error. The planner's error model predicts a plan's error from where its levels sit (a level's own rounding is multiplied by the levels above it), and the planner uses it to choose between plans of equal speed. A conventional implementation of Strassen-Winograd (one block operation at a time), the algorithm of IBM ESSL's _GEMMS, over the same GEMM is 1.21-1.54 times slower than the plans and has 1.9-9.7 times their error; fused $2\times2$ levels, which the library also has, are level with the $4\times4$ scheme at half the depth. On badly scaled inputs the plans need exact power-of-two prescaling, at up to 4% of the time, and inputs whose magnitudes cross between blocks defeat them. In f32, sharing a level's products with the GPU brings the speedup over Accelerate to $3.1\times$.</description>
+    </item>
+    <item>
+      <title>Networktools: A Header-only C++ Library for Network Optimization Problems</title>
+      <link>http://arxiv.org/abs/2611.36236v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.36236v1</guid>
+      <pubDate>Thu, 26 Nov 2026 15:24:19 +0000</pubDate>
+      <description>Networktools is an open source, header-only C++20 library for graph-based modeling and optimization, with dedicated algorithms and data structures for modeling and solving telecommunications network optimization problems. More precisely, the library provides general purpose graph data structures and algorithms for tasks such as efficient graph traversal, flow computation, matching and connectivity analysis, together with a generic API to linear and mixed integer linear programming solvers. Additionally, a dedicated traffic engineering module provides further specialized data structures and algorithms that can be used to simulate routing, assess how router or IP/optical link failures affect traffic loads, and optimize routing configurations such as link weights and/or segment routing paths.</description>
+    </item>
+    <item>
       <title>The involute function and its inverse in IEEE 754 double precision: measured and proved accuracy, and its effect on gear inspection</title>
       <link>http://arxiv.org/abs/2611.33251v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.33251v1</guid>

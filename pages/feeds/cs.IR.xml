@@ -5,6 +5,41 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>When Does Query Expansion Help Agent Memory? A Multi-Seed Study of Selective Expansion and Gate Reliability</title>
+      <link>http://arxiv.org/abs/2611.40323v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.40323v1</guid>
+      <pubDate>Mon, 30 Nov 2026 03:03:01 +0000</pubDate>
+      <description>Long-horizon software agents store execution traces and later retrieve them with natural-language questions, so the query and the memory are written in different "languages". LLM query expansion can bridge this gap, but it costs generation on every query. We study Selective Query-Side Expansion (SQE), which expands a query with hypothetical execution traces and paraphrases only when the top-1 dense retrieval score is low, then fuses all rankings with Reciprocal Rank Fusion. Across 8 resampled memory stores with rebuilt indices (4,000 queries over SWE-smith agent steps), SQE reaches 69.4% Recall@5 while expanding 48% of queries; in a token-measured rerun it uses 55% fewer LLM tokens than always-on expansion. The observed gain over dense retrieval is 0.9 Recall@5 points (95% CI [+0.1, +1.7], Holm-adjusted p=0.092). Recall@1 drops, and the fixed top-1 gate shows no reliable gain over random selection at a similar budget. In an oracle analysis, expansion helps only 5.3% of queries and hurts 4.2%, so a perfect gate for this policy gains at most 5.3 points. We release the memory stores, per-method summaries, and analysis scripts.</description>
+    </item>
+    <item>
+      <title>FOLBench: A Logic-Grounded Evaluation Suite for Evaluating Open-Ended Responses using Graph-Based Semantic Metrics on First-Order Logic form of Natural Language</title>
+      <link>http://arxiv.org/abs/2611.38479v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.38479v1</guid>
+      <pubDate>Sat, 28 Nov 2026 03:32:30 +0000</pubDate>
+      <description>Evaluating open-ended responses from humans or large language models (LLMs) remains a fundamental challenge. Existing metrics ranging from BLEU and ROUGE to embedding-based similarity and LLM-as-a-judge struggle to capture logical fidelity, structural consistency, and semantic entailment. The outcome of this paper entails FOLBench, a logic-grounded evaluation suite that consists of graph-based metrics built from parsing the First-Order Logic (FOL) translated from Natural Language (NL). The suite of symmetric metrics and its composition compares the First-Order Logic forms of candidate Natural Language and gold references. FOLBench provides interpretable, deterministic, verifiable, and compositional evaluation signals. A parameter efficient fine-tuned small language model is also shared to facilitate translations from Natural Language (NL) to First-Order Logic (FOL). In addition, this fine-tuned language model is quantized using AWQ quantization method, thereby minimizes the high VRAM requirement to generate First-Order Logic. Experiments show that FOLBench exposes reasoning failures invisible to existing metrics and correlates strongly with expert human judgments. The evaluation suite is available as pip package, and the source code is open to further contribution and reproducibility at GitHub (https://github.com/gosuddin/folbench). The fine-tuned models are hosted at HuggingFace space (https://huggingface.co/gosuddin).</description>
+    </item>
+    <item>
+      <title>Context-Triggered Associative Retrieval through Lexical Conditioning</title>
+      <link>http://arxiv.org/abs/2611.36936v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.36936v1</guid>
+      <pubDate>Fri, 27 Nov 2026 05:53:25 +0000</pubDate>
+      <description>A past experience can suggest a useful intervention even when it shares little wording with the current situation. A global embedding ranking may miss such an experience if candidates with similar wording occupy the highest ranks. We use the current situation to trigger associative retrieval and condition the ranking on lexical similarity. Hard conditioning gives priority to candidates with low lexical scores and ranks them by embedding similarity within that group. Soft conditioning subtracts a baseline estimated from lexical scores. Subtraction can reverse a useful ordering if the higher-ranked candidate receives a larger correction and the difference exceeds its original lead. With a frozen encoder and ten selections per context, hard conditioning retrieved 21 of 24 relevant query history pairs across four constructed contexts covering two intervention patterns. Dense ranking and reciprocal rank fusion retrieved none, and inverse BM25 retrieved four. Replacing two unrelated candidates per context with histories that used a different intervention reduced the count to 19. The two new misses both concerned recovering evidence of completed work. In a shared library, hard conditioning missed all six relevant pairs with high lexical scores, motivating a complementary channel for histories with similar wording.</description>
+    </item>
+    <item>
+      <title>Token-Level Diagnostics for Name-Bias Audits in Late-Interaction Retrieval</title>
+      <link>http://arxiv.org/abs/2611.36486v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.36486v1</guid>
+      <pubDate>Thu, 26 Nov 2026 17:59:30 +0000</pubDate>
+      <description>Name-swap audits test whether retrieval scores change when a person's name changes while the rest of a document remains fixed. Aggregate scores show the size of that response but conceal its distribution across the query. We formulate token contribution disparity (TCD), a diagnostic that decomposes a paired score difference into signed query-token terms in late-interaction retrieval. We apply it to ColBERTv2's projected embeddings under a documented input format, using 55,440 name swaps across 33 professions, 120 name pairs and 14 templates. Function tokens show 1.44 times the mean absolute response of content tokens, but the contrast depends on query composition: relative to profession tokens alone, the ratio is 1.14. A separate perturbation panel also yields elevated ratios for numeral and invented-string edits. Group labels and character features both yield positive held-out-name prediction for function-token responses, without isolating a social or non-social mechanism. These findings illustrate how token-level inspection can refine hypotheses in name-bias audits while exposing the limits of a function/content summary. They do not establish an identity-specific detector or the absence of bias.</description>
+    </item>
+    <item>
+      <title>Decision Models as Rerankers: Matching Commercial Rerank APIs at a Fraction of the Cost</title>
+      <link>http://arxiv.org/abs/2611.35121v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.35121v1</guid>
+      <pubDate>Wed, 25 Nov 2026 19:01:49 +0000</pubDate>
+      <description>Chatbots and AI agents often answer from the few passages that a search puts on top, so the order of the search results decides what they can use. Rerankers set this order. Decision models are AI models built for one type of task: given a question about some input, they answer yes or no, pick one of several options or give a score, with a probability for each answer. Because they write no text, they are fast and cheap, typically \$0.01 to \$0.10 per million input tokens. This makes them suitable for reranking. This paper tests two variants, one yes/no question per passage or one multiple-choice question per query with the candidates as options. It compares 22 such setups, built on 19 decision models from 12 vendors, with nine dedicated rerankers on 35 test sets from four benchmarks. The best decision models, Perplexity Decider v1.2 and v1.3, score as well as the best commercial rerankers tested, at 20 to 45% of their cost. Averaged over six families of test sets, Perplexity v1.2 with one question per passage reaches an nDCG@10 of 0.540 (ranking quality, 0 to 1), as do Voyage Rerank 3 and Cohere Rerank 4 Pro. Decision models lead on reasoning-heavy queries, where 17 of the 22 setups score above the best dedicated reranker. On BEIR, dedicated rerankers lead by 0.02. Three findings matter in practice. First, with multiple choice, some models score lower when the candidates arrive shuffled, so the candidates should keep the first-stage order. Second, a high position on a public leaderboard gives no assurance. With multiple choice, the top decision model of the Artificial Analysis Decision Index on 13 November 2026 is the weakest reranker of 14 indexed models, but third per passage. Third, some providers refuse or block queries. Google's content filter blocks 6.8% of all queries to Gemini Decision 1, and GPT-6 Luna refuses 2.4%.</description>
+    </item>
+    <item>
       <title>RecField: Embedding Recommendations into Spatial Movie Organization as Affordances for Serendipitous Encounters</title>
       <link>http://arxiv.org/abs/2611.34330v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.34330v1</guid>
@@ -6968,41 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2210.09002</guid>
       <pubDate>Wed, 12 Oct 2022 00:00:00 -0000</pubDate>
       <description>Technology is now omnipresent around us. Especially with the recent health crisis, many people started working remotely, bringing home an additional computer. Combining this with our smartphones that we could never leave behind, we are always surrounded by these technological marvels. However, they come along with a rather dark side from which many people choose to look away, preferring to live in denial: the surveillance. All of these devices can be used to keep a close eye and ear on us. The modern surveillance machine has reached a new, groundbreaking, size; and we will attempt to understand how we ended up in this situation. To have a complete understanding of the problem, it is important to gather some historical background to comprehend where this issue comes from as well as a review of the different actors. Each actor has a specific skillset it will use to acquire the desired information, and what information they choose to gather depends strongly on their motives. We will go over the many tricks used to gather our information, as well as its relevance in the current surveillance climate.</description>
-    </item>
-    <item>
-      <title>Towards Mining Creative Thinking Patterns from Educational Data</title>
-      <link>https://arxiv.org/abs/2210.06118</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2210.06118</guid>
-      <pubDate>Wed, 12 Oct 2022 00:00:00 -0000</pubDate>
-      <description>Creativity, i.e., the process of generating and developing fresh and original ideas or products that are useful or effective, is a valuable skill in a variety of domains. Creativity is called an essential 21st-century skill that should be taught in schools. The use of educational technology to promote creativity is an active study field, as evidenced by several studies linking creativity in the classroom to beneficial learning outcomes. Despite the burgeoning body of research on adaptive technology for education, mining creative thinking patterns from educational data remains a challenging task. In this paper, to address this challenge, we put the first step towards formalizing educational knowledge by constructing a domain-specific Knowledge Base to identify essential concepts, facts, and assumptions in identifying creative patterns. We then introduce a pipeline to contextualize the raw educational data, such as assessments and class activities. Finally, we present a rule-based approach to learning from the Knowledge Base, and facilitate mining creative thinking patterns from contextualized data and knowledge. We evaluate our approach with real-world datasets and highlight how the proposed pipeline can help instructors understand creative thinking patterns from students' activities and assessment tasks.</description>
-    </item>
-    <item>
-      <title>Applying FrameNet to Chinese(Poetry)</title>
-      <link>https://arxiv.org/abs/2210.05772</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2210.05772</guid>
-      <pubDate>Tue, 11 Oct 2022 00:00:00 -0000</pubDate>
-      <description>FrameNet( Fillmore and Baker [2009] ) is well-known for its wide use for knowledge representation in the form of inheritance-based ontologies and lexica( Trott et al. [2020] ). Although FrameNet is usually applied to languages like English, Spanish and Italian, there are still plenty of FrameNet data sets available for other languages like Chinese, which differs significantly from those languages based on Latin alphabets. In this paper, the translation from ancient Chinese Poetry to modern Chinese will be first conducted to further apply the Chinese FrameNet(CFN, provided by Shanxi University). Afterwards, the translation from modern Chinese will be conducted as well for the comparison between the applications of CFN and English FrameNet. Finally, the overall comparison will be draw between CFN to modern Chinese and English FrameNet.</description>
-    </item>
-    <item>
-      <title>Event Extraction: A Survey</title>
-      <link>https://arxiv.org/abs/2210.03419</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2210.03419</guid>
-      <pubDate>Mon, 10 Oct 2022 00:00:00 -0000</pubDate>
-      <description>Extracting the reported events from text is one of the key research themes in natural language processing. This process includes several tasks such as event detection, argument extraction, role labeling. As one of the most important topics in natural language processing and natural language understanding, the applications of event extraction spans across a wide range of domains such as newswire, biomedical domain, history and humanity, and cyber security. This report presents a comprehensive survey for event detection from textual documents. In this report, we provide the task definition, the evaluation method, as well as the benchmark datasets and a taxonomy of methodologies for event extraction. We also present our vision of future research direction in event detection.</description>
-    </item>
-    <item>
-      <title>Enhanced vectors for top-k document retrieval in Question Answering</title>
-      <link>https://arxiv.org/abs/2210.10584</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2210.10584</guid>
-      <pubDate>Sat, 08 Oct 2022 00:00:00 -0000</pubDate>
-      <description>Modern day applications, especially information retrieval webapps that involve "search" as their use cases are gradually moving towards "answering" modules. Conversational chatbots which have been proved to be more engaging to users, use Question Answering as their core. Since, precise answering is computationally expensive, several approaches have been developed to prefetch the most relevant documents/passages from the database that contain the answer. We propose a different approach that retrieves the evidence documents efficiently and accurately, making sure that the relevant document for a given user query is not missed. We do so by assigning each document (or passage in our case), a unique identifier and using them to create dense vectors which can be efficiently indexed. More precisely, we use the identifier to predict randomly sampled context window words of the relevant question corresponding to the passage along with the words of passage itself. This naturally embeds the passage identifier into the vector space in such a way that the embedding is closer to the question without compromising he information content. This approach enables efficient creation of real-time query vectors in ~4 milliseconds.</description>
-    </item>
-    <item>
-      <title>Quantifying Political Bias in News Articles</title>
-      <link>https://arxiv.org/abs/2210.03404</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2210.03404</guid>
-      <pubDate>Fri, 07 Oct 2022 00:00:00 -0000</pubDate>
-      <description>Search bias analysis is getting more attention in recent years since search results could affect In this work, we aim to establish an automated model for evaluating ideological bias in online news articles. The dataset is composed of news articles in search results as well as the newspaper articles. The current automated model results show that model capability is not sufficient to be exploited for annotating the documents automatically, thereby computing bias in search results.</description>
     </item>
   </channel>
 </rss>

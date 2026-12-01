@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>MaRFlow: Observation-Mediated and Recursive Multiplicative--Additive Velocity Factorization for Flow-Matching Speech Enhancement</title>
+      <link>http://arxiv.org/abs/2611.39824v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.39824v1</guid>
+      <pubDate>Sun, 29 Nov 2026 16:17:30 +0000</pubDate>
+      <description>Conditional flow matching (CFM) models speech enhancement via a learned spectral velocity field, usually predicted directly by a neural network. We introduce MaRFlow, a multiplicative-additive velocity factorization framework expressing the instantaneous field in compressed complex spectral coordinates as a reference-dependent complex modulation plus an additive correction. We develop observation-mediated restoration (MaRFlow-O), which modulates the fixed noisy observation, and recursive restoration (MaRFlow-R), which modulates the evolving state including previous additive updates. We derive a regularized terminal-displacement oracle for O and a local instantaneous-velocity oracle for R; both preserve the original conditional probability path and unrestricted population-optimal aggregate velocity, adding only 258 parameters over FlowSE. With matched training and five NFEs, O and locally supervised R achieve 2.62/17.85 and 2.59/17.84 PESQ-WB/SI-SDR (dB) on VoiceBank+DEMAND, versus 2.39/17.41 for FlowSE. On non-reverberant DNS 2020, O achieves 1.97/14.00 and R achieves 2.00/14.11, versus 1.70/12.64 for FlowSE. Local supervision improves recursive SI-SDR by 2.00 dB on DNS over aggregate-only training. Diagnostics show O is additive-dominant, whereas R transitions from early multiplicative modulation to additive correction; local supervision sustains multiplicative modulation in R. Both supervised variants improve predicted background-noise quality and recognition accuracy over FlowSE, though not over the noisy input. A reverberant DNS stress test reveals divergence between predicted perceptual quality and reference fidelity. These results support reference-specific velocity parameterization and supervision as complementary inductive biases for conditional speech restoration.</description>
+    </item>
+    <item>
+      <title>VoicePalette: Song-Context Singer Embeddings for Line-Level Singer Diarization</title>
+      <link>http://arxiv.org/abs/2611.38813v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.38813v1</guid>
+      <pubDate>Sat, 28 Nov 2026 13:21:25 +0000</pubDate>
+      <description>Line-level singer diarization assigns each lyric line of a song to the member who sings it. The strongest published pipeline embeds each line separately with a singing-adapted ECAPA2 encoder and only then reasons over the song, with a sticky Viterbi pass over line order and linking of a group's songs. VoicePalette moves song context into the model: a light attention head, initialized to reproduce the per-line voiceprints exactly, re-embeds every line in the light of the whole song, on top of a fine-tuned ReDimNet-M encoder and an input that averages the lead and all-vocal stems; a partition is chosen among k-means candidates by its own objective. VoicePalette is a single model of one encoder and one head, evaluated once as pre-registered within a budget of six test looks. On 168 songs of 13 artists unseen in training it improves B-cubed F1 from 0.522 to 0.555 over that pipeline (+0.033, 95% CI [+0.022, +0.044], p &lt; 0.001, significant after correction for all six looks) and accuracy from 54.2% to 58.8%; on the verified held-out songs B-cubed F1 rises from 0.544 to 0.601. It matches an ensemble of five song-context heads on B-cubed F1 and exceeds it in accuracy. On ColorCoded-SD and IdolSongsJp the gains (+0.021, +0.015) are within noise. We also report thirteen ablations that tie or lose and an oracle analysis: the right partition is among the candidates for 72.8% of development lines but is chosen for 63.9%, and lines sung far from the singer's usual register remain the main error.</description>
+    </item>
+    <item>
       <title>TigerTTS: Draft-Guided Multi-Frame Parallel Speech-Token Language Model for Fast and Robust Text-to-Speech</title>
       <link>http://arxiv.org/abs/2611.34241v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.34241v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1706.09754</guid>
       <pubDate>Thu, 29 Jun 2017 00:00:00 -0000</pubDate>
       <description>This work aims at investigating and analyzing speaker identification in each unbiased and biased emotional talking environments based on a classifier called Suprasegmental Hidden Markov Models (SPHMMs). The first talking environment is unbiased towards any emotion, while the second talking environment is biased towards different emotions. Each of these talking environments is made up of six distinct emotions. These emotions are neutral, angry, sad, happy, disgust and fear. The investigation and analysis of this work show that speaker identification performance in the biased talking environment is superior to that in the unbiased talking environment. The obtained results in this work are close to those achieved in subjective assessment by human judges.</description>
-    </item>
-    <item>
-      <title>Speaking Style Authentication Using Suprasegmental Hidden Markov Models</title>
-      <link>https://arxiv.org/abs/1706.09736</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1706.09736</guid>
-      <pubDate>Thu, 29 Jun 2017 00:00:00 -0000</pubDate>
-      <description>The importance of speaking style authentication from human speech is gaining an increasing attention and concern from the engineering community. The importance comes from the demand to enhance both the naturalness and efficiency of spoken language human-machine interface. Our work in this research focuses on proposing, implementing, and testing speaker-dependent and text-dependent speaking style authentication (verification) systems that accept or reject the identity claim of a speaking style based on suprasegmental hidden Markov models (SPHMMs). Based on using SPHMMs, our results show that the average speaking style authentication performance is: 99%, 37%, 85%, 60%, 61%, 59%, 41%, 61%, and 57% belonging respectively to the speaking styles: neutral, shouted, slow, loud, soft, fast, angry, happy, and fearful.</description>
-    </item>
-    <item>
-      <title>Employing Second-Order Circular Suprasegmental Hidden Markov Models to Enhance Speaker Identification Performance in Shouted Talking Environments</title>
-      <link>https://arxiv.org/abs/1706.09722</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1706.09722</guid>
-      <pubDate>Thu, 29 Jun 2017 00:00:00 -0000</pubDate>
-      <description>Speaker identification performance is almost perfect in neutral talking environments; however, the performance is deteriorated significantly in shouted talking environments. This work is devoted to proposing, implementing and evaluating new models called Second-Order Circular Suprasegmental Hidden Markov Models (CSPHMM2s) to alleviate the deteriorated performance in the shouted talking environments. These proposed models possess the characteristics of both Circular Suprasegmental Hidden Markov Models (CSPHMMs) and Second-Order Suprasegmental Hidden Markov Models (SPHMM2s). The results of this work show that CSPHMM2s outperform each of: First-Order Left-to-Right Suprasegmental Hidden Markov Models (LTRSPHMM1s), Second-Order Left-to-Right Suprasegmental Hidden Markov Models (LTRSPHMM2s) and First-Order Circular Suprasegmental Hidden Markov Models (CSPHMM1s) in the shouted talking environments. In such talking environments and using our collected speech database, average speaker identification performance based on LTRSPHMM1s, LTRSPHMM2s, CSPHMM1s and CSPHMM2s is 74.6%, 78.4%, 78.7% and 83.4%, respectively. Speaker identification performance obtained based on CSPHMM2s is close to that obtained based on subjective assessment by human listeners.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,41 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>The Approximation Complexity of Euclidean Metric Repair</title>
+      <link>http://arxiv.org/abs/2611.40693v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.40693v1</guid>
+      <pubDate>Mon, 30 Nov 2026 08:42:10 +0000</pubDate>
+      <description>In Euclidean Metric Violation Distance (EMVD), we are given pairwise squared distance observations on $n$ points and seek a realization in $\mathbb{R}^d$ that minimizes the number of modified observations. We give a deterministic $(1+\varepsilon)$-approximation in time $f(d,\varepsilon)(n+L)^{O(1)}$, where $L$ is the input encoding length and $f$ is a computable function depending only on $d$ and $\varepsilon$. The algorithm allows coincident points and configurations of any affine dimension at most $d$. In contrast, when the dimension $d$ is part of the input, no deterministic polynomial-time constant-factor approximation exists unless $\mathsf{P}=\mathsf{NP}$. Moreover, for any fixed $0&lt;α&lt;1$, approximation within $2^{(\log n)^{1-α}}$ in deterministic polynomial time is impossible unless NP admits deterministic quasipolynomial-time algorithms. Both hardness results hold even when the observed squared distances between all points other than one are jointly realizable in $\mathbb{R}^d$. For arbitrary dimensions, we give a randomized polynomial-time $O(d+d^2/\log(2n))$-approximation and establish a matching lower bound on a family of instances for our reconstruction algorithm, even with polynomially many independent runs.</description>
+    </item>
+    <item>
+      <title>On Exact Hadwiger-Debrunner Numbers</title>
+      <link>http://arxiv.org/abs/2611.40068v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.40068v1</guid>
+      <pubDate>Sun, 29 Nov 2026 21:10:09 +0000</pubDate>
+      <description>Hadwiger and Debrunner proved in 1957 that a finite family of compact convex sets in $\mathbb{R}^d$ with the $(p,q)$-property can be pierced by $p-q+1$ points whenever $q&gt;(d-1)p/d+1$. The bound $p-q+1$ is optimal. We prove that this optimal piercing bound is obtained already whenever $q\ge p^{1/3+\varepsilon}$ in the plane or $q\ge p^{\sqrt{1-2/d}+\varepsilon}$ in high dimensions. This is the first range in which exact Hadwiger-Debrunner numbers are obtained since the 1957 work of Hadwiger and Debrunner. We also show that the exponents in these ranges cannot be improved without improving the currently known upper-bound exponents for weak $\varepsilon$-nets.</description>
+    </item>
+    <item>
+      <title>Computing the Delaunay Graph in High Dimensions</title>
+      <link>http://arxiv.org/abs/2611.39160v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.39160v1</guid>
+      <pubDate>Sat, 28 Nov 2026 23:23:41 +0000</pubDate>
+      <description>The Delaunay graph is a $d$-dimensional spatial network, induced by connecting pairs of spatially-oriented nodes that share an edge in their Delaunay triangulation. Current state-of-the-art software for computing the Delaunay graph in arbitrary dimensions requires computation of the entire $d$-dimensional Delaunay triangulation, which is infeasible in even moderate dimensions. Therefore, recent works have proposed individually checking each potential connection in the graph when the problem dimension is sufficiently high. This edge-checking strategy is appropriate in settings where the problem dimension is moderate or high, but the number of nodes is relatively low. This paper presents the first thorough algorithmic analysis of the edge-checking strategy, which leads us to recommend a new value for its look-ahead batch size parameter. We are also able to show that properly setting this batch size parameter drastically improves real-world performance, although the exact optimal value for this parameter is surprisingly difficult to determine. We provide an open-source implementation of our modified edge-checking algorithm, and empirically compare this against existing techniques for calculating the Delaunay graph, showing when this strategy becomes more efficient than the alternatives. Next, we demonstrate that our proposed algorithm achieves strong parallel scaling on a real-world dataset. Finally, based on anomalies in our performance results, we use our edge-checking code to investigate the topology of high-dimensional Delaunay graphs, revealing an unusual pattern in the number of simplices needed to cover the graph.</description>
+    </item>
+    <item>
+      <title>Balanced cut trees for classification with local neural networks</title>
+      <link>http://arxiv.org/abs/2611.39119v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.39119v1</guid>
+      <pubDate>Sat, 28 Nov 2026 22:01:26 +0000</pubDate>
+      <description>We study binary trees in which each cut bisects every class of a finite training sample. Each leaf therefore retains the original class proportions. A new observation is classified by a single local network, using its coordinates within the leaf. We give conditions for strict polynomial bisection and show that a one-hidden-layer ReLU function of width at most $k$ strictly bisects $k$ even classes of points with distinct coordinates. Gaussian smoothing leads to a continuation method for proposing cuts; a finite test determines whether a prescribed coefficient box contains an exact bisector. For classes lying near separated smooth graphs, we give a bound on the size of a region in which affine scores suffice. Experiments illustrate both the benefit and the cost of requiring balance. Small local models can classify geometrically distinct regions at low prediction cost, but exact bisection may split those same regions when their empirical class counts vary.</description>
+    </item>
+    <item>
+      <title>Improved Bounds on Polychromatic Colorings of t-tuples</title>
+      <link>http://arxiv.org/abs/2611.37720v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.37720v1</guid>
+      <pubDate>Fri, 27 Nov 2026 16:37:51 +0000</pubDate>
+      <description>We prove that there is a function $f(k)=O(k)$ such that the pairs of points in any finite point set $P$ in the plane can be $k$-colored so that any disc containing at least $f(k)$ points of $P$ contains a pair of each color. This improves the previous exponential upper bound of $3.7^k$ due to Biniaz et al.\ (SoCG '25) and answers their question of whether a polynomial bound is possible. Our linear bound also holds for families of pseudo-discs. More generally, let $H=(V,E)$ be a hypergraph. We seek a $k$-coloring of the $t$-element subsets of $V$ such that every hyperedge with at least $f$ vertices contains a tuple of each color. For hypergraphs defined by points and pseudo-discs in the plane, we obtain $f=O_t(k^{1/(t-1)})$ for every fixed $t\geq 2$. For shrinkable hypergraphs of VC-dimension at most $d$, we prove that $f=O_{d,t}(k^{1/(t-d)})$ for every fixed $t&gt;d$, improving in particular the previous exponential bound for $(d+1)$-tuples to a linear one. Our method combines random sampling, bounds on the lower shadows of families of shallow tuples, a capacitated version of Hall's theorem, and the $\eps$-net theorem. The key idea is to assign shallow tuples to smaller subsets, thereby reducing the global coloring problem to a collection of local coloring problems in which the relevant hyperedges contain a constant fraction of the ground set.</description>
+    </item>
+    <item>
       <title>Square-root comparison, Turnpike, and exact semidefinite feasibility</title>
       <link>http://arxiv.org/abs/2611.34535v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.34535v1</guid>
@@ -6968,41 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1301.1378</guid>
       <pubDate>Thu, 16 Apr 2015 00:00:00 -0000</pubDate>
       <description>Euclidean triangles and IFS fractals seem to be disparate geometrical concepts, unless we consider the Sierpiński gasket, which is a self-similar collection of triangles. The "circumcircle" hints at a direct link, as it can be derived for three-map IFS fractals in general, defined in an Apollonian manner. Following this path, one may discover a broader relationship between polygons and IFS fractals.</description>
-    </item>
-    <item>
-      <title>Randomized Rounding for the Largest Simplex Problem</title>
-      <link>https://arxiv.org/abs/1412.0036</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1412.0036</guid>
-      <pubDate>Tue, 14 Apr 2015 00:00:00 -0000</pubDate>
-      <description>The maximum volume $j$-simplex problem asks to compute the $j$-dimensional simplex of maximum volume inside the convex hull of a given set of $n$ points in $\mathbb{Q}^d$. We give a deterministic approximation algorithm for this problem which achieves an approximation ratio of $e^{j/2 + o(j)}$. The problem is known to be $\mathrm{NP}$-hard to approximate within a factor of $c^{j}$ for some constant $c &gt; 1$. Our algorithm also gives a factor $e^{j + o(j)}$ approximation for the problem of finding the principal $j\times j$ submatrix of a rank $d$ positive semidefinite matrix with the largest determinant. We achieve our approximation by rounding solutions to a generalization of the $D$-optimal design problem, or, equivalently, the dual of an appropriate smallest enclosing ellipsoid problem. Our arguments give a short and simple proof of a restricted invertibility principle for determinants.</description>
-    </item>
-    <item>
-      <title>Connection errors in networks of linear features and the application of geometrical reduction in spatial data algorithms</title>
-      <link>https://arxiv.org/abs/1101.5410</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1101.5410</guid>
-      <pubDate>Sat, 04 Apr 2015 00:00:00 -0000</pubDate>
-      <description>We present a study on connection errors in networks of linear features and methods of error detection. We model networks with special connection specifications as networks with hierarchically connected features and define errors considering the spatial relationships and the functionality of the network elements. A general definition of the problem of the detection of connection errors which takes into account the functionality of the network elements is discussed. Then a series of spatial algorithms that solve different aspects of the problem is presented. We also define and analyze the notion of geometrical reduction as a method of achieving efficient performance. In the last section the undecidability of algorithmic error correction is discussed.</description>
-    </item>
-    <item>
-      <title>On Limits of Dense Packing of Equal Spheres in a Cube</title>
-      <link>https://arxiv.org/abs/1503.07933</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1503.07933</guid>
-      <pubDate>Fri, 27 Mar 2015 00:00:00 -0000</pubDate>
-      <description>We examine packing of $n$ congruent spheres in a cube when $n$ is close but less than the number of spheres in a regular cubic close-packed (ccp) arrangement of $\lceil p^{3}/2\rceil$ spheres. For this family of packings, the previous best-known arrangements were usually derived from a ccp by omission of a certain number of spheres without changing the initial structure. In this paper, we show that better arrangements exist for all $n\leq\lceil p^{3}/2\rceil-2$. We introduce an optimization method to reveal improvements of these packings, and present many new improvements for $n\leq4629$.</description>
-    </item>
-    <item>
-      <title>Indecomposable coverings with homothetic polygons</title>
-      <link>https://arxiv.org/abs/1312.4597</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1312.4597</guid>
-      <pubDate>Thu, 12 Mar 2015 00:00:00 -0000</pubDate>
-      <description>We prove that for any convex polygon $S$ with at least four sides, or a concave one with no parallel sides, and any $m&gt;0$, there is an $m$-fold covering of the plane with homothetic copies of $S$ that cannot be decomposed into two coverings.</description>
-    </item>
-    <item>
-      <title>Exploiting Coplanar Clusters to Enhance 3D Localization in Wireless Sensor Networks</title>
-      <link>https://arxiv.org/abs/1502.07790</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1502.07790</guid>
-      <pubDate>Sun, 08 Mar 2015 00:00:00 -0000</pubDate>
-      <description>This thesis studies range-based WSN localization problem in 3D environments that induce coplanarity. In most real-world applications, even though the environment is 3D, the grounded sensor nodes are usually deployed on 2D planar surfaces. Examples of these surfaces include structures seen in both indoor (e.g. floors, doors, walls, tables etc.) and outdoor (e.g. mountains, valleys, hills etc.) environments. In such environments, sensor nodes typically appear as coplanar node clusters. We refer to this type of a deployment as a planar deployment. When there is a planar deployment, the coplanarity causes difficulties to the traditional range-based multilateration algorithms because a node cannot be unambiguously localized if the distance measurements to that node are from coplanar nodes. Thus, many already localized groups of nodes are rendered ineffective in the process just because they are coplanar. We, therefore propose an algorithm called Coplanarity Based Localization (CBL) that can be used as an extension of any localization algorithm to avoid most flips caused by coplanarity. CBL first performs a 2D localization among the nodes that are clustered on the same surface, and then finds the positions of these clusters in 3D. We have carried out experiments using trilateration for 2D localization, and quadrilateration for 3D localization, and experimentally verified that exploiting the clustering information leads to a more precise localization than mere quadrilateration. We also propose a heuristic to extract the clustering information in case it is not available, which is yet to be improved in the future.</description>
     </item>
   </channel>
 </rss>

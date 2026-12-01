@@ -5,6 +5,83 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Disjoint cycles of different lengths in 3-diregular digraphs with a two-cycle factor and girth at least five</title>
+      <link>http://arxiv.org/abs/2611.40993v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.40993v1</guid>
+      <pubDate>Mon, 30 Nov 2026 12:04:12 +0000</pubDate>
+      <description>We prove that every finite simple digraph with indegree and outdegree three at every vertex, directed girth at least five, and a spanning cycle factor consisting of two cycles contains two vertex-disjoint directed cycles of different lengths. The proof studies the strong components remaining after a directed cycle is deleted. In a counterexample, each cyclic component is a cycle of the deleted cycle's length, and degree balance restricts the arcs between these components. These restrictions yield a short cycle with acyclic complement; a two-prefix argument on the remaining factor paths gives a contradiction. Together with earlier results for girth four and for factors with at least three components, the theorem gives the same conclusion at girth at least four whenever a cycle factor has at least two components. This combined girth bound is sharp.</description>
+    </item>
+    <item>
+      <title>Benchmarking Two Analog Quantum Computer Modalities with Quantum Annealing of Maximum Independent Set Problems</title>
+      <link>http://arxiv.org/abs/2611.40254v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.40254v1</guid>
+      <pubDate>Mon, 30 Nov 2026 01:33:52 +0000</pubDate>
+      <description>Here, two different types of analog quantum computers, a neutral-Rydberg atom processor and superconducting qubit processors, are benchmarked against each other for the task of solving Maximum Independent Set combinatorial optimization problems. These two NISQ technologies are quite different, but both can implement a version of quantum annealing to solve optimization problems. The graph instances are hardware-native to the Rydberg atom processor, which makes them unit disk graphs, and are comprised of up to $243$ qubits. Standard problem-agnostic linear ramp annealing is utilized for all hardware experiments, and no classical post-processing is used to improve sampled solution quality. The finding is that the superconducting qubit quantum annealers clearly outperform the Rydberg atom processor with respect to approximation ratio and ground-state success probability.</description>
+    </item>
+    <item>
+      <title>Tight bounds on the sensitivity of LZ77 under $k$ edits</title>
+      <link>http://arxiv.org/abs/2611.39263v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.39263v1</guid>
+      <pubDate>Sun, 29 Nov 2026 03:00:33 +0000</pubDate>
+      <description>Let $z(T)$ be the number of factors in the self-referencing LZ77 factorization of a string $T$. We prove that for every nonempty $T$ and every integer $k\ge2$, any string $T'$ obtained from $T$ by at most $k$ single-character insertions, deletions, or substitutions satisfies $z(T')\le 3z(T)+3k-6$. For substitutions, this improves the upper bound $3z(T)+4k$ of Bathie, Huber, Lagarde, and Zemmari [arXiv:2602.19649v2]. For every $k\ge2$, we construct strings $T,T'$ over an alphabet of size $O(k)$ at both Hamming distance and edit distance exactly $k$ such that $z(T')=3z(T)+3k-6$.</description>
+    </item>
+    <item>
+      <title>Promise Graph Coloring is NP-Hard</title>
+      <link>http://arxiv.org/abs/2611.38822v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.38822v1</guid>
+      <pubDate>Sat, 28 Nov 2026 13:34:34 +0000</pubDate>
+      <description>Given any pair (G, H) of finite graphs (undirected, without loops, non-bipartite) with a graph homomorphism G to H, the decision problem that decides for any graph K wether there is a graph homomorphism K to G or no graph homomorphism K to H (where it is promised that one case happens) is NP hard. In other words, the Brakensiek-Guruswami-Conjecture is true. In addition to the new result, this paper should serve as a more readable version of OpenAIs paper 106 on hardness of finding large independent sets in three-colorable graphs.</description>
+    </item>
+    <item>
+      <title>Asymptotic Spectral Geometry and the Complexity of Tensors</title>
+      <link>http://arxiv.org/abs/2611.38525v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.38525v1</guid>
+      <pubDate>Sat, 28 Nov 2026 04:55:31 +0000</pubDate>
+      <description>We develop asymptotic spectral geometry over arbitrary fields. At a fixed spectral point, general and graph format capacities are geometric-median and fractional-matching optima; equality for all budgets admits a three-site real-tree criterion. Geometric relocation gives spectral points, local deformation retractions and path-connectedness. The third-order spectral edge-weight region is a spectrahedron, answering Strassen's log-convexity question for rectangular matrix multiplication. Over a field $\mathbb F$, denote asymptotic rank and circuit size by $\widetilde{\operatorname{R}},\widetilde{\operatorname{C}}$. Let $σ_k(\mathbb F),γ_k(\mathbb F)$ be the respective suprema of their base-$n$ logarithms over integers $n\ge2$ and nonzero $k$-th order tensors with local dimensions at most $n$. We obtain $σ_{2k}(\mathbb F)=k$ and $σ_{2k+1}(\mathbb F)&gt;k$ for $k\ge1$. The binary complete-graph tensor on $k\ge2$ vertices has asymptotic rank $2^{k^2/4}$, refuting maximum-cut equality for odd $k$. For concise $k$-th order tensors $T$ (one-leg flattening ranks equal local dimensions), we prove $\widetilde{\operatorname{C}}(T)\le\widetilde{\operatorname{R}}(T)\le\widetilde{\operatorname{C}}(T)^{\lfloor k/2\rfloor}$. Kronecker submultiplicativity fails for ordinary and asymptotic circuit size. We obtain $Ω(\sqrt{k})\leγ_k^{\mathrm{GT}}(\mathbb F)\leγ_k(\mathbb F)\le O(k/\sqrt{\log_2 k})$, with the superscript restricting to graph tensors. Unbounded graph-format circuit exponents imply $\mathsf{VP}_{\mathbb F}\ne\mathsf{VNP}_{\mathbb F}$. The $k$-clique coefficient tensor with $q\ge2$ possible labels per vertex has ordinary and asymptotic rank $q^k$ for $k\ge4$, but asymptotic circuit size below $q^{3k/4}$ for large fixed $k$. We obtain superlinear fan-in-two Boolean circuit lower bounds for SAT and promise-USAT in specified encodings.</description>
+    </item>
+    <item>
+      <title>Improved Almost-Periodicity Bounds and the Bogolyubov--Ruzsa Lemma</title>
+      <link>http://arxiv.org/abs/2611.38354v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.38354v1</guid>
+      <pubDate>Fri, 27 Nov 2026 23:07:58 +0000</pubDate>
+      <description>The celebrated work of Sanders (\textit{Analysis \&amp; PDE}, 2012), building on the almost-periodicity argument of Croot and Sisask (\textit{GAFA}, 2010), showed that if $A\subseteq\mathbb{F}_2^n$ has density $α&gt;0$, then $2A-2A$ contains a linear subspace of codimension $O(\log(2/α)^4)$. In this paper, we improve this upper bound on the codimension to $O(\log(2/α)^3)$. The main conceptual idea behind our proof is to maintain a distribution of almost-periods, instead of a set of almost-periods, in the argument of Croot and Sisask. This leads to a martingale structure in the subsequent convolution bootstrapping step, and the ``unbiased'' nature of the martingale saves a factor of $\log(2/α)$ in the codimension bound.</description>
+    </item>
+    <item>
+      <title>Minimum Conversion Sets of f-reversible Processes on Paths</title>
+      <link>http://arxiv.org/abs/2611.37577v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.37577v1</guid>
+      <pubDate>Fri, 27 Nov 2026 15:01:03 +0000</pubDate>
+      <description>We study $f$-reversible processes on a path $P_n$, in which synchronously each node $v$ flips its label whenever at least $f(v)$ of its neighbors disagree with it, for an arbitrary threshold function $f$. The central parameter is the minimum $f$-conversion set number $r_f(P_n)$, the smallest initial seed set guaranteeing eventual convergence to full activation, i.e., all nodes reach label $1$. We prove the lower bound $r_f(P_n) \ge \left\lceil n/2\right\rceil$, valid for every choice of $f$, and completely classify threshold functions attaining each extreme: those for which $r_f(P_n) = \left\lceil n/2\right\rceil$ and those for which the process degenerates to $r_f(P_n) = n$. These results give an exact, non-asymptotic picture of extremal conversion behavior on the sparsest connected graphs, complementing existing hardness and constant-threshold results in the literature. Finally, we prove that the number of threshold functions $f$ with $r_f(P_n) = n$ can be computed in time $O(n)$ and that these threshold functions can be enumerated in time $O(n + I)$, where $I$ is the number of such threshold functions.</description>
+    </item>
+    <item>
+      <title>Counting distributive and modular lattices with a frontier transfer matrix</title>
+      <link>http://arxiv.org/abs/2611.37094v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.37094v1</guid>
+      <pubDate>Fri, 27 Nov 2026 08:50:46 +0000</pubDate>
+      <description>We describe a transfer-matrix method for counting unlabelled graded lattices by their rank layers, and apply it to distributive and to modular lattices. Earlier counts generate the lattices one at a time. Here all lower parts of lattices that look the same from above are merged into one state. For a distributive lattice J(P) the state after rank r is the poset of those elements of P that lie in some but not all down-sets of size r, together with the symmetry group induced on it; for a modular lattice it is the poset of pairwise meets of the elements of rank r. We prove that these states determine all possible continuations up to isomorphism, so that the work grows with the number of states and not with the number of lattices. For modular lattices the number of states is reduced further by a bound that rests on self-duality of the class. We obtain the number of distributive lattices up to 160 elements; the previous record was 60. For modular lattices we reproduce the known numbers up to 38 elements in 142 minutes on one processor core. The frontier for modular lattices also serves for semimodular lattices, for which we obtain two further values (26 and 27 elements). For distributive lattices with layers of bounded size the transfer matrix is a finite automaton; from it we derive the certified bounds 1.7265363 and 1.84337061 for the exponential growth rates of the vertically indecomposable and of all distributive lattices (previously 1.7250 and 1.84), and 2.3951 for vertically indecomposable modular lattices (previously 2.3122). The 60 previously known values for distributive lattices take 0.1 seconds. The new values are supported by the known ones, by duality checks, by brute force over all posets on at most 11 points, and by agreement of the two programs on distributive lattices.</description>
+    </item>
+    <item>
+      <title>Directed $k$ Disjoint Shortest Paths Is Polynomial for Every Fixed $k$</title>
+      <link>http://arxiv.org/abs/2611.36595v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.36595v1</guid>
+      <pubDate>Thu, 26 Nov 2026 19:18:44 +0000</pubDate>
+      <description>The $k$ disjoint shortest paths problem ($k$-DSPP) asks for pairwise disjoint paths between $k$ terminal pairs, each a shortest path between its own terminals; the paths are required to be vertex-disjoint or, in the edge-disjoint version, edge-disjoint. Eilam-Tzoreff introduced the problem in 1998 and left its complexity for a fixed number of pairs open. For general graphs with arbitrary positive lengths, the case of three or more pairs remained open for many years. Earlier algorithms for general undirected graphs with unit lengths had running-time exponents doubly exponential or factorial in $k$. We show that for every fixed $k$ both versions of $k$-DSPP are solvable in time $n^{O(k^2)}$ on directed graphs with arbitrary positive lengths, and hence on undirected graphs. The dependence of the exponent on $k$ cannot be removed unless FPT = W[1].</description>
+    </item>
+    <item>
+      <title>Definable decompositions for graphs of bounded cliquewidth</title>
+      <link>http://arxiv.org/abs/2611.36387v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.36387v1</guid>
+      <pubDate>Thu, 26 Nov 2026 17:00:38 +0000</pubDate>
+      <description>The cliquewidth of a graph is the minimum number of colors needed by a clique expression that constructs it. For every graph class of bounded cliquewidth, we construct a transduction in monadic second-order logic (MSO) that maps each graph in the class to at least one clique expression of uniformly bounded width for that graph.</description>
+    </item>
+    <item>
+      <title>Counting words of polynomially bounded complexity</title>
+      <link>http://arxiv.org/abs/2611.35538v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.35538v1</guid>
+      <pubDate>Thu, 26 Nov 2026 04:42:28 +0000</pubDate>
+      <description>Let $L_n(f)$ be the set of length-$n$ factors of infinite words whose complexity function is bounded by $f$. For $f(n)=n^α$ with $α&gt;1$, Mauduit and Moreira showed that $\log|L_n(f)|$ lies between $c\,n^{1-1/α}/\log n$ and $c'(n\log n)^{(α+1)/(α+2)}$. We prove $\log|L_n(Cn^α)|=Θ(n^{1-1/α}\log n)$ for $C\ge2$. The upper bound refines a Lempel-Ziv lemma of Raskhodnikova, Ron, Rubinfeld and Smith. For linear $f$, that lemma and a construction of Kociumaka, Navarro and Prezza give $\log|L_n(f)|=Θ(\log^2n)$ when $f(n)\ge2n$, which answers both questions of Mauduit and Moreira on linear complexity. In both cases we determine the critical gauge for the generalized Hausdorff measure of the set of reals whose base-$q$ expansion has complexity bounded by $f$, up to a constant in the exponent; for $2n\le f(n)\le An$ this answers, for base-$q$ expansions, a further question of Mauduit and Moreira. We also note the consequence for correlations of random signs and of the Möbius function with words of bounded complexity.</description>
+    </item>
+    <item>
       <title>Hall's condition between adjacent levels of the face lattice of the permutohedron</title>
       <link>http://arxiv.org/abs/2611.34537v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.34537v1</guid>
@@ -6926,83 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2308.06544</guid>
       <pubDate>Sat, 12 Aug 2023 00:00:00 -0000</pubDate>
       <description>Venkatachala on the one hand, and Avdispahić &amp; Zejnulahi on the other, both studiied integer sequences with an unusual sum property defined in a greedy way, and proved many results about them. However, their proofs were rather lengthy and required numerous cases. In this paper, I provide a different approach, via finite automata, that can prove the same results (and more) in a simple, unified way. Instead of case analysis, we use a decision procedure implemented in the free software Walnut. Using these ideas, we can prove a conjecture of Quet and find connections between Quet's sequence and the "married" functions of Hofstadter.</description>
-    </item>
-    <item>
-      <title>Generalized Grötzsch Graphs</title>
-      <link>https://arxiv.org/abs/2308.06301</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2308.06301</guid>
-      <pubDate>Fri, 11 Aug 2023 00:00:00 -0000</pubDate>
-      <description>The aim of this paper is to present a generalization of Grötzsch graph. Inspired by structure of the Grötzsch's graph, we present constructions of two families of graphs, $G_m$ and $H_m$ for odd and even values of $m$ respectively and on $n = 2m +1$ vertices. We show that each member of this family is non-planar, triangle-free, and Hamiltonian. Further, when $m$ is odd the graph $G_m$ is maximal triangle-free, and when $m$ is even, the addition of exactly $\frac{m}{2}$ edges makes the graph $H_m$ maximal triangle-free. We show that $G_m$ is 4-chromatic and $H_m$ is 3-chromatic for all $m$. Further, we note some other properties of these graphs and compare with Mycielski's construction.</description>
-    </item>
-    <item>
-      <title>On the seeds and the great-grandchildren of a numerical semigroup</title>
-      <link>https://arxiv.org/abs/2306.14034</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2306.14034</guid>
-      <pubDate>Thu, 10 Aug 2023 00:00:00 -0000</pubDate>
-      <description>We present a revisit of the seeds algorithm to explore the semigroup tree. First, an equivalent definition of seed is presented, which seems easier to manage. Second, we determine the seeds of semigroups with at most three left elements. And third, we find the great-grandchildren of any numerical semigroup in terms of its seeds. The RGD algorithm is the fastest known algorithm at the moment. But if one compares the originary seeds algorithm with the RGD algorithm, one observes that the seeds algorithm uses more elaborated mathematical tools while the RGD algorithm uses data structures that are better adapted to the final C implementations. For genera up to around one half of the maximum size of native integers, the newly defined seeds algorithm performs significantly better than the RGD algorithm. For future compilators allowing larger native sized integers this may constitute a powerful tool to explore the semigroup tree up to genera never explored before. The new seeds algorithm uses bitwise integer operations, the knowledge of the seeds of semigroups with at most three left elements and of the great-grandchildren of any numerical semigroup, apart from techniques such as parallelization and depth first search as wisely introduced in this context by Fromentin and Hivert. The algorithm has been used to prove that there are no Eliahou semigroups of genus $66$, hence proving the Wilf conjecture for genus up to $66$. We also found three Eliahou semigroups of genus $67$. One of these semigroups is neither of Eliahou-Fromentin type, nor of Delgado's type. However, it is a member of a new family suggested by Shalom Eliahou.</description>
-    </item>
-    <item>
-      <title>Critical Window of The Symmetric Perceptron</title>
-      <link>https://arxiv.org/abs/2205.02319</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2205.02319</guid>
-      <pubDate>Tue, 08 Aug 2023 00:00:00 -0000</pubDate>
-      <description>We study the critical window of the symmetric binary perceptron, or equivalently, combinatorial discrepancy. Consider the problem of finding a binary vector $σ$ satisfying $\|Aσ\|_\infty \le K$, where $A$ is an $αn \times n$ matrix with iid Gaussian entries. For fixed $K$, at which densities $α$ is this constraint satisfaction problem (CSP) satisfiable? A sharp threshold was recently established by Perkins and Xu, and Abbe, Li, and Sly , answering this to first order. Namely, for each $K$ there exists an explicit critical density $α_c$ so that for any fixed $ε&gt; 0$, with high probability the CSP is satisfiable for $αn &lt; (α_c - ε) n$ and unsatisfiable for $αn &gt; (α_c + ε) n$. This corresponds to a bound of $o(n)$ on the size of the critical window. We sharpen these results significantly, as well as provide exponential tail bounds. Our main result is that, perhaps surprisingly, the critical window is actually at most $O(\log n)$. More precisely, with high probability the CSP is satisfiable for $αn &lt; α_c n -O(\log n)$ and unsatisfiable for any $αn &gt; α_c n + ω(1)$. This implies the symmetric perceptron has nearly the "sharpest possible transition," adding it to a short list of CSP for which the critical window is rigorously known to be of near-constant width.</description>
-    </item>
-    <item>
-      <title>Magnitude and Topological Entropy of Digraphs</title>
-      <link>https://arxiv.org/abs/2205.05178</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2205.05178</guid>
-      <pubDate>Wed, 02 Aug 2023 00:00:00 -0000</pubDate>
-      <description>Magnitude and (co)weightings are quite general constructions in enriched categories, yet they have been developed almost exclusively in the context of Lawvere metric spaces. We construct a meaningful notion of magnitude for flow graphs based on the observation that topological entropy provides a suitable map into the max-plus semiring, and we outline its utility. Subsequently, we identify a separate point of contact between magnitude and topological entropy in digraphs that yields an analogue of volume entropy for geodesic flows. Finally, we sketch the utility of this construction for feature engineering in downstream applications with generic digraphs.</description>
-    </item>
-    <item>
-      <title>Mathematical Foundations of Data Cohesion</title>
-      <link>https://arxiv.org/abs/2308.02546</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2308.02546</guid>
-      <pubDate>Tue, 01 Aug 2023 00:00:00 -0000</pubDate>
-      <description>Data cohesion, a recently introduced measure inspired by social interactions, uses distance comparisons to assess relative proximity. In this work, we provide a collection of results which can guide the development of cohesion-based methods in exploratory data analysis and human-aided computation. Here, we observe the important role of highly clustered "point-like" sets and the ways in which cohesion allows such sets to take on qualities of a single weighted point. In doing so, we see how cohesion complements metric-adjacent measures of dissimilarity and responds to local density. We conclude by proving that cohesion is the unique function with (i) average value equal to one-half and (ii) the property that the influence of an outlier is proportional to its mass. Properties of cohesion are illustrated with examples throughout.</description>
-    </item>
-    <item>
-      <title>On bipartite coverings of graphs and multigraphs</title>
-      <link>https://arxiv.org/abs/2307.16784</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2307.16784</guid>
-      <pubDate>Mon, 31 Jul 2023 00:00:00 -0000</pubDate>
-      <description>A bipartite covering of a (multi)graph $G$ is a collection of bipartite graphs, so that each edge of $G$ belongs to at least one of them. The capacity of the covering is the sum of the numbers of vertices of these bipartite graphs. In this note we establish a (modest) strengthening of old results of Hansel and of Katona and Szemerédi, by showing that the capacity of any bipartite covering of a graph on $n$ vertices in which the maximum size of an independent set containing vertex number $i$ is $α_i$, is at least $\sum_i \log_2 (n/α_i).$ We also obtain slightly improved bounds for a recent result of Kim and Lee about the minimum possible capacity of a bipartite covering of complete multigraphs.</description>
-    </item>
-    <item>
-      <title>Acute Semigroups, the Order Bound on the Minimum Distance and the Feng-Rao Improvements</title>
-      <link>https://arxiv.org/abs/2307.16448</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2307.16448</guid>
-      <pubDate>Mon, 31 Jul 2023 00:00:00 -0000</pubDate>
-      <description>We introduce a new class of numerical semigroups, which we call the class of {\it acute} semigroups and we prove that they generalize symmetric and pseudo-symmetric numerical semigroups, Arf numerical semigroups and the semigroups generated by an interval. For a numerical semigroup $Λ=\{λ_0&lt;λ_1&lt;\dots\}$ denote $ν_i=\#\{j\midλ_i-λ_j\inΛ\}$. Given an acute numerical semigroup $Λ$ we find the smallest non-negative integer $m$ for which the order bound on the minimum distance of one-point Goppa codes with associated semigroup $Λ$ satisfies $d_{ORD}(C_i)(:=\min\{ν_j\mid j&gt;i\})=ν_{i+1}$ for all $i\geq m$. We prove that the only numerical semigroups for which the sequence $(ν_i)$ is always non-decreasing are ordinary numerical semigroups. Furthermore we show that a semigroup can be uniquely determined by its sequence $(ν_i)$.</description>
-    </item>
-    <item>
-      <title>Capacity of Locally Recoverable Codes</title>
-      <link>https://arxiv.org/abs/1808.10262</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1808.10262</guid>
-      <pubDate>Sun, 30 Jul 2023 00:00:00 -0000</pubDate>
-      <description>Motivated by applications in distributed storage, the notion of a locally recoverable code (LRC) was introduced a few years back. In an LRC, any coordinate of a codeword is recoverable by accessing only a small number of other coordinates. While different properties of LRCs have been well-studied, their performance on channels with random erasures or errors has been mostly unexplored. In this paper, we analyze the performance of LRCs over such stochastic channels. In particular, for input-symmetric discrete memoryless channels, we give a tight characterization of the gap to Shannon capacity when LRCs are used over the channel. Our results hold for a general notion of LRCs that correct multiple local erasures.</description>
-    </item>
-    <item>
-      <title>Structure of non-negative posets of Dynkin type $\mathbb{A}_n$</title>
-      <link>https://arxiv.org/abs/2205.15032</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2205.15032</guid>
-      <pubDate>Fri, 28 Jul 2023 00:00:00 -0000</pubDate>
-      <description>A poset $I=(\{1,\ldots, n\}, \leq_I)$ is called non-negative if the symmetric Gram matrix $G_I:=\frac{1}{2}(C_I + C_I^{tr})\in\mathbb{M}_n(\mathbb{R})$ is positive semi-definite, where $C_I\in\mathbb{M}_n(\mathbb{Z})$ is the $(0,1)$-matrix encoding the relation $\leq_I$. Every such a connected poset $I$, up to the $\mathbb{Z}$-congruence of the $G_I$ matrix, is determined by a unique simply-laced Dynkin diagram $\mathrm{Dyn}_I\in\{\mathbb{A}_m, \mathbb{D}_m,\mathbb{E}_6,\mathbb{E}_7,\mathbb{E}_8\}$. We show that $\mathrm{Dyn}_I=\mathbb{A}_n$ implies that the matrix $G_I$ is of rank $n$ or $n-1$. Moreover, we depict explicit shapes of Hasse digraphs $\mathcal{H}(I)$ of all such posets~$I$ and devise formulae for their number.</description>
-    </item>
-    <item>
-      <title>Gap Preserving Reductions Between Reconfiguration Problems</title>
-      <link>https://arxiv.org/abs/2212.04207</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2212.04207</guid>
-      <pubDate>Sun, 23 Jul 2023 00:00:00 -0000</pubDate>
-      <description>Combinatorial reconfiguration is a growing research field studying problems on the transformability between a pair of solutions of a search problem. We consider the approximability of optimization variants of reconfiguration problems; e.g., for a Boolean formula $φ$ and two satisfying truth assignments $σ_{\sf s}$ and $σ_{\sf t}$ for $φ$, Maxmin SAT Reconfiguration requires to maximize the minimum fraction of satisfied clauses of $φ$ during transformation from $σ_{\sf s}$ to $σ_{\sf t}$. Solving such optimization variants approximately, we may obtain a reconfiguration sequence comprising almost-satisfying truth assignments. In this study, we prove a series of gap-preserving reductions to give evidence that a host of reconfiguration problems are PSPACE-hard to approximate, under some plausible assumption. Our starting point is a new working hypothesis called the Reconfiguration Inapproximability Hypothesis (RIH), which asserts that a gap version of Maxmin CSP Reconfiguration is PSPACE-hard. This hypothesis may be thought of as a reconfiguration analogue of the PCP theorem. Our main result is PSPACE-hardness of approximating Maxmin $3$-SAT Reconfiguration of bounded occurrence under RIH. The crux of its proof is a gap-preserving reduction from Maxmin Binary CSP Reconfiguration to itself of bounded degree. Because a simple application of the degree reduction technique using expander graphs due to Papadimitriou and Yannakakis does not preserve the perfect completeness, we modify the alphabet as if each vertex could take a pair of values simultaneously. To accomplish the soundness requirement, we further apply an explicit family of near-Ramanujan graphs and the expander mixing lemma. As an application of the main result, we demonstrate that under RIH, optimization variants of popular reconfiguration problems are PSPACE-hard to approximate.</description>
-    </item>
-    <item>
-      <title>Towards a Practical, Budget-Oblivious Algorithm for the Adwords Problem under Small Bids</title>
-      <link>https://arxiv.org/abs/2107.10777</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2107.10777</guid>
-      <pubDate>Sat, 22 Jul 2023 00:00:00 -0000</pubDate>
-      <description>Motivated by recent insights into the online bipartite matching problem (\textsc{OBM}), our goal was to extend the optimal algorithm for it, namely \textsc{Ranking}, all the way to the special case of adwords problem, called \textsc{Small}, in which bids are small compared to budgets; the latter has been of considerable practical significance in ad auctions \cite{MSVV}. The attractive feature of our approach was that it would yield a {\em budget-oblivious algorithm}, i.e., the algorithm would not need to know budgets of advertisers and therefore could be used in autobidding platforms. We were successful in obtaining an optimal, budget-oblivious algorithm for \textsc{Single-Valued}, under which each advertiser can make bids of one value only. However, our next extension, to \textsc{Small}, failed because of a fundamental reason, namely failure of the {\em No-Surpassing Property}. Since the probabilistic ideas underlying our algorithm are quite substantial, we have stated them formally, after assuming the No-Surpassing Property, and we leave the open problem of removing this assumption. With the help of two undergrads, we conducted extensive experiments on our algorithm on randomly generated instances. Our findings are that the No-Surpassing Property fails less than $2\%$ of the time and that the performance of our algorithms for \textsc{Single-Valued} and \textsc{Small} are comparable to that of \cite{MSVV}. If further experiments confirm this, our algorithm may be useful as such in practice, especially because of its budget-obliviousness.</description>
     </item>
   </channel>
 </rss>

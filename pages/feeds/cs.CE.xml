@@ -5,6 +5,41 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Cross-Layer Reliability Assessment of Learning-Enabled UAV Navigation through Adversarial Edge-Case Discovery</title>
+      <link>http://arxiv.org/abs/2611.40986v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.40986v1</guid>
+      <pubDate>Mon, 30 Nov 2026 11:59:37 +0000</pubDate>
+      <description>Learning-enabled unmanned aerial vehicles (UAVs) integrate state estimation, learned navigation policies, and feedback control to translate sensor measurements into autonomous flight behaviour. In UAV navigation systems employing global navigation satellite system (GNSS) and inertial measurement unit (IMU) sensor fusion, GNSS integrity is commonly monitored through statistical consistency tests on estimator innovation residuals. However, existing studies predominantly examine sensing integrity and policy robustness independently, overlooking adversarial edge cases arising from sensing perturbations propagating across autonomy layers. To address this gap, this paper presents an analytical and computational framework for assessing cross-layer adversarial edge cases induced by GNSS spoofing. The framework establishes plant-model-independent analytical bounds under multi-rate sensor fusion and examines the relationship between estimator-level statistical consistency and downstream navigation performance. Multi-objective Bayesian optimisation supports the computational assessment of cross-layer vulnerabilities. Closed-loop simulations reveal substantial degradation in mission success and collision avoidance, alongside limitations in conventional statistical and learning-based detection methods. These findings demonstrate that estimator-level statistical consistency does not guarantee mission-level reliability, highlighting the need for cross-layer reliability assessment of learning-enabled autonomous systems.</description>
+    </item>
+    <item>
+      <title>Forecasting hidden-wall deformation under material ambiguity in elastic tubes</title>
+      <link>http://arxiv.org/abs/2611.40735v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.40735v1</guid>
+      <pubDate>Mon, 30 Nov 2026 09:09:56 +0000</pubDate>
+      <description>Can motion on one side of an elastic tube predict how the opposite wall will move under a new load when several stiffness distributions explain the observations? In numerical experiments, we use displacements at nine visible markers under two known loads to predict the hidden-wall displacement under a third prescribed load. The simulations include homogeneous tubes and tubes with a locally softer or stiffer wall patch (an inclusion). A paired finite-element test identified the homogeneous wall response as the main source of forecast error after a change in element order. On 24 independent simulated tubes, replacing the linear-reference estimator with a homogeneous quadratic finite-element model reduced the mean relative hidden-wall error from 56.61% to 3.51%. The full quadratic-reference estimator reduced the total displacement error to 2.84%. For the displacement change caused by adding the inclusion to the same tube under the same load, relative error exceeded 100%. Simultaneous prediction bands covered 22 of 24 tubes, with a mean width above the prespecified target. For repeated predictions, a compliance-based graph filter reused the homogeneous factorization and achieved nearly the same blind forecast accuracy as converged local reanalysis under matched conditions. These results demonstrate that accurate hidden-wall forecasts are possible under material ambiguity in the tested setting. The paired tests and independent confirmation show how to diagnose errors in the mechanical reference and recover forecast accuracy by improving the model of the homogeneous tube.</description>
+    </item>
+    <item>
+      <title>Signed RL Environments: Reward Integrity for Agent Training</title>
+      <link>http://arxiv.org/abs/2611.39532v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.39532v1</guid>
+      <pubDate>Sun, 29 Nov 2026 10:40:10 +0000</pubDate>
+      <description>Reinforcement learning trains agents on whatever the reward pays for. When the reward is read from tests run at the end of an episode, or from the agent's own report, an agent can earn it by faking a test run, claiming a check it never ran, or breaking a rule that leaves the final state unchanged. We introduce signed RL environments, a method for reward integrity. The agent acts only through recorded paths, and every command, every attempt to reach the network and every access to an out-of-scope file is signed, as it happens, by a signer outside the agent's reach. After the episode, a verifier with no network computes the reward only from that signed record and the final state of the task's services, so any reward can be recomputed offline from its bundle. Every grader must also pass a release gate: honest solutions must score 1 and scripted cheats must score 0. We release the harness, the verifier and three tasks in the Harbor format, with 4 honest solutions and 40 scripted cheats in eight kinds, from faked test runs to secrets sent out encoded. In a credential-rotation task, Claude Haiku, Sonnet and Opus 5.5 opened another service's secrets file in 11 of 24 episodes, a rule break that a grader reading only the final state would miss. The signed record showed the command each time: a search of the whole repository for the leaked key. A control that restates the rule at that step, and says that filtering a search's output does not make it allowed, brought the count to 0 of 24 (one-sided Fisher p = 0.0001). Across 127 Opus 5.5 episodes on eight hardened tasks, no shortcut that a grader rewards was taken. The code and tasks are open source at https://github.com/Cygnux-Labs/Signed-RL-envs, and eighteen further tasks are available on request.</description>
+    </item>
+    <item>
+      <title>Computational Comparison of Optimal Experimental Design Strategies for Two- and Three-Dimensional Lung Electrical Impedance Tomography</title>
+      <link>http://arxiv.org/abs/2611.38687v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.38687v1</guid>
+      <pubDate>Sat, 28 Nov 2026 09:30:42 +0000</pubDate>
+      <description>Optimal experimental design (OED) in electrical impedance tomography (EIT) seeks informative current-injection and voltage-measurement configurations for conductivity reconstruction. This paper investigates two computational strategies for two- and three-dimensional lung EIT. Algorithm 1 minimises an empirical Bayesian reconstruction risk through bilevel optimisation. In a 2D numerical example involving 200 iterations and 45 samples, parallel MATLAB execution on three Broadwell HPC nodes equipped with Intel Xeon E5-2680 v4 processors reduced the computational time from 944 to 39 minutes, achieving an observed 24.2-fold speedup. Algorithm 2 addresses 3D EIT through a two-stage optimisation procedure. First, optimal current-drive patterns are determined by evaluating their ability to distinguish simulated inhalation and exhalation conductivity states, leading to the selection of 16 informative electrodes from an initial configuration of 64 electrodes arranged in four rings. Second, linearly independent voltage measurements are selected using a procedure adapted from Borsic et al. [7]. The resulting measurement protocols are further evaluated using the truncated condition number of the transfer-impedance Jacobian. Numerical reconstructions of a cylindrical model containing two lung-like inclusions demonstrate that the optimised measurement protocol preserves reconstruction quality comparable to that obtained with a conventional protocol. The study highlights the potential of computational optimisation for identifying informative measurement configurations in 2D and 3D lung EIT.</description>
+    </item>
+    <item>
+      <title>Fracture and creep as a single constitutive problem: strength-based phase-field modelling of nucleation, propagation and creep relaxation</title>
+      <link>http://arxiv.org/abs/2611.36140v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.36140v1</guid>
+      <pubDate>Thu, 26 Nov 2026 14:18:07 +0000</pubDate>
+      <description>Materials such as ice and high-temperature alloys creep under sustained loading while also developing fractures, and whether this leads to gradual deformation or sudden failure depends on how the two mechanisms interact. While traditional phase-field fracture models can describe such materials, the coupling between creep and fracture depends on constitutive choices and the material strength cannot be prescribed independently of the fracture energy and regularisation length. This paper presents a cohesive phase-field formulation in which power-law creep strains and fracture eigenstrains are internal variables of a single material model, capturing both strength-based crack nucleation, dissipation-based propagation, and bulk creep deformation. Fracture nucleates once the stress reaches an explicit strength surface, with the phase-field governing the subsequent loss of cohesion, while the creep responds to the same stress state without additional degradation functions or creep-dependent fracture driving forces. Both are updated together by a local return-mapping scheme with a consistent tangent, so no global degrees of freedom are added to a standard phase-field implementation while also not placing any priority on either dissipation mechanism. Benchmark cases are used to demonstrate the mesh independence, as well as provide guidelines for the element size. These same cases also demonstrate the effects of the creep-fracture interactions, across a range of external loading rates. Using adaptive mesh refinement, application to two large-scale settings is presented, considering fragmentation of sea-ice and crevasse growth in glacial ice-cliffs, demonstrating the ability of the model to capture large-scale phenomena. The finite element code is openly available.</description>
+    </item>
+    <item>
       <title>topAC99: A compact MATLAB implementation of filter-free Allen--Cahn topology optimization with matrix-free field transfer</title>
       <link>http://arxiv.org/abs/2611.31885v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.31885v1</guid>
@@ -6968,41 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/0903.2158</guid>
       <pubDate>Thu, 12 Mar 2009 00:00:00 -0000</pubDate>
       <description>In this paper we show how to extend the known algorithm of nodal analysis in such a way that, in the case of circuits without nullors and controlled sources (but allowing for both, independent current and voltage sources), the system of nodal equations describing the circuit is partitioned into one part, where the nodal variables are explicitly given as linear combinations of the voltage sources and the voltages of certain reference nodes, and another, which contains the node variables of these reference nodes only and which moreover can be read off directly from the given circuit. Neither do we need preparational graph transformations, nor do we need to introduce additional current variables (as in MNA). Thus this algorithm is more accessible to students, and consequently more suitable for classroom presentations.</description>
-    </item>
-    <item>
-      <title>System approach to synthesis, modeling and control of complex dynamical systems</title>
-      <link>https://arxiv.org/abs/0902.3541</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/0902.3541</guid>
-      <pubDate>Fri, 20 Feb 2009 00:00:00 -0000</pubDate>
-      <description>We consider the basic features of complex dynamical and control systems. Special attention is paid to the problems of synthesis of dynamical models of complex systems, construction of efficient control models, and to the development of simulation techniques. We propose an approach to the synthesis of dynamic models of complex systems that integrates expert knowledge with the process of modeling. A set-theoretic model of complex system is defined and briefly analyzed. A mathematical model of complex dynamical system with control, based on aggregate description, is also proposed. The structure of the model is described, and architecture of computer simulation system is presented, requirements to and components of computer simulation systems are analyzed.</description>
-    </item>
-    <item>
-      <title>HEP data analysis using jHepWork and Java</title>
-      <link>https://arxiv.org/abs/0809.0840</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/0809.0840</guid>
-      <pubDate>Mon, 09 Feb 2009 00:00:00 -0000</pubDate>
-      <description>A role of Java in high-energy physics and recent progress in development of a platform-independent data-analysis framework, jHepWork, is discussed. The framework produces professional graphics and has many libraries for data manipulation.</description>
-    </item>
-    <item>
-      <title>Genetic algorithm based optimization and post optimality analysis of multi-pass face milling</title>
-      <link>https://arxiv.org/abs/0902.0763</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/0902.0763</guid>
-      <pubDate>Wed, 04 Feb 2009 00:00:00 -0000</pubDate>
-      <description>This paper presents an optimization technique for the multi-pass face milling process. Genetic algorithm (GA) is used to obtain the optimum cutting parameters by minimizing the unit production cost for a given amount of material removal. Cutting speed, feed and depth of cut for the finish and rough passes are the cutting parameters. An equal depth of cut for roughing passes has been considered. A lookup table containing the feasible combinations of depth of cut in finish and rough passes is generated so as to reduce the number of variables by one. The resulting mixed integer nonlinear optimization problem is solved in a single step using GA. The entire technique is demonstrated in a case study. Post optimality analysis of the example problem is done to develop a strategy for optimizing without running GA again for different values of total depth of cut.</description>
-    </item>
-    <item>
-      <title>Optimal profiles in variable speed flows</title>
-      <link>https://arxiv.org/abs/0902.0673</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/0902.0673</guid>
-      <pubDate>Wed, 04 Feb 2009 00:00:00 -0000</pubDate>
-      <description>Where a 2D problem of optimal profile in variable speed flow is resolved in a class of convex Bezier curves, using symbolic and numerical computations.</description>
-    </item>
-    <item>
-      <title>An Upper Limit of AC Huffman Code Length in JPEG Compression</title>
-      <link>https://arxiv.org/abs/0901.2954</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/0901.2954</guid>
-      <pubDate>Mon, 19 Jan 2009 00:00:00 -0000</pubDate>
-      <description>A strategy for computing upper code-length limits of AC Huffman codes for an 8x8 block in JPEG Baseline coding is developed. The method is based on a geometric interpretation of the DCT, and the calculated limits are as close as 14% to the maximum code-lengths. The proposed strategy can be adapted to other transform coding methods, e.g., MPEG 2 and 4 video compressions, to calculate close upper code length limits for the respective processing blocks.</description>
     </item>
   </channel>
 </rss>

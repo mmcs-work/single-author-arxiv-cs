@@ -5,6 +5,34 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Average-Case Parsing of Unambiguous Context-Free Grammars</title>
+      <link>http://arxiv.org/abs/2611.38865v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.38865v1</guid>
+      <pubDate>Sat, 28 Nov 2026 14:35:16 +0000</pubDate>
+      <description>We show that every fixed unambiguous context-free grammar admits a deterministic parser with expected running time $O(n^{1.5})$ on a uniformly random word of length $n$. The parser utilizes a certain form of sparsity estimate supplied by the unambiguity itself.</description>
+    </item>
+    <item>
+      <title>Discrepancy of the words $\lfloor(2n+k)r\rfloor-\lfloor(n+k)r\rfloor-\lfloor nr\rfloor$ and twenty-two conjectures of Kimberling</title>
+      <link>http://arxiv.org/abs/2611.36940v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.36940v1</guid>
+      <pubDate>Fri, 27 Nov 2026 05:54:23 +0000</pubDate>
+      <description>For an irrational $r&gt;0$ and an integer $k\ge1$, the word $s_k(n)=\lfloor(2n+k)r\rfloor-\lfloor(n+k)r\rfloor-\lfloor nr\rfloor$ takes only the values $0$ and $1$, each with density $1/2$. In 2019 Kimberling added to the OEIS eleven such words, for $r\in\{\varphi,\sqrt2,\sqrt3,e\}$ and $k\le4$, together with the $22$ sequences $a(n)$ listing the positions of their $0$s and $1$s. For $21$ of these he conjectured that $2n-a(n)$ is unbounded below and above, and for the remaining one that $a(n)-2n$ is unbounded above. We settle all $22$ conjectures: $19$ are true and $3$ are false. The false ones all come from $r=\sqrt2$ with $k\in\{2,4\}$: the partial sums of $2s_k(n)-1$ never exceed $0$ (for $k=2$) or $1$ (for $k=4$). Hence $a(n)\ge2n$ for A327207, $2n-a(n)\ge1$ for A327206, and $2n-a(n)\ge0$ for A327223. For even $k$ the qualitative statements follow, through a short reduction, from a theorem of Ying and Zheng on the one-sided boundedness of the local discrepancy $D_N(α,1/2)$, and also from earlier formulas of Rocadas and Schoissengeier, which Amoroso and Omarjee applied to $r=e$; for $r\in\{\varphi,\sqrt2,\sqrt3\}$ they also follow from results of Boshernitzan and Ralston and of Dolgopyat and Sarig. The cases with odd $k$, where that reduction leads to a sum of two local discrepancies with irrational cut points, are new, and so are the exact bounds. For quadratic $r$ we prove the results with Ostrowski-automatic sequences, verified in Walnut, and an exact block-sum analysis that also gives the growth rates of the extremes; for even $k$ these rates also follow from known results on $D_N(α,1/2)$. For $r=e$ we prove an exact formula for the discrepancy at $N=tq_i$, where $q_i$ are the convergent denominators of $e$, and obtain closed forms along $N=tq_{3j-2}$.</description>
+    </item>
+    <item>
+      <title>Kimberling's linear complementary equations: automatic structure and exact bounds</title>
+      <link>http://arxiv.org/abs/2611.36931v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.36931v1</guid>
+      <pubDate>Fri, 27 Nov 2026 05:47:24 +0000</pubDate>
+      <description>In 2018 Kimberling added to the On-Line Encyclopedia of Integer Sequences the solutions of complementary equations such as $a(n)=2b(n-1)-b(n-2)+2n$, where $a(0)=1$, $a(1)=2$, $b(0)=3$, $b(1)=4$, and $b$ is the increasing sequence of positive integers not in $a$. For $21$ of these sequences he conjectured bounds of the form $L&lt;x(n)-ρn&lt;U$ for $n\ge1$, where $ρ$ is the growth constant of $x$. The $11$ equations behind these conjectures have the form $a(n)=2b(n-s)-b(n-s-1)+kn+c$ with $s\in\{0,1\}$ and $k\in\{2,3,4\}$. For each of them we show that $a(n)-(k+1)n$ and $b(n)-n$ are sums of an explicit shift function and an automatic sequence in the Ostrowski numeration system of $[0;k,k,k,\dots]$, and we verify this with the Walnut prover. From this we compute the exact infimum and supremum of $x(n)-ρn$ for all $22$ sequences; they lie in $\mathbb{Q}(\sqrt{k^2+4})$. Twenty of the $21$ conjectures are true, three of them after a misprint is corrected. The conjecture for A297836 is false: it fails at $n=2$ and for infinitely many $n$. We also prove a conjecture of Kimberling and Moses (2019) on three sequences defined by a mex rule, by showing that the first of them is $\lfloor(1+\sqrt2)n+1+\sqrt2/2\rfloor$.</description>
+    </item>
+    <item>
+      <title>Generalizing Cobham's Theorem to $F$-Automata</title>
+      <link>http://arxiv.org/abs/2611.36743v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.36743v1</guid>
+      <pubDate>Fri, 27 Nov 2026 00:21:53 +0000</pubDate>
+      <description>We provide two generalizations of Cobham's Theorem from automata theory to the setting of $F$-automatic sequences and sets for a linear map $F: \mathbb{Z}^d \rightarrow \mathbb{Z}^d$. We produce as special cases in dimension $2$ a proof of a conjecture of Hansel and Safer distinct from the recent proof by Bustos-Gajardo, Fokkink, and Yassawi, as well as a proof that Cobham's Theorem is satisfied for any imaginary quadratic integers $w$ and $z$ with multiplicatively independent moduli greater than $1$, and with at least one of $w$ and $z$ having no real power. We also provide a classification of which Presburger definable sets are $F$-automatic.</description>
+    </item>
+    <item>
       <title>Product-Linear POSIX Parsing</title>
       <link>http://arxiv.org/abs/2611.34904v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.34904v1</guid>
@@ -6975,34 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1602.01387</guid>
       <pubDate>Fri, 10 Jun 2016 00:00:00 -0000</pubDate>
       <description>I study the state complexity of binary operations on regular languages over different alphabets. It is well known that if $L'_m$ and $L_n$ are languages restricted to be over the same alphabet, with $m$ and $n$ quotients, respectively, the state complexity of any binary boolean operation on $L'_m$ and $L_n$ is $mn$, and that of the product (concatenation) is $(m-1)2^n +2^{n-1}$. In contrast to this, I show that if $L'_m$ and $L_n$ are over their own different alphabets, the state complexity of union and symmetric difference is $mn+m+n+1$, that of intersection is $mn$, that of difference is $mn+m$, and that of the product is $m2^n+2^{n-1}$.</description>
-    </item>
-    <item>
-      <title>Transducer-based Rewriting Games for Active XML</title>
-      <link>https://arxiv.org/abs/1606.02879</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1606.02879</guid>
-      <pubDate>Thu, 09 Jun 2016 00:00:00 -0000</pubDate>
-      <description>Context-free games are two-player rewriting games that are played on nested strings representing XML documents with embedded function symbols. These games were introduced to model rewriting processes for intensional documents in the Active XML framework, where input documents are to be rewritten into a given target schema by calls to external services. This paper studies the setting where dependencies between inputs and outputs of service calls are modelled by transducers, which has not been examined previously. It defines transducer models operating on nested words and studies their properties, as well as the computational complexity of the winning problem for transducer-based context-free games in several scenarios. While the complexity of this problem is quite high in most settings (ranging from NP-complete to undecidable), some tractable restrictions are also identified.</description>
-    </item>
-    <item>
-      <title>The complexity of downward closure comparisons</title>
-      <link>https://arxiv.org/abs/1605.03149</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1605.03149</guid>
-      <pubDate>Tue, 10 May 2016 00:00:00 -0000</pubDate>
-      <description>The downward closure of a language is the set of all (not necessarily contiguous) subwords of its members. It is well-known that the downward closure of every language is regular. Moreover, recent results show that downward closures are computable for quite powerful system models. One advantage of abstracting a language by its downward closure is that then equivalence and inclusion become decidable. In this work, we study the complexity of these two problems. More precisely, we consider the following decision problems: Given languages $K$ and $L$ from classes $\mathcal{C}$ and $\mathcal{D}$, respectively, does the downward closure of $K$ include (equal) that of $L$? These problems are investigated for finite automata, one-counter automata, context-free grammars, and reversal-bounded counter automata. For each combination, we prove a completeness result either for fixed or for arbitrary alphabets. Moreover, for Petri net languages, we show that both problems are Ackermann-hard and for higher-order pushdown automata of order~$k$, we prove hardness for complements of nondeterministic $k$-fold exponential time.</description>
-    </item>
-    <item>
-      <title>Derived-term Automata for Extended Weighted Rational Expressions</title>
-      <link>https://arxiv.org/abs/1605.01530</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1605.01530</guid>
-      <pubDate>Thu, 05 May 2016 00:00:00 -0000</pubDate>
-      <description>We present an algorithm to build an automaton from a rational expression. This approach introduces support for extended weighted expressions. Inspired by derived-term based algorithms, its core relies on a different construct, rational expansions. We introduce an inductive algorithm to compute the expansion of an expression from which the automaton follows. This algorithm is independent of the size of the alphabet, and actually even supports infinite alphabets. It can easily be accommodated to generate deterministic (weighted) automata. These constructs are implemented in Vcsn, a free-software platform dedicated to weighted automata and rational expressions.</description>
-    </item>
-    <item>
-      <title>Derivatives for Enhanced Regular Expressions</title>
-      <link>https://arxiv.org/abs/1605.00817</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1605.00817</guid>
-      <pubDate>Tue, 03 May 2016 00:00:00 -0000</pubDate>
-      <description>Regular languages are closed under a wealth of formal language operators. Incorporating such operators in regular expressions leads to concise language specifications, but the transformation of such enhanced regular expressions to finite automata becomes more involved. We present an approach that enables the direct construction of finite automata from regular expressions enhanced with further operators that preserve regularity. Our construction is based on an extension of the theory of derivatives for regular expressions. To retain the standard results about derivatives, we develop a derivability criterion for the compatibility of the extra operators with derivatives. Some derivable operators do not preserve regularity. Derivatives provide a decision procedure for the word problem of regular expressions enhanced with such operators.</description>
     </item>
   </channel>
 </rss>

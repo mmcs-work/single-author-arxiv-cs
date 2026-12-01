@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Direction-Guided Integer Cone Optimization via Hodge Decomposition</title>
+      <link>http://arxiv.org/abs/2611.39518v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.39518v1</guid>
+      <pubDate>Sun, 29 Nov 2026 10:22:21 +0000</pubDate>
+      <description>Turning a dense cross field $G$ into a surface parameterization requires choosing discrete cones and holonomy around non-contractible loops before integration. Cross-edge variation in $G$ mixes smooth fanning, which conformal scaling absorbs without rotating the grid, and pure swirl, which forces grid deviation. Scale-only cone selectors ignore $G$ altogether, and guided smoothers penalize both effects equally. We score candidate integer matchings with a discrete conformal response model based on a Hodge projection. Its geometry-only operators factor once per mesh and orthogonally separate conformal log-scale $u$, angle correction $γ$, and harmonic handle residual $h$. Reusing these systems scores multi-edge and nonlocal cone edits globally without nested nonlinear solves. The same decoupled model also supports regional cone exclusion, local directional edits, and sizing targets. Across 278 QuadWild meshes evaluated end-to-end with Rectangular Surface Parameterization (RSP), our default setting yields 211 valid maps versus 195 for direct rounding of $G$. On the 192 jointly valid meshes, paired medians trade $1.41^\circ$ higher angular error for two fewer cones and $0.040$ lower log-scale distortion. On closed genus-$0$ meshes within the cone budgets of scale-only selectors at their default distortion target, our scale-priority setting lowers angular error on 64 of 77 meshes (median reduction $1.43^\circ$) with near-zero median log-scale change.</description>
+    </item>
+    <item>
+      <title>Hölder Dither: Free-Form Artistic Dithering Using Generalized Means</title>
+      <link>http://arxiv.org/abs/2611.39169v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.39169v1</guid>
+      <pubDate>Sat, 28 Nov 2026 23:48:37 +0000</pubDate>
+      <description>We introduce Hölder Dither, a functional framework for real-time artistic dithering inspired by engraving, hatching, crosshatching, and pointillism. Our approach replaces predefined dithering matrices with procedurally constructed dithering functions based on normalized distances to pencils of equidistant parallel lines. By combining these periodic functions using generalized Hölder averages, we obtain continuous families of patterns ranging from intersecting lines to isolated point-like shapes. The Hölder exponent controls both pattern geometry and tonal appearance, while spatially varying pencil parameters enable non-stationary patterns that adapt to local image features. The framework emphasizes artistic flexibility rather than faithful tonal reproduction. Its inherently parallel structure enables efficient GPU-based implementation, as demonstrated through a variety of monochromatic and color images generated in real time. A publicly available suite of interactive browser-based applications accompanies this work, enabling readers to explore the proposed framework and related statistical and geometric dithering methods using their own images.</description>
+    </item>
+    <item>
+      <title>On the Singularities of Corotated Elasticity</title>
+      <link>http://arxiv.org/abs/2611.37613v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.37613v1</guid>
+      <pubDate>Fri, 27 Nov 2026 15:33:09 +0000</pubDate>
+      <description>Fixed corotated elasticity contains two fractions in its Hessian. One divides by the difference of two signed principal stretches, and the other divides by their sum. Both denominators can vanish, yet only one marks a singularity of the energy. Two polynomials whose coefficients come directly from the deformation gradient explain the difference. The characteristic cubic of the signed stretch tensor has the stretch differences as its root gaps. A quartic whose roots are the traces of the four signed stretch tensors has the stretch sums as the gaps between its selected root and the other three. Interpolation cancels the difference denominators once the stress is assembled, and the quartic derivative at the selected root collects the stretch sums that control the rotation derivative. On the branch that the energy selects, a zero sum occurs exactly where the nearest rotation becomes non-unique, and a short max-function argument proves that the energy has a kink there. Each quartic root is the stationary value of a rotation, and averaging the selected rotation with a companion gives each stretch gradient as a singular dyad. This yields a signed singular value decomposition whose Lagrange and Newton forms are the matrix versions of the same interpolation.</description>
+    </item>
+    <item>
       <title>Representing and Animating Piano-Hinged Solids as Non-Manifold Cell Complexes: The Magic Photo Cube</title>
       <link>http://arxiv.org/abs/2611.33505v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.33505v1</guid>

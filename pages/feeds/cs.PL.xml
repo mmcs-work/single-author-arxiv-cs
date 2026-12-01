@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Semantics-Preserving Compilers via Operadic Algebras and Factorization Algebras</title>
+      <link>http://arxiv.org/abs/2611.36994v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.36994v1</guid>
+      <pubDate>Fri, 27 Nov 2026 06:56:08 +0000</pubDate>
+      <description>We investigate an operadic approach to semantics-preserving translation from a well-defined subset of C++ to Lean. The proposed development has three components. First, it organizes program constructors and their interpretations using colored operads and their algebras. We give sufficient conditions for a correspondence on fundamental types and basic operations to induce a semantically faithful compiler, and prove that such a compiler extends through finite products and recursion. Second, we use a factorization algebra to describe how the semantics of a program is assembled from its function fragments. The local data include the embedding of each fragment algebra into the program's semantic algebra. We prove that, for a cover by function fragments, the images of these embeddings generate that algebra. Third, we propose a compiler architecture based on the factorization algebra of program fragments and implement it for translation from C++ to Lean. The compiler records each function as a fragment, translates each fragment using the correspondence on types and operations, and assembles the resulting definitions according to their call dependencies. We compile and verify the Milnor multiplication program used by Lin, Wang, and Xu in their computations for the Kervaire invariant one problem in dimension 126. After repairing an uninitialized read, we verify that the translated program computes the product specified by the formalized Milnor coproduct for every ordered basis pair of combined degree at most 180. As another application, we rewrite a Lean-verified algorithm for ML-KEM polynomial multiplication in the Lean fragment accepted by our compiler. We prove in Lean that the two formulations agree on all canonical inputs and compile the rewritten definition to C++. On an Apple M4, the generated C++ code ran 6.1 times as fast as the native Lean version of the same definition.</description>
+    </item>
+    <item>
       <title>Parallel Memory Management in Goose, C++, and Rust: An Experimental Study of Allocation, Reclamation, and Scaling</title>
       <link>http://arxiv.org/abs/2611.32653v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.32653v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1901.10926</guid>
       <pubDate>Wed, 30 Jan 2019 00:00:00 -0000</pubDate>
       <description>Hardware aliasing occurs when the same logical address sporadically accesses different physical memory locations and is a problem encountered by systems programmers (the opposite, software aliasing, when different addresses access the same location, is more familiar to application programmers). This paper shows how to compile so code works in the presence of {\em hidden deterministic} hardware aliasing. That means that a copy of an address always accesses the same location, and recalculating it exactly the same way also always gives the same access, but otherwise access appears arbitrary and unpredictable. The technique is extended to cover the emerging technology of encrypted computing too.</description>
-    </item>
-    <item>
-      <title>Exceptionally Monadic Error Handling</title>
-      <link>https://arxiv.org/abs/1810.13430</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1810.13430</guid>
-      <pubDate>Wed, 30 Jan 2019 00:00:00 -0000</pubDate>
-      <description>We notice that the type of catch :: c a -&gt; (e -&gt; c a) -&gt; c a operator is a special case of monadic bind operator (&gt;&gt;=) :: m a -&gt; (a -&gt; m b) -&gt; m b, the semantics (surprisingly) matches, and this observation has many interesting consequences. For instance, the reader is probably aware that the monadic essence of the (&gt;&gt;=) operator of the error monad $λA.E \lor A$ is to behave like identity monad for "normal" values and to stop on "errors". The unappreciated fact is that handling of said "errors" with a catch operator of the "flipped" "conjoined" error monad $λE.E \lor A$ is, too, a monadic computation that treats still unhandled "errors" as "normal" values and stops when an "error" is finally handled. We show that for an appropriately indexed type of computations such a "conjoined" structure naturally follows from the conventional operational semantics of throw and catch operators. Consequently, we show that this structure uniformly generalizes all conventional monadic error handling mechanisms we are aware of. We also demonstrate several more interesting instances of this structure of which at least bi-indexed monadic parser combinators and conventional exceptions implemented via continuations have immediate practical applications. Finally, we notice that these observations provide surprising perspectives on error handling in general and point to a largely unexplored trail in programming language design space.</description>
     </item>
   </channel>
 </rss>
