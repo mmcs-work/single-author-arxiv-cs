@@ -5,6 +5,104 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Deterministic vs. randomized query complexity</title>
+      <link>http://arxiv.org/abs/2612.04325v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04325v1</guid>
+      <pubDate>Wed, 02 Dec 2026 18:48:48 +0000</pubDate>
+      <description>In 1989, Nisan proved that every total Boolean function f satisfies D(f) = O(R(f)^3), where D(f) and R(f) denote its deterministic and bounded-error randomized query complexities, respectively. We improve this upper bound to D(f) = O(R(f)^2.943). We obtain this from the degree bound deg(f) = O(R(f)^1.943), where deg(f) is the minimum degree of a real polynomial representing f. This follows from showing that every evasive Boolean function f on n variables (meaning D(f) = n) satisfies R(f) = Omega(n^0.5148), which we prove using a shrinkage lemma for (smoothed) decision-tree depth, analogous to Subbotovskaya's formula-size shrinkage method.</description>
+    </item>
+    <item>
+      <title>Catalytic P systems with one catalyst are computationally complete</title>
+      <link>http://arxiv.org/abs/2612.04280v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04280v1</guid>
+      <pubDate>Wed, 02 Dec 2026 18:20:52 +0000</pubDate>
+      <description>We show that catalytic P systems with one membrane and a single catalyst, working in the maximally parallel mode and taking results from halting computations, generate every recursively enumerable set of vectors of natural numbers. This settles a question that has been open since two catalysts were shown to suffice, and it refutes the conjecture that one catalyst is not enough. The proof simulates no zero test. It combines a decrement that blocks on an empty counter, in the spirit of the known simulation of partially blind register machines, with two new ingredients. An object with a non-cooperative rule $U \to UV$ emits one object in every step, so a population of such objects adds its own size to a counter in every step. Two populations that are created together and destroyed with a controlled delay yield an exact product of two counter values. Completeness then follows from the theorem of Matiyasevich, Robinson, Davis and Putnam. As a consequence, it is undecidable whether a P system with one catalyst has a halting computation, and one catalyst is the optimal number.</description>
+    </item>
+    <item>
+      <title>The Fine Structure of the Field of Sets for the Broken Mosquito Screen Problem</title>
+      <link>http://arxiv.org/abs/2612.04069v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04069v1</guid>
+      <pubDate>Wed, 02 Dec 2026 16:04:06 +0000</pubDate>
+      <description>We adapt Haken's technique of bottleneck counting (see Haken and Cook, 1999) in a rather unexpected way with different fences. Although our fences are set-theoretically quite simple, our insight was that their computational complexity does not matter. All that matters is that they can be used in a Haken-like Pigeon Hole Principle argument. Our definition of fences is not tied to any computational model. Haken's problem of Broken Mosquito Screen (BMS) is a separation problem. We modify it to an yes/no decision problem. We will then apply our general fences to arbitrary boolean circuits and we will show that BMS is outside of P/poly.</description>
+    </item>
+    <item>
+      <title>Flip Graphs in Higher Dimensions: Searching for One-Step Multiplication Algorithms</title>
+      <link>http://arxiv.org/abs/2612.03901v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.03901v1</guid>
+      <pubDate>Wed, 02 Dec 2026 14:19:18 +0000</pubDate>
+      <description>Flip graphs search for algorithms that multiply with few multiplications, and they hold several records for matrix multiplication, but only for products of two inputs. To our knowledge, we are the first to take flip graphs to products of several inputs computed in one step, such as abc, that is, to tensors of any order. We formulate the flip graph as a graphsearch problem: a state is a correct algorithm, its cost is the number of multiplications, and a move rewrites two multiplications without changing the result. We give the exact condition for every move at any order and prove that the moves connect all algorithms for every concise tensor. Walks run by a GPU engine for tensors of order up to 8 give the best known one-step algorithms over GF(2) for 43 products. Six of our schemes use fewer multiplications, in a single round, than the best algorithms that multiply two inputs at a time, for example 14 instead of 16 for abc mod x4. Four schemes are proven optimal, and fourteen hold over Z.</description>
+    </item>
+    <item>
+      <title>How OpenAI Solved the $L_\infty$-Norm Contraction Problem in Polynomial Time</title>
+      <link>http://arxiv.org/abs/2612.02217v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.02217v1</guid>
+      <pubDate>Tue, 01 Dec 2026 16:58:52 +0000</pubDate>
+      <description>OpenAI recently published a paper showing that linear programming can be solved in strongly polynomial time. A central ingredient of that algorithm is a polynomial time algorithm for an abstract problem that encompasses the $L_\infty$-norm contraction problem. This manuscript gives a human-written exposition of how OpenAI's techniques can be used to solve an $L_\infty$-contraction map.</description>
+    </item>
+    <item>
+      <title>On the Arithmetic Complexity of Hypervolume Indicator Computation and Klee's Measure Problem: Lower Bounds via Reduction from the Permanent</title>
+      <link>http://arxiv.org/abs/2612.01636v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.01636v1</guid>
+      <pubDate>Tue, 01 Dec 2026 12:02:40 +0000</pubDate>
+      <description>The hypervolume indicator is used in multiobjective optimization to assess solution sets and guide selection in evolutionary algorithms. Hypervolume Indicator Computation (HVC) asks for the union volume of axis-aligned boxes sharing a reference corner. The Klee Measure Problem (KMP) allows arbitrary axis-aligned boxes. We study exact computation when both the number of boxes and the dimension grow. We reduce the computation of the permanent to exact HVC by an unconditional arithmetic reduction with polynomial overhead. Polynomial-size arithmetic circuits for the constructed HVC instances would yield polynomial-size circuits for the permanent. If $\mathrm{VP}_{\mathbb{R}}\ne\mathrm{VNP}_{\mathbb{R}}$, no such circuit family exists. The same obstruction applies to KMP because every anchored instance is also a KMP instance. We relate the construction to earlier counting and algebraic results, give the reverse reduction for rational inputs in the bit model, and derive exact connections with ordinary $\ell_1$ magnitude. The result announced by Claude AI (Anthropic) on $\mathrm{VP}\ne\mathrm{VNP}$ remains in preprint status, and therefore our lower-bound conclusions remain conditional on its correctness. The reduction and exact identities are unconditional regardless of the status of that preprint. Two limitations are important. Firstly, growing dimension means a growing number of objectives in multiobjective optimization, but practical applications often fix that number. Our result gives no lower-bound conclusion for fixed dimension. Secondly, the arithmetic-circuit statement concerns the permanent as a formal polynomial over $\mathbb{R}$, but establishes no lower bound for computing the permanent of $0$-$1$ matrices in the classical bit model. It therefore does not resolve the $\mathrm P$ versus $\mathrm{NP}$ problem.</description>
+    </item>
+    <item>
+      <title>Coefficient-space computation and arithmetic tensor complexity: Deterministic algorithms, integral descent, and smoothability</title>
+      <link>http://arxiv.org/abs/2612.00999v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00999v1</guid>
+      <pubDate>Tue, 01 Dec 2026 05:27:26 +0000</pubDate>
+      <description>Fast identity tests give alternatives between Boolean and arithmetic circuit lower bounds. If VP $\ne$ VNP, as two manuscripts announce, any alternative whose arithmetic branch follows from it says nothing about Boolean circuits. We prove one whose arithmetic branch lies beyond their quasipolynomial bounds: either NEXP $\not\subseteq$ P/poly, or for some $δ&gt;0$ the $m\times m$ permanent needs circuits over $\mathbb Q$ of bit length or degree $2^{m^δ}$ for infinitely many $m$. Our identity test decides whether a set-multilinear integer circuit with $d$ groups of $m$ variables is zero in deterministic time $m^{εd}$ times a polynomial for every $ε&gt;0$, improving the exponent $5d/6$, by computing the sum of the squares of its coefficients with recent subexponential algorithms for contracting tensor networks. We count solutions of polynomially many bilinear parity conditions on the halves of an $n$-bit input in time $2^{n-Ω(n/\log n)}$, and conclude that QuasiNP has no circuits of size $n^{(\log n)^k}$ made of one exact majority gate over parities of products of circuits on the halves. Over finite fields we give tests in restricted regimes and reduce the general case to an explicit generator. Exact arithmetic also changes tensor complexity. Over a discrete valuation ring, producing powers of one diagonal tensor from another costs $((1+\sqrt2)/2)^n$, while its fraction and residue fields both see cost one. Asymptotic rank over a ring is unchanged by pure extensions, and Strassen's asymptotic spectrum maps onto the ring's Berkovich spectrum. Multiplication in a finite free algebra of rank $r\le10$ over any ring has optimal asymptotic rank when its fibers are smoothable. We find the Hilbert functions $(1,e,\binom{e+1}{2},g)$, $e\ge5$, whose algebras are all smoothable: $g\le3$ and $g\ge\binom{e+2}{3}-e-3$, in characteristic 0 and outside finitely many primes.</description>
+    </item>
+    <item>
+      <title>Explicit Asymptotically Good Linear Tree Codes with Efficient Decoding</title>
+      <link>http://arxiv.org/abs/2612.00857v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00857v1</guid>
+      <pubDate>Tue, 01 Dec 2026 03:44:09 +0000</pubDate>
+      <description>We construct an explicit binary-input linear tree code of constant rate and constant relative distance for streams of unbounded length. A deterministic decoder recovers the first $t$ input bits whenever the fraction of corrupted symbols in each suffix of the received prefix is at most a fixed positive constant. Encoding and decoding a prefix of length $t$ both take $\widetilde O(t)$ bit operations, including the construction of the auxiliary codes. The main ingredient is a polynomial-valued code in which dyadic shifts of Cauchy coefficients allow errors on successive intervals to be recovered by rational interpolation. An ordering of the coefficient recovery tasks resolves the dependencies between these intervals. Two rounds of alphabet reduction preserve the decoding guarantee and give a code over a fixed binary vector alphabet.</description>
+    </item>
+    <item>
+      <title>Polynomial-Time Continuous Updates for Global Nash Convergence in Finite Games</title>
+      <link>http://arxiv.org/abs/2612.00811v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00811v1</guid>
+      <pubDate>Tue, 01 Dec 2026 03:03:01 +0000</pubDate>
+      <description>Given a rational bimatrix game, we construct in polynomial time a polynomial-size circuit for a continuous rational piecewise-affine update on its original mixed-strategy space. From every real initial profile, the iterates converge to a Nash equilibrium that may depend on that profile. The same update admits exact evaluation at rational inputs in time polynomial in the game and query lengths, and real-oracle evaluation to absolute error $2^{-p}$ in time polynomial in the game length and $p$. Suppose that in every rational $n\times n$ bimatrix game with payoffs in $[0,1]$, the update reaches an additive $1/n$-Nash equilibrium from some pure initial profile within a number of steps polynomial in the game length. Then $\mathsf{PPAD}\subseteq\mathsf{FP}$. For finite normal-form games with explicitly listed rational payoffs, adjoining one fixed polygonal circle permits polynomial-time compilation with both evaluation guarantees. From every real augmented initial state, the strategy converges to a Nash equilibrium and the circle coordinate also converges. On the original strategy space we give two further all-game constructions. One admits polynomial-time absolute-precision evaluation. The other has finite total variation along every orbit and admits exact rational evaluation in time polynomial in the game and current query lengths. Under this exact-query interpretation of local tractability for these games, the implication conjectured by Biggar, Papadimitriou and Piliouras is equivalent to $\mathsf{PPAD}\subseteq\mathsf{FP}$.</description>
+    </item>
+    <item>
+      <title>Lower bounds for inner product and Kronecker powers: composite moduli, threshold gates, and linear circuits of every depth</title>
+      <link>http://arxiv.org/abs/2612.00720v2</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00720v2</guid>
+      <pubDate>Tue, 01 Dec 2026 02:00:39 +0000</pubDate>
+      <description>Lower bounds against $\mathrm{MOD}_m$ circuits with composite $m$ and against linear circuits for explicit matrices are long-standing open problems. Unconditionally, inner product modulo a prime $q$ on $k$-bit inputs needs $2^{Ω(k)}$ gates in depth-two circuits with a $\mathrm{MOD}_m$ top gate, for fixed $m$ coprime to $q$ such as $6$, and with bottom gates that depend on one linear form with bounded integer weights; polynomial lower bounds hold against $\mathrm{MOD}_m\circ\mathrm{THR}$ circuits with restricted gates. Our lower bounds for linear circuits and Boolean inner product assume a theorem of an OpenAI preprint, "Euclidean geometry in the asymptotic spectrum of tensors". Under it, depth-two circuits need $N^{(1+\sqrt{2})/2}$ wires for Kronecker products of invertible $2\times 2$ matrices with nonzero entries over any field; in unbounded depth, every invertible nonmonomial $2\times 2$ Kronecker power of order $N$, such as the Sierpinski matrix in XOR circuits, needs $Ω(N\sqrt{\log N})$ gates over every field, while $N(\log N)^{1/2+o(1)}$ gates suffice unconditionally. Via the approach of Alman and Li, Boolean inner product, an $\mathrm{AC}^0$ function, needs $2^{Ω(n)}$ gates in $\mathrm{SUM}\circ\mathrm{ETHR}$ and $\mathrm{MOD}_p\circ\mathrm{THR}$ circuits with arbitrary weights, for every fixed prime $p$. The depth-two proof extends a price argument for abelian character tables to these Kronecker products by an explicit degeneration.</description>
+    </item>
+    <item>
+      <title>Nearly Optimal Negation Bounds for Monotone Boolean Functions</title>
+      <link>http://arxiv.org/abs/2612.00464v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00464v1</guid>
+      <pubDate>Mon, 30 Nov 2026 22:25:30 +0000</pubDate>
+      <description>We study the size complexity of Boolean circuits with a limited number of negations. We resolve a question of Jukna (2004) by constructing an explicit single-output monotone family in $\mathsf{P}$ such that every polynomial-size circuit family computing it requires at least $\log n-O(\log\log n)$ NOT gates for all sufficiently large $n$. We prove a similar lower bound for an explicit monotone $\mathsf{NP}$-complete family and use a monotone projection to extend the known superpolynomial size lower bound for CLIQUE to circuits with more NOT gates than previously established. We also show that for every fixed integer $c\ge 1$, every monotone family in $\mathsf{P/poly}$ admits polynomial-size circuits with at most $\mathrm{Fisch}(n)-c$ NOT gates for all sufficiently large $n$, where $\mathrm{Fisch}(n)=\lceil\log_2(n+1)\rceil$ is Fischer's bound. Lastly, we construct a nonmonotone single-output $\mathsf{NP}$-complete family with an exponential size lower bound at $\mathrm{Fisch}(n)-2$ NOT gates for all sufficiently large $n$, and show that at $\mathrm{Fisch}(n)-1$ NOT gates, the existence of a superpolynomial size lower bound for a single-output family in $\mathsf{NP}$ would already imply $\mathsf{NP}\nsubseteq\mathsf{P/poly}$.</description>
+    </item>
+    <item>
+      <title>Quantum Step Recursion: Sharp Rank Characterization and Arithmetic Prediction Lower Bounds</title>
+      <link>http://arxiv.org/abs/2612.00446v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00446v1</guid>
+      <pubDate>Mon, 30 Nov 2026 22:11:50 +0000</pubDate>
+      <description>We determine the minimum universal construction rank of width-one Quantum Step Recursion (QSR): with polynomial padding, rank two captures deterministic, randomized and quantum polynomial time, including clean coherent oracles and prefix-free functional output, whereas rank-one decision languages are regular. The threshold extends to $\mathbf{NP}$, $\mathbf{MA}$, $\mathbf{QCMA}$, $\mathbf{QMA}$, $\mathbf{PP}$ and $\mathbf{SBQP}$. Ideal descent-clock inclusion is characterized by polynomial domination, with dense chains and infinite antichains. For average-unital automata we determine exact memory dimensions, rational finite-horizon growth and bounded-error residual-density barriers. For prime-modulus languages, rank-one unitary transfer dimension is polylogarithmic in the prime, whereas nonnegative stochastic transfer dimension is at least the prime. A fixed order threshold and weak one-bit order prediction are factoring-equivalent under randomized polynomial-time reductions. Arithmetic difference fibers yield affine and quadratic spectral bounds on balanced semiprimes. Conditional low-order entropy yields mixed-cut communication, physical-work and streaming bounds. Counted rank-two passes satisfy a pass--transfer-dimension trade-off, including modulus-dependent counts. Growing-degree odd division and polynomial-loss tensor compression isolate quadratic totient agreement on a dyadic-gcd subensemble as the remaining obstruction to negligible cubic correlation. We prove uniform subcritical deficit moments and a sharp multi-prime deficit tail with explicit Euler-product constant. The arithmetic bounds concern specified representation models, not unrestricted polynomial-time predictors.</description>
+    </item>
+    <item>
+      <title>Quantum Authentication: Security against Authentication and Verification Queries</title>
+      <link>http://arxiv.org/abs/2612.00296v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00296v1</guid>
+      <pubDate>Mon, 30 Nov 2026 20:10:11 +0000</pubDate>
+      <description>We study the authentication of quantum message when a secret key is reused across multiple authentication instances and when an adversary can access the verifier to verify his forgeries. We formulate a security model that explicitly captures multiple authentication queries and multiple verification queries, together with adversarial entanglement. The inclusion of multiple verification queries is essential: within our model, we construct a quantum authentication scheme that is secure in the absence of verification queries, but becomes completely insecure when multiple verification queries are permitted. This separation demonstrates that verification queries can fundamentally change the security of quantum authentication and should be explicitly incorporated into its security formulation. Within the proposed model, we develop an authentication framework, Auth-QFT-Auth, and prove its security. We further demonstrate the impact of key reuse on authentication security through a quantum polynomial-time attack on Clifford-based authentication under multiple authentication queries, without requiring verification queries. Our results reveal that the security of quantum authentication under key reuse can be undermined even in the absence of verification access.</description>
+    </item>
+    <item>
+      <title>Circuit complexity of $\operatorname{CLIQUE}$ with a logarithmic negation budget</title>
+      <link>http://arxiv.org/abs/2611.41792v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.41792v1</guid>
+      <pubDate>Mon, 30 Nov 2026 18:19:30 +0000</pubDate>
+      <description>We show that any polynomial-size circuit computing $\operatorname{CLIQUE}(n,\lfloor n/2\rfloor)$ uses at least $\frac12\log n-\log\log n-O(1)$ $\operatorname{NOT}$ gates. This is optimal up to a constant factor by a result of Fischer.</description>
+    </item>
+    <item>
       <title>Hardness of Learning Juntas and Decision Trees from Subexponential LWE</title>
       <link>http://arxiv.org/abs/2611.41514v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.41514v1</guid>
@@ -6905,104 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2401.14303</guid>
       <pubDate>Thu, 25 Jan 2024 00:00:00 -0000</pubDate>
       <description>We deal with a normal form for context-free grammars, called Dyck normal form. This normal form is a syntactical restriction of the Chomsky normal form, in which the two nonterminals occurring on the right-hand side of a rule are paired nonterminals. This pairwise property, along with several other terminal rewriting conditions, makes it possible to define a homomorphism from Dyck words to words generated by a grammar in Dyck normal form. We prove that for each context-free language L, there exist an integer K and a homomorphism phi such that L=phi(D'_K), where D'_K is a subset of D_K and D_K is the one-sided Dyck language over K letters. As an application we give an alternative proof of the inclusion of the class of even linear languages in AC1.</description>
-    </item>
-    <item>
-      <title>CLIQUE as an AND of Polynomial-Sized Monotone Constant-Depth Circuits</title>
-      <link>https://arxiv.org/abs/2401.12094</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.12094</guid>
-      <pubDate>Tue, 23 Jan 2024 00:00:00 -0000</pubDate>
-      <description>This paper shows that calculating $k$-CLIQUE on $n$ vertex graphs, requires the AND of at least $2^{n/4k}$ monotone, constant-depth, and polynomial-sized circuits, for sufficiently large values of $k$. The proof relies on a new, monotone, one-sided switching lemma, designed for cliques.</description>
-    </item>
-    <item>
-      <title>Holonomic equations and efficient random generation of binary trees</title>
-      <link>https://arxiv.org/abs/2205.11982</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2205.11982</guid>
-      <pubDate>Tue, 23 Jan 2024 00:00:00 -0000</pubDate>
-      <description>Holonomic equations are recursive equations which allow computing efficiently numbers of combinatoric objects. R{é}my showed that the holonomic equation associated with binary trees yields an efficient linear random generator of binary trees. I extend this paradigm to Motzkin trees and Schr{ö}der trees and show that despite slight differences my algorithm that generates random Schr{ö}der trees has linear expected complexity and my algorithm that generates Motzkin trees is in O(n) expected complexity, only if we can implement a specific oracle with a O(1) complexity. For Motzkin trees, I propose a solution which works well for realistic values (up to size ten millions) and yields an efficient algorithm.</description>
-    </item>
-    <item>
-      <title>What Juris Hartmanis taught me about Reductions</title>
-      <link>https://arxiv.org/abs/2401.11282</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.11282</guid>
-      <pubDate>Sat, 20 Jan 2024 00:00:00 -0000</pubDate>
-      <description>I was a student of Juris Hartmanis at Cornell in the late 1970's. He believed that there was great potential in studying restricted reductions. I describe here some of his influences on me and, in particular, how his insights concerning reductions helped me to prove that nondeterministic space is closed under complementation.</description>
-    </item>
-    <item>
-      <title>Unambiguous parity-query complexity</title>
-      <link>https://arxiv.org/abs/2401.11274</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.11274</guid>
-      <pubDate>Sat, 20 Jan 2024 00:00:00 -0000</pubDate>
-      <description>We give a lower bound of $Ω(\sqrt n)$ on the unambiguous randomised parity-query complexity of the approximate majority problem -- that is, on the lowest randomised parity-query complexity of any function over $\{0,1\}^n$ whose value is "0" if the Hamming weight of the input is at most n/3, is "1" if the weight is at least 2n/3, and may be arbitrary otherwise.</description>
-    </item>
-    <item>
-      <title>Lower bounds for set-blocked clauses proofs</title>
-      <link>https://arxiv.org/abs/2401.11266</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.11266</guid>
-      <pubDate>Sat, 20 Jan 2024 00:00:00 -0000</pubDate>
-      <description>We study propositional proof systems with inference rules that formalize restricted versions of the ability to make assumptions that hold without loss of generality, commonly used informally to shorten proofs. Each system we study is built on resolution. They are called BC${}^-$, RAT${}^-$, SBC${}^-$, and GER${}^-$, denoting respectively blocked clauses, resolution asymmetric tautologies, set-blocked clauses, and generalized extended resolution - all "without new variables." They may be viewed as weak versions of extended resolution (ER) since they are defined by first generalizing the extension rule and then taking away the ability to introduce new variables. Except for SBC${}^-$, they are known to be strictly between resolution and extended resolution. Several separations between these systems were proved earlier by exploiting the fact that they effectively simulate ER. We answer the questions left open: We prove exponential lower bounds for SBC${}^-$ proofs of a binary encoding of the pigeonhole principle, which separates ER from SBC${}^-$. Using this new separation, we prove that both RAT${}^-$ and GER${}^-$ are exponentially separated from SBC${}^-$. This completes the picture of their relative strengths.</description>
-    </item>
-    <item>
-      <title>Complexity of some algorithmic problems in groups: a survey</title>
-      <link>https://arxiv.org/abs/2401.09218</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.09218</guid>
-      <pubDate>Wed, 17 Jan 2024 00:00:00 -0000</pubDate>
-      <description>In this survey, we address the worst-case, average-case, and generic-case time complexity of the word problem and some other algorithmic problems in several classes of groups and show that it is often the case that the average-case complexity of the word problem is linear with respect to the length of an input word, which is as good as it gets if one considers groups given by generators and defining relations. At the same time, there are other natural algorithmic problems, for instance, the geodesic (decision) problem or Whitehead's automorphism problem, where the average-case time complexity can be sublinear, even constant.</description>
-    </item>
-    <item>
-      <title>The Space-Time Cost of Purifying Quantum Computations</title>
-      <link>https://arxiv.org/abs/2401.07974</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.07974</guid>
-      <pubDate>Mon, 15 Jan 2024 00:00:00 -0000</pubDate>
-      <description>General quantum computation consists of unitary operations and also measurements. It is well known that intermediate quantum measurements can be deferred to the end of the computation, resulting in an equivalent purely unitary computation. While time efficient, this transformation blows up the space to linear in the running time, which could be super-polynomial for low-space algorithms. Fefferman and Remscrim (STOC'21) and Girish, Raz and Zhan (ICALP'21) show different transformations which are space efficient, but blow up the running time by a factor that is exponential in the space. This leaves the case of algorithms with small-but-super-logarithmic space as incurring a large blowup in either time or space complexity. We show that such a blowup is likely inherent, demonstrating that any "black-box" transformation which removes intermediate measurements must significantly blow up either space or time.</description>
-    </item>
-    <item>
-      <title>Isomorphism Testing of Rooted Trees in Linear Time</title>
-      <link>https://arxiv.org/abs/2401.07636</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.07636</guid>
-      <pubDate>Mon, 15 Jan 2024 00:00:00 -0000</pubDate>
-      <description>The AHU-algorithm solves the computationally difficult graph isomorphism problem for rooted trees, and does so with a linear time complexity. Although the AHU-algorithm has remained state of the art for almost 50 years, it has been criticized for being unclearly presented, and no complete proof of correctness has been given. In this text, that gap is filled: we formalize the algorithm's main point of assigning and compressing labels to provide a characterization of isomorphic rooted trees, and then proceed with proving the correctness and optimal runtime of the AHU-algorithm.</description>
-    </item>
-    <item>
-      <title>On Lattices, Learning with Errors, Random Linear Codes, and Cryptography</title>
-      <link>https://arxiv.org/abs/2401.03703</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.03703</guid>
-      <pubDate>Mon, 08 Jan 2024 00:00:00 -0000</pubDate>
-      <description>Our main result is a reduction from worst-case lattice problems such as GapSVP and SIVP to a certain learning problem. This learning problem is a natural extension of the `learning from parity with error' problem to higher moduli. It can also be viewed as the problem of decoding from a random linear code. This, we believe, gives a strong indication that these problems are hard. Our reduction, however, is quantum. Hence, an efficient solution to the learning problem implies a quantum algorithm for GapSVP and SIVP. A main open question is whether this reduction can be made classical (i.e., non-quantum). We also present a (classical) public-key cryptosystem whose security is based on the hardness of the learning problem. By the main result, its security is also based on the worst-case quantum hardness of GapSVP and SIVP. The new cryptosystem is much more efficient than previous lattice-based cryptosystems: the public key is of size $\tilde{O}(n^2)$ and encrypting a message increases its size by a factor of $\tilde{O}(n)$ (in previous cryptosystems these values are $\tilde{O}(n^4)$ and $\tilde{O}(n^2)$, respectively). In fact, under the assumption that all parties share a random bit string of length $\tilde{O}(n^2)$, the size of the public key can be reduced to $\tilde{O}(n)$.</description>
-    </item>
-    <item>
-      <title>A lower bound on the field size of convolutional codes with a maximum distance profile and an improved construction</title>
-      <link>https://arxiv.org/abs/2305.08388</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2305.08388</guid>
-      <pubDate>Mon, 08 Jan 2024 00:00:00 -0000</pubDate>
-      <description>Convolutional codes with a maximum distance profile attain the largest possible column distances for the maximum number of time instants and thus have outstanding error-correcting capability especially for streaming applications. Explicit constructions of such codes are scarce in the literature. In particular, known constructions of convolutional codes with rate k/n and a maximum distance profile require a field of size at least exponential in n for general code parameters. At the same time, the only known lower bound on the field size is the trivial bound that is linear in n. In this paper, we show that a finite field of size $Ω_L(n^{L-1})$ is necessary for constructing convolutional codes with rate k/n and a maximum distance profile of length L. As a direct consequence, this rules out the possibility of constructing convolutional codes with a maximum distance profile of length L &gt;= 3 over a finite field of size $O(n)$. Additionally, we also present an explicit construction of convolutional code with rate k/n and a maximum profile of length L = 1 over a finite field of size $O(n^{\min\{k,n-k\}})$, achieving a smaller field size than known constructions with the same profile length.</description>
-    </item>
-    <item>
-      <title>An Efficient Quantum Factoring Algorithm</title>
-      <link>https://arxiv.org/abs/2308.06572</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2308.06572</guid>
-      <pubDate>Sun, 07 Jan 2024 00:00:00 -0000</pubDate>
-      <description>We show that $n$-bit integers can be factorized by independently running a quantum circuit with $\tilde{O}(n^{3/2})$ gates for $\sqrt{n}+4$ times, and then using polynomial-time classical post-processing. The correctness of the algorithm relies on a number-theoretic heuristic assumption reminiscent of those used in subexponential classical factorization algorithms. It is currently not clear if the algorithm can lead to improved physical implementations in practice.</description>
-    </item>
-    <item>
-      <title>Size Minimization For Multi-Output AND-Functions</title>
-      <link>https://arxiv.org/abs/2401.03263</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.03263</guid>
-      <pubDate>Sat, 06 Jan 2024 00:00:00 -0000</pubDate>
-      <description>Recent improvements in adder optimization could be achieved by optimizing the AND-trees occurring within the constructed circuits. The overlap of such trees and its potential for pure size optimization has not been taken into account though. Motivated by this, we examine the fundamental problem of minimizing the size of a circuit for multiple AND-functions on intersecting variable sets. Our formulation generalizes the overlapping \AND-trees within adder optimization but is in NP, in contrast to general Boolean circuit optimization which is in $Σ_2^p$ (and thus suspected not to be in NP). While restructuring the AND- or XOR-trees simultaneously, we optimize the total number of gates needed for all functions to be computed. We show that this problem is APX-hard already for functions of few variables and present efficient approximation algorithms for the case in which the Boolean functions depend on at most 3 or 4 variables each, achieving guarantees of $\frac 43$ and $1.9$, respectively. To conclude, we give a polynomial approximation algorithm with guarantee $\frac 23k$ for AND-functions of up to $k$ variables. To achieve these results, the key technique is to determine how much overlap among the variable sets makes tree construction cheap and how little makes the optimum solution large.</description>
-    </item>
-    <item>
-      <title>On the uniqueness and computation of commuting extensions</title>
-      <link>https://arxiv.org/abs/2401.01302</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.01302</guid>
-      <pubDate>Tue, 02 Jan 2024 00:00:00 -0000</pubDate>
-      <description>A tuple (Z_1,...,Z_p) of matrices of size r is said to be a commuting extension of a tuple (A_1,...,A_p) of matrices of size n &lt;r if the Z_i pairwise commute and each A_i sits in the upper left corner of a block decomposition of Z_i. This notion was discovered and rediscovered in several contexts including algebraic complexity theory (in Strassen's work on tensor rank), in numerical analysis for the construction of cubature formulas and in quantum mechanics for the study of computational methods and the study of the so-called "quantum Zeno dynamics." Commuting extensions have also attracted the attention of the linear algebra community. In this paper we present 3 types of results: (i) Theorems on the uniqueness of commuting extensions for three matrices or more. (ii) Algorithms for the computation of commuting extensions of minimal size. These algorithms work under the same assumptions as our uniqueness theorems. They are applicable up to r=4n/3, and are apparently the first provably efficient algorithms for this problem applicable beyond r=n+1. (iii) A genericity theorem showing that our algorithms and uniqueness theorems can be applied to a wide range of input matrices.</description>
-    </item>
-    <item>
-      <title>Faster Rectangular Matrix Multiplication by Combination Loss Analysis</title>
-      <link>https://arxiv.org/abs/2307.06535</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2307.06535</guid>
-      <pubDate>Wed, 27 Dec 2023 00:00:00 -0000</pubDate>
-      <description>Duan, Wu and Zhou (FOCS 2023) recently obtained the improved upper bound on the exponent of square matrix multiplication $ω&lt;2.3719$ by introducing a new approach to quantify and compensate the ``combination loss" in prior analyses of powers of the Coppersmith-Winograd tensor. In this paper we show how to use this new approach to improve the exponent of rectangular matrix multiplication as well. Our main technical contribution is showing how to combine this analysis of the combination loss and the analysis of the fourth power of the Coppersmith-Winograd tensor in the context of rectangular matrix multiplication developed by Le Gall and Urrutia (SODA 2018).</description>
     </item>
   </channel>
 </rss>

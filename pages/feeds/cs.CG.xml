@@ -5,6 +5,34 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Improved Sampling Bounds for Restricted Delaunay Triangulations via Sphere Sections</title>
+      <link>http://arxiv.org/abs/2612.03191v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.03191v1</guid>
+      <pubDate>Wed, 02 Dec 2026 05:31:21 +0000</pubDate>
+      <description>Let $V$ be a finite $\varepsilon$-sample of a smooth, closed surface $Σ\subset\mathbb{R}^3$, with sampling density measured by local feature size. We prove that the restricted Delaunay subdivision is homeomorphic to $Σ$ if $\varepsilon\leq0.634$ and no ambient Voronoi vertex lies on $Σ$. This improves the $0.3245$ bound of Shewchuk while retaining the same hypotheses. The key step concerns the curve cut out by a small sphere centered on the surface. We prove that every triangle inscribed in this curve has an orientation consistent with the surface normals at its vertices and at the sphere center. The proof follows the rotation of projected chords and bounds its sign using opposite-side empty tangent balls. These orientations establish uniqueness of restricted Voronoi vertices and connectivity of restricted Voronoi edges. A separate radial-flow argument proves that restricted Voronoi cells are disks with star-shaped tangent-plane projections for $\varepsilon\leq2/3$. Together, these intersection properties yield the homeomorphism. The arguments apply at $C^{1,1}$ regularity and allow polygonal Delaunay faces. Explicit algebraic inequalities establish the sampling constants.</description>
+    </item>
+    <item>
+      <title>A Simple Bootstrap for Constant-Factor Approximation of the Discrete Fréchet Distance</title>
+      <link>http://arxiv.org/abs/2612.01803v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.01803v1</guid>
+      <pubDate>Tue, 01 Dec 2026 13:37:53 +0000</pubDate>
+      <description>We give a simple deterministic hierarchy of constant-factor approximation algorithms for the discrete Fréchet distance between two polygonal curves with $n$ vertices each in fixed dimension $d$. For every fixed integer $r\ge1$ and every $\varepsilon&gt;0$, the hierarchy yields a $(2^{r+1}-1+\varepsilon)$-approximation in time ${\widetilde O}_{d,r,\varepsilon}\left(n^{3/2+1/(4r+2)}\right)$. In particular, we obtain a $(7+\varepsilon)$-approximation in ${\widetilde O}_{d,\varepsilon}(n^{8/5})$ time. More generally, for any fixed $γ&gt;0$, we obtain a constant-factor approximation in ${\widetilde O}(n^{3/2+γ})$ time, with an approximation factor of $2^{O(1/γ)}$. The main ingredient of our approach is a simple bootstrap for approximate reachability queries in the discrete free-space matrix. Suppose that two curves with at most $m$ vertices each can be preprocessed independently in ${\widetilde O}(m^2)$ time per curve, so that reachability queries can be answered in ${\widetilde O}(m^p)$ time with approximation factor $c$. We show how to improve the query time to ${\widetilde O}(m^{2-1/p})$ at the expense of increasing the approximation factor to $2c+1$, while maintaining the same preprocessing bound. Starting with the standard quadratic-time exact procedure, we apply this transformation repeatedly. Only then do we partition the original $n$-vertex curves into blocks and apply the resulting reachability procedure to each pair of blocks.</description>
+    </item>
+    <item>
+      <title>On the Arithmetic Complexity of Hypervolume Indicator Computation and Klee's Measure Problem: Lower Bounds via Reduction from the Permanent</title>
+      <link>http://arxiv.org/abs/2612.01636v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.01636v1</guid>
+      <pubDate>Tue, 01 Dec 2026 12:02:40 +0000</pubDate>
+      <description>The hypervolume indicator is used in multiobjective optimization to assess solution sets and guide selection in evolutionary algorithms. Hypervolume Indicator Computation (HVC) asks for the union volume of axis-aligned boxes sharing a reference corner. The Klee Measure Problem (KMP) allows arbitrary axis-aligned boxes. We study exact computation when both the number of boxes and the dimension grow. We reduce the computation of the permanent to exact HVC by an unconditional arithmetic reduction with polynomial overhead. Polynomial-size arithmetic circuits for the constructed HVC instances would yield polynomial-size circuits for the permanent. If $\mathrm{VP}_{\mathbb{R}}\ne\mathrm{VNP}_{\mathbb{R}}$, no such circuit family exists. The same obstruction applies to KMP because every anchored instance is also a KMP instance. We relate the construction to earlier counting and algebraic results, give the reverse reduction for rational inputs in the bit model, and derive exact connections with ordinary $\ell_1$ magnitude. The result announced by Claude AI (Anthropic) on $\mathrm{VP}\ne\mathrm{VNP}$ remains in preprint status, and therefore our lower-bound conclusions remain conditional on its correctness. The reduction and exact identities are unconditional regardless of the status of that preprint. Two limitations are important. Firstly, growing dimension means a growing number of objectives in multiobjective optimization, but practical applications often fix that number. Our result gives no lower-bound conclusion for fixed dimension. Secondly, the arithmetic-circuit statement concerns the permanent as a formal polynomial over $\mathbb{R}$, but establishes no lower bound for computing the permanent of $0$-$1$ matrices in the classical bit model. It therefore does not resolve the $\mathrm P$ versus $\mathrm{NP}$ problem.</description>
+    </item>
+    <item>
+      <title>On a unit ball placement problem: covering the most points in fixed dimension</title>
+      <link>http://arxiv.org/abs/2611.41110v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.41110v1</guid>
+      <pubDate>Mon, 30 Nov 2026 12:57:45 +0000</pubDate>
+      <description>For $N$ distinct sites in fixed dimension $D\ge 2$, we give a deterministic algorithm that places a closed unit ball covering the most sites. It returns the centre, count and all covered indices in $O_D(N^D)$ time and $O_D(N)$ extra words on an exact real random-access machine. The same bounds hold for maximizing the sum of nonnegative weights of covered sites. For $D\ge 3$, we search two-spheres of possible centres determined by $D-2$ sites on the ball boundary. Each site gives a cap of centres whose ball covers it. To find a point where the covering caps have maximum total weight, we use stereographic projection and at most two planar searches over weighted closed disks and their closed exteriors. For $m$ circles of arbitrary positive radii, each planar search takes $O(m^2)$ time and $O(m)$ extra words. A linear-time reduction shows that any fixed saving in the exponent $D$ for deterministic placement would carry over to deciding whether $D+1$ of $N$ distinct integer points lie on a common hyperplane.</description>
+    </item>
+    <item>
       <title>The Approximation Complexity of Euclidean Metric Repair</title>
       <link>http://arxiv.org/abs/2611.40693v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.40693v1</guid>
@@ -6975,34 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1410.4725</guid>
       <pubDate>Tue, 28 Apr 2015 00:00:00 -0000</pubDate>
       <description>With the geometric background provided by Alonso, Martini, and Spirova on the location of circumcenters of triangles in normed planes, we show the validity of the Elzinga--Hearn algorithm and the Shamos--Hoey algorithm for solving the minimal enclosing disk problem in strictly convex normed planes.</description>
-    </item>
-    <item>
-      <title>Searching for a Compressed Polyline with a Minimum Number of Vertices</title>
-      <link>https://arxiv.org/abs/1504.06584</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1504.06584</guid>
-      <pubDate>Fri, 24 Apr 2015 00:00:00 -0000</pubDate>
-      <description>There are many practical applications that require simplification of polylines. Some of the goals are to reduce the amount of information necessary to store, improve processing time, or simplify editing. The simplification is usually done by removing some of the vertices, making the resultant polyline go through a subset of the source polyline vertices. However, such approaches do not necessarily produce a new polyline with the minimum number of vertices. The approximate solution to find a polyline, within a specified tolerance, with the minimum number of vertices is described in this paper.</description>
-    </item>
-    <item>
-      <title>A new separation theorem with geometric applications</title>
-      <link>https://arxiv.org/abs/1504.04938</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1504.04938</guid>
-      <pubDate>Mon, 20 Apr 2015 00:00:00 -0000</pubDate>
-      <description>Let $G=(V(G), E(G))$ be an undirected graph with a measure function $μ$ assigning non-negative values to subgraphs $H$ so that $μ(H)$ does not exceed the clique cover number of $H$. When $μ$ satisfies some additional natural conditions, we study the problem of separating $G$ into two subgraphs, each with a measure of at most $2μ(G)/3$ by removing a set of vertices that can be covered with a small number of cliques $G$. When $E(G)=E(G_1)\cap E(G_2)$, where $G_1=(V(G_1),E(G_1))$ is a graph with $V(G_1)=V(G)$, and $G_2=(V(G_2), E(G_2))$ is a chordal graph with $V(G_2)=V(G)$, we prove that there is a separator $S$ that can be covered with $O(\sqrt{lμ(G)})$ cliques in $G$, where $l=l(G,G_1)$ is a parameter similar to the bandwidth, which arises from the linear orderings of cliques covers in $G_1$. The results and the methods are then used to obtain exact and approximate algorithms which significantly improve some of the past results for several well known NP-hard geometric problems. In addition, the methods involve introducing new concepts and hence may be of an independent interest.</description>
-    </item>
-    <item>
-      <title>Recurrence for Pandimensional Space-Filling Functions</title>
-      <link>https://arxiv.org/abs/1402.1807</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1402.1807</guid>
-      <pubDate>Mon, 20 Apr 2015 00:00:00 -0000</pubDate>
-      <description>A space-filling function is a bijection from the unit line segment to the unit square, cube, or hypercube. The function from the unit line segment is continuous. The inverse function, while well-defined, is not continuous. Space-filling curves, the finite approximations to space-filling functions, have found application in global optimization, database indexing, and dimension reduction among others. For these applications the desired transforms are mapping a scalar to multidimensional coordinates and mapping multidimensional coordinates to a scalar. Presented are recurrences which produce space-filling functions and curves of any rank $d\ge2$ based on serpentine Hamiltonian paths on $({\bf Z}\bmod s)^d$ where $s\ge2$. The recurrences for inverse space-filling functions are also presented. Both Peano and Hilbert curves and functions and their generalizations to higher dimensions are produced by these recurrences. The computations of these space-filling functions and their inverse functions are absolutely convergent geometric series. The space-filling functions are constructed as limits of integer recurrences and equivalently as non-terminating real recurrences. Scaling relations are given which enable the space-filling functions and curves and their inverses to extend beyond the unit area or volume and even to all of $d$-space. This unification of pandimensional space-filling curves facilitates quantitative comparison of curves generated from different Hamiltonian paths. The isotropy and performance in dimension reduction of a variety of space-filling curves are analyzed. For dimension reduction it is found that Hilbert curves perform somewhat better than Peano curves and their isotropic variants.</description>
-    </item>
-    <item>
-      <title>Apollonian Circumcircles of IFS Fractals</title>
-      <link>https://arxiv.org/abs/1301.1378</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1301.1378</guid>
-      <pubDate>Thu, 16 Apr 2015 00:00:00 -0000</pubDate>
-      <description>Euclidean triangles and IFS fractals seem to be disparate geometrical concepts, unless we consider the Sierpiński gasket, which is a self-similar collection of triangles. The "circumcircle" hints at a direct link, as it can be derived for three-map IFS fractals in general, defined in an Apollonian manner. Following this path, one may discover a broader relationship between polygons and IFS fractals.</description>
     </item>
   </channel>
 </rss>

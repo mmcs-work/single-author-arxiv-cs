@@ -5,6 +5,104 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>LeanInfoTheory: A Lean 4 Library for Information Theory</title>
+      <link>http://arxiv.org/abs/2612.03923v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.03923v1</guid>
+      <pubDate>Wed, 02 Dec 2026 14:34:20 +0000</pubDate>
+      <description>We present LeanInfoTheory, a Lean 4 library providing a reusable information-theoretic layer above mathlib, with current coverage of finite discrete information theory. Checking a formal proof does not by itself establish that its statement and definitions express the intended mathematics. Once the mathematical meaning of shared definitions and theorem statements has been reviewed, subsequent papers can reuse that review. This can reduce repeated checking of shared foundations. We explain the library's interfaces for joint distributions and random variables, semantic bridges between equivalent formulations, support-sensitive theorem statements, and interoperability with other information-theory formalizations through worked examples. We present case studies of Shannon's "A Mathematical Theory of Communication" and the recent paper "On Perfect Functional Representations" to show how library results are reused and how downstream needs can guide library development. Our longer-term goal is to help establish a community-maintained information-theory library (not necessarily LeanInfoTheory) whose coverage and interfaces develop through use, with LeanInfoTheory serving as a starting point.</description>
+    </item>
+    <item>
+      <title>Suspended Judgement: Epistemic Neutrality &amp; the Limits of Inferential Commitment</title>
+      <link>http://arxiv.org/abs/2612.03883v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.03883v1</guid>
+      <pubDate>Wed, 02 Dec 2026 14:10:56 +0000</pubDate>
+      <description>This paper investigates suspended judgement as the rational result of the absence of both acceptance and rejection towards a proposition. We argue that when neither position is adopted, suspended judgement characterises the resulting epistemic neutrality, provided that the proposition remains under rational consideration. This absence must be distinguished from the adoption of a third fundamental inferential position, since suspended judgement does not independently establish an affirmative or negative inferential commitment. We examine how this account remains compatible with hypothetical reasoning, in which propositions may be provisionally accepted or rejected without requiring belief or permanent commitment. Such provisional positions permit inquiry to proceed while judgement concerning its central proposition remains suspended. Furthermore, we distinguish the absence of warranted acceptance and rejection from pure inattention or failure to consider propositional content. By examining the relationship between inferential warrant, epistemic neutrality and provisional commitment, we defend suspended judgement as a derivative epistemic condition rather than an independent inferential position.</description>
+    </item>
+    <item>
+      <title>The Selfish Models Property: Bounding the Complexity of Query Containment and Entailment Problems</title>
+      <link>http://arxiv.org/abs/2612.02237v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.02237v1</guid>
+      <pubDate>Tue, 01 Dec 2026 17:11:18 +0000</pubDate>
+      <description>Query containment is the fundamental problem of deciding, given two database queries, if the result of the first query is always contained in the result of the second query. For a number of established query classes, an instance of this problem can be decided by computing a set of models of the first query, and then evaluating the second query on each of the models. We formalize this phenomenon by introducing the selfish models property; this property gives an avenue for establishing both the decidability of and complexity upper bounds for containment problems. Using this property, we show how existing results can be uniformly derived, and we present two significant novel positive results for first-order query containment problems, exhibiting complexity upper bounds for containment problems that were not previously known to be decidable.</description>
+    </item>
+    <item>
+      <title>Formal Semantics and Machine-Checked Metatheory for General Fault Trees in Lean 4</title>
+      <link>http://arxiv.org/abs/2612.02057v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.02057v1</guid>
+      <pubDate>Tue, 01 Dec 2026 15:37:02 +0000</pubDate>
+      <description>Fault Tree Analysis (FTA) is widely used to model and analyze failure propagation in safety-critical systems. While interactive theorem proving has been applied to formalize fault-tree analyses, comparatively less attention has been devoted to reusable semantic foundations upon which multiple verified analyses can be systematically developed. This paper presents an executable semantic framework for general fault trees in the Lean 4 interactive theorem prover. The framework defines a unified abstract syntax supporting AND, OR, NOT, NAND, and NOR gates, together with Boolean semantics over finite sets of failed basic events. We develop a machine-checked metatheory covering structural properties, Boolean algebraic laws, semantic equivalence, and monotonicity. The positive fragment is characterized within the general language, and we formally prove that every positive fault tree is semantically monotone. The effectiveness of the framework is demonstrated through the formalization of a satellite solar-array mechanical deployment. The case study shows that realistic engineering fault trees can be represented, executed, and verified using the generic semantic infrastructure without requiring model-specific semantic definitions or monotonicity proofs.</description>
+    </item>
+    <item>
+      <title>Unification for modal logic K is undecidable. A short note</title>
+      <link>http://arxiv.org/abs/2612.01898v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.01898v1</guid>
+      <pubDate>Tue, 01 Dec 2026 14:24:42 +0000</pubDate>
+      <description>We show that unification in the modal logic K is undecidable. On 9.09.2026 we started working on the problem of decidability of unification. After long hours of back and forth, using a custom harness and browser interactions, we arrived at the proof on 29.11.2026. Here we present a short note with an accompanying Lean formalization. It is not the original proof that the LLMs managed to construct. The original proof was very convoluted and not easy for us to read. Here we present a simplification, which we obtained in a dialogue with the models. Later we plan to develop a full paper, since we also obtained more results in the vicinity of this problem, which still need to be properly checked.</description>
+    </item>
+    <item>
+      <title>The more Gödels, the better</title>
+      <link>http://arxiv.org/abs/2612.01635v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.01635v1</guid>
+      <pubDate>Tue, 01 Dec 2026 12:02:29 +0000</pubDate>
+      <description>Let ${\textsf{G}}$ denote the Gödel problem, which maps computable sequences to their codes. We answer the following question by Vasco Brattka: "Does ${\textsf{G}}$ have the same Weihrauch degree as the compositional product ${\textsf{G} * \textsf{G}}$?" We show that this is false: ${\textsf{G}}$ is strictly weaker than ${\textsf{G} * \textsf{G}}$. In fact, we even derive the more general strict reduction ${\textsf{G}^{[n]} &lt;_{\mathsf{W}} \textsf{G}^{[n+1]}}$ for all ${n \in \mathbb{N}}$ by showing that ${\textsf{G}}$ satisfies a right-cancellative property.</description>
+    </item>
+    <item>
+      <title>Topological (semi-)Galois theory for local Heyting algebras</title>
+      <link>http://arxiv.org/abs/2612.01438v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.01438v1</guid>
+      <pubDate>Tue, 01 Dec 2026 09:56:55 +0000</pubDate>
+      <description>We show that the topos constructed by Ghilardi and Zawadowski, termed the K-topos in a previous work of us, can be equivalently described as the topos of continuous actions on a topological monoid M; in fact, it can be chosen as the endomorphism monoid of the Fraïssé limit H of finite local Heyting algebras with the pointwise convergence topology. We establish many topological, order theoretic, and algebraic properties of the Fraïssé limit H and its endomorphism monoid M. We show that uniform interpolation for intuitionistic proposition logic is equivalent to the existence of model completion L* for the theory of local Heyting algebras. In fact, the atomic topos Cont(G) for the topological group of automorphisms of H is the Booleanisation of the classifying topos of L*, and it classifies locally finite existentially closed local Heyting algebras. From the atomic site presentation of Cont(G), we show that a locally finite local Heyting algebra is existentially closed if and only if it satisfies the density and (a slight modification of) splitting axioms introduced by Darniere and Junker, and how these two axioms corresponds to alpha- and beta-reductions of Kripke frames introduced by Bezhanishvili.</description>
+    </item>
+    <item>
+      <title>The Theory of Sequential Value Passing</title>
+      <link>http://arxiv.org/abs/2612.01335v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.01335v1</guid>
+      <pubDate>Tue, 01 Dec 2026 09:10:39 +0000</pubDate>
+      <description>Recently, sequential value passing was used to prove a process-theoretic generalisation of the classical theorem of the correspondence of pushdown automata and context-free grammars. We correct the proof, further simplify the sequential value passing process algebra used, and provide a sound and ground-complete axiomatisation of this process algebra.</description>
+    </item>
+    <item>
+      <title>Weighted Barbed Congruence</title>
+      <link>http://arxiv.org/abs/2612.01324v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.01324v1</guid>
+      <pubDate>Tue, 01 Dec 2026 09:07:12 +0000</pubDate>
+      <description>In concurrent languages, a common way of defining the reference behavioural equivalence is barbed congruence, as the context closure of barbed bisimilarity. In barbed bisimilarity, a bisimulation game is played on reductions and the only observables are the barbs indicating the possibility of emitting an output at a given name. To reason about barbed congruence one however looks for direct characterisations, without quantification over contexts. In common process calculi such as plain CCS or pi-calculus, or their asynchronous variants, these characterisations yield the familiar labeled bisimilarity. In calculi where processes have finite size, when abstracting from internal reductions, and therefore adopting weak forms of behavioural equivalence, these characterizations of barbed congruence as bisimilarity are proved on restricted classes of processes, usually image-finite processes. The question of whether barbed congruence coincides with labeled bisimilarity has remained long open, and then solved by Fournet and Gonthier on asynchronous calculi. Their proof is clever but also long and complex; indeed up to now it has not been replicated in other calculi, as far as we know. This paper proposes the use of weighted barbs in place of ordinary barbs. This refinement allows for simpler comparisons with labeled bisimilarities while resulting in the same barbed congruence. We consider four such refinements, for asynchronous and synchronous process calculi, in CCS and pi-calculus.</description>
+    </item>
+    <item>
+      <title>Countable Unions of Positional $\mathbfΠ^0_3$ Objectives and a $\mathbfΣ^0_4$-Complete Example</title>
+      <link>http://arxiv.org/abs/2612.00953v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00953v1</guid>
+      <pubDate>Tue, 01 Dec 2026 04:38:22 +0000</pubDate>
+      <description>Let $(W_i)_{i\in\mathbb{N}}$ be prefix-independent $\mathbfΠ^0_3$ objectives over a common discrete alphabet. If each $W_i$ is positional for Eve on all set-sized arenas, then their union is uniformly positional on all such arenas. The disjunct witnessing a win may depend on the play. For each component we represent membership by divergence of a height on finite histories. A graph without the required certificate would contain one path returning to a fixed height in each component infinitely often. A construction on blocks of at least two moves yields a positional strategy over the original alphabet, without a neutral-letter assumption. As an application, whenever Eve can force one of countably many integer scores to tend to $+\infty$, she can do so positionally. Three letters suffice for a $\mathbfΣ^0_4$-complete instance of this disjunction, and every binary instance belongs to $\mathbfΠ^0_3$. For the same three-letter objective Adam can require infinite memory on a finite arena. Lean 4 verifies positionality for integer scores, the Borel bounds, the opponent-memory examples and selected lemmas of the closure proof.</description>
+    </item>
+    <item>
+      <title>Lineale-valued Sets</title>
+      <link>http://arxiv.org/abs/2612.00682v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00682v1</guid>
+      <pubDate>Tue, 01 Dec 2026 01:29:03 +0000</pubDate>
+      <description>Schalk and de Paiva's FP-Set construction provides a small and uniform machine for producing models of linear logic, encompassing phase spaces, coherence spaces, and hypercoherences by equipping sets with values in an algebra of truth-values (a lineale) and using relations as morphisms. This note asks what happens when relations are replaced by structure-preserving functions. The answer is the category LinSet, which retains the linear structure supplied by the lineale -- negation and modalities from a bare lineale, and symmetric monoidal closure once L has the meets needed to discharge a quantifier -- while acquiring the limits and colimits absent from its relational counterpart. Indeed, whenever the lineale is complete, LinSet is complete and cocomplete, with its ordinary categorical structure computed on underlying sets, making the construction substantially richer categorically than the usual models of intuitionistic linear logic. The closing sections impose the H-set-like conditions on these objects, ask which of them are linear, and then separate what the construction owes to its base category from what it owes to the lineale.</description>
+    </item>
+    <item>
+      <title>Homotopy Type Theory and Elementary $\infty$-Toposes: Proof of the Internal Language Conjecture</title>
+      <link>http://arxiv.org/abs/2612.00624v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00624v1</guid>
+      <pubDate>Tue, 01 Dec 2026 00:36:34 +0000</pubDate>
+      <description>We prove an exact correspondence between elementary $\infty$-toposes and homotopy type theory with enough univalent universes. We define an elementary $\infty$-topos as a finitely complete, locally cartesian closed $\infty$-category in which every morphism belongs to a pullback-stable class $S_p$ that is classified by a univalent morphism $p$, contains the identity of the terminal object and the relative diagonal of $p$, and is closed under composition and dependent products. Specifically, we prove that context localization induces an equivalence between the $\infty$-category of elementary $\infty$-toposes and the $\infty$-category of models of homotopy type theory with enough univalent universes. Every small coherent diagram of elementary $\infty$-toposes lifts, up to natural equivalence, to the localization of strict models. For an ordinary indexing category, a strict realization on a full sieve extends, up to objectwise weak equivalence, to a strict realization of the whole diagram. The equivalence induced by context localization extends to models with a specified universe and elementary $\infty$-toposes with a specified closed univalent classifier. The mapping space between such objects is the union of components represented by locally cartesian closed functors that preserve the specified classifier up to equivalence.</description>
+    </item>
+    <item>
+      <title>Quantum Program Verification Needs a New SAT/SMT Solver</title>
+      <link>http://arxiv.org/abs/2612.00595v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00595v1</guid>
+      <pubDate>Tue, 01 Dec 2026 00:14:28 +0000</pubDate>
+      <description>SAT/SMT solvers have become an enabling technology in classical program verification. In this paper, we show that a new form of SAT/SMT problem arises naturally in quantum program verification and has become a key bottleneck in the development of efficient verification tools. We then formalise this problem in a logical language of quantum predicates (also called effects in the quantum foundations literatures), analogous to Boolean propositional logic. Technically, we introduce the syntax of quantum predicates and develop a series of logical laws that enable their symbolic manipulation and reasoning. In particular, we establish an additive normal form for quantum predicates. Building on these results, we develop algorithms for solving the SAT/SMT problems for quantum predicates in additive normal form. We hope that these ideas and results lay a theoretical and algorithmic foundation for the design and implementation of dedicated SAT/SMT solvers for quantum program verification.</description>
+    </item>
+    <item>
+      <title>Quantum Step Recursion: Sharp Rank Characterization and Arithmetic Prediction Lower Bounds</title>
+      <link>http://arxiv.org/abs/2612.00446v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00446v1</guid>
+      <pubDate>Mon, 30 Nov 2026 22:11:50 +0000</pubDate>
+      <description>We determine the minimum universal construction rank of width-one Quantum Step Recursion (QSR): with polynomial padding, rank two captures deterministic, randomized and quantum polynomial time, including clean coherent oracles and prefix-free functional output, whereas rank-one decision languages are regular. The threshold extends to $\mathbf{NP}$, $\mathbf{MA}$, $\mathbf{QCMA}$, $\mathbf{QMA}$, $\mathbf{PP}$ and $\mathbf{SBQP}$. Ideal descent-clock inclusion is characterized by polynomial domination, with dense chains and infinite antichains. For average-unital automata we determine exact memory dimensions, rational finite-horizon growth and bounded-error residual-density barriers. For prime-modulus languages, rank-one unitary transfer dimension is polylogarithmic in the prime, whereas nonnegative stochastic transfer dimension is at least the prime. A fixed order threshold and weak one-bit order prediction are factoring-equivalent under randomized polynomial-time reductions. Arithmetic difference fibers yield affine and quadratic spectral bounds on balanced semiprimes. Conditional low-order entropy yields mixed-cut communication, physical-work and streaming bounds. Counted rank-two passes satisfy a pass--transfer-dimension trade-off, including modulus-dependent counts. Growing-degree odd division and polynomial-loss tensor compression isolate quadratic totient agreement on a dyadic-gcd subensemble as the remaining obstruction to negligible cubic correlation. We prove uniform subcritical deficit moments and a sharp multi-prime deficit tail with explicit Euler-product constant. The arithmetic bounds concern specified representation models, not unrestricted polynomial-time predictors.</description>
+    </item>
+    <item>
       <title>Machine-Checked Depth-Constrained Costs for Grover Attacks on AES and SHA-2</title>
       <link>http://arxiv.org/abs/2611.41529v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.41529v1</guid>
@@ -6905,104 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2505.15359</guid>
       <pubDate>Wed, 21 May 2025 00:00:00 -0000</pubDate>
       <description>We introduce an extension of fixed-point logic ($\mathsf{FP}$) with a group-order operator ($\mathsf{ord}$), that computes the size of a group generated by a definable set of permutations. This operation is a generalization of the rank operator ($\mathsf{rk}$). We show that $\mathsf{FP} + \mathsf{ord}$ constitutes a new candidate logic for the class of polynomial-time computable queries ($\mathsf{P}$). As was the case for $\mathsf{FP} + \mathsf{rk}$, the model-checking of $\mathsf{FP} + \mathsf{ord}$ formulae is polynomial-time computable. Moreover, the query separating $\mathsf{FP} + \mathsf{rk}$ from $\mathsf{P}$ exhibited by Lichter in his recent breakthrough is definable in $\mathsf{FP} + \mathsf{ord}$. Precisely, we show that $\mathsf{FP} + \mathsf{ord}$ canonizes structures with Abelian colors, a class of structures which contains Lichter's counter-example. This proof involves expressing a fragment of the group-theoretic approach to graph canonization in the logic $\mathsf{FP}+ \mathsf{ord}$.</description>
-    </item>
-    <item>
-      <title>RustSAT: A Library For SAT Solving in Rust</title>
-      <link>https://arxiv.org/abs/2505.15221</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2505.15221</guid>
-      <pubDate>Wed, 21 May 2025 00:00:00 -0000</pubDate>
-      <description>State-of-the-art Boolean satisfiability (SAT) solvers constitute a practical and competitive approach for solving various real-world problems. To encourage their widespread adoption, the relatively high barrier of entry following from the low level syntax of SAT and the expert knowledge required to achieve tight integration with SAT solvers should be further reduced. We present RustSAT, a library with the aim of making SAT solving technology readily available in the Rust programming language. RustSAT provides functionality for helping with generating (Max)SAT instances, writing them to, or reading them from files. Furthermore, RustSAT includes interfaces to various state-of-the-art SAT solvers available with a unified Rust API. Lastly, RustSAT implements several encodings for higher level constraints (at-most-one, cardinality, and pseudo-Boolean), which are also available via a C and Python API.</description>
-    </item>
-    <item>
-      <title>Geometric Formalization of First-Order Stochastic Dominance in $N$ Dimensions: A Tractable Path to Multi-Dimensional Economic Decision Analysis</title>
-      <link>https://arxiv.org/abs/2505.12840</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2505.12840</guid>
-      <pubDate>Mon, 19 May 2025 00:00:00 -0000</pubDate>
-      <description>This paper introduces and formally verifies a novel geometric framework for first-order stochastic dominance (FSD) in $N$ dimensions using the Lean 4 theorem prover. Traditional analytical approaches to multi-dimensional stochastic dominance rely heavily on complex measure theory and multivariate calculus, creating significant barriers to formalization in proof assistants. Our geometric approach characterizes $N$-dimensional FSD through direct comparison of survival probabilities in upper-right orthants, bypassing the need for complex integration theory. We formalize key definitions and prove the equivalence between traditional FSD requirements and our geometric characterization. This approach achieves a more tractable and intuitive path to formal verification while maintaining mathematical rigor. We demonstrate how this framework directly enables formal analysis of multi-dimensional economic problems in portfolio selection, risk management, and welfare analysis. The work establishes a foundation for further development of verified decision-making tools in economics and finance, particularly for high-stakes domains requiring rigorous guarantees.</description>
-    </item>
-    <item>
-      <title>Generalization-baed similarity</title>
-      <link>https://arxiv.org/abs/2302.10096</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2302.10096</guid>
-      <pubDate>Sat, 17 May 2025 00:00:00 -0000</pubDate>
-      <description>Detecting and exploiting similarities between seemingly distant objects is without doubt an important human ability. This paper develops \textit{from the ground up} an abstract algebraic and qualitative notion of similarity based on the observation that sets of generalizations encode important properties of elements. We show that similarity defined in this way has appealing mathematical properties. As we construct our notion of similarity from first principles using only elementary concepts of universal algebra, to convince the reader of its plausibility, we show that it can model fundamental relations occurring in mathematics and be naturally embedded into first-order logic via model-theoretic types. Finally, we sketch some potential applications to theoretical computer science and artificial intelligence.</description>
-    </item>
-    <item>
-      <title>The commutativity problem for effective varieties of formal series, and applications</title>
-      <link>https://arxiv.org/abs/2503.21697</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2503.21697</guid>
-      <pubDate>Fri, 16 May 2025 00:00:00 -0000</pubDate>
-      <description>A formal series in noncommuting variables $Σ$ over the rationals is a mapping $Σ^* \to \mathbb Q$. We say that a series is commutative if the value in the output does not depend on the order of the symbols in the input. The commutativity problem for a class of series takes as input a (finite presentation of) a series from the class and amounts to establishing whether it is commutative. This is a very natural, albeit nontrivial problem, which has not been considered before from an algorithmic perspective. We show that commutativity is decidable for all classes of series that constitute a so-called effective prevariety, a notion generalising Reutenauer's varieties of formal series. For example, the class of rational series, introduced by Schützenberger in the 1960's, is well-known to be an effective (pre)variety, and thus commutativity is decidable for it. In order to showcase the applicability of our result, we consider classes of formal series generalising the rational ones. We consider polynomial automata, shuffle automata, and infiltration automata, and we show that each of these models recognises an effective prevariety of formal series. Consequently, their commutativity problem is decidable, which is a novel result. We find it remarkable that commutativity can be decided in a uniform way for such disparate computation models. Finally, we present applications of commutativity outside the theory of formal series. We show that we can decide solvability in sequences and in power series for restricted classes of algebraic difference and differential equations, for which such problems are undecidable in full generality. Thanks to this, we can prove that the syntaxes of multivariate polynomial recursive sequences and of constructible differentially algebraic power series are effective, which are new results which were left open in previous work.</description>
-    </item>
-    <item>
-      <title>Random Variables, Conditional Independence and Categories of Abstract Sample Spaces</title>
-      <link>https://arxiv.org/abs/2503.02477</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2503.02477</guid>
-      <pubDate>Fri, 16 May 2025 00:00:00 -0000</pubDate>
-      <description>Two high-level "pictures" of probability theory have emerged: one that takes as central the notion of random variable, and one that focuses on distributions and probability channels (Markov kernels). While the channel-based picture has been successfully axiomatized, and widely generalized, using the notion of Markov category, the categorical semantics of the random variable picture remain less clear. Simpson's probability sheaves are a recent approach, in which probabilistic concepts like random variables are allowed vary over a site of sample spaces. Simpson has identified rich structure on these sites, most notably an abstract notion of conditional independence, and given examples ranging from probability over databases to nominal sets. We aim bring this development together with the generality and abstraction of Markov categories: We show that for any suitable Markov category, a category of sample spaces can be defined which satisfies Simpson's axioms, and that a theory of probability sheaves can be developed purely synthetically in this setting. We recover Simpson's examples in a uniform fashion from well-known Markov categories, and consider further generalizations.</description>
-    </item>
-    <item>
-      <title>Quantitative Types for the Functional Machine Calculus</title>
-      <link>https://arxiv.org/abs/2505.09960</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2505.09960</guid>
-      <pubDate>Thu, 15 May 2025 00:00:00 -0000</pubDate>
-      <description>The Functional Machine Calculus (FMC, Heijltjes 2022) extends the lambda-calculus with the computational effects of global mutable store, input/output, and probabilistic choice while maintaining confluent reduction and simply-typed strong normalization. Based in a simple call-by-name stack machine in the style of Krivine, the FMC models effects through additional argument stacks, and introduces sequential composition through a continuation stack to encode call-by-value behaviour, where simple types guarantee termination of the machine. The present paper provides a discipline of quantitative types, also known as non-idempotent intersection types, for the FMC, in two variants. In the weak variant, typeability coincides with termination of the stack machine and with spine normalization, while exactly measuring the transitions in machine evaluation. The strong variant characterizes strong normalization through a notion of perpetual evaluation, while giving an upper bound to the length of reductions. Through the encoding of effects, quantitative typeability coincides with termination for higher-order mutable store, input/output, and probabilistic choice.</description>
-    </item>
-    <item>
-      <title>On the Possibilities of Hypercomputing Supertasks</title>
-      <link>https://arxiv.org/abs/2505.14698</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2505.14698</guid>
-      <pubDate>Mon, 12 May 2025 00:00:00 -0000</pubDate>
-      <description>This paper investigates the view that digital hypercomputing is a good reason for rejection or re-interpretation of the Church-Turing thesis. After suggestion that such re-interpretation is historically problematic and often involves attack on a straw man (the 'maximality thesis'), it discusses proposals for digital hypercomputing with Zeno-machines , i.e. computing machines that compute an infinite number of computing steps in finite time, thus performing supertasks. It argues that effective computing with Zeno-machines falls into a dilemma: either they are specified such that they do not have output states, or they are specified such that they do have output states, but involve contradiction. Repairs though non-effective methods or special rules for semi-decidable problems are sought, but not found. The paper concludes that hypercomputing supertasks are impossible in the actual world and thus no reason for rejection of the Church-Turing thesis in its traditional interpretation.</description>
-    </item>
-    <item>
-      <title>Digitalizing Wick's theorem</title>
-      <link>https://arxiv.org/abs/2505.07939</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2505.07939</guid>
-      <pubDate>Mon, 12 May 2025 00:00:00 -0000</pubDate>
-      <description>Wick's theorem is a cornerstone of perturbative quantum field theory. In this paper we announce and discuss the digitalization of Wick's theorem and its proof into the interactive theorem prover Lean 4 as part of the project PhysLean. We do the same for the static and normal-ordered versions of Wick's theorem.</description>
-    </item>
-    <item>
-      <title>A SAT-centered XAI method for Deep Learning based Video Understanding</title>
-      <link>https://arxiv.org/abs/2503.23870</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2503.23870</guid>
-      <pubDate>Mon, 12 May 2025 00:00:00 -0000</pubDate>
-      <description>This paper introduces a novel formal SAT-based explanation model for deep learning in video understanding. The proposed method integrates SAT solving techniques with the principles of formal explainable AI to address the limitations of existing XAI techniques in this domain. By encoding deep learning models and video data into a logical framework and formulating explanation queries as satisfiability problems, the method aims to generate logic-based explanations with formal guarantees. The paper details the conceptual framework, the process of encoding deep learning models and video data, the formulation of "Why?" and "Why not?" questions, and a novel architecture integrating a SAT solver with a deep learning video understanding model. While challenges related to computational complexity and the representational power of propositional logic remain, the proposed approach offers a promising direction for enhancing the explainability of deep learning in the complex and critical domain of video understanding.</description>
-    </item>
-    <item>
-      <title>Automated Reasoning in Blockchain: Foundations, Applications, and Frontiers</title>
-      <link>https://arxiv.org/abs/2503.20461</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2503.20461</guid>
-      <pubDate>Mon, 12 May 2025 00:00:00 -0000</pubDate>
-      <description>Blockchain technology has emerged as a transformative paradigm for decentralized and secure data management across diverse application domains, including healthcare, supply chain management, and the Internet of Things. Its core features, such as decentralization, immutability, and auditability, achieved through distributed consensus algorithms and cryptographic techniques, offer significant advantages for multi-stakeholder applications requiring transparency and trust. However, the inherent complexity and security-critical nature of blockchain systems necessitate rigorous analysis and verification to ensure their correctness, reliability, and resilience against potential vulnerabilities.</description>
-    </item>
-    <item>
-      <title>Infinite trees</title>
-      <link>https://arxiv.org/abs/2505.07111</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2505.07111</guid>
-      <pubDate>Sun, 11 May 2025 00:00:00 -0000</pubDate>
-      <description>A few notes about infinite trees in a descriptive set-theoretic setting.</description>
-    </item>
-    <item>
-      <title>A Graphical Interface for Category Theory Proofs in Coq</title>
-      <link>https://arxiv.org/abs/2505.13473</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2505.13473</guid>
-      <pubDate>Fri, 09 May 2025 00:00:00 -0000</pubDate>
-      <description>The importance of category theory in recent developments in both mathematics and in computer science cannot be overstated. However, its abstract nature makes it difficult to understand at first. Graphical languages have been developed to help manage this abstraction, but they have not been used in proof assistants, most of which are text-based. We believe that a graphical interface for categorical proofs integrated in a generic proof assistant would allow students to familiarize themselves with diagrammatic reasoning on concrete proofs that they are already familiar with. We present an implementation of a Coq plugin that enables both visualization and interactions with Coq proofs in a graphical manner.</description>
-    </item>
-    <item>
-      <title>Minimal Sequent Calculus for Teaching First-Order Logic: Lessons Learned</title>
-      <link>https://arxiv.org/abs/2505.05988</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2505.05988</guid>
-      <pubDate>Fri, 09 May 2025 00:00:00 -0000</pubDate>
-      <description>MiniCalc is a web app for teaching first-order logic based on a minimal sequent calculus. As an option the proofs can be verified in the Isabelle proof assistant. We present the lessons learned using the tool in recent years at our university.</description>
-    </item>
-    <item>
-      <title>Lifting couplings in Wasserstein spaces</title>
-      <link>https://arxiv.org/abs/2110.06591</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2110.06591</guid>
-      <pubDate>Tue, 06 May 2025 00:00:00 -0000</pubDate>
-      <description>This paper makes mathematically precise the idea that conditional probabilities are analogous to path liftings in geometry. The idea of lifting is modelled in terms of the category-theoretic concept of a lens, which can be interpreted as a consistent choice of arrow liftings. The category we study is the one of probability measures over a given standard Borel space, with morphisms given by the couplings, or transport plans. The geometrical picture is even more apparent once we equip the arrows of the category with weights, which one can interpret as "lengths" or "costs", forming a so-called weighted category, which unifies several concepts of category theory and metric geometry. Indeed, we show that the weighted version of a lens is tightly connected to the notion of submetry in geometry. Every weighted category gives rise to a pseudo-quasimetric space via optimization over the arrows. In particular, Wasserstein spaces can be obtained from the weighted categories of probability measures and their couplings, with the weight of a coupling given by its cost. In this case, conditionals allow one to form weighted lenses, which one can interpret as "lifting transport plans, while preserving their cost".</description>
     </item>
   </channel>
 </rss>

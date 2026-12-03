@@ -5,6 +5,48 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Contract Rolls Change the Persistence Benchmark for Commodity Futures Forecasts</title>
+      <link>http://arxiv.org/abs/2612.04031v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04031v1</guid>
+      <pubDate>Wed, 02 Dec 2026 15:41:26 +0000</pubDate>
+      <description>A forecast of a published commodity futures quote may be scored against a different delivery contract from the one priced at the forecast origin. We measure how much this choice matters using public contract-identified quotes for 17 markets in 2021--2023. A pooled regression uses prices across maturities and an estimate of the next roll's contribution. On 35,579 active-quote forecasts at horizons of 1, 5 and 22 observed sessions, it reduces geometric mean root-mean-square error (RMSE) by 1.59% against a validation-selected price-only benchmark (95% block interval 1.10 to 2.07%). On the 34,300 windows where both targets can be marked, the gain is 0.96% for the active quote and -0.05% for the contract identified at the origin, a difference of 1.01 percentage points (paired interval 0.47 to 1.57). An exploratory benchmark that multiplies the observed forward spread by a training-period roll probability reduces active-quote RMSE by 1.89% against the price-only benchmark. The result identifies a predictable component of this archive's choice of contract. A general forecasting advantage over simple benchmarks remains unproven.</description>
+    </item>
+    <item>
+      <title>STeLLAR: Learning a Circuit Eigenbasis from Matrix-Vector Products to Serve All Matrix Powers with One Compressed Log-Spectrum</title>
+      <link>http://arxiv.org/abs/2612.04000v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04000v1</guid>
+      <pubDate>Wed, 02 Dec 2026 15:24:57 +0000</pubDate>
+      <description>Whitening, sampling, precision and fractional filters apply several powers $A^β$ of one operator $A$. A companion paper (Spectral QT) showed that, for a known structured eigenbasis of $A$, one quantized tensor train (QTT) of the log-eigenvalues serves all these powers with one error bound. Often, however, $A$ is given only by matrix-vector products, so its eigenbasis is unknown and Krylov methods pay products for every vector. In this paper, we propose STeLLAR, which learns the eigenbasis from products alone and thereby serves all real powers of $A$ with one certified representation. STeLLAR writes the eigenbasis as a positive diagonal similarity $D$, a fast transform $T$ from a dictionary and a shallow circuit $C$ of $4\times4$ orthogonal gates, and it stores the log-spectrum as one QTT $g$. All real powers $DTC\mathrm{diag}(e^{βg})C^\top T^\top D^{-1}$ therefore keep these factors and the QTT ranks of $g$. With exact eigenvectors, their per-signal errors obey the companion bound $κ_2(D)(e^{|β|γ}-1)$ for the log-spectral error $γ$. An independent sketch certifies each construction, and we prove that the application is mixed stable. Every nonzero power of a generic depth-$L$ circuit matrix has tensor-train matrix ranks $4^L$ (companion paper), whereas STeLLAR needs only $O(Ld)$ parameters ($N=2^d$). From products alone, STeLLAR detected the transform and the similarity of convection-diffusion and circulant operators up to $N=65536$ and the transform of an interface Schur complement, with relative errors of at most $1.1\times10^{-12}$. On four planted circuit matrices with costly products, one STeLLAR representation applied fourteen matrix functions with errors below $4\times10^{-13}$ and with $3.7$-$8.6$ times fewer flops per vector than a shared Lanczos basis.</description>
+    </item>
+    <item>
+      <title>Solvable-by-Construction Hybrid Models of Multi-Mode Batch Processes: From Rebuilding to Reconfiguration</title>
+      <link>http://arxiv.org/abs/2612.03903v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.03903v1</guid>
+      <pubDate>Wed, 02 Dec 2026 14:20:40 +0000</pubDate>
+      <description>Hybrid models of multi-mode batch processes are rebuilt and re-analyzed whenever a constitutive equation is swapped or a correction relearned, because solvability is a property of the whole system of equations. We propose a solvable-by-construction (SbC) reference architecture under which such changes become reconfigurations. Before any model is written, its interface table orders seven roles so that phase equilibria are solved first and the rate-determining roles never depend on one another in a cycle. Conservation laws are confined to the balance roles, and corrections to rates, fluxes, and coefficients. No learned correction can therefore alter a phase equilibrium or break a balance. Under stated assumptions, we prove that solvability composes: if each role is uniquely and regularly solvable over its range, every assembled mode is index 1 with a unique solution. If an equation swap or a correction relearning leaves a role's range unchanged, whole-model analysis therefore reduces to verifying the solvability of that role alone. In a semi-batch oxidation, this verification found, without simulating the model, every relearned correction that would make the model unsolvable in operation, including those missed by simulations at chosen conditions. Layered on existing modeling tools, SbC shifts the maintenance of hybrid batch-process models from rebuilding to reconfiguration.</description>
+    </item>
+    <item>
+      <title>A General Theory for Continuously Embedded Fibers in Hyperelastic Materials based on Level Sets</title>
+      <link>http://arxiv.org/abs/2612.03402v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.03402v1</guid>
+      <pubDate>Wed, 02 Dec 2026 08:33:31 +0000</pubDate>
+      <description>We propose a new concept for the continuous embedding of multiple fiber families within three-dimensional solids undergoing large deformations. Each fiber family is represented implicitly by a pair of level-set functions that defines the geometry and provides the differential operators required to formulate the fiber mechanics. Both bulk and fibers are modeled as hyperelastic, with each fiber family featuring independent constitutive parameters. Mechanical quantities such as stress and strain tensors are defined for the bulk and for each fiber family, and the coupled problem is formulated in strong and weak form, suitable for tailored finite element analyses. Numerical studies show the relationship between discrete and continuous fiber embeddings and verify optimal convergence rates. The method accommodates a wide spectrum of anisotropic materials with embedded fibers, including fiber-reinforced composites, biomaterials, and textiles.</description>
+    </item>
+    <item>
+      <title>Spectral Quantized Tensorization: One Compressed Log-Spectrum for All Powers of Covariance and Precision Operators</title>
+      <link>http://arxiv.org/abs/2612.01758v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.01758v1</guid>
+      <pubDate>Tue, 01 Dec 2026 13:08:50 +0000</pubDate>
+      <description>High-dimensional EEG, sensor-array and spatio-temporal signal processing applies several matrix functions of one structured covariance or precision operator $A$, such as whitening, sampling and Wiener filters. Tensor-train (TT) formats compress $A$, but a low TT rank does not carry over to its powers $A^β$. The usual TT approximation of each power $A^β$ itself needs a representation per exponent, tolerance and criterion. We therefore propose Spectral Quantized Tensorization (Spectral QT), which keeps a structured eigenbasis $V$ as it is and holds only the log-eigenvalues (log-spectrum) $\logλ$ as one quantized TT (QTT) $g$. All real powers $A^β\approx V\mathrm{diag}(e^{βg})V^{-1}$ share the QTT ranks of $g$ and one error guarantee. Spectral QT thus changes the unit of representation from one operator to the matrix-function family at $O(dR^2)$ numbers ($N=2^d$, QTT rank $R$). One log-spectral error $γ=\|\logλ-g\|_\infty$ bounds the relative per-signal error of every power by $κ_2(V)(e^{|β|γ}-1)$. For orthogonal $V$, the representation is positive definite, and $γ$ also bounds whitening, likelihood, sampling and Wiener errors. A certified TT-SVD computes $g$. On grids, one QTT served up to 100 powers within this bound at constant storage. On 64-channel EEG, it stored 2.6-9 times fewer parameters than dense spectra in the same eigenbasis and, decompressed, was as fast. Per-operator TT matrices were 70 times slower and $2.2\times10^3$ times larger, 250 times from dense Kronecker factors. On a $2^{22}$-point sea-surface-temperature field, one QTT served likelihood, Wiener filtering, kriging and sampling with the lowest kriging error of all models and 534 times fewer numbers than the raw estimate.</description>
+    </item>
+    <item>
+      <title>A Discrete-Continuous Mixture Formulation for Diffusion-Based Probabilistic Forecasting of Photovoltaic Power</title>
+      <link>http://arxiv.org/abs/2612.01749v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.01749v1</guid>
+      <pubDate>Tue, 01 Dec 2026 13:04:34 +0000</pubDate>
+      <description>Diffusion models for probabilistic photovoltaic power forecasting typically retain the unbounded formulation inherited from image generation, in which both the forward and reverse processes operate over the entire real line. But solar generation is constrained between zero and nameplate capacity, and in the dataset used here, it remains exactly at zero for 43 to 45 percent of hourly observations. When evaluated on 2 years of hourly data from three GEFCom2014 plants, conditioned on archived numerical weather predictions, the standard unbounded model places 27-32\% of its predictive samples below zero. This paper replaces that approach with a discrete-continuous mixture instead. A classifier estimates the probability of zero generation at each lead time, and a diffusion model applied to a logit-transformed variable, trained with a masked loss, describes the output when it is positive. The mixture achieves the lowest continuous ranked probability score at all three plants, improving over the unbounded model by 11-14\% and over the best of four benchmark methods by 13-20\%. Two additional experiments test how far the results generalize. An attention network, with 66 times as many parameters, narrows the score gap but does not reduce the share of physically impossible samples. On a second, independent dataset of 10 Chinese stations at a different temporal resolution (PVOD Database), the performance near the boundary reproduces exactly, although the relative ranking of the formulations does not carry over.</description>
+    </item>
+    <item>
       <title>Cross-Layer Reliability Assessment of Learning-Enabled UAV Navigation through Adversarial Edge-Case Discovery</title>
       <link>http://arxiv.org/abs/2611.40986v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.40986v1</guid>
@@ -6961,48 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/0908.2061</guid>
       <pubDate>Fri, 14 Aug 2009 00:00:00 -0000</pubDate>
       <description>We introduce a new distance-based phylogeny reconstruction technique which provably achieves, at sufficiently short branch lengths, a polylogarithmic sequence-length requirement -- improving significantly over previous polynomial bounds for distance-based methods. The technique is based on an averaging procedure that implicitly reconstructs ancestral sequences. In the same token, we extend previous results on phase transitions in phylogeny reconstruction to general time-reversible models. More precisely, we show that in the so-called Kesten-Stigum zone (roughly, a region of the parameter space where ancestral sequences are well approximated by ``linear combinations'' of the observed sequences) sequences of length $\poly(\log n)$ suffice for reconstruction when branch lengths are discretized. Here $n$ is the number of extant species. Our results challenge, to some extent, the conventional wisdom that estimates of evolutionary distances alone carry significantly less information about phylogenies than full sequence datasets.</description>
-    </item>
-    <item>
-      <title>Top-down Paradigm in Engineering Software Integration</title>
-      <link>https://arxiv.org/abs/0908.0833</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/0908.0833</guid>
-      <pubDate>Thu, 06 Aug 2009 00:00:00 -0000</pubDate>
-      <description>The top-down approach of engineering software integration is considered in this parer. A set of advantages of this approach are presented, by examples. All examples are supplied by open source code.</description>
-    </item>
-    <item>
-      <title>Kriging Scenario For Capital Markets</title>
-      <link>https://arxiv.org/abs/cs/0509012</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/cs/0509012</guid>
-      <pubDate>Sat, 01 Aug 2009 00:00:00 -0000</pubDate>
-      <description>An introduction to numerical statistics.</description>
-    </item>
-    <item>
-      <title>Modern Statistics by Kriging</title>
-      <link>https://arxiv.org/abs/cs/0609079</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/cs/0609079</guid>
-      <pubDate>Wed, 29 Jul 2009 00:00:00 -0000</pubDate>
-      <description>We present statistics (S-statistics) based only on random variable (not random value) with a mean squared error of mean estimation as a concept of error.</description>
-    </item>
-    <item>
-      <title>Automated Protein Structure Classification: A Survey</title>
-      <link>https://arxiv.org/abs/0907.1990</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/0907.1990</guid>
-      <pubDate>Mon, 13 Jul 2009 00:00:00 -0000</pubDate>
-      <description>Classification of proteins based on their structure provides a valuable resource for studying protein structure, function and evolutionary relationships. With the rapidly increasing number of known protein structures, manual and semi-automatic classification is becoming ever more difficult and prohibitively slow. Therefore, there is a growing need for automated, accurate and efficient classification methods to generate classification databases or increase the speed and accuracy of semi-automatic techniques. Recognizing this need, several automated classification methods have been developed. In this survey, we overview recent developments in this area. We classify different methods based on their characteristics and compare their methodology, accuracy and efficiency. We then present a few open problems and explain future directions.</description>
-    </item>
-    <item>
-      <title>A variant of the Recoil Growth algorithm to generate multi-polymer systems</title>
-      <link>https://arxiv.org/abs/0708.1116</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/0708.1116</guid>
-      <pubDate>Thu, 02 Jul 2009 00:00:00 -0000</pubDate>
-      <description>The Recoil Growth algorithm, proposed in 1999 by Consta et al., is one of the most efficient algorithm available in the literature to sample from a multi-polymer system. Such problems are closely related to the generation of self-avoiding paths. In this paper, we study a variant of the original Recoil Growth algorithm, where we constrain the generation of a new polymer to take place on a specific class of graphs. This makes it possible to make a fine trade-off between computational cost and success rate. We moreover give a simple proof for a lower bound on the irreducibility of this new algorithm, which applies to the original algorithm as well.</description>
-    </item>
-    <item>
-      <title>Supernodal Analysis Revisited</title>
-      <link>https://arxiv.org/abs/0903.2158</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/0903.2158</guid>
-      <pubDate>Thu, 12 Mar 2009 00:00:00 -0000</pubDate>
-      <description>In this paper we show how to extend the known algorithm of nodal analysis in such a way that, in the case of circuits without nullors and controlled sources (but allowing for both, independent current and voltage sources), the system of nodal equations describing the circuit is partitioned into one part, where the nodal variables are explicitly given as linear combinations of the voltage sources and the voltages of certain reference nodes, and another, which contains the node variables of these reference nodes only and which moreover can be read off directly from the given circuit. Neither do we need preparational graph transformations, nor do we need to introduce additional current variables (as in MNA). Thus this algorithm is more accessible to students, and consequently more suitable for classroom presentations.</description>
     </item>
   </channel>
 </rss>

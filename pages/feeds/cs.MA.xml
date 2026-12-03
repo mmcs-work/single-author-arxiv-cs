@@ -5,6 +5,34 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>How Selection Shapes Diversity in LLM Ecosystems</title>
+      <link>http://arxiv.org/abs/2612.03445v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.03445v1</guid>
+      <pubDate>Wed, 02 Dec 2026 09:07:47 +0000</pubDate>
+      <description>LLMs are becoming actors within broader ecosystems where they compete for attention and use. In daily use, we choose LLMs, versions, and configurations (e.g., reasoning effort) depending on the task. In model-routing systems, an LLM that performs well on routed queries gains a larger share, while on AI character platforms, a persona that attracts more user engagement is deployed more often. Such selection is repeated across interactions, shaping the future deployment of LLMs and personas. Although such mechanisms are now common, how repeated selection shapes the distribution of LLM populations remains an open question. Does repeated selection drive the population toward concentration, and under what conditions can diversity be maintained? To answer this question, we propose an analytical framework that builds on evolutionary dynamics to study the evolution of trait distributions in an LLM population under repeated selection. With our framework, we identify three regimes: coexistence, specialization, and concentration. The emergence of each regime is governed by selection strength, context-aware routing, and diversity support. Our framework also predicts that a population may appear diverse but remain locally unstable. To validate our framework, we design an AI-native social platform with a feed, where LLM agents generate posts, interact through likes and replies, and receive more exposure when they attract more reactions. The experimental results reproduce the three predicted regimes as well as the predicted local instability of diverse populations. We also show that our framework forecasts the loss of diversity from early fluctuations. Code and data are available at https://github.com/phys-ai/llm-ecosystem-selection.</description>
+    </item>
+    <item>
+      <title>CounterStrike-25K: A Large, Multi-View Gameplay Dataset for Multi-Agent Imitation Learning &amp; Shared World Modeling</title>
+      <link>http://arxiv.org/abs/2612.01376v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.01376v1</guid>
+      <pubDate>Tue, 01 Dec 2026 09:31:31 +0000</pubDate>
+      <description>Action and world models are predominantly trained on single-view data, yet real environments involve multiple agents who cooperate and compete. Modeling these interactions requires synchronized observations: an action that changes the shared environment should be reflected consistently across viewpoints. Existing data collection approaches present challenges. Internet videos are difficult to synchronize, recording human participants is hard to scale, and scripted bots do not capture human behavior. We introduce CounterStrike-25K, a dataset of ~25,000 player-view hours of professional Counter-Strike 2 gameplay across ~7,000 matches and ~130,000 rounds. The dataset includes ~1,250 hours of synchronized gameplay with all ten first-person views available simultaneously (~3,250 hours with at least two views), paired with audio, replay-derived controls, game state and events, plus player and weapon segmentation masks, camera parameters and bounding boxes, as well as ground-truth depth and 3D poses for selected subsets. We release the dataset and its rendering pipeline to support multi-agent imitation learning and shared-world modeling.</description>
+    </item>
+    <item>
+      <title>A Language for Composing Multi-Agent Protocols</title>
+      <link>http://arxiv.org/abs/2612.00741v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00741v1</guid>
+      <pubDate>Tue, 01 Dec 2026 02:18:40 +0000</pubDate>
+      <description>CBCL (from "The Common Business Communication Language" (McCarthy 1982)) is a language for agents to define, teach, and create distributed stateful objects at runtime within open, adversarial networks, without the requirement of a central authority or agreement upon the global order of messages. We formalise accountability as the capacity to fully recognise messages that violate an agreed protocol and to correctly attribute blame. Given the eventual delivery of signed messages to a common verifier and a shared, content-addressed protocol definition that stays within the bounds of decidability, CBCL detects equivocation with strong eventual consistency. These guarantees concern the public protocol behaviour, not whether the claims made in compliant interactions are a truthful reflection of the world or if the effects of those interactions may cause benefit or harm. However, when protocol definitions admit unrestricted Type-0 grammars, no general terminating procedure can decide whether an arbitrary message belongs to the specified protocol language and what behaviour it will induce for all possible inputs. Protocol decidability is therefore a necessary condition for building systems that act in accordance with some specified intent, rather than systems which later reveal the presence of "Weird Machines" (Bratus 2009).</description>
+    </item>
+    <item>
+      <title>TERIM: Curriculum-Induced Compositional Specialists for Auditable Cooperative Multi-Agent Reinforcement Learning</title>
+      <link>http://arxiv.org/abs/2612.00471v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00471v1</guid>
+      <pubDate>Mon, 30 Nov 2026 22:29:15 +0000</pubDate>
+      <description>We study whether cooperative multi-agent reinforcement learning (MARL) policies can be decomposed into named, reusable compositional primitives, and whether such a decomposition can be made interpretable at deployment. We introduce \TERIM, a multi-head cooperative MARL architecture in which $K=4$ specialist policy decoders are bootstrapped through a reward-shaped curriculum and then dynamically composed by a hierarchical selector, with the active head recorded at each timestep. Each specialist is named by construction, the composition trace is discrete and human-readable, and the trained policy is structurally amenable to inspection by a general-purpose language model. On SMACv2 Protoss 5v5, the full model had a higher mean win rate than the no-curriculum and shared-decoder variants in a 12-condition ablation suite, with substantial variation across seeds. A MAPPO baseline trained with the same interaction budget reaches $0.463\pm0.057$ versus $0.433\pm0.074$ for \TERIM{}, under the same interaction budget. The three-seed comparison does not establish performance equivalence or a reliable difference. Forced-head behavioral diagnostics indicate that the learned specialists retain spatial and targeting signatures partially aligned with their intended behaviors. An LLM-mediated case study illustrates how the recorded routing decisions can be inspected alongside actions and positions in ten episodes from one checkpoint. Code and seed-level results for the ablation study are available at https://github.com/koezgen/terim</description>
+    </item>
+    <item>
       <title>Alpha-Kitten: League Self-Play Beats Open-Source LLMs at a Stochastic Imperfect-Information Card Game</title>
       <link>http://arxiv.org/abs/2611.40291v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.40291v1</guid>
@@ -6975,34 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2005.09460</guid>
       <pubDate>Tue, 19 May 2020 00:00:00 -0000</pubDate>
       <description>Emergency managers receive communication training about the importance of being 'first, right and credible', and taking into account the psychology of their audience and their particular reasoning under stress and risk. But we believe that citizens should be similarly trained about how to deal with risk communication. In particular, such messages necessarily carry a part of uncertainty since most natural risks are difficult to accurately forecast ahead of time. Yet, citizens should keep trusting the emergency communicators even after they made forecasting errors in the past. We have designed a serious game called Vigiflood, based on a real case study of flash floods hitting the South West of France in October 2018. In this game, the user changes perspective by taking the role of an emergency communicator, having to set the level of vigilance to alert the population, based on uncertain clues. Our hypothesis is that this change of perspective can improve the player's awareness and response to future flood vigilance announcements. We evaluated this game through an online survey where people were asked to answer a questionnaire about flood risk awareness and behavioural intentions before and after playing the game, in order to assess its impact.</description>
-    </item>
-    <item>
-      <title>Competing in a Complex Hidden Role Game with Information Set Monte Carlo Tree Search</title>
-      <link>https://arxiv.org/abs/2005.07156</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2005.07156</guid>
-      <pubDate>Thu, 14 May 2020 00:00:00 -0000</pubDate>
-      <description>Advances in intelligent game playing agents have led to successes in perfect information games like Go and imperfect information games like Poker. The Information Set Monte Carlo Tree Search (ISMCTS) family of algorithms outperforms previous algorithms using Monte Carlo methods in imperfect information games. In this paper, Single Observer Information Set Monte Carlo Tree Search (SO-ISMCTS) is applied to Secret Hitler, a popular social deduction board game that combines traditional hidden role mechanics with the randomness of a card deck. This combination leads to a more complex information model than the hidden role and card deck mechanics alone. It is shown in 10108 simulated games that SO-ISMCTS plays as well as simpler rule based agents, and demonstrates the potential of ISMCTS algorithms in complicated information set domains.</description>
-    </item>
-    <item>
-      <title>Fair Division: The Computer Scientist's Perspective</title>
-      <link>https://arxiv.org/abs/2005.04855</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2005.04855</guid>
-      <pubDate>Mon, 11 May 2020 00:00:00 -0000</pubDate>
-      <description>I survey recent progress on a classic and challenging problem in social choice: the fair division of indivisible items. I discuss how a computational perspective has provided interesting insights into and understanding of how to divide items fairly and efficiently. This has involved bringing to bear tools such as those used in knowledge representation, computational complexity, approximation methods, game theory, online analysis and communication complexity</description>
-    </item>
-    <item>
-      <title>Finding the maximum-a-posteriori behaviour of agents in an agent-based model</title>
-      <link>https://arxiv.org/abs/2005.02096</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2005.02096</guid>
-      <pubDate>Tue, 05 May 2020 00:00:00 -0000</pubDate>
-      <description>In this paper we consider the problem of finding the most probable set of events that could have led to a set of partial, noisy observations of some dynamical system. In particular, we consider the case of a dynamical system that is a (possibly stochastic) time-stepping agent-based model with a discrete state space, the (possibly noisy) observations are the number of agents that have some given property and the events we're interested in are the decisions made by the agents (their ``expressed behaviours'') as the model evolves. We show that this problem can be reduced to an integer linear programming problem which can subsequently be solved numerically using a standard branch-and-cut algorithm. We describe two implementations, an ``offline'' algorithm that finds the maximum-a-posteriori expressed behaviours given a set of observations over a finite time window, and an ``online'' algorithm that incrementally builds a feasible set of behaviours from a stream of observations that may have no natural beginning or end. We demonstrate both algorithms on a spatial predator-prey model on a 32x32 grid with an initial population of 100 agents.</description>
-    </item>
-    <item>
-      <title>Multiagent Value Iteration Algorithms in Dynamic Programming and Reinforcement Learning</title>
-      <link>https://arxiv.org/abs/2005.01627</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2005.01627</guid>
-      <pubDate>Mon, 04 May 2020 00:00:00 -0000</pubDate>
-      <description>We consider infinite horizon dynamic programming problems, where the control at each stage consists of several distinct decisions, each one made by one of several agents. In an earlier work we introduced a policy iteration algorithm, where the policy improvement is done one-agent-at-a-time in a given order, with knowledge of the choices of the preceding agents in the order. As a result, the amount of computation for each policy improvement grows linearly with the number of agents, as opposed to exponentially for the standard all-agents-at-once method. For the case of a finite-state discounted problem, we showed convergence to an agent-by-agent optimal policy. In this paper, this result is extended to value iteration and optimistic versions of policy iteration, as well as to more general DP problems where the Bellman operator is a contraction mapping, such as stochastic shortest path problems with all policies being proper.</description>
     </item>
   </channel>
 </rss>

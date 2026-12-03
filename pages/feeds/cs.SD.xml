@@ -5,6 +5,34 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>BA: Right Words, Wrong Dialect. Standard Metrics Pick the Wrong Model for Egyptian Arabic Voice Cloning</title>
+      <link>http://arxiv.org/abs/2612.01343v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.01343v1</guid>
+      <pubDate>Tue, 01 Dec 2026 09:13:05 +0000</pubDate>
+      <description>Open zero-shot voice-cloning models are chosen on intelligibility (the character error rate, CER, of a speech recogniser), speaker similarity and predicted quality. For a dialect, none of these measures what listeners notice first. We evaluated seven open models in nine configurations on colloquial Egyptian Arabic, with every metric calibrated on real speech and a dialect bar set relative to real colloquial Egyptian. Among the licence-eligible base models, choosing by lowest CER, highest speaker similarity or highest predicted quality selects a Chatterbox model that fails the dialect bar in 93%, 95% and &gt;99% of bootstrap resamples over texts and voices. Over three seeds on held-out sentences, VoxCPM2 and Chatterbox V3 cannot be told apart by CER or speaker similarity, and predicted quality prefers Chatterbox V3, yet a dialect classifier labels 85% of VoxCPM2's outputs Egyptian and 26% of Chatterbox V3's; a second classifier, trained on different data, agrees, and so do 18 native listeners in a blind test (1.96 against 3.83 on a five-point Egyptian scale). Our own selection rule, committed before any model ran, ranked by CER and chose the non-Egyptian model; we report its amendment. On VoxCPM2 we build BA, an engine that leaves the weights unchanged and adds Egyptian number normalisation, a loanword policy, automatic reference transcription, reference screening and checked long-text generation. On held-out sentences BA lowers CER from 0.060 to 0.029 and raises speaker similarity from 0.710 to 0.768, matching Chatterbox V3's CER while keeping the dialect. Ablations trace the gain to the automatic transcript and show that the Egyptian number normaliser is invisible to CER. BA is released with a consent step, no storage of uploads and a watermark on every output. It is named after the ancient Egyptian ba, the part of the soul that carries a person's individuality.</description>
+    </item>
+    <item>
+      <title>Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation</title>
+      <link>http://arxiv.org/abs/2612.00324v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00324v1</guid>
+      <pubDate>Mon, 30 Nov 2026 20:35:21 +0000</pubDate>
+      <description>I distilled Wav2Nano, a 157 KB speech model with roughly 10,000 times fewer parameters than its WavLM teacher, to estimate vocal affect on iPhone and Android. The model scores how energized, assertive, and positive or negative a voice sounds. For ten seconds of speech, Wav2Nano requires 0.840 billion floating-point operations (GFLOPs), compared with 360.624 GFLOPs for WavLM and 1.564 GFLOPs for a Wav2Small reimplementation. On one Apple M3 CPU thread, Wav2Nano scored the same window in 19.52 ms at the median, compared with 35.15 ms for Wav2Small. My first student gave nearly identical arousal and dominance scores and struggled to distinguish happy from angry speech. I kept the architecture fixed and revised the training targets and loss weights. On a 14-speaker CREMA-D subset, the student's AUC for ranking happy speech above angry speech rose from 0.40 to 0.707. This improvement came at the same inference cost.</description>
+    </item>
+    <item>
+      <title>Finite-Corpus Bias in Extrapolated Fréchet Audio Distance</title>
+      <link>http://arxiv.org/abs/2612.00226v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00226v1</guid>
+      <pubDate>Mon, 30 Nov 2026 19:15:25 +0000</pubDate>
+      <description>Fréchet Audio Distance (FAD) uses finite collections of audio embeddings, and FAD$_\infty$ extrapolates scores to reduce sample-size bias. However, resampling embeddings from a fixed corpus does not supply additional independent recordings, and multiple embeddings from the same recording may be dependent. Using controlled synthetic data and real ESC-50 embeddings with known population targets, we show that frame-level FAD$_\infty$ retains substantial finite-corpus bias, even when repeated resampling improves the extrapolation fit. On ESC-50 embeddings, recording-level bootstrap correction reduces RMSE from $0.7740$ for FAD$_\infty$ to $0.2670$ at $K=128$ recordings, with similar gains at larger budgets. We further show that estimation accuracy varies substantially with recording allocation at a fixed embedding count. Although recording-level correction reduces estimation error, it does not consistently improve close FAD rankings. These results support accounting for recording structure when correcting finite-corpus FAD estimates and interpreting comparisons across recording budgets.</description>
+    </item>
+    <item>
+      <title>VISAI OpenSpeech: An Encoder-Decoder ASR Model with Adjustable Inference Cost</title>
+      <link>http://arxiv.org/abs/2611.41102v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2611.41102v1</guid>
+      <pubDate>Mon, 30 Nov 2026 12:55:21 +0000</pubDate>
+      <description>We present VISAI OpenSpeech, a 337M-parameter speech recognition model for Thai, English and Chinese, and VISAI OpenSpeech Streaming, its streaming variant. The model combines a FastConformer encoder with a connectionist temporal classification (CTC) head and an attention decoder, so one checkpoint supports three decoding setups that trade speed for accuracy at serving time. We train it on 71.5k hours of speech from public corpora and in-house data. On a six-group Thai benchmark, beam search reaches a weighted character error rate (CER) of 13.48%, lower than every open model and all but one of the commercial services we evaluated. On one V100 GPU under load, our server runs at 637 times real time with greedy CTC (15.23% CER) and 241 times with beam search. The streaming variant reaches 15.21% CER with greedy CTC at 1,040 ms look-ahead. We release the weights and an ONNX inference server that supports word boosting and WebSocket streaming.</description>
+    </item>
+    <item>
       <title>MaRFlow: Observation-Mediated and Recursive Multiplicative--Additive Velocity Factorization for Flow-Matching Speech Enhancement</title>
       <link>http://arxiv.org/abs/2611.39824v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.39824v1</guid>
@@ -6975,34 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1707.00137</guid>
       <pubDate>Sat, 01 Jul 2017 00:00:00 -0000</pubDate>
       <description>Usually, people talk neutrally in environments where there are no abnormal talking conditions such as stress and emotion. Other emotional conditions that might affect people talking tone like happiness, anger, and sadness. Such emotions are directly affected by the patient health status. In neutral talking environments, speakers can be easily verified, however, in emotional talking environments, speakers cannot be easily verified as in neutral talking ones. Consequently, speaker verification systems do not perform well in emotional talking environments as they do in neutral talking environments. In this work, a two-stage approach has been employed and evaluated to improve speaker verification performance in emotional talking environments. This approach employs speaker emotion cues (text-independent and emotion-dependent speaker verification problem) based on both Hidden Markov Models (HMMs) and Suprasegmental Hidden Markov Models (SPHMMs) as classifiers. The approach is comprised of two cascaded stages that combines and integrates emotion recognizer and speaker recognizer into one recognizer. The architecture has been tested on two different and separate emotional speech databases: our collected database and Emotional Prosody Speech and Transcripts database. The results of this work show that the proposed approach gives promising results with a significant improvement over previous studies and other approaches such as emotion-independent speaker verification approach and emotion-dependent speaker verification approach based completely on HMMs.</description>
-    </item>
-    <item>
-      <title>Speaker Identification in each of the Neutral and Shouted Talking Environments based on Gender-Dependent Approach Using SPHMMs</title>
-      <link>https://arxiv.org/abs/1706.09767</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1706.09767</guid>
-      <pubDate>Thu, 29 Jun 2017 00:00:00 -0000</pubDate>
-      <description>It is well known that speaker identification performs extremely well in the neutral talking environments; however, the identification performance is declined sharply in the shouted talking environments. This work aims at proposing, implementing and testing a new approach to enhance the declined performance in the shouted talking environments. The new proposed approach is based on gender-dependent speaker identification using Suprasegmental Hidden Markov Models (SPHMMs) as classifiers. This proposed approach has been tested on two different and separate speech databases: our collected database and the Speech Under Simulated and Actual Stress (SUSAS) database. The results of this work show that gender-dependent speaker identification based on SPHMMs outperforms gender-independent speaker identification based on the same models and gender-dependent speaker identification based on Hidden Markov Models (HMMs) by about 6% and 8%, respectively. The results obtained based on the proposed approach are close to those obtained in subjective evaluation by human judges.</description>
-    </item>
-    <item>
-      <title>Employing both Gender and Emotion Cues to Enhance Speaker Identification Performance in Emotional Talking Environments</title>
-      <link>https://arxiv.org/abs/1706.09760</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1706.09760</guid>
-      <pubDate>Thu, 29 Jun 2017 00:00:00 -0000</pubDate>
-      <description>Speaker recognition performance in emotional talking environments is not as high as it is in neutral talking environments. This work focuses on proposing, implementing, and evaluating a new approach to enhance the performance in emotional talking environments. The new proposed approach is based on identifying the unknown speaker using both his/her gender and emotion cues. Both Hidden Markov Models (HMMs) and Suprasegmental Hidden Markov Models (SPHMMs) have been used as classifiers in this work. This approach has been tested on our collected emotional speech database which is composed of six emotions. The results of this work show that speaker identification performance based on using both gender and emotion cues is higher than that based on using gender cues only, emotion cues only, and neither gender nor emotion cues by 7.22%, 4.45%, and 19.56%, respectively. This work also shows that the optimum speaker identification performance takes place when the classifiers are completely biased towards suprasegmental models and no impact of acoustic models in the emotional talking environments. The achieved average speaker identification performance based on the new proposed approach falls within 2.35% of that obtained in subjective evaluation by human judges.</description>
-    </item>
-    <item>
-      <title>Using Second-Order Hidden Markov Model to Improve Speaker Identification Recognition Performance under Neutral Condition</title>
-      <link>https://arxiv.org/abs/1706.09758</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1706.09758</guid>
-      <pubDate>Thu, 29 Jun 2017 00:00:00 -0000</pubDate>
-      <description>In this paper, second-order hidden Markov model (HMM2) has been used and implemented to improve the recognition performance of text-dependent speaker identification systems under neutral talking condition. Our results show that HMM2 improves the recognition performance under neutral talking condition compared to the first-order hidden Markov model (HMM1). The recognition performance has been improved by 9%.</description>
-    </item>
-    <item>
-      <title>Speaker Identification Investigation and Analysis in Unbiased and Biased Emotional Talking Environments</title>
-      <link>https://arxiv.org/abs/1706.09754</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1706.09754</guid>
-      <pubDate>Thu, 29 Jun 2017 00:00:00 -0000</pubDate>
-      <description>This work aims at investigating and analyzing speaker identification in each unbiased and biased emotional talking environments based on a classifier called Suprasegmental Hidden Markov Models (SPHMMs). The first talking environment is unbiased towards any emotion, while the second talking environment is biased towards different emotions. Each of these talking environments is made up of six distinct emotions. These emotions are neutral, angry, sad, happy, disgust and fear. The investigation and analysis of this work show that speaker identification performance in the biased talking environment is superior to that in the unbiased talking environment. The obtained results in this work are close to those achieved in subjective assessment by human judges.</description>
     </item>
   </channel>
 </rss>

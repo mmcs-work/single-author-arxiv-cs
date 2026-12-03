@@ -5,6 +5,55 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>The Number of Threshold Functions of Ten Variables: Exact Enumeration by Cofactor Recursion and Certificate-Guided Pruning</title>
+      <link>http://arxiv.org/abs/2612.02719v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.02719v1</guid>
+      <pubDate>Tue, 01 Dec 2026 20:29:33 +0000</pubDate>
+      <description>We compute the number of Boolean threshold functions of ten variables, A000609(10) = 4,728,660,917,276,019,846,718, the first new term of this sequence since 2006, together with 1,435,237,331,612 canonical threshold functions. The count rests on an exact cofactor recursion: a positive function $F = xA + B$ is threshold exactly when the weight cones of its cofactors intersect with a smaller threshold for A, a statement whose one direction dates to the min-max literal factor tree (MMLFT) synthesis method and whose weakest-variable form was published in 2023. Applied level by level, the recursion tests pairs of $(n-1)$-variable functions; every acceptance carries verified integer weights and every rejection a Farkas certificate. The key to n = 10 is certificate-guided pruning: each certificate learned for a cofactor A becomes a condition on B that cuts whole branches of an index trie, reducing about $1.9\times10^{14}$ candidate pairs to $1.1\times10^{13}$ and the computation from an estimated 4,750 A100-hours to 137 CPU node-hours. The result checks itself: the self-dual subtotal equals A000609(9) exactly. Along the way we release all 993,061,484 canonical threshold functions of nine variables with verified weights, reproduce every earlier term, independently confirm recent extensions of OEIS A109455 and library counts from the threshold-logic literature, and measure the original MMLFT rules and four LP-free extensions against this ground truth.</description>
+    </item>
+    <item>
+      <title>An Ore-type degree condition for packing independent transversals</title>
+      <link>http://arxiv.org/abs/2612.00775v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00775v1</guid>
+      <pubDate>Tue, 01 Dec 2026 02:36:39 +0000</pubDate>
+      <description>An independent transversal is an independent set that meets each part of a graph partition exactly once. For every $0&lt;\varepsilon&lt;1$, we prove that there are $ν&gt;0$ and $n_0$ such that, if a graph has any number of independent parts of size $n\ge n_0$, each vertex has at most $νn$ neighbors in any one part, and $d(u)+d(v)\le 2(1-\varepsilon)n$ for every edge $uv$, then its vertex set can be partitioned into $n$ independent transversals. In particular, this confirms a 2007 conjecture of Loh and Sudakov that, for every fixed $\varepsilon&gt;0$, a graph with independent parts of size $n$, maximum degree at most $(1-\varepsilon)n$, and local degree $o(n)$ has $n$ disjoint independent transversals for sufficiently large $n$. The leading constant $2$ in our degree sum condition is sharp even when each pair of parts induces a matching.</description>
+    </item>
+    <item>
+      <title>Lower bounds for inner product and Kronecker powers: composite moduli, threshold gates, and linear circuits of every depth</title>
+      <link>http://arxiv.org/abs/2612.00720v2</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00720v2</guid>
+      <pubDate>Tue, 01 Dec 2026 02:00:39 +0000</pubDate>
+      <description>Lower bounds against $\mathrm{MOD}_m$ circuits with composite $m$ and against linear circuits for explicit matrices are long-standing open problems. Unconditionally, inner product modulo a prime $q$ on $k$-bit inputs needs $2^{Ω(k)}$ gates in depth-two circuits with a $\mathrm{MOD}_m$ top gate, for fixed $m$ coprime to $q$ such as $6$, and with bottom gates that depend on one linear form with bounded integer weights; polynomial lower bounds hold against $\mathrm{MOD}_m\circ\mathrm{THR}$ circuits with restricted gates. Our lower bounds for linear circuits and Boolean inner product assume a theorem of an OpenAI preprint, "Euclidean geometry in the asymptotic spectrum of tensors". Under it, depth-two circuits need $N^{(1+\sqrt{2})/2}$ wires for Kronecker products of invertible $2\times 2$ matrices with nonzero entries over any field; in unbounded depth, every invertible nonmonomial $2\times 2$ Kronecker power of order $N$, such as the Sierpinski matrix in XOR circuits, needs $Ω(N\sqrt{\log N})$ gates over every field, while $N(\log N)^{1/2+o(1)}$ gates suffice unconditionally. Via the approach of Alman and Li, Boolean inner product, an $\mathrm{AC}^0$ function, needs $2^{Ω(n)}$ gates in $\mathrm{SUM}\circ\mathrm{ETHR}$ and $\mathrm{MOD}_p\circ\mathrm{THR}$ circuits with arbitrary weights, for every fixed prime $p$. The depth-two proof extends a price argument for abelian character tables to these Kronecker products by an explicit degeneration.</description>
+    </item>
+    <item>
+      <title>Computer-verified results on the binary rank of Kronecker powers and on point sets with no three collinear in the $7\times 7\times 7$ grid</title>
+      <link>http://arxiv.org/abs/2612.00585v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00585v1</guid>
+      <pubDate>Tue, 01 Dec 2026 00:03:25 +0000</pubDate>
+      <description>The binary rank br(T) of a 0/1 matrix T is the least number of all-ones combinatorial rectangles that partition its ones. Watson (2016) conjectured that br(M^{\otimes k}) = 5^k for a certain 5x6 matrix M, and Obuchi (2026) showed that the conjecture fails for every k &gt;= 33. We prove br(M^{\otimes 27}) &lt;= 4^{27} * 410 &lt; 5^{27}, so the conjecture fails for every k &gt;= 27. The proof replaces the probabilistic counting step of Obuchi's construction by explicit families of binary matrices, found by computer search and checked by exhaustive enumeration. We also give a computer proof that br(M \otimes M) = 25, checked by an independent proof checker, so the least k at which the conjecture fails lies between 3 and 27. A census of 0/1 matrices of sizes 4x4 to 5x6 without zero or repeated rows and columns finds eight equivalence classes, besides those of Poindexter's and Shitov's matrices, with br(T) = 5 and br(T \otimes T) &lt;= 24; neither any of them nor its transpose is a submatrix of a graph incidence matrix with an all-ones column, the structure on which Obuchi's bounds rest. Finally, we give a set of 74 points in {0,...,6}^3 with no three collinear, improving the previous lower bound 73 for OEIS A399138. A standard-library Python script checks every finite certificate behind these claims; replaying the propositional proof for br(M \otimes M) &gt;= 25 needs a separate C checker and the archived proof file.</description>
+    </item>
+    <item>
+      <title>An improved bound for Bilu--Linial graph signings in deterministic polynomial time</title>
+      <link>http://arxiv.org/abs/2612.00571v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00571v1</guid>
+      <pubDate>Mon, 30 Nov 2026 23:50:30 +0000</pubDate>
+      <description>We give a deterministic polynomial-time algorithm that finds an edge signing of any finite simple $n$-vertex graph of maximum degree at most $d\ge 3$ whose signed adjacency matrix has operator norm strictly less than $\sqrt{5(d-1)}\approx 2.23607\sqrt{d-1}$. This improves the best known universal upper bound for two-sided graph signing. The algorithm chooses each sign from a weighted sum of earlier signs and makes $O(n)$ vertex updates. It uses $O(n^4)$ arithmetic operations on rational numbers of polynomial bit length.</description>
+    </item>
+    <item>
+      <title>Upper bounds and bracket ceilings for Hales-Jewett numbers: $\mathrm{HJ}(4,2)\le 134$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 48$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$</title>
+      <link>http://arxiv.org/abs/2612.00469v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00469v1</guid>
+      <pubDate>Mon, 30 Nov 2026 22:28:15 +0000</pubDate>
+      <description>We prove new quantitative upper bounds for unrestricted, coordinate-symmetric, and active-length-restricted Hales-Jewett numbers. For three letters, replacing the pigeonhole steps of Conlon's block argument by balanced-pair convexity counting reduces the three-colour bound by fourteen orders of magnitude to $\mathrm{HJ}(3,3)\le 571$, yields $\mathrm{HJ}(3,4)\le 21\,985\,372$ and $\mathrm{HJ}(3,r)&lt;r^{2^r}$ ($r\ge 2$), and gives $\mathrm{HJ}(3,r)^{2^{-r}}\le r-1-1/r-3/r^2-14/r^3+O(r^{-4})$. Restricting to lines with at most $K$ active coordinates, let $κ_{\mathrm{all}}(t,r)$ and $κ_{\mathrm{sym}}(t,r)$ be the largest $K$ admitting line-free unrestricted and symmetric $r$-colourings in every dimension. A spaced-fiber and second-moment refinement of the frame recursion gives the first nontrivial bracket-ceiling upper bounds for three letters, including $κ_{\mathrm{all}}(3,3)\le 464$, while a $120^\circ$ Potts spectral bridge with rainbow forcing proves $κ_{\mathrm{sym}}(3,3)\le 159$ and $\mathrm{HJ}_{\mathrm{sym}}^{[160]}(3,3)\le 70\,996$. For four letters and two colours, replacing Lavrov's multinomial averaging with product targets on $\mathcal{T}_M^{(4)}$, pooled total-variation transfer, and rational semidefinite certificates along maximal chains reduces $\mathrm{HJ}(4,2)\le 10^{11}$ to $\mathrm{HJ}(4,2)\le\mathrm{HJ}^{[118]}(4,2)\le 134$. Matrix-free Fejér realizations give $κ_{\mathrm{all}}(4,2)\le 45$. Directly on the type simplex, a five-corner parity obstruction on $\mathcal{T}_2^{(4)}$ triples the parity gap to $1/30$, yielding $κ_{\mathrm{sym}}(4,2)\le 19$ and $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 48$. Every finite bound is verified in exact integer or rational arithmetic independently (except that $κ_{\mathrm{sym}}(3,3)\le 159$ also uses a reproducible CaDiCaL split), and core reductions are formalized in Lean 4.</description>
+    </item>
+    <item>
+      <title>A Sharp Density Threshold for Pinwheel Covering with Three Distinct Periods</title>
+      <link>http://arxiv.org/abs/2612.00099v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.00099v1</guid>
+      <pubDate>Mon, 30 Nov 2026 16:46:38 +0000</pubDate>
+      <description>In pinwheel covering, a task must be performed in every time slot by one of finitely many agents, and each agent may work at most once in any window of consecutive slots whose length is its period. The density of an instance is the sum of the reciprocals of the periods. Density at least one is necessary for a schedule to exist, but it is not sufficient, and it is known that a density of about 1.264 is the optimal general guarantee. We study instances whose periods take at most three distinct values, and prove that every such instance with density at least thirteen twelfths admits a schedule. This constant is best possible. The proof combines a folding reduction with an exact identity for the density lost through rounding, and reduces the remaining cases to three configurations, each with an explicit periodic schedule. The construction yields a schedule in which the agent assigned to any slot can be computed with a constant number of arithmetic operations. We also prove, for every number of distinct periods, a lower bound on the corresponding density threshold.</description>
+    </item>
+    <item>
       <title>Disjoint cycles of different lengths in 3-diregular digraphs with a two-cycle factor and girth at least five</title>
       <link>http://arxiv.org/abs/2611.40993v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.40993v1</guid>
@@ -6954,55 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2102.08915</guid>
       <pubDate>Sun, 27 Aug 2023 00:00:00 -0000</pubDate>
       <description>We consider the problem of allocating multiple indivisible items to a set of networked agents to maximize the social welfare subject to network externalities. Here, the social welfare is given by the sum of agents' utilities and externalities capture the effect that one user of an item has on the item's value to others. We first provide a general formulation that captures some of the existing models as a special case. We then show that the social welfare maximization problem benefits some nice diminishing or increasing marginal return properties. That allows us to devise polynomial-time approximation algorithms using the Lovasz extension and multilinear extension of the objective functions. Our principled approach recovers or improves some of the existing algorithms and provides a simple and unifying framework for maximizing social welfare subject to network externalities.</description>
-    </item>
-    <item>
-      <title>Tyshkevich's Graph Decomposition and the Distinguishing Numbers of Unigraphs</title>
-      <link>https://arxiv.org/abs/2308.03434</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2308.03434</guid>
-      <pubDate>Sat, 26 Aug 2023 00:00:00 -0000</pubDate>
-      <description>A $c$-labeling $ϕ: V(G) \rightarrow \{1, 2, \hdots, c \}$ of graph $G$ is distinguishing if, for every non-trivial automorphism $π$ of $G$, there is some vertex $v$ so that $ϕ(v) \neq ϕ(π(v))$. The distinguishing number of $G$, $D(G)$, is the smallest $c$ such that $G$ has a distinguishing $c$-labeling. We consider a compact version of Tyshkevich's graph decomposition theorem where trivial components are maximally combined to form a complete graph or a graph of isolated vertices. Suppose the compact canonical decomposition of $G$ is $G_{k} \circ G_{k-1} \circ \cdots \circ G_1 \circ G_0$. We prove that $ϕ$ is a distinguishing labeling of $G$ if and only if $ϕ$ is a distinguishing labeling of $G_i$ when restricted to $V(G_i)$ for $i = 0, \hdots, k$. Thus, $D(G) = \max \{D(G_i), i = 0, \hdots, k \}$. We then present an algorithm that computes the distinguishing number of a unigraph in linear time.</description>
-    </item>
-    <item>
-      <title>Graph-like Scheduling Problems and Property B</title>
-      <link>https://arxiv.org/abs/2308.11587</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2308.11587</guid>
-      <pubDate>Tue, 22 Aug 2023 00:00:00 -0000</pubDate>
-      <description>Breuer and Klivans defined a diverse class of scheduling problems in terms of Boolean formulas with atomic clauses that are inequalities. We consider what we call graph-like scheduling problems. These are Boolean formulas that are conjunctions of disjunctions of atomic clauses $(x_i \neq x_j)$. These problems generalize proper coloring in graphs and hypergraphs. We focus on the existence of a solution with all $x_i$ taking the value of $0$ or $1$ (i.e. problems analogous to the bipartite case). When a graph-like scheduling problem has such a solution, we say it has property B just as is done for $2$-colorable hypergraphs. We define the notion of a $λ$-uniform graph-like scheduling problem for any integer partition $λ$. Some bounds are attained for the size of the smallest $λ$-uniform graph-like scheduling problems without property B. We make use of both random and constructive methods to obtain bounds. Just as in the case of hypergraphs finding tight bounds remains an open problem.</description>
-    </item>
-    <item>
-      <title>Colorings of some Cayley graphs</title>
-      <link>https://arxiv.org/abs/2305.11623</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2305.11623</guid>
-      <pubDate>Tue, 22 Aug 2023 00:00:00 -0000</pubDate>
-      <description>Cayley graphs are graphs on algebraic structures, typically groups or group-like structures. In this paper, we have obtained a few results on Cayley graphs on Cyclic groups, powers of cycles, Cayley graphs on some non-abelian groups, and vertex, edge and total colorings of Cayley graphs on gyrogroups.</description>
-    </item>
-    <item>
-      <title>Real-time Regular Expression Matching</title>
-      <link>https://arxiv.org/abs/2308.10208</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2308.10208</guid>
-      <pubDate>Sun, 20 Aug 2023 00:00:00 -0000</pubDate>
-      <description>This paper is devoted to finite state automata, regular expression matching, pattern recognition, and the exponential blow-up problem, which is the growing complexity of automata exponentially depending on regular expression length. This paper presents a theoretical and hardware solution to the exponential blow-up problem for some complicated classes of regular languages, which caused severe limitations in Network Intrusion Detection Systems work. The article supports the solution with theorems on correctness and complexity.</description>
-    </item>
-    <item>
-      <title>Disco: A Functional Programming Language for Discrete Mathematics</title>
-      <link>https://arxiv.org/abs/2308.06971</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2308.06971</guid>
-      <pubDate>Mon, 14 Aug 2023 00:00:00 -0000</pubDate>
-      <description>Disco is a pure, strict, statically typed functional programming language designed to be used in the setting of a discrete mathematics course. The goals of the language are to introduce students to functional programming concepts early, and to enhance their learning of mathematics by providing a computational platform for them to play with. It features mathematically-inspired notation, property-based testing, equirecursive algebraic types, subtyping, built-in list, bag, and finite set types, a REPL, and student-focused documentation. Disco is implemented in Haskell, with source code available on GitHub [https://github.com/disco-lang/disco], and interactive web-based REPL available through replit [https://replit.com/@BrentYorgey/Disco#README.md].</description>
-    </item>
-    <item>
-      <title>Determining triangulations and quadrangulations by boundary distances</title>
-      <link>https://arxiv.org/abs/2111.13556</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2111.13556</guid>
-      <pubDate>Mon, 14 Aug 2023 00:00:00 -0000</pubDate>
-      <description>We show that if a disc triangulation has all internal vertex degrees at least 6, then the full triangulation may be determined from the pairwise graph distance between boundary vertices. A similar result holds for quadrangulations with all internal degrees at least 4. This confirms a conjecture of Itai Benjamini. Both degree bounds are best possible, and correspond to local non-positive curvature. However, we show that a natural conjecture for a "mixed" version of the two results is not true.</description>
-    </item>
-    <item>
-      <title>Proving properties of some greedily-defined integer recurrences via automata theory</title>
-      <link>https://arxiv.org/abs/2308.06544</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2308.06544</guid>
-      <pubDate>Sat, 12 Aug 2023 00:00:00 -0000</pubDate>
-      <description>Venkatachala on the one hand, and Avdispahić &amp; Zejnulahi on the other, both studiied integer sequences with an unusual sum property defined in a greedy way, and proved many results about them. However, their proofs were rather lengthy and required numerous cases. In this paper, I provide a different approach, via finite automata, that can prove the same results (and more) in a simple, unified way. Instead of case analysis, we use a decision procedure implemented in the free software Walnut. Using these ideas, we can prove a conjecture of Quet and find connections between Quet's sequence and the "married" functions of Hofstadter.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Can AI Coding Agents Automate the Generation of Intrusion Detection Datasets for SDNs?</title>
+      <link>http://arxiv.org/abs/2612.03566v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.03566v1</guid>
+      <pubDate>Wed, 02 Dec 2026 10:22:40 +0000</pubDate>
+      <description>Traditionally, creating a realistic intrusion detection dataset requires significant effort to prepare a testbed with appropriate per-device configurations. In this paper, we explore the possibility of automating the process of creating realistic datasets for SDNs through AI agents. More specifically, we utilize AI coding agents to create testbeds and generate the traffic based on a pre-defined schedule. We consider a hierarchical multi-agent design, in which a schedule-based approach is used to generate and verify the generated traffic. We provide a proof-of-concept based on a Codex-based harness with different LLM models, particularly DeepSeek-v4-Pro and DeepSeek-Flash. We verify the planned schedule against observed traffic. The initial results showed that the normal traffic agent successfully followed the planned schedule, whereas for the attacker agent, 1675 out of 1700 events followed the attack schedule.</description>
+    </item>
+    <item>
+      <title>PolicyPolish: LLM-Guided Weight Editing of Reinforcement Learning Policies for Dynamic RMSA in Elastic Optical Networks</title>
+      <link>http://arxiv.org/abs/2612.02938v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.02938v1</guid>
+      <pubDate>Wed, 02 Dec 2026 00:48:25 +0000</pubDate>
+      <description>We propose PolicyPolish, in which an LLM improves a trained reinforcement-learning RMSA policy by editing its weights, guided by a few simulation runs. On NSFNET and JPN48, it reduces the blocking probability of Graph Transformer policies by up to 43% without retraining.</description>
+    </item>
+    <item>
+      <title>Multimodal ISAC: Principles, Simulation, and Design Lessons</title>
+      <link>http://arxiv.org/abs/2612.02033v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.02033v1</guid>
+      <pubDate>Tue, 01 Dec 2026 15:31:32 +0000</pubDate>
+      <description>Multimodal integrated sensing and communication (ISAC) combines wireless measurements with observations from complementary sensors to inform decisions about the physical world. An additional modality is useful when it resolves relevant uncertainty before an action. Visibility, calibration, and processing delays shape that value. Acquisition, computation, and transport determine its cost. Connecting these factors is essential for systems that must sense, communicate, and act in changing environments. This article develops three tests: resolve ambiguity, arrive in time, and justify cost. An Isaac Sim--Sionna workflow aligns camera and radio observations for consistent comparisons. An unmanned aerial vehicle tracking study examines visibility, delay, calibration, and reporting quality. The results show why tracking gains and radio acquisition savings must be evaluated together with report correctness. Research directions connect these design principles to multimodal ISAC for physical artificial intelligence.</description>
+    </item>
+    <item>
       <title>OpenAgenet: Architecture, Protocols, Governance, and Conformance for an Internet of Agents Infrastructure</title>
       <link>http://arxiv.org/abs/2611.40296v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.40296v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1801.10294</guid>
       <pubDate>Mon, 12 Feb 2018 00:00:00 -0000</pubDate>
       <description>Vehicular ad hoc networks VANETs use pseudonyms to communicate among them and with road side units, these pseudonyms are used to authenticate these vehicles and to hide real identities behind these pseudonyms, to better enhance privacy, these pseudonyms are changed frequently so that it will not be that easy to link these pseudonyms together and hence reveal real identities. However, changing pseudonyms will not be that useful if previous and current pseudonyms are easily linked together. Therefore different techniques have been proposed to hide the pseudonym changes and make it difficult to link pseudonyms together. Most of these techniques do not fully quarantine privacy when changing a pseudonym under some situations such as low traffic. In this paper, we provide a technique for changing pseudonyms that has the same privacy level under all traffic conditions. The technique relies on fixed mix zones that are planted and distributed over the roads. By this technique, a vehicle guarantees a high level of security when changing its pseudonym at that mix zone which will make it very difficult for an adversary to link particular pseudonyms together and hence reveal real identity. Performance analysis showed that our model works efficiently with very few computational costs</description>
-    </item>
-    <item>
-      <title>Review of LiFi visible light communications : research and use cases</title>
-      <link>https://arxiv.org/abs/1802.01471</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1802.01471</guid>
-      <pubDate>Tue, 06 Feb 2018 00:00:00 -0000</pubDate>
-      <description>LiFi is a networked wireless communication technology transforming solid-state indoor lighting into a backbone for information. The technology has reached maturity, with the first LiFi LED luminaire commercialized in 2016. Real life deployments with a variety of use cases, as well as staggering bandwidth improvements in the lab superior to 10 Gbps, hint to a luminous future for LiFi as a powerful complement or alternative to WiFi and 4G/5G.</description>
-    </item>
-    <item>
-      <title>Development of a Home Automation System Using Wireless Sensor/Actuator Nodes</title>
-      <link>https://arxiv.org/abs/1802.01955</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1802.01955</guid>
-      <pubDate>Mon, 05 Feb 2018 00:00:00 -0000</pubDate>
-      <description>This work presents the design and implementation of a wireless home monitoring and automation system consisting of wireless sensor/actuator nodes, wireless camera, and a home server. The low-cost wireless sensor/actuator node features temperature, light intensity and motion sensors, and actuator driver circuits for the control of motors, heaters, and lights. Server and client programs used to monitor and control the home were also developed. The home server receives and processes sensor readings, such as temperature and light intensity readings, and also transmits user commands to wireless nodes. The system provides ambient condition monitoring, graphing of sensor data, intrusion detection, automated device control, and video monitoring in order to achieve improved security and comfort in the home. In addition, users have the flexibility of determining sensor-actuator interaction at run-time. The developed system could also put the home in various configurable modes based on user requests, time or environmental cues.</description>
-    </item>
-    <item>
-      <title>Multilayer Network Planning - A Practical Perspective</title>
-      <link>https://arxiv.org/abs/1801.10417</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1801.10417</guid>
-      <pubDate>Wed, 31 Jan 2018 00:00:00 -0000</pubDate>
-      <description>The paper presents a pragmatic and practical multilayer network planning approach based on a candidate lightpath auxiliary graph model. The paper discusses, how this approach can be applied to offline network planning as well as dynamic planning and provisioning of services.</description>
     </item>
   </channel>
 </rss>

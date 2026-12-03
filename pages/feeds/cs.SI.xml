@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>An artist ranking system based on social media mining</title>
+      <link>http://arxiv.org/abs/2612.03582v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.03582v1</guid>
+      <pubDate>Wed, 02 Dec 2026 10:38:51 +0000</pubDate>
+      <description>Currently users on social media post their opinion and feelings about almost everything. This online behavior has led to numerous applications where social media data are used to measure public opinion in a similar way as a poll or a survey. In this paper, we will present an application of social media mining for the art market. To the best of our knowledge, this will be the first attempt to mine social media to extract quantitative and qualitative data for the art market. Although there are previous works on analyzing and predicting other markets, these methodologies cannot be applied directly to the art market. In our proposed methodology, artists will be treated as brands. That is, we will mine Twitter posts that mention specific artists' names and attempt to rank artists in a similar manner as brand equity and awareness would be measured. The particularities of the art market are considered mainly in the construction of a topic-specific user network where user expertise and influence is evaluated and later used to rank artists. The proposed ranking system is evaluated against two other available systems to identify the advantages it can offer.</description>
+    </item>
+    <item>
+      <title>Covers and Partitions: Overlapping Community Detection on Directed Graphs</title>
+      <link>http://arxiv.org/abs/2612.01791v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.01791v1</guid>
+      <pubDate>Tue, 01 Dec 2026 13:30:57 +0000</pubDate>
+      <description>Overlapping community detection allows a node to belong to several communities, and the additional memberships are expected to convey information that a partition cannot. Whether they do has seldom been tested, since overlapping methods have mostly been compared with one another. This paper compares seven overlapping methods with a partition baseline, Leiden, on the same directed graphs under one protocol for selecting settings, with accuracy measured chiefly by the Omega index. On planted graphs of 1,000 nodes and about 14 arcs per node, only OSLOM outscored the baseline on average over the graphs with planted overlap at low to moderate mixing. Once collapsed to one membership per node, its covers scored below the baseline on the LFR benchmark, so its advantage came entirely from the memberships it added. Yet OSLOM recovered fewer than half of the planted second memberships, and what set its covers apart from the others' was the precision of the overlap they reported, not its amount. The advantage persisted under a second generator but disappeared as overlapping nodes were given four and five memberships. With a third as many arcs per node, the baseline outscored all seven methods. At 50,000 nodes, ego-splitting overtook OSLOM, which was also the slowest method there. On two real directed networks scored against node metadata, the baseline again led under the Omega index. Edge weights lowered the mean accuracy of every method run with and without them, and OSLOM detected less overlap when it read them, even when every edge was given unit weight. An overlapping method should therefore be compared with a partition baseline under the same protocol, and preferred on grounds of accuracy only where it outscores that baseline.</description>
+    </item>
+    <item>
       <title>Exponential Family Random Graph Models with Endogenous Vertex Sets</title>
       <link>http://arxiv.org/abs/2611.39257v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.39257v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2010.01019</guid>
       <pubDate>Fri, 02 Oct 2020 00:00:00 -0000</pubDate>
       <description>There are several applications that benefit from a definition of centrality which is applicable to sets of vertices, rather than individual vertices. However, existing definitions might not be able to help us in answering several network analysis questions. In this paper, we study generalizing aggregation of centralities of individual vertices, to the centrality of the set consisting of these vertices. In particular, we propose exclusive betweenness centrality, defined as the number of shortest paths passing over exactly one of the vertices in the set, and discuss how this can be useful in determining the proper center of a network. We mathematically formulate the relationship between exclusive betweenness centrality and the existing notions of set centrality, and use this relation to present an exact algorithm for computing exclusive betweenness centrality. Since it is usually practically intractable to compute exact centrality scores for large real-world networks, we also present approximate algorithms for estimating exclusive betweenness centrality. In the end, we evaluate the empirical efficiency of exclusive betweenness centrality computation over several real-world networks. Moreover, we empirically study the correlations between exclusive betweenness centrality and the existing set centrality notions.</description>
-    </item>
-    <item>
-      <title>StratLearner: Learning a Strategy for Misinformation Prevention in Social Networks</title>
-      <link>https://arxiv.org/abs/2009.14337</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2009.14337</guid>
-      <pubDate>Tue, 29 Sep 2020 00:00:00 -0000</pubDate>
-      <description>Given a combinatorial optimization problem taking an input, can we learn a strategy to solve it from the examples of input-solution pairs without knowing its objective function? In this paper, we consider such a setting and study the misinformation prevention problem. Given the examples of attacker-protector pairs, our goal is to learn a strategy to compute protectors against future attackers, without the need of knowing the underlying diffusion model. To this end, we design a structured prediction framework, where the main idea is to parameterize the scoring function using random features constructed through distance functions on randomly sampled subgraphs, which leads to a kernelized scoring function with weights learnable via the large margin method. Evidenced by experiments, our method can produce near-optimal protectors without using any information of the diffusion model, and it outperforms other possible graph-based and learning-based methods by an evident margin.</description>
-    </item>
-    <item>
-      <title>Cyberbullying Detection with Fairness Constraints</title>
-      <link>https://arxiv.org/abs/2005.06625</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2005.06625</guid>
-      <pubDate>Tue, 29 Sep 2020 00:00:00 -0000</pubDate>
-      <description>Cyberbullying is a widespread adverse phenomenon among online social interactions in today's digital society. While numerous computational studies focus on enhancing the cyberbullying detection performance of machine learning algorithms, proposed models tend to carry and reinforce unintended social biases. In this study, we try to answer the research question of "Can we mitigate the unintended bias of cyberbullying detection models by guiding the model training with fairness constraints?". For this purpose, we propose a model training scheme that can employ fairness constraints and validate our approach with different datasets. We demonstrate that various types of unintended biases can be successfully mitigated without impairing the model quality. We believe our work contributes to the pursuit of unbiased, transparent, and ethical machine learning solutions for cyber-social health.</description>
     </item>
   </channel>
 </rss>
