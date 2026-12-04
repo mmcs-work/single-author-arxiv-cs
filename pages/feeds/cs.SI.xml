@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>What Aggregated Hyperlink Networks Hide: Recurring Reference Bundles in a 2013-2017 Reddit Archive</title>
+      <link>http://arxiv.org/abs/2612.05219v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.05219v1</guid>
+      <pubDate>Thu, 03 Dec 2026 08:20:46 +0000</pubDate>
+      <description>Aggregating hyperlinks by source and destination discards which destinations a post links together. We reconstructed 259,092 posts from the 2013--2017 SNAP Reddit body-link archive. Among 5,666 posts linking to two to five destinations in eligible source-quarters, we counted each occurrence of a pair after its first appearance in the same community and quarter, yielding 1,287 repeats. The count exceeded the reference mean by 271.54 when destinations could move between posts of different sizes, with post sizes and destination frequencies fixed within each source-quarter's seven-day blocks. Repetition of entire destination sets accounted for 87.55% of this excess. In an exploratory comparison that also fixed each destination's frequency at each post size, the excess fell to 21.12 and the share to 61.80%. A separate analysis followed 17,878 recurring pair-quarters across posts of all sizes in 337 communities. Relative to reordering whole sets within quarters and post sizes, observed normalized spans were shorter by 0.01663 when communities received equal weight and by 0.00058 when pair-quarters received equal weight. The magnitude of repeated grouping depended on which destination frequencies the exchanges preserved. The apparent timing of recurring pairs also depended on how communities and pair-quarters were weighted.</description>
+    </item>
+    <item>
+      <title>What Crosses Borders on Netflix? Origins, Markets, and Genre Signatures</title>
+      <link>http://arxiv.org/abs/2612.04986v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04986v1</guid>
+      <pubDate>Thu, 03 Dec 2026 04:56:41 +0000</pubDate>
+      <description>Global streaming platforms now shape which countries' content becomes visible abroad. A long-standing debate asks whether such platforms broaden cross-border exposure or repackage existing hierarchies. Prior work has compared national markets in aggregate or fit gravity models to bilateral flows, leaving open which titles travel from where to where. We answer this at the title level. Using nearly 440,000 weekly Netflix Top-10 entries from 94 markets over 236 weeks, we ask whether each title enters each foreign market's chart. These charts capture platform-mediated visibility, the joint result of catalog availability, audience demand, and algorithmic exposure. We report three findings. First, stable country baselines carry most of the predictive signal. The producing country matters most, the watching market less, and title content adds a modest but robust increment. Surprisingly, country-pair proximity, such as distance and shared language, adds little beyond these baselines, and this pattern replicates on Steam's game charts. Second, a few origin-genre combinations travel beyond what origin and genre separately predict. They are Korean drama and Japanese action and family films. Third, markets with strong domestic production respond differently. Korea and Japan receive fewer than half of foreign global hits, and those reaching Korea arrive nearly three weeks after their global debut. The United States and India receive about 70% of them within a week on average. Cross-border visibility on Netflix thus sits between the two views, structured by specific origin-genre signatures on top of a stable origin-and-consumer hierarchy.</description>
+    </item>
+    <item>
       <title>An artist ranking system based on social media mining</title>
       <link>http://arxiv.org/abs/2612.03582v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.03582v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2010.02791</guid>
       <pubDate>Tue, 06 Oct 2020 00:00:00 -0000</pubDate>
       <description>Graph-structured data commonly have node annotations. A popular approach for inference and learning involving annotated graphs is to incorporate annotations into a statistical model or algorithm. By contrast, we consider a more direct method named scotch-taping, in which the structural information in a graph and its node annotations are encoded as a factor graph. Specifically, we establish the mathematical basis of this method in the spectral framework.</description>
-    </item>
-    <item>
-      <title>Explaining the emergence of complex networks through log-normal fitness in a Euclidean node similarity space</title>
-      <link>https://arxiv.org/abs/1902.00336</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1902.00336</guid>
-      <pubDate>Tue, 06 Oct 2020 00:00:00 -0000</pubDate>
-      <description>Networks of disparate phenomena-- be it the global ecology, human social institutions, within the human brain, or in micro-scale protein interactions-- exhibit broadly consistent architectural features. To explain this, we propose a new theory where link probability is modelled by a log-normal node fitness (surface) factor and a latent Euclidean space-embedded node similarity (depth) factor. Modelling based on this theory considerably outperforms popular power-law fitness and hyperbolic geometry explanations across 110 networks. Importantly, the degree distributions of the model resemble power-laws at small densities and log-normal distributions at larger densities, posing a reconciliatory solution to the long-standing debate on the nature and existence of scale-free networks. Validating this theory, a surface factor inversion approach on an economic world city network and an fMRI connectome results in considerably more geometrically aligned nearest neighbour networks. This establishes new foundations from which to understand, analyse, deconstruct and interpret network phenomena.</description>
-    </item>
-    <item>
-      <title>Generalized Centrality Aggregation and Exclusive Centrality</title>
-      <link>https://arxiv.org/abs/2010.01019</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2010.01019</guid>
-      <pubDate>Fri, 02 Oct 2020 00:00:00 -0000</pubDate>
-      <description>There are several applications that benefit from a definition of centrality which is applicable to sets of vertices, rather than individual vertices. However, existing definitions might not be able to help us in answering several network analysis questions. In this paper, we study generalizing aggregation of centralities of individual vertices, to the centrality of the set consisting of these vertices. In particular, we propose exclusive betweenness centrality, defined as the number of shortest paths passing over exactly one of the vertices in the set, and discuss how this can be useful in determining the proper center of a network. We mathematically formulate the relationship between exclusive betweenness centrality and the existing notions of set centrality, and use this relation to present an exact algorithm for computing exclusive betweenness centrality. Since it is usually practically intractable to compute exact centrality scores for large real-world networks, we also present approximate algorithms for estimating exclusive betweenness centrality. In the end, we evaluate the empirical efficiency of exclusive betweenness centrality computation over several real-world networks. Moreover, we empirically study the correlations between exclusive betweenness centrality and the existing set centrality notions.</description>
     </item>
   </channel>
 </rss>

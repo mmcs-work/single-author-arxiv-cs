@@ -5,6 +5,76 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>An $Ω(n^{7/5})$ Randomized Query Lower Bound for Monotone Graph Properties</title>
+      <link>http://arxiv.org/abs/2612.06110v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.06110v1</guid>
+      <pubDate>Thu, 03 Dec 2026 17:25:29 +0000</pubDate>
+      <description>The randomized Aanderaa--Karp--Rosenberg conjecture, also referred to the Yao--Karp conjecture in the literature, asserts that every nontrivial monotone property $f$ of $n$-vertex graphs has bounded-error randomized query complexity $R(f)=Ω(n^2)$. In this note we prove that $R(f)=Ω(n^{7/5})$, which also gives $R_0(f)=Ω(n^{7/5})$ for zero-error randomized algorithms. This improves the prior Hajnal's $Ω(n^{4/3})$ lower bound for $R(f)$ and Chakrabarti and Khot's $Ω(n^{4/3}(\log n)^{1/3})$ lower bound for $R_0(f)$. Our argument first establishes the bound for monotone bipartite graph properties with balanced vertex partitions, then lifts the bipartite lower bound to general graphs. The proof relies on a transition between accepting and rejecting matrices to extract a positive certificate supported on low-degree rows, combined with a dual certificate and a probabilistic packing argument.</description>
+    </item>
+    <item>
+      <title>The Complexity of Computing Homology and Homotopy Groups of Finite Topological Spaces</title>
+      <link>http://arxiv.org/abs/2612.05892v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.05892v1</guid>
+      <pubDate>Thu, 03 Dec 2026 15:16:59 +0000</pubDate>
+      <description>We study the complexity of computing the homology and homotopy groups of finite topological spaces, which are equivalent to preorders or, in the $T_0$ case, to posets. Given the Hasse diagram of a poset $P$ and a degree $\ell\geq 2$, we show that for both $H_\ell(P)$ and $π_\ell(P)$, deciding nonvanishing is NP-hard and computing the rank is #P-hard, even when $P$ is $(\ell-1)$-connected. These hardness results extend to finite spaces given by a basis of the topology or a preorder digraph and to clique complexes of comparability graphs. Our proof provides a polynomial-time construction of a poset whose weak homotopy type encodes the satisfying assignments of a given CNF formula. For a formula $\varphi$ on $n\geq 3$ variables, the poset $P_\varphi$ is weakly equivalent to a bouquet of spheres in dimensions $n-1$ and $n$, with exactly one $(n-1)$-sphere for each satisfying assignment. Thus SAT reduces to computing $H_{n-1}(P_\varphi)$ or $π_{n-1}(P_\varphi)$. We also prove that computing homological dimension and connectivity is NP-hard and testing whether reduced homology vanishes throughout a prescribed range ($i\leq\ell$ or $i\geq\ell$) is coNP-hard when a simplicial complex is given by its facets or as the clique complex of a graph. This resolves open questions of Adamaszek and Stacho. Moreover, we derive hardness results for path and directed flag homology, Ext and Tor over posets, sheaf cohomology, cosheaf and Möbius homology, Betti tables, and Hochschild cohomology of incidence algebras.</description>
+    </item>
+    <item>
+      <title>New Perspectives on Depth-2 Linear Circuits</title>
+      <link>http://arxiv.org/abs/2612.05835v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.05835v1</guid>
+      <pubDate>Thu, 03 Dec 2026 14:46:07 +0000</pubDate>
+      <description>A compatibility test asks whether an array of one list is compatible, position by position, with an array of another. Orthogonal Vectors is one; the representation technique reduces subset sum and its generalizations to such tests. We propose depth-2 linear circuits, factorizations of the compatibility matrix in which each side acts alone and the sides meet at middle gates, as the framework for stating, limiting, and improving them. Our basic object is the full trade-off between the two degrees of a circuit, for every composition of the inputs. Size, degree, and running time are its readings; colored volume and pressure are a complete language to produce it; and the transfer theorems of Alman and Li and of the author's earlier work are special cases of one compiler. Every bound is automatically a uniform algorithm. We determine what the compatibility certificates of Randolph and Węgrzycki achieve for any relation and relate spectral lower bounds to these resources. For disjointness, we construct partition circuits with maximum degree $O(1.2^n)$ and size $O(2.296^n)$, improving $O(1.249^n)$ (with coefficients $0,\pm1$) and $O(2.370^n)$, and thus count orthogonal pairs among $N$ vectors of dimension $d$ in time $O(N\cdot1.2^d\log N)$. For generalized subset sum, we read known algorithms as certificate circuits run in two orders, find the best certificates for interval coefficient sets by a secant formula, and reduce Equal Partition and $[\pm2]$ Subset Balancing to a local quantity of the disjointness and partial match matrices, where any gain over certificates beats meet-in-the-middle. For partial match, Fredman and Volper's covering is optimal among certificates, but signed circuits beat it; this underlies the subset sum algorithm of Li and Ye, which we sharpen to time $O(2^{0.49998n})$. The same circuits solve $[\pm2]$ Subset Balancing in time $O^*(2^{(1-\varepsilon)n})$.</description>
+    </item>
+    <item>
+      <title>Hardness of the Bounded-Cost Dynamic Flow Problem in a Fixed Graph</title>
+      <link>http://arxiv.org/abs/2612.05707v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.05707v1</guid>
+      <pubDate>Thu, 03 Dec 2026 13:48:33 +0000</pubDate>
+      <description>The bounded-cost dynamic flow problem is defined on a dynamic network with arc costs, a single source, and a single sink. The goal is to determine whether a prescribed amount of flow can be sent from the source to the sink by a given deadline without exceeding a given cost budget. Klinz and Woeginger proved that this problem is NP-hard but left its computational complexity open when the underlying graph is fixed. We settle this open problem by proving that the bounded-cost dynamic flow problem is PP-hard even when the underlying graph is fixed.</description>
+    </item>
+    <item>
+      <title>One Helicity Flip and the Complexity of Gluon and Graviton Tree Amplitudes</title>
+      <link>http://arxiv.org/abs/2612.05160v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.05160v1</guid>
+      <pubDate>Thu, 03 Dec 2026 07:41:23 +0000</pubDate>
+      <description>With two negative helicities, a four-dimensional graviton tree reduces to a determinant and one gluon color component to a product. After one flip, the residue in each selected factorization channel is a product of two such trees. Summing over leg assignments yields a general permanent. Chiral collinear limits and color exchange recover it from the color- and helicity-summed squared gluon matrix element at fixed $\mathrm{SU}(N)$, $N\ge2$. Even on physical two-incoming open sets, these reductions exclude polynomial-size exact circuit families under $\mathrm{VNP}\not\subseteq\overline{\mathrm{VP}}$. Recent permanent bounds give explicit superpolynomial rates.</description>
+    </item>
+    <item>
+      <title>Average-Case Shellsort: Pass-Comparison Tradeoffs and Deterministic Construction</title>
+      <link>http://arxiv.org/abs/2612.04763v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04763v1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:30:34 +0000</pubDate>
+      <description>We study ordinary Shellsort with an input-independent decreasing gap table, charging all key comparisons. Let $A_p(n)$ be its minimum uniform-permutation mean among tables of at most $p$ passes. We construct an explicitly sampleable distribution showing, for an absolute constant $C$ and all $n\ge2$, $p\ge1$, \[ A_p(n)\le Cnp \bigl(n^3\lceil\log_2(2n)\rceil\bigr)^{1/(p+3/2)}. \] The construction combines prime gaps that reduce uncertainty on the original random input with a coprime suffix valid for each entrance state. A second-moment interface joins the phases without resampling their intermediate chains. A Frobenius bound pays the final insertion pass. In particular, at $p=\lfloor c\log n\rfloor$ the limiting mean coefficient is $O(ce^{3/c})$ for $0&lt;c\le1$, compared with the classical $Ω(ce^{1/c})$ lower bound. We also give a pointwise randomized-table bound $2^{58}np\,n^{4/(p+1/2)}$ for every fixed input. Separately, we approximate the complete mean of any legal table to additive error one deterministically in $\exp(n^{2/3+o(1)})$ time and polynomial space. The reduction uses coupled Boolean evaluations and the comparator-circuit pseudorandom generator of Cavalar and Lu. Enumerating our support then deterministically selects a table meeting the mean upper bound, up to additive two, when $p=O(\log n)$. Our companion manuscript independently establishes unrestricted average order $Θ(n\log n)$ and a subexponential deterministic construction; Du and Wan independently obtain the same optimal average order. The results here refine the pass-dependent bounds and improve the deterministic preprocessing guarantee. They do not determine the optimal general exponent or give a polynomial-time deterministic construction.</description>
+    </item>
+    <item>
+      <title>Tight Half-Duplex Communication Bounds with Adversary</title>
+      <link>http://arxiv.org/abs/2612.04697v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04697v1</guid>
+      <pubDate>Wed, 02 Dec 2026 22:34:04 +0000</pubDate>
+      <description>Half-duplex communication complexity with adversary was defined in [Hoover, K., Impagliazzo, R., Mihajlin, I., Smal, A.~V., Half-Duplex Communication Complexity, ISAAC 2018]. Half-duplex communication protocols generalize classical protocols defined by Andrew Yao in [Yao, A.~C.-C., Some Complexity Questions Related to Distributive Computing (Preliminary Report), STOC 1979]. We introduce \emph{ordered fooling sets} and prove that a function of half-duplex communication complexity with adversary~$d$ has no ordered fooling set larger than~$2^d$. Consequently, the half-duplex communication complexity with adversary of the $n$-bit equality ($\mathrm{EQ}_n$), disjointness ($\mathrm{DISJ}_n$), and greater-than ($\mathrm{GT}_n$) functions is $n + 1$ for all $n \ge 1$, improving the previously known $n/\log_2 2.5$ lower bounds for $\\mathrm{EQ}_n$ and $\mathrm{DISJ}_n$.</description>
+    </item>
+    <item>
+      <title>Huge Squares, Hot Tiles, Tiny Logs: $N\times N$ Squares from $O(\log^* N)$ Tile Types in the High-Temperature Two-Handed Assembly Model</title>
+      <link>http://arxiv.org/abs/2612.04664v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04664v1</guid>
+      <pubDate>Wed, 02 Dec 2026 21:45:57 +0000</pubDate>
+      <description>We describe an $O(\log^* N)$ tile-complexity construction for exact $N\times N$ squares in the two-handed assembly model, using nonnegative glue strengths and a single temperature $τ=16N$ that remains fixed throughout assembly. This improves the previous $O(2^{\log^* N})$ upper bound of Schweller, Winslow, and Wylie. Their construction uses two recursively generated square sizes: one supplies the planks of a high-temperature counter, and the other corrects its final height. Our modification uses copies of one recursive child square in two counting phases whose row heights differ by one. The phase lengths are encoded in numerical glue strengths, and an explicit parameter choice achieves every sufficiently large target size while respecting counter capacity. Sharing the child tile set changes the recursive cost from two smaller constructions per level to one, yielding the log-star bound. The assembly guarantee is shape-based where every producible assembly has a growth path to a terminal square of the prescribed size. As a consequence, finite connected shapes $S$ of sufficiently large Kolmogorov complexity $K_U(S)$ can be uniquely assembled at a suitable scale using $O(\log^* K_U(S))$ tile types, where $U$ is a fixed universal Turing machine. This paper provides an illustrated overview of the square construction and its consequence for scaled shapes. A companion full write-up and Lean formalization provide the detailed development of the square result.</description>
+    </item>
+    <item>
+      <title>Constant-Factor Hardness of Treewidth and Related Parameters</title>
+      <link>http://arxiv.org/abs/2612.04558v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04558v1</guid>
+      <pubDate>Wed, 02 Dec 2026 19:37:50 +0000</pubDate>
+      <description>We show that for every fixed $r&gt;1$, it is NP-hard to distinguish cubic bipartite graphs with treedepth and cutwidth at most $k$ from those with treewidth greater than $rk$. With a single reduction, we thus rule out a polynomial-time approximation algorithm within any constant factor for treewidth, pathwidth, treedepth, cutwidth, clique-width, rank-width, mim-width, sim-width, Minimum Linear Arrangement and Minimum Bisection, under P $\neq$ NP alone. The proof leverages OpenAI's hardness result for Uniform Sparsest Cut.</description>
+    </item>
+    <item>
+      <title>The parameterized diameter problem for permutation groups</title>
+      <link>http://arxiv.org/abs/2612.04549v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04549v1</guid>
+      <pubDate>Wed, 02 Dec 2026 19:33:27 +0000</pubDate>
+      <description>The diameter problem for permutation groups asks whether every element of a given permutation group that is specified by a set of generators is a product of at most $k$ generators. We consider the parameterized variant of this problem, where $k$ is the parameter. We show that the complementary problem, which asks whether some group element has length greater than $k$, is $\mathsf{A}[2]$-complete under fpt-reductions. Hardness already holds for elementary abelian groups of exponent two.</description>
+    </item>
+    <item>
       <title>Deterministic vs. randomized query complexity</title>
       <link>http://arxiv.org/abs/2612.04325v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.04325v1</guid>
@@ -6933,76 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2402.10627</guid>
       <pubDate>Fri, 16 Feb 2024 00:00:00 -0000</pubDate>
       <description>We present a reconfiguration analogue of alphabet reduction à la Dinur (J. ACM, 2007) and its applications. Given a binary constraint graph $G$ and its two satisfying assignments $ψ^\mathsf{ini}$ and $ψ^\mathsf{tar}$, the Maxmin Binary CSP Reconfiguration problem requests to transform $ψ^\mathsf{ini}$ into $ψ^\mathsf{tar}$ by repeatedly changing the value of a single vertex so that the minimum fraction of satisfied edges is maximized. We demonstrate a polynomial-time reduction from Maxmin Binary CSP Reconfiguration with arbitrarily large alphabet size $W \in \mathbb{N}$ to itself with universal alphabet size $W_0 \in \mathbb{N}$ such that 1. the perfect completeness is preserved, and 2. if any reconfiguration for the former violates $\varepsilon$-fraction of edges, then $Ω(\varepsilon)$-fraction of edges must be unsatisfied during any reconfiguration for the latter. The crux of its construction is the reconfigurability of Hadamard codes, which enables to reconfigure between a pair of codewords, while avoiding getting too close to the other codewords. Combining this alphabet reduction with gap amplification due to Ohsaka (SODA 2024), we are able to amplify the $1$ vs. $1-\varepsilon$ gap for arbitrarily small $\varepsilon \in (0,1)$ up to the $1$ vs. $1-\varepsilon_0$ for some universal $\varepsilon_0 \in (0,1)$ without blowing up the alphabet size. In particular, a $1$ vs. $1-\varepsilon_0$ gap version of Maxmin Binary CSP Reconfiguration with alphabet size $W_0$ is PSPACE-hard only assuming the Reconfiguration Inapproximability Hypothesis posed by Ohsaka (STACS 2023), whose gap parameter can be arbitrarily small. This may not be achieved only by gap amplification of Ohsaka, which makes the alphabet size gigantic depending on the gap value of the hypothesis.</description>
-    </item>
-    <item>
-      <title>A System-Dynamic Based Simulation and Bayesian Optimization for Inventory Management</title>
-      <link>https://arxiv.org/abs/2402.10975</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2402.10975</guid>
-      <pubDate>Thu, 15 Feb 2024 00:00:00 -0000</pubDate>
-      <description>Inventory management is a fundamental challenge in supply chain management. The challenge is compounded when the associated products have unpredictable demands. This study proposes an innovative optimization approach combining system-dynamic Monte-Carlo simulation and Bayesian optimization. The proposed algorithm is tested with a real-life, unpredictable demand dataset to find the optimal stock to meet the business objective. The findings show a considerable improvement in inventory policy. This information is helpful for supply chain analytics decision-making, which increases productivity and profitability. This study further adds sensitivity analysis, considering the variation in demand and expected output in profit percentage. This paper makes a substantial contribution by presenting a simple yet robust approach to addressing the fundamental difficulty of inventory management in a dynamic business environment.</description>
-    </item>
-    <item>
-      <title>An Algorithmic Meta Theorem for Homomorphism Indistinguishability</title>
-      <link>https://arxiv.org/abs/2402.08989</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2402.08989</guid>
-      <pubDate>Wed, 14 Feb 2024 00:00:00 -0000</pubDate>
-      <description>Two graphs $G$ and $H$ are homomorphism indistinguishable over a family of graphs $\mathcal{F}$ if for all graphs $F \in \mathcal{F}$ the number of homomorphisms from $F$ to $G$ is equal to the number of homomorphism from $F$ to $H$. Many natural equivalence relations comparing graphs such as (quantum) isomorphism, cospectrality, and logical equivalences can be characterised as homomorphism indistinguishability relations over various graph classes. For a fixed graph class $\mathcal{F}$, the decision problem HomInd($\mathcal{F}$) asks to determine whether two input graphs $G$ and $H$ are homomorphism indistinguishable over $\mathcal{F}$. The problem HomInd($\mathcal{F}$) is known to be decidable only for few graph classes $\mathcal{F}$. We show that HomInd($\mathcal{F}$) admits a randomised polynomial-time algorithm for every graph class $\mathcal{F}$ of bounded treewidth which is definable in counting monadic second-order logic CMSO2. Thereby, we give the first general algorithm for deciding homomorphism indistinguishability. This result extends to a version of HomInd where the graph class $\mathcal{F}$ is specified by a CMSO2-sentence and a bound $k$ on the treewidth, which are given as input. For fixed $k$, this problem is randomised fixed-parameter tractable. If $k$ is part of the input then it is coNP- and coW[1]-hard. Addressing a problem posed by Berkholz (2012), we show coNP-hardness by establishing that deciding indistinguishability under the $k$-dimensional Weisfeiler--Leman algorithm is coNP-hard when $k$ is part of the input.</description>
-    </item>
-    <item>
-      <title>An Efficient Algorithm for Unbalanced 1D Transportation</title>
-      <link>https://arxiv.org/abs/2311.17704</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2311.17704</guid>
-      <pubDate>Wed, 14 Feb 2024 00:00:00 -0000</pubDate>
-      <description>Optimal transport (OT) and unbalanced optimal transport (UOT) are central in many machine learning, statistics and engineering applications. 1D OT is easily solved, with complexity O(n log n), but no efficient algorithm was known for 1D UOT. We present a new approach that leverages the successive shortest path algorithm for the corresponding network flow problem. By employing a suitable representation, we bundle together multiple steps that do not change the cost of the shortest path. We prove that our algorithm solves 1D UOT in O(n log n), closing the gap.</description>
-    </item>
-    <item>
-      <title>Corrigendum: PLS is contained in PLC</title>
-      <link>https://arxiv.org/abs/2312.04051</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2312.04051</guid>
-      <pubDate>Tue, 13 Feb 2024 00:00:00 -0000</pubDate>
-      <description>Recently, Pasarkar, Papadimitriou, and Yannakakis (ITCS 2023) have introduced the new TFNP subclass called PLC that contains the class PPP; they also have proven that several search problems related to extremal combinatorial principles (e.g., Ramsey's theorem and the Sunflower lemma) belong to PLC. This short paper shows that the class PLC also contains PLS, a complexity class for TFNP problems that can be solved by a local search method. However, it is still open whether PLC contains the class PPA.</description>
-    </item>
-    <item>
-      <title>A Polynomial Time Algorithm for 3SAT</title>
-      <link>https://arxiv.org/abs/2406.08489</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2406.08489</guid>
-      <pubDate>Mon, 12 Feb 2024 00:00:00 -0000</pubDate>
-      <description>It is shown that any two clauses in an instance of 3SAT sharing the same terminal which is positive in one clause and negated in the other can imply a new clause composed of the remaining terms from both clauses. Clauses can also imply other clauses as long as all the terms in the implying clauses exist in the implied clause. It is shown an instance of 3SAT is unsatisfiable if and only if it can derive contradicting 1-terminal clauses in exponential time. It is further shown that these contradicting clauses can be implied with the aforementioned techniques without processing clauses of length 4 or greater, reducing the computation to polynomial time. Therefore there is a polynomial time algorithm that will produce contradicting 1-terminal clauses if and only if the instance of 3SAT is unsatisfiable. Since such an algorithm exists and 3SAT is NP-Complete, P = NP.</description>
-    </item>
-    <item>
-      <title>Simple inexpensive vertex and edge invariants distinguishing dataset strongly regular graphs</title>
-      <link>https://arxiv.org/abs/2402.04916</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2402.04916</guid>
-      <pubDate>Wed, 07 Feb 2024 00:00:00 -0000</pubDate>
-      <description>While standard Weisfeiler-Leman vertex labels are not able to distinguish even vertices of regular graphs, there is proposed and tested family of inexpensive polynomial time vertex and edge invariants, distinguishing much more difficult SRGs (strongly regular graphs), also often their vertices. Among 43717 SRGs from dataset by Edward Spence, proposed vertex invariants alone were able to distinguish all but 4 pairs of graphs, which were easily distinguished by further application of proposed edge invariants. Specifically, proposed vertex invariants are traces or sorted diagonals of $(A|_{N_a})^p$ adjacency matrix $A$ restricted to $N_a$ neighborhood of vertex $a$, already for $p=3$ distinguishing all SRGs from 6 out of 13 sets in this dataset, 8 if adding $p=4$. Proposed edge invariants are analogously traces or diagonals of powers of $\bar{A}_{ab,cd}=A_{ab} A_{ac} A_{bd}$, nonzero for $(a,b)$ being edges. As SRGs are considered the most difficult cases for graph isomorphism problem, such algebraic-combinatorial invariants bring hope that this problem is polynomial time.</description>
-    </item>
-    <item>
-      <title>Logical Equivalences, Homomorphism Indistinguishability, and Forbidden Minors</title>
-      <link>https://arxiv.org/abs/2302.11290</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2302.11290</guid>
-      <pubDate>Tue, 06 Feb 2024 00:00:00 -0000</pubDate>
-      <description>Two graphs $G$ and $H$ are homomorphism indistinguishable over a class of graphs $\mathcal{F}$ if for all graphs $F \in \mathcal{F}$ the number of homomorphisms from $F$ to $G$ is equal to the number of homomorphisms from $F$ to $H$. Many natural equivalence relations comparing graphs such as (quantum) isomorphism, spectral, and logical equivalences can be characterised as homomorphism indistinguishability relations over certain graph classes. Abstracting from the wealth of such instances, we show in this paper that equivalences w.r.t. any self-complementarity logic admitting a characterisation as homomorphism indistinguishability relation can be characterised by homomorphism indistinguishability over a minor-closed graph class. Self-complementarity is a mild property satisfied by most well-studied logics. This result follows from a correspondence between closure properties of a graph class and preservation properties of its homomorphism indistinguishability relation. Furthermore, we classify all graph classes which are in a sense finite (essentially profinite) and satisfy the maximality condition of being homomorphism distinguishing closed, i.e. adding any graph to the class strictly refines its homomorphism indistinguishability relation. Thereby, we answer various questions raised by Roberson (2022) on general properties of the homomorphism distinguishing closure.</description>
-    </item>
-    <item>
-      <title>Ruling Out Low-rank Matrix Multiplication Tensor Decompositions with Symmetries via SAT</title>
-      <link>https://arxiv.org/abs/2402.01011</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2402.01011</guid>
-      <pubDate>Thu, 01 Feb 2024 00:00:00 -0000</pubDate>
-      <description>We analyze rank decompositions of the $3\times 3$ matrix multiplication tensor over $\mathbb{Z}/2\mathbb{Z}$. We restrict our attention to decompositions of rank $\le 21$, as only those decompositions will yield an asymptotically faster algorithm for matrix multiplication than Strassen's algorithm. To reduce search space, we also require decompositions to have certain symmetries. Using Boolean SAT solvers, we show that under certain symmetries, such decompositions do not exist.</description>
-    </item>
-    <item>
-      <title>Randomized query composition and product distributions</title>
-      <link>https://arxiv.org/abs/2401.15352</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.15352</guid>
-      <pubDate>Sat, 27 Jan 2024 00:00:00 -0000</pubDate>
-      <description>Let R_eps denote randomized query complexity for error probability eps, and R:=R_{1/3}. In this work we investigate whether a perfect composition theorem R(f o g^n)=Omega(R(f).R(g)) holds for a relation f in {0,1}^n * S and a total inner function g:{0,1}^m \to {0, 1}. Let D^(prod) denote the maximum distributional query complexity with respect to any product (over variables) distribution. In this work we show the composition theorem R(f o g^n)=Omega(R(f).D^{prod}(g)) up to logarithmic factors. In light of the minimax theorem which states that R(g) is the maximum distributional complexity of g over any distribution, our result makes progress towards answering the composition question. We prove our result by means of a complexity measure R^(prod)_(eps) that we define for total Boolean functions. We show it to be equivalent (up to logarithmic factors) to the sabotage complexity measure RS() defined by Ben-David and Kothari (ICALP 2019): RS(g) = Theta(R^(prod)_(1/3)(g)) (up to log factors). We ask if our bound RS(g) = Omega(D^(prod)(g)) (up to log factors) is tight. We answer this question in the negative, by showing that for the NAND tree function, sabotage complexity is polynomially larger than D^(prod). Our proof yields an alternative and different derivation of the tight lower bound on the bounded error randomized query complexity of the NAND tree function (originally proved by Santha in 1985), which may be of independent interest. Our result gives an explicit polynomial separation between R and D^(prod) which, to our knowledge, was not known prior to our work.</description>
-    </item>
-    <item>
-      <title>On Some Complexity Results for Even Linear Languages</title>
-      <link>https://arxiv.org/abs/2401.14303</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.14303</guid>
-      <pubDate>Thu, 25 Jan 2024 00:00:00 -0000</pubDate>
-      <description>We deal with a normal form for context-free grammars, called Dyck normal form. This normal form is a syntactical restriction of the Chomsky normal form, in which the two nonterminals occurring on the right-hand side of a rule are paired nonterminals. This pairwise property, along with several other terminal rewriting conditions, makes it possible to define a homomorphism from Dyck words to words generated by a grammar in Dyck normal form. We prove that for each context-free language L, there exist an integer K and a homomorphism phi such that L=phi(D'_K), where D'_K is a subset of D_K and D_K is the one-sided Dyck language over K letters. As an application we give an alternative proof of the inclusion of the class of even linear languages in AC1.</description>
     </item>
   </channel>
 </rss>

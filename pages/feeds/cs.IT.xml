@@ -5,6 +5,41 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Quantum entropies violate classical entropy inequalities without entanglement</title>
+      <link>http://arxiv.org/abs/2612.06097v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.06097v1</guid>
+      <pubDate>Thu, 03 Dec 2026 17:18:57 +0000</pubDate>
+      <description>We show that there exist fully separable states whose entropy vectors cannot be approximated arbitrarily well by classical entropy vectors. We prove the separation by exhibiting a fully separable state that violates a balanced classical entropy inequality, disproving the conjecture of Cadney, Linden and Winter. One approach to proving the separation uses the relation between quantum conditioning and polymatroid duality: we show, by purification, that a classical violation of the formal dual of a balanced inequality gives a violation of the corresponding quantum-conditioned inequality, and that local Fourier measurements produce a fully separable realization with independent uniform classical registers. The violations of polymatroid duality of Kaced and Wu, Liu and Kang imply separations of the classical and fully separable entropy cones on six and five parties, respectively. We go further by exhibiting a family of states, consisting of mixtures of six product states on four classical bits and one qubit, violating the unconstrained Zhang--Yeung inequality conditioned on the qubit system. Such mixtures can be arbitrarily close in trace distance to a fully classical state, proving the existence of a classical entropy inequality whose violation can occur with even the faintest amount of quantumness without entanglement.</description>
+    </item>
+    <item>
+      <title>The Worst-Case Redundancy of Streaming Range Asymmetric Numeral Systems</title>
+      <link>http://arxiv.org/abs/2612.05965v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.05965v1</guid>
+      <pubDate>Thu, 03 Dec 2026 15:52:42 +0000</pubDate>
+      <description>We determine the largest possible redundancy of streaming range asymmetric numeral systems, an entropy coder used in several popular compression formats. Our result concerns the excess of the expected code length over the entropy of a memoryless source stemming from finite precision. The encoder keeps its integer state in a bounded window. We let $K$ denote the ratio of the lower end of this window to the sum of the integer symbol frequencies. For each $K$, we find the exact supremum of the mean redundancy over all alphabets and all sources whose probability distributions are implied by the frequencies. The supremum decreases quadratically in $1/K$, remarkably does not depend on the other parameters of the encoder, and is approached but never attained.</description>
+    </item>
+    <item>
+      <title>The Budget Decides the Drafter: Cross-Entropy Rates for Speculative Decoding</title>
+      <link>http://arxiv.org/abs/2612.04869v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04869v1</guid>
+      <pubDate>Thu, 03 Dec 2026 02:55:16 +0000</pubDate>
+      <description>Speculative decoding lets a small drafter propose tokens that a large target model verifies without changing its output distribution. Serving systems run one drafter at budgets from three-token chains to trees of hundreds of nodes, yet drafters are trained and compared with a single number. We show that the right number depends on the budget. A single draft token is accepted with a probability set by total variation, whereas a tree of $B$ draft nodes holding the drafter's most likely prefixes accepts about $\log B/C_T(q)$ tokens, with $C_T(q)$ the drafter's cross-entropy on the target's text. We prove this rate for dependent text. The budget also picks the protocol, with sampled chains at small budgets and trees at large ones, and the protocol sets how sharp the drafter should be. We set a drafter's sharpness by raising its probabilities to a power. Across thirteen drafters in three families, the best sharpness is higher for eight-token chains than for 256-node trees. With every choice fixed before testing, a sharpness calibrated for a 256-node tree costs under 1% more target calls on an eight-node tree than recalibrating, but 3% to 7% more on an eight-token sampled chain. On three larger Qwen3 and Gemma drafters, sharpness chosen from ten calibration responses cuts the tree's target calls on held-out responses by 10% to 14% over the untempered drafter. In vLLM with a Llama-3.2-1B draft model at temperature 1.5, sampled drafting runs 1.94 times faster than autoregressive decoding and default greedy drafting runs slower. Drafters should therefore be evaluated at their serving budget and tuned for its protocol.</description>
+    </item>
+    <item>
+      <title>Short-Packet Communication With Noisy Stop Feedback: Fundamental Bounds and Explicit Codes</title>
+      <link>http://arxiv.org/abs/2612.04737v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04737v1</guid>
+      <pubDate>Wed, 02 Dec 2026 23:15:31 +0000</pubDate>
+      <description>On a busy link, an extra round spent on one packet can delay the next. With noisy stop feedback, a false acknowledgment can lose a packet, and a missed one can keep the transmitter busy after decoding. We investigate the fundamental limits of communication with noisy stop feedback by deriving finite-blocklength converse and achievability bounds on mean transmitter service at a given packet error target and deadline. For the converse, hypothesis tests limit how often the receiver can make correct and incorrect decisions by each round, and the feedback law relates those decisions to when the transmitter stops. For achievability, we tighten random-coding bounds and construct explicit codes for binary-input additive white Gaussian noise and Rayleigh fading. The converse and random-coding bounds also cover burst timing offsets that are shared across a packet or drawn independently each round. At the tested operating points on the reference layouts, the quadratic-residue code falls between the converse and the random-coding bound on the binary-input Gaussian channel. In Rayleigh fading with known timing, the parity code's mean service is about 6 channel uses above the random-coding bound.</description>
+    </item>
+    <item>
+      <title>Systematizing Permutations for Binary Hamming and Extended Hamming Codes</title>
+      <link>http://arxiv.org/abs/2612.04713v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04713v1</guid>
+      <pubDate>Wed, 02 Dec 2026 22:52:24 +0000</pubDate>
+      <description>Parity-check matrices for binary Hamming and extended Hamming codes with columns arranged in lexicographic order provide a convenient mapping between syndrome and error location, but do not generally permit systematic encoding with the information bits occupying the first codeword positions. In this paper, we present column permutations that enable such systematic encoding and for which both the permutation and its inverse are easy to compute. In particular, we construct families of permutations based on Boolean functions and prove that they are systematizing for Hamming codes of length $2^m-1$ and extended Hamming codes of length $2^m$ for all $m \geq 3$. For these constructions, both the forward and inverse permutations admit Boolean circuits of size $Θ(m)$ and depth $Θ(\log \log m)$, and can be evaluated in software using $\mathcal{O}(\log m)$ word operations. We also describe how to adapt these permutations to shortened versions of the codes.</description>
+    </item>
+    <item>
       <title>LeanInfoTheory: A Lean 4 Library for Information Theory</title>
       <link>http://arxiv.org/abs/2612.03923v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.03923v1</guid>
@@ -6968,41 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2510.13532</guid>
       <pubDate>Tue, 23 Dec 2025 00:00:00 -0000</pubDate>
       <description>In this paper, we describe the necessary procedures for accurately simulating digital wireless communication systems operating in the mediumband, aimed at both beginners and experts. In the research literature, digital wireless communication systems are typically simulated in the discrete-time complex baseband domain, where pulse shaping, upconversion, mixing, carrier synchronization, and symbol timing synchronization are often ignored. These assumptions are indeed sufficient in most cases, but to capture the essence of communication in the mediumband, certain physical layer (PHY) operations should be simulated in detail. In this paper, we concisely describe how to simulate a mediumband wireless communication scenario from a single transmitter (TX) to a single receiver (RX) in MATLAB, elaborating the operation of key PHY subsystems. The approach described here ensures that the simulated system captures the delicate dynamics of mediumband wireless communication, including the effect of deep fading avoidance.</description>
-    </item>
-    <item>
-      <title>Practical Channel Estimation for Pinching-Antenna Systems: Serial vs. Parallel and Downlink vs. Uplink?</title>
-      <link>https://arxiv.org/abs/2509.02403</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2509.02403</guid>
-      <pubDate>Mon, 22 Dec 2025 00:00:00 -0000</pubDate>
-      <description>The practical channel estimation for pinching-antenna networks is investigated, in which an electromagnetic-compliant in-waveguide transmission model is exhibited, incorporating bidirectional power splitting, cumulative power leakage, and waveguide attenuation. Based on this model, the paper investigates two antenna activation protocols for channel estimation: a serial protocol based on one-by-one antenna activation and a parallel protocol utilizing a binary S-Matrix activation. The serial protocol is characterized by its superior numerical stability but a lack of array gain, whereas the parallel protocol theoretically offers array gain but suffers from severe performance degradation due to structural crosstalk from the non-orthogonal S-Matrix and ill-conditioning from cumulative leakage. Furthermore, the paper analyzes the fundamental commonalities and asymmetries between uplink and downlink channel estimation in pinching-antenna systems. Numerical results demonstrate that 1) in an ideal lossless model, the parallel protocol is superior to the serial protocol due to the array gain from simultaneous energy collection in uplink transmission; 2) in a practical model with physical losses, the serial protocol outperforms the parallel protocol, as the performance of the parallel protocol is degraded by the numerical instability from cumulative leakage, which outweighs the benefit of array gain; 3) For downlink channel estimation, the serial protocol is more suitable because its strategy of concentrating the entire power budget on one measurement, while the parallel protocol is more suitable for the uplink as it can make full use of array gain.</description>
-    </item>
-    <item>
-      <title>Copula Entropy: Theory and Applications</title>
-      <link>https://arxiv.org/abs/2512.18168</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.18168</guid>
-      <pubDate>Sat, 20 Dec 2025 00:00:00 -0000</pubDate>
-      <description>This is the monograph on the theory and applications of copula entropy (CE). This book first introduces the theory of CE, including its background, definition, theorems, properties, and estimation methods. The theoretical applications of CE to structure learning, association discovery, variable selection, causal discovery, system identification, time lag estimation, domain adaptation, multivariate normality test, copula hypothesis test, two-sample test, change point detection, and symmetry test are reviewed. The relationships between the theoretical applications and their connections to correlation and causality are discussed. The framework based on CE for measuring statistical independence and conditional independence is compared to the other similar ones. The advantages of CE based methodologies over the other comparable ones are evaluated with simulations. The mathematical generalizations of CE are reviewed. The real applications of CE to every branch of science and engineering are briefly introduced.</description>
-    </item>
-    <item>
-      <title>Constructions and bounds for subspace codes</title>
-      <link>https://arxiv.org/abs/2112.11766</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2112.11766</guid>
-      <pubDate>Sat, 20 Dec 2025 00:00:00 -0000</pubDate>
-      <description>Subspace codes are the $q$-analog of binary block codes in the Hamming metric. Here the codewords are vector spaces over a finite field. They have e.g. applications in random linear network coding, distributed storage, and cryptography. In this chapter we survey known constructions and upper bounds for subspace codes.</description>
-    </item>
-    <item>
-      <title>Divisible Codes</title>
-      <link>https://arxiv.org/abs/2112.11763</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2112.11763</guid>
-      <pubDate>Sat, 20 Dec 2025 00:00:00 -0000</pubDate>
-      <description>A linear code over $\mathbb{F}_q$ with the Hamming metric is called $Δ$-divisible if the weights of all codewords are divisible by $Δ$. They have been introduced by Harold Ward a few decades ago. Applications include subspace codes, partial spreads, vector space partitions, and distance optimal codes. The determination of the possible lengths of projective divisible codes is an interesting and comprehensive challenge.</description>
-    </item>
-    <item>
-      <title>Composable, unconditional security without a Quantum secret key: public broadcast channels and their conceptualizations, adaptive bit transmission rates, fidelity pruning under wiretaps</title>
-      <link>https://arxiv.org/abs/2512.19759</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.19759</guid>
-      <pubDate>Fri, 19 Dec 2025 00:00:00 -0000</pubDate>
-      <description>We examine public broadcast, forward conceptual, and backward conceptual, Quantum channels in the context of communication protocols that are independent of secret keys. Given research directions of interest previously identified in arXiv: 1804.01797, besides converse upper bounds on the bit transmission rate obtained by the author in recent work (arXiv: 2507.03035), additional possibilities remain, including: (1) determining whether aspects of QKD dependent protocols can be incorporated into steps of QKD independent protocols; (2) whether there would be any amplification to the Quantum-classical performance gap that Alice and Bob can exploit towards prospective Quantum advantage; (3) formulating the conditions under which secrecy and authentication can be simultaneously achieved. To characterize the conditions for which secrecy can be achieved with high probability, we argue that there not only exists suitable protocols which enable Alice and Bob to map into the authenticated space of bit codewords with high probability, but also that forward conceptual channels, through cascading, can significantly increase Eve's probability of false acceptance. Albeit the fact that secrecy, along with conceputalizations of the public broadcast channel, were initially discussed by Maurer for QKD dependent protocols, determining whether aspects of such protocols can be adapted for unconditional security without the use of a secret key is of great interest to explore. We demonstrate that Eve's error probability, through the cascading procedure, can be analyzed with the Holevo information under an optimal decoder. Furthermore, through post-processing of the outputs of a Completely Positive Trace Preserving (CPTP) map, we also demonstrate how to decrease Holevo sum quantities with data-processing and entropy-continuity bounds.</description>
     </item>
   </channel>
 </rss>

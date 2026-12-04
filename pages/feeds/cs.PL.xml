@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Towards Formalizing the Semantics of Lifting Argument Frames When Evaluating Remora Expressions</title>
+      <link>http://arxiv.org/abs/2612.05775v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.05775v1</guid>
+      <pubDate>Thu, 03 Dec 2026 14:17:12 +0000</pubDate>
+      <description>Based on APL, Remora is a rank-polymorphic language designed to simplify the task of writing efficient, GPU-aware code. As such, it avoids using iteration (including loops and recursion) by defining a "lifting" mechanism that automatically runs a function that expects an argument of a given dimension over all matching parts of a higher-dimension argument. In simple cases, this is straightforward; e.g., calling ABS on a vector performs an implicit MAP, so it returns a new vector with the absolute value of each of its elements. More generally, the exact mechanics of this lifting process are quite complicated, as they depend on all arguments to the function, which need only partially match in shape. In this paper, we describe a methodology that we follow to reason about the behavior of lifting primitive operations over compatible arguments.</description>
+    </item>
+    <item>
+      <title>Verifying RustCrypto's Fixsliced AES-128 in ACL2: An Aeneas Backend and an Executable MIR Semantics</title>
+      <link>http://arxiv.org/abs/2612.05755v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.05755v1</guid>
+      <pubDate>Thu, 03 Dec 2026 14:06:27 +0000</pubDate>
+      <description>Aeneas translates safe Rust programs into pure functional code by symbolically resolving borrows, with existing backends for F*, Rocq, HOL4, and Lean. We present an ACL2 backend for Aeneas, together with supporting changes to Aeneas and to its Rust front end Charon, and use it to verify a real-world cryptographic implementation: the RustCrypto project's 32-bit fixsliced AES-128, extracted essentially verbatim from the upstream crate. We prove that the extracted encryption and decryption functions, key schedule included, equal the existing ACL2 AES-128 specification for all keys and blocks, with every bounds check and assertion proven to pass. The proofs combine GL bit-blasting for bit-level facts about the bitsliced S-box and state packing with structured rewriting for the round ladders' mask and frame algebra, over fueled recursive models of the upstream loops. To reduce the trust placed in the unverified Rust-to-ACL2 translation chain, we also present an executable MIR semantics in ACL2 covering every operation the crate uses, with a loader for the compiled crate's MIR: the interpreter runs the same AES inside ACL2, reproduces the FIPS-197 vectors, and agrees with the same AES-128 specification on differential tests, independently of the Aeneas translation --- a step toward translation validation of the extraction.</description>
+    </item>
+    <item>
       <title>svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification and EDA</title>
       <link>http://arxiv.org/abs/2612.03431v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.03431v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1902.05464</guid>
       <pubDate>Thu, 14 Feb 2019 00:00:00 -0000</pubDate>
       <description>Our community believes that new domain-specific languages should be as general as possible to increase their impact. However, I argue in this essay that we should stop claiming generality for new domain-specific languages. More general domain-specific languages induce more boilerplate code. Moreover, domain-specific languages are co-developed with their applications in practice, and tend to be specific for these applications. Thus, I argue we should stop claiming generality in favor of documenting how domain-specific language based software development is beneficial to the overall software development process. The acceptance criteria for scientific literature should make the same shift: accepting good domain-specific language engineering practice, instead of the next language to rule them all.</description>
-    </item>
-    <item>
-      <title>Program Equivalence for Algebraic Effects via Modalities</title>
-      <link>https://arxiv.org/abs/1902.04645</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1902.04645</guid>
-      <pubDate>Tue, 12 Feb 2019 00:00:00 -0000</pubDate>
-      <description>This dissertation is concerned with the study of program equivalence and algebraic effects as they arise in the theory of programming languages. Algebraic effects represent impure behaviour in a functional programming language, such as input and output, exceptions, nondeterminism etc. all treated in a generic way. Program equivalence aims to identify which programs can be considered equal in some sense. This question has been studied for a long time but has only recently been extended to languages with algebraic effects, which are a newer development. Much work remains to be done in order to understand program equivalence in the presence of algebraic effects. In particular, there is no characterisation of contextual equivalence using a logic. We define a logic whose formulas express properties of higher-order programs with algebraic effects. We then investigate three notions of program equivalence for algebraic effects: logical equivalence induced by the aforementioned logic, applicative bisimilarity and contextual equivalence. For the programming language used in this dissertation, we prove that they all coincide. Therefore, the main novel contribution of the dissertation is defining the first logic for algebraic effects whose induced program equivalence coincides with contextual equivalence.</description>
-    </item>
-    <item>
-      <title>Doubly Bayesian Optimization</title>
-      <link>https://arxiv.org/abs/1812.04562</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1812.04562</guid>
-      <pubDate>Tue, 05 Feb 2019 00:00:00 -0000</pubDate>
-      <description>Probabilistic programming systems enable users to encode model structure and naturally reason about uncertainties, which can be leveraged towards improved Bayesian optimization (BO) methods. Here we present a probabilistic program embedding of BO that is capable of addressing main issues such as problematic domains (noisy, non-smooth, high-dimensional) and the neglected inner-optimization. Not only can we utilize programmable structure to incorporate domain knowledge to aid optimization, but dealing with uncertainties and implementing advanced BO techniques become trivial, crucial for use in practice (particularly for non-experts). We demonstrate the efficacy of the approach on optimization benchmarks and a real-world drug development scenario.</description>
     </item>
   </channel>
 </rss>

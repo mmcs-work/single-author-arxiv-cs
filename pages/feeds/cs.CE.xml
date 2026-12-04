@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Mechanized Verification of q-Pulse Rectifier Voltage Equations in ACL2(r): Certified Results and a Refined Roadmap</title>
+      <link>http://arxiv.org/abs/2612.05753v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.05753v1</guid>
+      <pubDate>Thu, 03 Dec 2026 14:05:46 +0000</pubDate>
+      <description>Closed-form expressions for the average and RMS output voltage of q-pulse rectifiers are usually quoted topology by topology. We mechanize in ACL2(r) the unified model of a companion paper, built on the sampling function Sa(x)=sin(x)/x: thirteen certified theorems give exact values of Sa, confirm a frequently misquoted three-phase bridge coefficient, expose an inconsistency in a published table row, and prove three semi-converter cross-checks. Most are instances of facts in the trigonometric library, and the circuits are ideal; we also locate the differentiability fact that the integral-based master theorem needs.</description>
+    </item>
+    <item>
+      <title>Mechanized Verification of Complex-to-Vector Derivations in a Three-Phase AC Machine Model</title>
+      <link>http://arxiv.org/abs/2612.05752v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.05752v1</guid>
+      <pubDate>Thu, 03 Dec 2026 14:05:26 +0000</pubDate>
+      <description>We use ACL2 and ACL2(r) as an independent proof checker for a chain of hand-derived algebraic steps in a vectorial reformulation of the classical complex-domain model of the symmetric three-phase AC machine (Leonhard, Control of Electrical Drives). Complex numbers and planar vectors are represented as pairs of ACL2 numbers; the few transcendental facts needed (Euler's formula, angle-difference identities) are isolated in an encapsulate. We mechanically prove the complex/dot/cross-product correspondences, the three-phase collapse lemma, the algebraic core of the space-vector angle, and a theorem that fixes the sign of the exponent in the torque equation, confirming an apparent sign error in the originally published derivation. A more general collapse lemma for an arbitrary root of w^2+w+1=0 is made unconditional in ACL2(r) by constructing e^(j2pi/3) from acl2-cosine/acl2-sine, and the hypothesis s3^2=3 used throughout is shown to be satisfiable there. The air-gap integral is not mechanized; we report how far an attempt got. All books are certified and publicly available.</description>
+    </item>
+    <item>
+      <title>When good fits give misleading forecasts in sequential inverse elasticity</title>
+      <link>http://arxiv.org/abs/2612.05329v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.05329v1</guid>
+      <pubDate>Thu, 03 Dec 2026 09:24:45 +0000</pubDate>
+      <description>Can displacements measured on part of a structure predict how an unobserved region will move under a new load? We forecast mean displacement over a hidden region under two test loads using sequential finite-element inference. The method compresses the displacement likelihood, propagates shared mechanical model errors into the forecast and estimates the effect of refining the posterior on the requested displacement. A camera conversion error can preserve visible motion in camera units while changing the physical forecast. On 40 simulated tubes, scale error changed the mean normalized visible residual from 0.999 to 1.004 and reduced uncalibrated coverage from 88.8% to zero. A simulated independent scale reading recovered 86.3% on a numerical recheck. On 48 simulated cantilever plates, isolated scale error used camera gains of 1.40 or $1/1.40$. Before interval calibration, marginal coverage was zero when the forecast assumed nominal scale and 92.7% with a simulated independent reading. The plate residual shifted modestly, but its paired confidence interval crossed the prespecified equivalence margin. Full finite-element solutions on tubes also verified distinct stiffness fields with similar visible measurement laws and different hidden responses, giving fixed-design risk bounds. On high-contrast tubes, adaptive refinement matched the mean forecast score of full variational inference with lower final fitting latency and lower interval coverage. On nominal plates, Laplace was faster and obtained better coverage than the transferred adaptive rule. These results separate improvements that can be obtained by refining the calculation from those that require a new physical measurement.</description>
+    </item>
+    <item>
       <title>Contract Rolls Change the Persistence Benchmark for Commodity Futures Forecasts</title>
       <link>http://arxiv.org/abs/2612.04031v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.04031v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/0910.0211</guid>
       <pubDate>Thu, 01 Oct 2009 00:00:00 -0000</pubDate>
       <description>This is not a new result. Purpose of this work is to describe a method to search the analytical expression of the general real solution of the two-dimensional Laplace differential equation. This thing is not easy to find in scientific literature and, if present, often it is justified with the assertion that an arbitrary analytic complex function is a solution of Laplace equation, so introducing the condition of complex-differentiability which is not really necessary for the existence of a real solution. The question of the knowledge of real exact solutions to Laplace equation is of great importance in science and engineering.</description>
-    </item>
-    <item>
-      <title>On the Relationship between Trading Network and WWW Network: A Preferential Attachment Perspective</title>
-      <link>https://arxiv.org/abs/0908.3280</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/0908.3280</guid>
-      <pubDate>Tue, 29 Sep 2009 00:00:00 -0000</pubDate>
-      <description>This paper describes the relationship between trading network and WWW network from preferential attachment mechanism perspective. This mechanism is known to be the underlying principle in the network evolution and has been incorporated to formulate two famous web pages ranking algorithms, PageRank and HITS. We point out the differences between trading network and WWW network in this mechanism, derive the formulation of HITS-based ranking algorithm for trading network as a direct consequence of the differences, and apply the same framework when deriving the formulation back to the HITS formulation that turns to become a technique to accelerate its convergences.</description>
-    </item>
-    <item>
-      <title>IRPF90: a programming environment for high performance computing</title>
-      <link>https://arxiv.org/abs/0909.5012</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/0909.5012</guid>
-      <pubDate>Mon, 28 Sep 2009 00:00:00 -0000</pubDate>
-      <description>IRPF90 is a Fortran programming environment which helps the development of large Fortran codes. In Fortran programs, the programmer has to focus on the order of the instructions: before using a variable, the programmer has to be sure that it has already been computed in all possible situations. For large codes, it is common source of error. In IRPF90 most of the order of instructions is handled by the pre-processor, and an automatic mechanism guarantees that every entity is built before being used. This mechanism relies on the {needs/needed by} relations between the entities, which are built automatically. Codes written with IRPF90 execute often faster than Fortran programs, are faster to write and easier to maintain.</description>
-    </item>
-    <item>
-      <title>Sequence-Length Requirement of Distance-Based Phylogeny Reconstruction: Breaking the Polynomial Barrier</title>
-      <link>https://arxiv.org/abs/0908.2061</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/0908.2061</guid>
-      <pubDate>Fri, 14 Aug 2009 00:00:00 -0000</pubDate>
-      <description>We introduce a new distance-based phylogeny reconstruction technique which provably achieves, at sufficiently short branch lengths, a polylogarithmic sequence-length requirement -- improving significantly over previous polynomial bounds for distance-based methods. The technique is based on an averaging procedure that implicitly reconstructs ancestral sequences. In the same token, we extend previous results on phase transitions in phylogeny reconstruction to general time-reversible models. More precisely, we show that in the so-called Kesten-Stigum zone (roughly, a region of the parameter space where ancestral sequences are well approximated by ``linear combinations'' of the observed sequences) sequences of length $\poly(\log n)$ suffice for reconstruction when branch lengths are discretized. Here $n$ is the number of extant species. Our results challenge, to some extent, the conventional wisdom that estimates of evolutionary distances alone carry significantly less information about phylogenies than full sequence datasets.</description>
     </item>
   </channel>
 </rss>

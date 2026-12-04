@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Huge Squares, Hot Tiles, Tiny Logs: $N\times N$ Squares from $O(\log^* N)$ Tile Types in the High-Temperature Two-Handed Assembly Model</title>
+      <link>http://arxiv.org/abs/2612.04664v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04664v1</guid>
+      <pubDate>Wed, 02 Dec 2026 21:45:57 +0000</pubDate>
+      <description>We describe an $O(\log^* N)$ tile-complexity construction for exact $N\times N$ squares in the two-handed assembly model, using nonnegative glue strengths and a single temperature $τ=16N$ that remains fixed throughout assembly. This improves the previous $O(2^{\log^* N})$ upper bound of Schweller, Winslow, and Wylie. Their construction uses two recursively generated square sizes: one supplies the planks of a high-temperature counter, and the other corrects its final height. Our modification uses copies of one recursive child square in two counting phases whose row heights differ by one. The phase lengths are encoded in numerical glue strengths, and an explicit parameter choice achieves every sufficiently large target size while respecting counter capacity. Sharing the child tile set changes the recursive cost from two smaller constructions per level to one, yielding the log-star bound. The assembly guarantee is shape-based where every producible assembly has a growth path to a terminal square of the prescribed size. As a consequence, finite connected shapes $S$ of sufficiently large Kolmogorov complexity $K_U(S)$ can be uniquely assembled at a suitable scale using $O(\log^* K_U(S))$ tile types, where $U$ is a fixed universal Turing machine. This paper provides an illustrated overview of the square construction and its consequence for scaled shapes. A companion full write-up and Lean formalization provide the detailed development of the square result.</description>
+    </item>
+    <item>
       <title>LLM-Compiled Wiki versus RAG for Classroom Question Answering</title>
       <link>http://arxiv.org/abs/2612.02851v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.02851v1</guid>

@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Two Paths to Core+</title>
+      <link>http://arxiv.org/abs/2612.06283v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.06283v1</guid>
+      <pubDate>Thu, 03 Dec 2026 18:54:12 +0000</pubDate>
+      <description>In this research note we give an intuitive explanation behind the definition of the recently proposed Core+ axiom. We begin with the established EJR+ axiom and show how it can be interpreted through the language of payment systems. We then identify two key aspects of the Core that separate it from EJR: heterogeneous satisfaction levels and payment caps. By adding one of these properties to the definition of EJR+, we recover the recently defined axioms of Bounded PAV Improvement and FJR+, respectively. Adding both recovers the definition of Core+. In this way we trace "two paths" from EJR+ to Core+, and unite a number of recent results in one framework. Furthermore, this framework elucidates the close connection between PAV score and satisfaction of Core, recovering the 2-approximation between Bounded PAV Improvement and Core, and the observation that they coincide on party-list profiles. We give a simple proof that the PAV rule satisfies Bounded PAV Improvement, and then explain how the rule needs to be modified to satisfy Core+, demonstrating that the harmonic entropy rule defined by Becker et al. is the natural generalization of PAV to capped payment systems. Finally, we introduce FJR-Exact, a family of rules that is modeled on the EJR-Exact family of rules, but designed to satisfy FJR+. We show that the FJR-GJCR, FJR-MES and RBG rules defined by Frank and Peters and Teh are closely connected to this family.</description>
+    </item>
+    <item>
+      <title>What Makes a Market Large?</title>
+      <link>http://arxiv.org/abs/2612.06241v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.06241v1</guid>
+      <pubDate>Thu, 03 Dec 2026 18:39:19 +0000</pubDate>
+      <description>We study how the design of supply constraints affects incentives in random assignment. When objects compete for shared resources, large capacities need not generate competition: an object may become scarce because other objects have exhausted the resources needed to supply it. Under polymatroid constraints, we identify the minimum positive marginal capacity as the relevant measure of market thickness and establish a tight condition under which generalized probabilistic serial makes truthful reporting a weakly dominant strategy for an agent with a given utility representation, regardless of the number and preferences of other agents. Beyond polymatroids, the choice of mechanism also matters. We introduce a uniform-budget equilibrium that yields a unique equilibrium allocation that is SD-efficient and SD-envy-free and identify a geometric condition on feasible supply under which sufficiently large capacities guarantee truthful reporting. Without suitable conditions on supply, gains from manipulation can remain bounded away from zero under every SD-efficient and SD-envy-free ordinal mechanism, even as capacities grow arbitrarily large. Our results have implications for the design of regional quotas and the allocation of shared resources. Small changes in the organization of supply can have disproportionately large effects on incentives. In one example, allowing the funding for a single seat to be used at either of two schools leads to an arbitrarily large improvement in the incentive guarantee while expanding allocation opportunities at fixed total funding.</description>
+    </item>
+    <item>
       <title>Characterizations of Sequential Scoring Rules in Rank Aggregation</title>
       <link>http://arxiv.org/abs/2612.04276v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.04276v1</guid>
@@ -31,6 +45,13 @@
       <guid isPermaLink="true">http://arxiv.org/abs/2612.02944v1</guid>
       <pubDate>Wed, 02 Dec 2026 00:52:57 +0000</pubDate>
       <description>In rational two-player games, draw each initial mixed strategy independently and uniformly from its simplex. Under continuous-time replicator dynamics, we compute the probability of convergence to a designated strict pure Nash equilibrium whenever either player has at most two strategies. With three strategies on the smaller side, a fixed game has a noncomputable basin probability. For some fixed m and every rational tolerance strictly between 0 and 1, no algorithm returns an interval of width at most that tolerance containing the basin probability for every rational 3-by-m game with a designated strict pure Nash equilibrium. We also obtain noncomputability in a fixed game whose only Nash equilibrium is strict and pure. For simultaneous exponential multiplicative weights, we exhibit a rational game with payoffs between -1 and 1, inclusive, and a strict pure Nash equilibrium whose basin probability is noncomputable for every computable step-size sequence with positive steps at most 1 and divergent sum. Synchronous pure best response with least-index tie-breaking gives exact rational basin probabilities.</description>
+    </item>
+    <item>
+      <title>Understanding Pandora's Rule: Why It Works and When It Works</title>
+      <link>http://arxiv.org/abs/2612.02097v2</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.02097v2</guid>
+      <pubDate>Tue, 01 Dec 2026 15:52:46 +0000</pubDate>
+      <description>We study when simple indices can solve complicated ordered search problems. We introduce a pairwise regret comparison method that explains Pandora's rule through the value of keeping later inspections optional. For bundle search, gross substitutes is necessary for a uniformly optimal index rule. Our rule ranks options by the gap between their reservation price and the value needed to improve the available bundle. Uniform optimality of this rule requires selection payoffs to equal the sum of selected values less a fixed bundle cost. Under this payoff, gross substitutes also guarantees optimality of our rule. Search priorities can reverse without changes in beliefs about unopened options. We extend the rule to a model combining bundle selection with overlapping inspection benefits or increasing net inspection costs. Finally, we derive static bundle demand from optimal search. Under deterministic cost growth, prices can change inspection order and hence the effective product quality entering demand.</description>
     </item>
     <item>
       <title>When Your Signal Matters to a Rival: Truthful Auctions with Interdependent Values</title>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2201.09297</guid>
       <pubDate>Sun, 23 Jan 2022 00:00:00 -0000</pubDate>
       <description>A major open problem in the area of infinite-duration games is to characterize winning conditions that are determined in finite-memory strategies. Infinite-duration games are usually studied over edge-colored graphs, with winning conditions that are defined in terms of sequences of colors. In this paper, we investigate a restricted class of finite-memory strategies called chromatic finite-memory strategies. While general finite-memory strategies operate with sequences of edges of a game graph, chromatic finite-memory strategies observe only colors of these edges. Recent results in this area show that studying finite-memory determinacy is more tractable when we restrict ourselves to chromatic strategies. On the other hand, as was shown by Le Roux (CiE 2020), determinacy in general finite-memory strategies implies determinacy in chromatic finite-memory strategies. Unfortunately, this result is quite inefficient in terms of the state complexity: to replace a winning strategy with few states of general memory, we might need much more states of chromatic memory. The goal of the present paper is to find out the exact state complexity of this transformation. For every winning condition and for every game graph with $n$ nodes we show the following: if this game graph has a winning strategy with $q$ states of general memory, then it also has a winning strategy with $(q + 1)^n$ states of chromatic memory. We also show that this bound is almost tight. For every $q$ and $n$, we construct a winning condition and a game graph with $n + O(1)$ nodes, where one can win with $q$ states of general memory, but not with $q^n - 1$ states of chromatic memory.</description>
-    </item>
-    <item>
-      <title>Dynamics of Bitcoin mining</title>
-      <link>https://arxiv.org/abs/2201.06072</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2201.06072</guid>
-      <pubDate>Wed, 19 Jan 2022 00:00:00 -0000</pubDate>
-      <description>What happens to mining when the Bitcoin price changes, when there are mining supply shocks, the price of energy changes, or hardware technology evolves? We give precise answers based on the technical forces and incentives in the system. We then build on these dynamics to consider value: what is the cost and purpose of mining, and is it worth it? Does it use too much energy, is it bad for the environment? Finally we extend our analysis to the long term: is mining economically feasible forever? What will the global hash rate be in 40 years? How is mining impacted by the limits of computation and energy? Is it physically sustainable in the long run? From first principles, we derive a fundamental scale-invariant feasibility constraint, which enables us to analyze the interlocking dynamics, find key invariants, and answer these questions mathematically.</description>
-    </item>
-    <item>
-      <title>How to make the toss fair in cricket?</title>
-      <link>https://arxiv.org/abs/2201.04767</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2201.04767</guid>
-      <pubDate>Thu, 13 Jan 2022 00:00:00 -0000</pubDate>
-      <description>In the sport of cricket, the side that wins the toss and has the first choice to bat or bowl can have an unfair or a critical advantage. The issue has been discussed by International Cricket Council committees, as well as several cricket experts. In this article, I outline a method to make the toss fair in cricket. The method is based on ideas from the academic fields of game theory and fair division.</description>
-    </item>
-    <item>
-      <title>Ranking Sets of Objects: The Complexity of Avoiding Impossibility Results</title>
-      <link>https://arxiv.org/abs/2104.05425</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2104.05425</guid>
-      <pubDate>Mon, 03 Jan 2022 00:00:00 -0000</pubDate>
-      <description>The problem of lifting a preference order on a set of objects to a preference order on a family of subsets of this set is a fundamental problem with a wide variety of applications in AI. The process is often guided by axioms postulating properties the lifted order should have. Well-known impossibility results by Kannai and Peleg and by Barberà and Pattanaik tell us that some desirable axioms - namely dominance and (strict) independence - are not jointly satisfiable for any linear order on the objects if all non-empty sets of objects are to be ordered. On the other hand, if not all non-empty sets of objects are to be ordered, the axioms are jointly satisfiable for all linear orders on the objects for some families of sets. Such families are very important for applications as they allow for the use of lifted orders, for example, in combinatorial voting. In this paper, we determine the computational complexity of recognizing such families. We show that it is $Π_2^p$-complete to decide for a given family of subsets whether dominance and independence or dominance and strict independence are jointly satisfiable for all linear orders on the objects if the lifted order needs to be total. Furthermore, we show that the problem remains coNP-complete if the lifted order can be incomplete. Additionally, we show that the complexity of these problem can increase exponentially if the family of sets is not given explicitly but via a succinct domain restriction. Finally, we show that it is NP-complete to decide for family of subsets whether dominance and independence or dominance and strict independence are jointly satisfiable for at least one linear orders on the objects.</description>
     </item>
   </channel>
 </rss>

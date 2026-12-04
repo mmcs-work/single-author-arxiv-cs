@@ -5,11 +5,67 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>A Formal Theory of Algebraic Field Extensions</title>
+      <link>http://arxiv.org/abs/2612.05741v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.05741v1</guid>
+      <pubDate>Thu, 03 Dec 2026 14:03:04 +0000</pubDate>
+      <description>We present an ACL2 theory of fields and finite dimensional field extensions. The primary challenge of this endeavor is the reification of certain metalogical concepts as logical objects. First, the analysis of towers of field extensions requires the representation of a field, which is normally defined as a pair of operations on a set, as an object of the first-order logic of ACL2. This is achieved for a class of fields that is general enough for our intended purposes, including algebraic number fields and finite fields. The construction is based on a large clique of mutually recursive functions pertaining to the operations on a field and its polynomial ring. Second, in anticipation of a planned formalization of Galois theory, which studies the automorphisms of a field extension as the elements of a group, we develop a scheme for representing field homomorphisms as ACL2 objects. While Galois theory has previously been formalized with other provers, a distinguishing contribution of this work is the solution of the reification problem, allowing this to be done in a first-order, quantifier-limited logic, resulting in a largely executable implementation.</description>
+    </item>
+    <item>
+      <title>A Formalization of Elementary Linear Algebra: Part III</title>
+      <link>http://arxiv.org/abs/2612.05738v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.05738v1</guid>
+      <pubDate>Thu, 03 Dec 2026 14:02:44 +0000</pubDate>
+      <description>This is the third installment of an exposition of an ACL2 theory of elementary linear algebra, addressing finite-dimensional vector spaces and linear transformations. Our formalization of these concepts is based on constrained functions. In particular, the notion of a vector space is formalized by an encapsulated set of functions representing space membership, vector addition, scalar multiplcation, etc., constrained to satisfy the usual axioms. The restriction to finite dimensions allows a close connection with the theory of matrices, which is the subject of Parts I and II. This in turn leads to constructive definitions of various concepts that are not usually defined constructively, such as linear independence and the inverse of a linear transformation. The computational nature of these definitions will be critical in future instantiations of the results of this paper, including applications to Galois theory and computational number theory.</description>
+    </item>
+    <item>
+      <title>The Takagi Function and the Maximum Span of Interval Edge-Colorings</title>
+      <link>http://arxiv.org/abs/2612.05310v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.05310v1</guid>
+      <pubDate>Thu, 03 Dec 2026 09:17:47 +0000</pubDate>
+      <description>Let $T$ denote the Takagi function and set $D(n) = \lceil nT(1/n)\rceil$. We prove that every interval-colorable simple graph $G$ on $n \geq 2$ vertices with at least one edge has maximum span $W(G) \leq W^*(n) := 2n-2-D(n)$, improving the classical bound $2n-4$ by an unbounded logarithmic term. At every even order $n$, equality is attained by $K_n$, resolving the complete-graph problem posed in 1990; at $n=2^q$, the maximum span is $2n-2-q$ and $K_n$ is the unique extremizer, with forced color multiplicities along the event path. At odd orders, the $n$-vertex maximum $M(n)$ satisfies $W^*(n)-1 \leq M(n) \leq W^*(n)$, and both values occur: $M(n)=W^*(n)$ for $n=2^j+1$ and $n=3\cdot 2^j+1$ ($j \geq 1$), while $M(11)=15=W^*(11)-1$. Our constructive proof packs regular prefix subdigraphs into a strict half-digraph via a two-pass vertex scan, yielding deterministic output-optimal $O(n^2)$-time constructions both for $K_n$ at even orders and for constant-zero-diagonal Latin squares attaining the maximum number $n-1-D(n)$ of nonzero symbols preserving a nonempty proper initial segment at every order $n \geq 1$. Finally, a periodic Takagi refinement determines the exact $K_{r+1}$-free maximum $(2-2/r)n-D(r)$ whenever $r \geq 2$, $n$ is even, and $r \mid 2n$, as well as the exact span $2(r-1)a-D(r)$ of every interval-colorable balanced complete $r$-partite graph $K_{a,\ldots,a}$.</description>
+    </item>
+    <item>
+      <title>Constant-Factor Hardness of Treewidth and Related Parameters</title>
+      <link>http://arxiv.org/abs/2612.04558v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04558v1</guid>
+      <pubDate>Wed, 02 Dec 2026 19:37:50 +0000</pubDate>
+      <description>We show that for every fixed $r&gt;1$, it is NP-hard to distinguish cubic bipartite graphs with treedepth and cutwidth at most $k$ from those with treewidth greater than $rk$. With a single reduction, we thus rule out a polynomial-time approximation algorithm within any constant factor for treewidth, pathwidth, treedepth, cutwidth, clique-width, rank-width, mim-width, sim-width, Minimum Linear Arrangement and Minimum Bisection, under P $\neq$ NP alone. The proof leverages OpenAI's hardness result for Uniform Sparsest Cut.</description>
+    </item>
+    <item>
+      <title>Deterministic Exact Matching in Subexponential Time</title>
+      <link>http://arxiv.org/abs/2612.04427v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04427v1</guid>
+      <pubDate>Wed, 02 Dec 2026 01:01:11 +0000</pubDate>
+      <description>In 1982 Papadimitriou and Yannakakis posed the Exact Matching problem: given a graph with red and blue edges and an integer $k$, decide whether it has a perfect matching with exactly $k$ red edges. Mulmuley, Vazirani, and Vazirani (1987) placed Exact Matching in $\mathrm{RNC} \subseteq \mathrm{RP}$, yet on general $n$-vertex graphs no deterministic $2^{o(n)}$-time algorithm was known before the November 2026 permanent lower bounds. On such graphs ($n \ge 2$) we give a deterministic algorithm running in time $2^{2^{K'(\log_2 n)^{3/4}}} = 2^{n^{o(1)}}$ ($K'&gt;0$) for Exact Matching (with witness recovery), and likewise (with $K'$ depending on $C$) for prescribed total weight with edge weights in $[-n^C, n^C]$ or prescribed label sum in any finite abelian group of order at most $n^C$ ($C&gt;0$). For low-degree integer polynomial identity testing (PIT) on arithmetic circuits over $\mathbb{Z}$ of encoding length at most $s \ge 2$ computing polynomials of total degree and coefficient bit-length at most $s$, the same method runs in deterministic time $2^{2^{K(\log_2 s)^{3/4}}} = 2^{s^{o(1)}}$ ($K&gt;0$). These bounds are based on the November 2026 permanent lower bound of Anthropic (formalized in Lean 4), or independently OpenAI; OpenAI's stronger bound sharpens the Exact Matching time to $2^{2^{O((\log_2 n)^{1/2}\log_2\log_2(n+2))}}$. Whereas Kabanets and Impagliazzo (2004) with division-free Pfaffians give deterministic time $2^{n^\varepsilon}$ per fixed $\varepsilon&gt;0$ from any superpolynomial permanent lower bound, our quantitative tradeoff and integral group-ring Pfaffian circuit sharpen this uniformly to $2^{n^{o(1)}}$ and extend it to arbitrary polynomial-order finite abelian groups. Taking the cited permanent lower bounds as input, Lean verifies test correctness, the matching reductions, witness recovery and the evaluation count; the running-time bounds are outside this verification.</description>
+    </item>
+    <item>
       <title>The Number of Threshold Functions of Ten Variables: Exact Enumeration by Cofactor Recursion and Certificate-Guided Pruning</title>
       <link>http://arxiv.org/abs/2612.02719v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.02719v1</guid>
       <pubDate>Tue, 01 Dec 2026 20:29:33 +0000</pubDate>
       <description>We compute the number of Boolean threshold functions of ten variables, A000609(10) = 4,728,660,917,276,019,846,718, the first new term of this sequence since 2006, together with 1,435,237,331,612 canonical threshold functions. The count rests on an exact cofactor recursion: a positive function $F = xA + B$ is threshold exactly when the weight cones of its cofactors intersect with a smaller threshold for A, a statement whose one direction dates to the min-max literal factor tree (MMLFT) synthesis method and whose weakest-variable form was published in 2023. Applied level by level, the recursion tests pairs of $(n-1)$-variable functions; every acceptance carries verified integer weights and every rejection a Farkas certificate. The key to n = 10 is certificate-guided pruning: each certificate learned for a cofactor A becomes a condition on B that cuts whole branches of an index trie, reducing about $1.9\times10^{14}$ candidate pairs to $1.1\times10^{13}$ and the computation from an estimated 4,750 A100-hours to 137 CPU node-hours. The result checks itself: the self-dual subtotal equals A000609(9) exactly. Along the way we release all 993,061,484 canonical threshold functions of nine variables with verified weights, reproduce every earlier term, independently confirm recent extensions of OEIS A109455 and library counts from the threshold-logic literature, and measure the original MMLFT rules and four LP-free extensions against this ground truth.</description>
+    </item>
+    <item>
+      <title>Cops and Robbers with Reversible Patrol: Minimum Capture Radius on Trees</title>
+      <link>http://arxiv.org/abs/2612.04414v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04414v1</guid>
+      <pubDate>Tue, 01 Dec 2026 18:05:09 +0000</pubDate>
+      <description>This paper studies a variant of the Cops and Robbers game in which the cop follows a fixed patrol, a walk on the graph chosen before the game starts, and may reverse its direction before each move. He captures the robber whenever the distance between them is at most $ρ$, a parameter fixed before the game starts. The robber knows the patrol and the cop's position, but not the chosen direction. The game is a modification of the game introduced by Chiarelli, Dorbec, Stojaković and Taranenko in 2026. We focus on trees and study two parameters: $\tildeρ(G)$, the minimum capture radius that guarantees the cop always catches the robber, and $\tildeρ_1(G)$, the minimum capture radius with which the cop wins with probability 1. After deriving upper and lower bounds, we obtain exact formulas for both parameters. Then we compare the two parameters and identify a class of trees for which $\tildeρ_1(G) = \tildeρ(G)$. Finally we present a linear-time algorithm that computes those parameters.</description>
+    </item>
+    <item>
+      <title>Clique-free partitions of square-free and diamond-free graphs</title>
+      <link>http://arxiv.org/abs/2612.04413v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04413v1</guid>
+      <pubDate>Tue, 01 Dec 2026 17:07:21 +0000</pubDate>
+      <description>How many parts are needed to partition a graph into induced subgraphs with no $r$-clique? We answer this question up to a linear bound for square- and diamond-free graphs with finitely many additional forbidden induced subgraphs. Such a bound exists exactly when one of the forbidden graphs is a block graph of clique number at most $r$. Chaniotis established the necessary condition. We prove sufficiency for lists by embedding a prescribed block graph or finding a vertex that can be colored last. If each vertex of the forbidden block graph belongs to at most two blocks, the list bound exceeds $\lceilω/(r-1)\rceil$ by at most a constant. For $r\ge3$, forbidding an induced chain of four $r$-cliques gives equality. We also allow diamonds by excluding a fixed book and a fixed induced $K_{2,t}$. When the book has at least three pages and $t\ge3$, a forbidden block graph gives a linear list bound precisely when its complement is a forest. Finally, we show that the Pollyanna question of Chudnovsky et al. for square- and diamond-free graphs reduces to prime graphs of radius two and vertex-connectivity at least $c\sqrt{|V(G)|}$ for any fixed $0&lt;c&lt;1/\sqrt{2}$.</description>
+    </item>
+    <item>
+      <title>Small Ramsey numbers in Lean</title>
+      <link>http://arxiv.org/abs/2612.04412v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04412v1</guid>
+      <pubDate>Tue, 01 Dec 2026 16:52:51 +0000</pubDate>
+      <description>We present a Lean 4 development, built on Mathlib, that proves the small two-colour Ramsey numbers $R(3,3)=6$, $R(3,4)=9$, $R(3,5)=14$, $R(4,4)=18$ and $R(3,3,3)=17$ from the definition, together with $R(3,6)=18$, which to our knowledge had not been formalized before - its upper bound is proved without any computer search, by a variant of Cariolaro's argument. We formalize the Graver-Yackel edge-counting method, which yields 131 non-trivial minimum-edge bounds for triangle-free graphs automatically, show that counting alone cannot prove $R(3,7) \le 23$, and formalize Graver and Yackel's proof of $R(3,7)=23$ except for its two long parts, which enter as explicit hypotheses. For lower bounds, a clique search with a machine-checked soundness proof lets the Lean kernel, using only Lean's three standard axioms, check seven published witness graphs on up to 58 vertices; compiled evaluation checks eleven more, on up to 173 vertices, including recent graphs found by AlphaEvolve. Finally, we record a series of inexpensive experiments aimed at improving published lower bounds, from sweeps of Cayley graphs to random geometric and Hermitian unital graphs. Although none succeeded, we report their scale and limits so that they need not be repeated blindly. All code and data are public.</description>
     </item>
     <item>
       <title>An Ore-type degree condition for packing independent transversals</title>
@@ -6947,62 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2309.04603</guid>
       <pubDate>Fri, 08 Sep 2023 00:00:00 -0000</pubDate>
       <description>We exhibit a 5-uniform hypergraph that has no polychromatic 3-coloring, but all its restricted subhypergraphs with edges of size at least 3 are 2-colorable. This disproves a bold conjecture of Keszegh and the author, and can be considered as the first step to understand polychromatic colorings of hereditary hypergraph families better since the seminal work of Berge. We also show that our method cannot give hypergraphs of arbitrary high uniformity, and mention some connections to panchromatic colorings.</description>
-    </item>
-    <item>
-      <title>On generalized corners and matrix multiplication</title>
-      <link>https://arxiv.org/abs/2309.03878</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.03878</guid>
-      <pubDate>Thu, 07 Sep 2023 00:00:00 -0000</pubDate>
-      <description>Suppose that $S \subseteq [n]^2$ contains no three points of the form $(x,y), (x,y+δ), (x+δ,y')$, where $δ\neq 0$. How big can $S$ be? Trivially, $n \le |S| \le n^2$. Slight improvements on these bounds are obtained from Shkredov's upper bound for the corners problem [Shk06], which shows that $|S| \le O(n^2/(\log \log n)^c)$ for some small $c &gt; 0$, and a construction due to Petrov [Pet23], which shows that $|S| \ge Ω(n \log n/\sqrt{\log \log n})$. Could it be that for all $\varepsilon &gt; 0$, $|S| \le O(n^{1+\varepsilon})$? We show that if so, this would rule out obtaining $ω= 2$ using a large family of abelian groups in the group-theoretic framework of Cohn, Kleinberg, Szegedy and Umans [CU03,CKSU05] (which is known to capture the best bounds on $ω$ to date), for which no barriers are currently known. Furthermore, an upper bound of $O(n^{4/3 - \varepsilon})$ for any fixed $\varepsilon &gt; 0$ would rule out a conjectured approach to obtain $ω= 2$ of [CKSU05]. Along the way, we encounter several problems that have much stronger constraints and that would already have these implications.</description>
-    </item>
-    <item>
-      <title>On the approximability of the burning number</title>
-      <link>https://arxiv.org/abs/2308.04390</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2308.04390</guid>
-      <pubDate>Wed, 06 Sep 2023 00:00:00 -0000</pubDate>
-      <description>The burning number of a graph $G$ is the smallest number $b$ such that the vertices of $G$ can be covered by balls of radii $0, 1, \dots, b-1$. As computing the burning number of a graph is known to be NP-hard, even on trees, it is natural to consider polynomial time approximation algorithms for the quantity. The best known approximation factor in the literature is $3$ for general graphs and $2$ for trees. In this note we give a $2/(1-e^{-2})+\varepsilon=2.313\dots$-approximation algorithm for the burning number of general graphs, and a PTAS for the burning number of trees and forests. Moreover, we show that computing a $(\frac53-\varepsilon)$-approximation of the burning number of a general graph $G$ is NP-hard.</description>
-    </item>
-    <item>
-      <title>Topologies for Error-Detecting Variable-Length Codes</title>
-      <link>https://arxiv.org/abs/2309.01997</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.01997</guid>
-      <pubDate>Tue, 05 Sep 2023 00:00:00 -0000</pubDate>
-      <description>Given a finite alphabet $A$, a quasi-metric $d$ over $A^*$, and a non-negative integer $k$, we introduce the relation $τ_{d,k}\subseteq A^*\times A^*$ such that $(x,y)\inτ_{d,k}$ holds whenever $d(x,y)\le k$. The error detection capability of variable-length codes is expressed in term of conditions over $τ_{d,k}$. With respect to the prefix metric, the factor one, and any quasi-metric associated with some free monoid (anti-)automorphism, we prove that one can decide whether a given regular variable-length code satisfies any of those error detection constraints.</description>
-    </item>
-    <item>
-      <title>The Three Tree Theorem</title>
-      <link>https://arxiv.org/abs/2309.01869</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.01869</guid>
-      <pubDate>Tue, 05 Sep 2023 00:00:00 -0000</pubDate>
-      <description>We prove that every 2-sphere graph different from a prism can be vertex 4-colored in such a way that all Kempe chains are forests. This implies the following three tree theorem: the arboricity of a discrete 2-sphere is 3. Moreover, the three trees can be chosen so that each hits every triangle. A consequence is a result of an exercise in the book of Bondy and Murty based on work of A. Frank, A. Gyarfas and C. Nash-Williams: the arboricity of a planar graph is less or equal than 3.</description>
-    </item>
-    <item>
-      <title>Directional movement of a collective of compassless automata on square lattice of width 2</title>
-      <link>https://arxiv.org/abs/2309.00292</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.00292</guid>
-      <pubDate>Fri, 01 Sep 2023 00:00:00 -0000</pubDate>
-      <description>We study the following problem: Can a collective of finite automata maintain directed movement on a two-dimensional integer lattice of width 2, where the elements (vertices) are anonymous? The automata do not distinguish between vertices based on their coordinates of direction (that means each automaton has no compass). We considered collectives consisting of an automaton and some pebbles, which are automata of the simplest form, whose positions are entirely determined by the automaton. We demonstrate that a collective of one automaton and a maximum of three pebbles cannot maintain a direction of movement on the lattice. However, a collective of one automaton and four pebbles can do so.</description>
-    </item>
-    <item>
-      <title>Forbidden patterns of graphs 12-representable by pattern-avoiding words</title>
-      <link>https://arxiv.org/abs/2308.15904</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2308.15904</guid>
-      <pubDate>Wed, 30 Aug 2023 00:00:00 -0000</pubDate>
-      <description>A graph $G = (\{1, 2, \ldots, n\}, E)$ is $12$-representable if there is a word $w$ over $\{1, 2, \ldots, n\}$ such that two vertices $i$ and $j$ with $i &lt; j$ are adjacent if and only if every $j$ occurs before every $i$ in $w$. These graphs have been shown to be equivalent to the complements of simple-triangle graphs. This equivalence provides a characterization in terms of forbidden patterns in vertex orderings as well as a polynomial-time recognition algorithm. The class of $12$-representable graphs was introduced by Jones et al. (2015) as a variant of word-representable graphs. A general research direction for word-representable graphs suggested by Kitaev and Lozin (2015) is to study graphs representable by some specific types of words. For instance, Gao, Kitaev, and Zhang (2017) and Mandelshtam (2019) investigated word-representable graphs represented by pattern-avoiding words. Following this research direction, this paper studies $12$-representable graphs represented by words that avoid a pattern $p$. Such graphs are trivial when $p$ is of length $2$. When $p = 111$, $121$, $231$, and $321$, the classes of such graphs are equivalent to well-known classes, such as trivially perfect graphs and bipartite permutation graphs. For the cases where $p = 123$, $132$, and $211$, this paper provides forbidden pattern characterizations.</description>
-    </item>
-    <item>
-      <title>Ranking and unranking bordered and unbordered words</title>
-      <link>https://arxiv.org/abs/2305.03000</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2305.03000</guid>
-      <pubDate>Mon, 28 Aug 2023 00:00:00 -0000</pubDate>
-      <description>A \emph{border} of a word $w$ is a word that is both a non-empty proper prefix and suffix of $w$. If $w$ has a border, then it is said to be \emph{bordered}; otherwise, it is said to be \emph{unbordered}. The main results of this paper are the first algorithms to rank and unrank length-$n$ bordered and unbordered words over a $k$-letter alphabet. We show that, under the unit-cost RAM model, ranking bordered and unbordered words can be done in $O(kn^3)$ time using $O(n)$ space, and unranking them can be done in $O(n^4k\log k)$ time using $O(n)$ space.</description>
-    </item>
-    <item>
-      <title>Maximizing Social Welfare Subject to Network Externalities: A Unifying Submodular Optimization Approach</title>
-      <link>https://arxiv.org/abs/2102.08915</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2102.08915</guid>
-      <pubDate>Sun, 27 Aug 2023 00:00:00 -0000</pubDate>
-      <description>We consider the problem of allocating multiple indivisible items to a set of networked agents to maximize the social welfare subject to network externalities. Here, the social welfare is given by the sum of agents' utilities and externalities capture the effect that one user of an item has on the item's value to others. We first provide a general formulation that captures some of the existing models as a special case. We then show that the social welfare maximization problem benefits some nice diminishing or increasing marginal return properties. That allows us to devise polynomial-time approximation algorithms using the Lovasz extension and multilinear extension of the objective functions. Our principled approach recovers or improves some of the existing algorithms and provides a simple and unifying framework for maximizing social welfare subject to network externalities.</description>
     </item>
   </channel>
 </rss>
