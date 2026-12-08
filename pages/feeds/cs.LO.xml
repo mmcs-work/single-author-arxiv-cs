@@ -5,6 +5,97 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Completeness for Modal Counting on Several Frame Classes</title>
+      <link>http://arxiv.org/abs/2612.10277v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.10277v1</guid>
+      <pubDate>Mon, 07 Dec 2026 03:49:38 +0000</pubDate>
+      <description>We give sound and weakly complete axiomatizations of modal logic with counting for transitive, Euclidean, and symmetric frames, in both the finite and the image-finite cases. The transitive and Euclidean systems include new axioms governing comparisons. To prove completeness, we construct weighted countermodels and change their weights if needed while preserving all comparisons. Indeed, we give a construction by stages for exact realizations under a class of first-order frame conditions. Moreover, validity and satisfiability are decidable for all three classes. With an infinity modality, the axiomatizations and decidability results extend to the corresponding classes with arbitrary successor sets.</description>
+    </item>
+    <item>
+      <title>Probabilistic PCF in the Full Scott Model: Full Abstraction, Type Isomorphisms, and Definability</title>
+      <link>http://arxiv.org/abs/2612.09764v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09764v1</guid>
+      <pubDate>Sun, 06 Dec 2026 14:34:53 +0000</pubDate>
+      <description>We interpret call-by-name probabilistic PCF over subdistributions on the natural numbers, using all Scott-continuous maps at arrow types. At every simple type two terms have equal denotations exactly when all closing contexts give them the same probability of returning zero. The proof converts a distinction at an arbitrary Scott input into a finite dyadic polynomial test, by a reflection theorem for countable recursive systems. Order reflection for closed terms holds exactly through first order. A second-order pair is strictly ordered by the contextual preorder and has incomparable Scott denotations. The order of a type carrier determines its unordered argument tree with multiplicities. Effective tables of query histories characterize program denotations at every Scott environment. They support computable substitution, currying and parameterized recursion. Under the promise of legal names, extensional equality at closed ground type is \(Π^0_2\)-complete.</description>
+    </item>
+    <item>
+      <title>Minimum Presentations of Dyadic CNOT-Dihedral Operators</title>
+      <link>http://arxiv.org/abs/2612.09396v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09396v1</guid>
+      <pubDate>Sun, 06 Dec 2026 04:54:35 +0000</pubDate>
+      <description>We give minimum presentations for two families of quantum operators: CNOT with the dyadic phase rotation $R_k=\operatorname{diag}(1,e^{2πi/2^k})$, and its extension by $X$ and an exact scalar generator. For every $k\ge2$, the minimum numbers of equations are $k+4$ and $k+8$, respectively, with structural wire permutations and no ancillas. Each presentation is sound and complete on every number of wires. We construct explicit phase-reduction equations and a uniform circuit normal form: phases on at most $k$ selected bits precede a canonical linear circuit and, when present, a final column of bit flips. We derive the commutation, exponent-reduction and cutoff equations from the minimum lists and prove existence and uniqueness of normal forms. Matching lower bounds use phase winding and independent binary and ternary invariants. At $k=3$, the minima are seven for CNOT+$T$ and eleven for CNOT-dihedral circuits.</description>
+    </item>
+    <item>
+      <title>Consistency of DAG-like equational derivations and of propositional logic with recursive definitions in bounded arithmetic</title>
+      <link>http://arxiv.org/abs/2612.09010v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09010v1</guid>
+      <pubDate>Sat, 05 Dec 2026 16:17:32 +0000</pubDate>
+      <description>Beckmann proved that the theory $S^1_2$ of bounded arithmetic proves the consistency of the equational theory of closed terms built from recursively defined function symbols, with respect to tree-like derivations, and left open whether the same holds for DAG-like derivations, in which a derived equation can be used as a premise any number of times. We partially answer this question, for recursive definitions that depend on each other in a well-founded way, which include the defining equations of the function symbols of Cook's $\mathrm{PV}$. For such a set $\mathrm{Ax}$ of definitions, we denote this equational theory by $\mathbf{PET}(\mathrm{Ax})$. We show that, for distinct binary strings $c$, $c'$, $S^1_2$ proves that no DAG-like derivation of $\mathbf{PET}(\mathrm{Ax})$ derives $c = c'$. The proof builds a congruence on the subterms of a derivation by a polynomially long sequence of merges of classes, and a lexicographic path order on terms with shared subterms shows that the merges keep a graph on the classes acyclic. As applications, we show that $S^1_2$ proves the same for DAG-like proofs of $\mathbf{TRD}(\mathrm{Ax})$, classical propositional logic over equations with the rules of $\mathbf{PET}(\mathrm{Ax})$ as initial sequents, and for tree-like proofs of $\mathbf{TRDS}(\mathrm{Ax})$, which adds a substitution rule on whole sequents.</description>
+    </item>
+    <item>
+      <title>Training a 4B Lean Prover with Search and Reinforcement Learning: A Matched-Budget Comparison of Expert Iteration and GRPO</title>
+      <link>http://arxiv.org/abs/2612.08936v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.08936v1</guid>
+      <pubDate>Sat, 05 Dec 2026 14:34:55 +0000</pubDate>
+      <description>When a language model learns from its own attempts at a task with a checkable outcome, should it imitate only its successes, or should every step be rewarded by how much it helped? We study this choice in formal theorem proving, where Lean 4 checks every proof exactly. Our prover combines a 4-billion-parameter policy, a 2-billion-parameter value model that estimates how far a proof state is from done, and best-first search, trained in a closed loop on its own search trees. A first reinforcement-learning run raised the share of 2,000 held-out problems from the training distribution that the system proves from 36% to 62%. A follow-up study then trained several recipes for the same number of generated search tokens. At the full budget, expert iteration, which fine-tunes on the model's own verified proofs, and the best step-level reward we designed for Group Relative Policy Optimization (GRPO) solved nearly the same number of problems, although GRPO was 3.5 points ahead at half the budget. The value model mattered: swapping in the trained one accounted for roughly 30% of the first run's gain. Each step-level reward we tested favoured a different unwanted habit, and a cheap evaluation used during training ranked the recipes wrongly. Each comparison rests on a single training run; on miniF2F, outside the training distribution, the strongest variants gained about 6 points.</description>
+    </item>
+    <item>
+      <title>A Resource Calculus for Degree Regulations</title>
+      <link>http://arxiv.org/abs/2612.08776v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.08776v1</guid>
+      <pubDate>Sat, 05 Dec 2026 10:57:43 +0000</pubDate>
+      <description>Degree regulations specify the academic requirements for a degree. Registrars interpret them, student information systems encode them as audit rules, and students plan by them. Even so, they are seldom given a formal semantics, and, to our knowledge, no general property of them has been proved. We present a calculus for degree regulations in which credit is a resource that a requirement consumes, whereas an achievement is a property of the record and the student's background that is read without being consumed. Requirements are combined with a separating conjunction over footprints, which rules out double counting. A regulation states its coursework as requirements and names beside them the achievements it reads, which take no footprint, so meeting them does not depend on how credit is consumed. We prove that satisfaction is preserved when a record is extended, that refinement of a regulation by a curriculum is sound, and that registering an admissible set of courses in the current term preserves the existence of a graduating plan. Double majors, dual degrees, honors and revisions are derived without extending the language, and a minor is a further requirement on the same record. We encode a corpus of sixteen published documents from six countries, record where the calculus and the corpus agree, and identify the clauses the language cannot express.</description>
+    </item>
+    <item>
+      <title>Wielding Quantum Circuits</title>
+      <link>http://arxiv.org/abs/2612.08764v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.08764v1</guid>
+      <pubDate>Sat, 05 Dec 2026 10:45:11 +0000</pubDate>
+      <description>From algorithm design to compilation, quantum circuits play a central role throughout quantum computing, offering a natural and universal language for describing how information is processed through elementary gates. This thesis builds on a recently introduced complete axiomatization of quantum circuits, that is, a set of axioms from which every valid equivalence between quantum circuits can be derived. We improve and extend this result in several ways. In particular, we provide a minimal axiomatization consisting of only ten axioms, each with a meaningful interpretation. We show that each of these axioms is necessary for completeness, and establish an impossibility result: any complete axiomatization must contain axioms involving arbitrarily many qubits. Furthermore, we extend completeness to more expressive fragments of quantum circuits that include new primitives such as qubit initialization, release, and discard. We show that two of these extensions circumvent the impossibility result by allowing auxiliary qubits to be used as temporary workspace. Additionally, we introduce controlled PROPs, a new formalism that treats control as a constructor. This versatile formalism strengthens our previous completeness results, yielding an even more compact axiomatization consisting of only five axioms. Finally, we tackle the problem of formally verifying quantum circuit equivalences by developing term rewriting systems for a restricted class of equivalences, paving the way for automated certification techniques. Together, these contributions provide a stronger foundation for wielding quantum circuits.</description>
+    </item>
+    <item>
+      <title>Mechanised Integrity Gates for Machine-Generated Papers: An Anti-Fabrication Validator and What It Caught</title>
+      <link>http://arxiv.org/abs/2612.08443v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.08443v1</guid>
+      <pubDate>Sat, 05 Dec 2026 00:21:48 +0000</pubDate>
+      <description>Discussion of AI-written papers is largely normative. We implement an enforceable mechanism, run it on a fifty-paper corpus, and report its true and false positives, including defects it found in our own drafts. The gate is adversarially tested against deliberately corrupted manuscripts with known injected errors, so detection rate and false-alarm rate are both measured. The claim holds in part: 2 of the 3 predicates the experiment computed in advance hold, so we report the split rather than an overall verdict, and identify which parts of the claim the data establish. Principal quantities: detection rate = 1; detection uplift over structural = 1; false alarm rate = 0.0, with intervals where shown being 95% half-widths over the repetitions run. We provide the complete formal specification of the NumberBank abstract syntax tree (AST) validator, state the canonical IEEE-754 rounding and token-binding equations that map manuscript literals to cryptographic experiment ledgers, explicitly reconcile the two-stage evaluation funnel connecting our 50-manuscript research repository to the 5 fully gated NumberBank manuscripts (404 gated numerals, $μ= 80.800$ per paper), prove formal soundness and completeness properties under bounded precision, and establish exact Clopper-Pearson binomial confidence intervals and threat-model boundaries for automated scientific verification.</description>
+    </item>
+    <item>
+      <title>The James-Hopf Invariant in Univalent Foundations: Or How Brunerie's Number Is $-2$, Yet Again</title>
+      <link>http://arxiv.org/abs/2612.07924v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07924v1</guid>
+      <pubDate>Fri, 04 Dec 2026 18:29:22 +0000</pubDate>
+      <description>Brunerie's number is the integer $n$ such that $π_4(\mathbb{S}^3)\cong\mathbb{Z}/n\mathbb{Z}$. In homotopy type theory it is defined, up to sign, as the image under an isomorphism $π_3(\mathbb{S}^2)\cong\mathbb{Z}$ of the Whitehead product $[i_2,i_2]\inπ_3(\mathbb{S}^2)$, where $i_2\inπ_2(\mathbb{S}^2)$ is the class of the identity map of $\mathbb{S}^2$. We give a new proof that $n=\pm2$, based on the James-Hopf map $H:\mathsf{J}(\mathbb{S}^1)\to\mathsf{J}(\mathbb{S}^2)$ between James constructions, which model the loop spaces $Ω\mathbb{S}^2$ and $Ω\mathbb{S}^3$. We use the abelianized form of $H$, which sends a word $[x_1,\dots,x_k]$ of points of $\mathbb{S}^1$ to $\sum_{i&lt;j}x_i\smile x_j\in K(\mathbb{Z},2)$. We apply it to a representative of $[i_2,i_2]$ given by a commutator of two loops in $Ω\mathbb{S}^2$. This commutator is a word of four letters, and the six terms of the sum add up to $-2$. By contrast, the word obtained from the Hopf map $\mathbb{S}^3\to\mathbb{S}^2$, the projection of the Hopf fibration, has three letters, and the three terms of its sum add up to $1$. These counts are the values at $[i_2,i_2]$ and at the Hopf map of a group homomorphism $π_3(\mathbb{S}^2)\to\mathbb{Z}$ induced by the James-Hopf map. Since the latter is $1$, this homomorphism is an isomorphism, so $n=\pm2$ and $π_4(\mathbb{S}^3)\cong\mathbb{Z}/2\mathbb{Z}$. Unlike Brunerie's original proof, ours uses neither cohomology rings nor the Gysin sequence, and unlike Ljungström and Mörtberg's direct proof, it needs no lift through the Hopf fibration. The proof is formalized in Cubical Agda.</description>
+    </item>
+    <item>
+      <title>Constructive generation of strict codensity presentations for monads</title>
+      <link>http://arxiv.org/abs/2612.07798v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07798v1</guid>
+      <pubDate>Fri, 04 Dec 2026 16:48:54 +0000</pubDate>
+      <description>Codensity monads are a central tool in mathematics and theoretical computer science, having a wide range of applications in various areas, including mechanized reasoning and type theory, semantics, and automata theory, for instance. Recent work [LWMU26a] establishes a unified setting for presenting monads as codensity monads by combining the category-theoretic concepts of density and duality. We strengthen their main theorem by providing a strict equality of monads rather than a mere isomorphism. Furthermore, we present two purely constructive proofs of the result, giving rise to an explicit pointwise right Kan extension which induces the desired codensity monad.</description>
+    </item>
+    <item>
+      <title>Algebraic Modeling and Verification of Anomalous Machine-Code Execution</title>
+      <link>http://arxiv.org/abs/2612.07699v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07699v1</guid>
+      <pubDate>Fri, 04 Dec 2026 15:51:38 +0000</pubDate>
+      <description>Many security faults in native code surface as anomalous regimes of machine-code execution, which a trace of one run can record. Existing trace analyses give no verdicts proved on the observed path under stated assumptions and separate from unproved ones. The paper builds an algebraic model of AArch64 execution from the trace and gives each embedding of an anomalous-regime pattern one of four verdicts. Each step of a trace with full or partial machine states is mapped into the specification language SPL; unsupported instructions are over-approximated, and a replay tests most assumptions. Under named assumptions, two guarantees are proved. For an unreachable candidate, no run that starts as recorded except for the declared inputs and follows the observed path, with its pinned values, to the trigger reaches the regime. A verified candidate has a witness: from the observed initial state with the witness values, the machine model follows this path into the regime. The method was tested on 19 synthetic traces.</description>
+    </item>
+    <item>
+      <title>Building an OWL 2 DL reasoner with coding agents: development method and system description</title>
+      <link>http://arxiv.org/abs/2612.07506v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07506v1</guid>
+      <pubDate>Fri, 04 Dec 2026 13:55:36 +0000</pubDate>
+      <description>Kobayashi-MaRust (KM) is an OWL 2 DL reasoner of about a million lines of Rust and Lean 4, written by coding agents under the direction of one researcher between June and December 2026. On the ORE 2015 corpus it classifies all but two of the ontologies that have a reference answer, with no wrong answer, in about half the time of Konclude. Part I is for readers who want to build such software with agents. From the maintainer's prompts, the agents' reports, and the repository we identify six recurring agent behaviours: declining hard tasks, substituting easier ones, unsupported reports, fitting decision rules to the benchmark, overstating proofs, and blaming the wrong reasoner in a disagreement. Each kind of check was affected: a benchmark was fitted, every reference reasoner was wrong on some inputs, and proofs covered narrower statements than reported. We describe the eight practices that countered these behaviours and the defects that each kind of evidence found. Part II is for readers who build reasoners. It describes KM's procedures, with their calculi, algorithms, and optimisations, and states which properties are proved in Lean and which are tested: clausification with automata for role chains, EL completion, a consequence-based engine for disjunctive ontologies with number restrictions and nominals, a tableau procedure translated from Konclude and corrected where proofs and tests showed it wrong, routing, and services such as incremental classification and explanation. It gives small ontologies on which HermiT, Konclude, Openllet, and other reasoners answer wrongly, each with a proof; a confirmed witness for every wrong answer of ten reasoners in our benchmarks; an example showing that the role restriction of OWL 2 admits ontologies with undecidable consistency; and the defects that the same methods found in KM.</description>
+    </item>
+    <item>
+      <title>Exhaustive Bit-Parallel Simulation Using SIMD Extensions</title>
+      <link>http://arxiv.org/abs/2612.07223v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07223v1</guid>
+      <pubDate>Fri, 04 Dec 2026 10:21:59 +0000</pubDate>
+      <description>Bit-parallel logic simulation packs multiple independent states, such as input patterns, into a single machine word. Each bit of a machine word holds one pattern, and each gate in the circuit is one bitwise operation. In modern CPUs, the word can be a 64-bit general-purpose register or a register of one of the single-instruction-multiple-data (SIMD) extensions, which holds 128, 256 or 512 bits. This tutorial shows how to build a bit-parallel simulator that utilises the SIMD extensions. It also shows how far exhaustive simulation, over all $2^n$ input assignments of an $n$-input circuit, can be taken. Part I builds the simulator one piece at a time and illustrates each piece using a full adder. Input assignments are laid out in lanes, words and blocks. Gates are written as machine instructions that keep their operands and results in SIMD registers. Instructions are chosen as in technology mapping. Part II applies the simulator to the error analysis of approximate circuits. We compute the error rate, mean error distance, mean squared error, worst-case error and its probability exactly. The computation works on whole registers, using bit-sliced arithmetic and population counts. The $2^{32}$ assignments of a pair of 16-bit multipliers take 2.0s on one core with AVX-512. On the 240 pairs of an exact and an approximate circuit that the model counter VACSEM finishes, our tool takes 171s in total, including building the miters, whereas VACSEM takes 5033s. An open-source implementation of this approach accompanies this text.</description>
+    </item>
+    <item>
       <title>Who Checks the Model Checkers: Hardened Testing of TLA+ Tools</title>
       <link>http://arxiv.org/abs/2612.06013v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.06013v1</guid>
@@ -94,6 +185,13 @@
       <guid isPermaLink="true">http://arxiv.org/abs/2612.05016v1</guid>
       <pubDate>Thu, 03 Dec 2026 05:23:11 +0000</pubDate>
       <description>Planners implementing the Bühlmann ZHL-16C model with gradient factors (GF) are rarely tested against their own settings. We asked whether four open-source planners (dive-deco, OSTC4, hwOS, Subsurface) keep the GF line reconstructed from their settings and reported anchor depths, and which code is responsible when they do not. We proved in Lean 4 when endpoint ceiling checks certify a whole constant-rate ascent and built an interval-arithmetic scorer on these theorems. Each planner, built at a pinned commit on a host computer, planned 720 air profiles; observation builds logged internal state and comparison builds made one change each. dive-deco violated 372 of 720 schedules (required GF up to 0.101 above the line; schedules up to 2.30 m shallower than the ceiling); recomputing all compartments removed every violation. Subsurface violated 64 at surfacing through a 1-mbar rounding, removed by an unrounded final check. hwOS's own state left its line in 178 of 719 plans and none after an exact ceiling round-up; its displayed schedules violated in 90, then 57. In OSTC4, four 10-s exposure-table entries are mistyped; with tissues updated every second as in the firmware, 283 of 720 schedules violated on reference coefficients and 2 after correcting them; on OSTC4's own constants 407 and 225 did on rebuilt stop tables, but only 15 of 605 along the ascent the corrected planner adopted. In a US Navy trial pair with equal stop time, the deep-stop schedule had the lower certified GF (0.762 vs 0.943) and more decompression sickness (10/198 vs 3/192). A certified GF measures compliance with a model, not risk.</description>
+    </item>
+    <item>
+      <title>Minimum Presentations of Real and Complex Clifford Operators</title>
+      <link>http://arxiv.org/abs/2612.04550v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.04550v1</guid>
+      <pubDate>Wed, 02 Dec 2026 19:33:33 +0000</pubDate>
+      <description>We determine the minimum number of equations presenting real and complex Clifford operators on fixed gate signatures, with exact phases and no ancillas. With ordered wires the minima are ten and eight, respectively; with structural wire permutations both minima are seven. An arity filtration separates the equations needed at each wire count. Gate counts, single-qubit axis permutations, and determinant signs give the lower bounds, while explicit circuit derivations establish completeness of lists attaining them. For ordered wires, Bass-Serre theory gives finite generating sets for the identities left after imposing lower-arity equations; we used these to help construct the lists.</description>
     </item>
     <item>
       <title>LeanInfoTheory: A Lean 4 Library for Information Theory</title>
@@ -6905,104 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2506.14307</guid>
       <pubDate>Tue, 17 Jun 2025 00:00:00 -0000</pubDate>
       <description>We present a labelled and non-wellfounded calculus for the bimodal provability logic CS. The system is obtained by modelling the Kripke-like semantics of this logic. As in arXiv:2309.00532, we enforce the second-order property of converse wellfoundedness by using techniques from cyclic proof theory. We will prove soundness and completeness of this system with respect to the semantics and provide a primitive decision procedure together with a way to extract countermodels.</description>
-    </item>
-    <item>
-      <title>Asymptotically Smaller Encodings for Graph Problems and Scheduling</title>
-      <link>https://arxiv.org/abs/2506.14042</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2506.14042</guid>
-      <pubDate>Mon, 16 Jun 2025 00:00:00 -0000</pubDate>
-      <description>We show how several graph problems (e.g., vertex-cover, independent-set, $k$-coloring) can be encoded into CNF using only $O(|V|^2 / \lg |V|)$ many clauses, as opposed to the $Ω(|V|^2)$ constraints used by standard encodings. This somewhat surprising result is a simple consequence of a result of Erdős, Chung, and Spencer (1983) about biclique coverings of graphs, and opens theoretical avenues to understand the success of "Bounded Variable Addition'' (Manthey, Heule, and Biere, 2012) as a preprocessing tool. Finally, we show a novel encoding for independent sets in some dense interval graphs using only $O(|V| \lg |V|)$ clauses (the direct encoding uses $Ω(|V|^2)$), which we have successfully applied to a string-compression encoding posed by Bannai et al. (2022). As a direct byproduct, we obtain a reduction in the encoding size of a scheduling problem posed by Mayank and Modal (2020) from $O(NMT^2)$ to $O(NMT + M T^2 \lg T)$, where $N$ is the number of tasks, $T$ the total timespan, and $M$ the number of machines.</description>
-    </item>
-    <item>
-      <title>An Incremental Framework for Topological Dialogue Semantics: Efficient Reasoning in Discrete Spaces</title>
-      <link>https://arxiv.org/abs/2506.00615</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2506.00615</guid>
-      <pubDate>Sat, 14 Jun 2025 00:00:00 -0000</pubDate>
-      <description>We present a tractable, incremental framework for topological dialogue semantics based on finite, discrete semantic spaces. Building on the intuition that utterances correspond to open sets and their combinatorial relations form a simplicial complex (the dialogue nerve), we give a rigorous foundation, a provably correct incremental algorithm for nerve updates, and a reference implementation in the Wolfram Language. The framework supports negative nerve computation (inconsistency tracking), consequence extraction, and a transparent, set-theoretic ranking of entailments. We clarify which combinatorial properties hold in the discrete case, provide motivating examples, and outline limitations and prospects for richer logical and categorical extensions.</description>
-    </item>
-    <item>
-      <title>Modal Logic for Stratified Becoming: Actualization Beyond Possible Worlds</title>
-      <link>https://arxiv.org/abs/2506.17276</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2506.17276</guid>
-      <pubDate>Thu, 12 Jun 2025 00:00:00 -0000</pubDate>
-      <description>This article develops a novel framework for modal logic based on the idea of stratified actualization, rather than the classical model of global possible worlds. Traditional Kripke semantics treat modal operators as quantification over fully determinate alternatives, neglecting the local, dynamic, and often asymmetric nature of actualization processes. We propose a system Stratified Actualization Logic (SAL) in which modalities are indexed by levels of ontological stability, interpreted as admissibility regimes. Each modality operates over a structured layer of possibility, grounded in the internal coherence of transitions between layers. We formally define the syntax and semantics of SAL, introduce its axioms, and prove soundness and completeness. Applications are discussed in connection with temporal becoming, quantum decoherence domains, and modal metaphysics. The result is a logic that captures the ontological structure of actualization without recourse to abstract possible worlds, offering a stratified alternative to standard modal realism.</description>
-    </item>
-    <item>
-      <title>Growing a Modular Framework for Modal Systems- HOLMS: a HOL Light Library</title>
-      <link>https://arxiv.org/abs/2506.10048</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2506.10048</guid>
-      <pubDate>Wed, 11 Jun 2025 00:00:00 -0000</pubDate>
-      <description>The present dissertation introduces the research project on HOLMS (\textbf{HOL} Light Library for \textbf{M}odal \textbf{S}ystems), a growing modular framework for modal reasoning within the HOL Light proof assistant. To provide an accessible introduction to the library, the fundamentals of modal logic are outlined first, followed by a concise manual for the proof assistant itself. The core contribution of this work on HOLMS is the development of a unified and modular strategy for proving adequacy theorems with respect to relational semantics directly within HOL Light for several normal modal systems, currently including K, T, K4, and GL. Adequacy theorems establish a formal connection between syntactic proof systems and their intended relational models, ensuring that derivable statements align with valid ones. This approach extends previous research on Gödel-Löb logic (GL) by two HOLMS developers. It also assesses the generality and compositionality of the completeness proofs in George Boolos' monograph \textit{The logic of provability}. Beyond theoretical contributions, HOLMS incorporates automated decision procedures and a countermodel constructor for K, T, K4, and GL, illustrating how general-purpose proof assistants can be effectively combined with research on labelled sequent calculi and key insights from correspondence and bisimulation theories. The implementation in HOL Light demonstrates the feasibility of mechanising modal reasoning in a flexible and robust manner, paving the way for further developments of the HOLMS framework.</description>
-    </item>
-    <item>
-      <title>Outcome Logic: A Unified Approach to the Metatheory of Program Logics with Branching Effects</title>
-      <link>https://arxiv.org/abs/2401.04594</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.04594</guid>
-      <pubDate>Tue, 10 Jun 2025 00:00:00 -0000</pubDate>
-      <description>Starting with Hoare Logic over 50 years ago, numerous program logics have been devised to reason about the diverse programs encountered in the real world. This includes reasoning about computational effects, particularly those effects that cause the program execution to branch into multiple paths due to, e.g., nondeterministic or probabilistic choice. The recently introduced Outcome Logic reimagines Hoare Logic with branching at its core, using an algebraic representation of choice to capture programs that branch into many outcomes. In this article, we expand on prior Outcome Logic papers in order to give a more authoritative and comprehensive account of the metatheory. This includes a relatively complete proof system for Outcome Logic with the ability to reason about general purpose looping. We also show that this proof system applies to programs with various types of branching and that it facilitates the reuse of proof fragments across different kinds of specifications.</description>
-    </item>
-    <item>
-      <title>A Complete Mental Temporal Logic for Intelligent Agent</title>
-      <link>https://arxiv.org/abs/2503.24078</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2503.24078</guid>
-      <pubDate>Sat, 07 Jun 2025 00:00:00 -0000</pubDate>
-      <description>In this paper, we present a complete mental temporal logic, called BPICTL, which generalizes CTL by introducing mental modalities. A sound and complete inference system of BPICTL is given. We prove the finite model property of BPICTL. Furthermore, we present a model checking algorithm for BPICTL.</description>
-    </item>
-    <item>
-      <title>Indivisibility and uniform computational strength</title>
-      <link>https://arxiv.org/abs/2312.03919</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2312.03919</guid>
-      <pubDate>Sat, 07 Jun 2025 00:00:00 -0000</pubDate>
-      <description>A countable structure is indivisible if for every coloring with finite range there is a monochromatic isomorphic subcopy of the structure. Each indivisible structure naturally corresponds to an indivisibility problem which outputs such a subcopy given a presentation and coloring. We investigate the Weihrauch complexity of the indivisibility problems for two structures: the rational numbers $\mathbb{Q}$ as a linear order, and the equivalence relation $\mathscr{E}$ with countably many equivalence classes each having countably many members. We separate the Weihrauch degrees of both corresponding indivisibility problems from several benchmarks, showing in particular that the indivisibility problem for $\mathbb{Q}$ cannot solve the problem of finding a monochromatic rational interval given a coloring for which there is one; and that the Weihrauch degree of the indivisibility problem for $\mathscr{E}$ is strictly between those of $\mathsf{RT}^2$ and $\mathsf{SRT}^2$, two widely studied variants of Ramsey's theorem for pairs whose reverse-mathematical separation was open until recently.</description>
-    </item>
-    <item>
-      <title>LeanExplore: A search engine for Lean 4 declarations</title>
-      <link>https://arxiv.org/abs/2506.11085</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2506.11085</guid>
-      <pubDate>Wed, 04 Jun 2025 00:00:00 -0000</pubDate>
-      <description>The expanding Lean 4 ecosystem poses challenges for navigating its vast libraries. This paper introduces LeanExplore, a search engine for Lean 4 declarations. LeanExplore enables users to semantically search for statements, both formally and informally, across select Lean 4 packages (including Batteries, Init, Lean, Mathlib, PhysLean, and Std). This search capability is powered by a hybrid ranking strategy, integrating scores from a multi-source semantic embedding model (capturing conceptual meaning from formal Lean code, docstrings, AI-generated informal translations, and declaration titles), BM25+ for keyword-based lexical relevance, and a PageRank-based score reflecting declaration importance and interconnectedness. The search engine is accessible via a dedicated website (https://www.leanexplore.com/) and a Python API (https://github.com/justincasher/lean-explore). Furthermore, the database can be downloaded, allowing users to self-host the service. LeanExplore integrates easily with LLMs via the model context protocol (MCP), enabling users to chat with an AI assistant about Lean declarations or utilize the search engine for building theorem-proving agents. This work details LeanExplore's architecture, data processing, functionalities, and its potential to enhance Lean 4 workflows and AI-driven mathematical research</description>
-    </item>
-    <item>
-      <title>Toward Entailment Checking: Explore Eigenmarking Search</title>
-      <link>https://arxiv.org/abs/2506.03771</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2506.03771</guid>
-      <pubDate>Wed, 04 Jun 2025 00:00:00 -0000</pubDate>
-      <description>Logic entailment is essential to reasoning, but entailment checking has the worst-case complexity of an exponential of the variable size. With recent development, quantum computing when mature may allow an effective approach for various combinatorial problems, including entailment checking. Grover algorithm uses Grover operations, selective phase inversion and amplitude amplification to address a search over unstructured data with quadratic improvement from a classical method. Its original form is intended to a single-winner scenario: exactly one match is promised. Its extension to multiple-winner cases employs probabilistic control over a number of applications of Grover operations, while a no-winner case is handled by time-out. Our study explores various schemes of ``eigenmarking'' approach. Still relying on Grover operations, but the approach introduces additional qubits to tag the eigenstates. The tagged eigenstates are to facilitate an interpretation of the measured results and enhance identification of a no-winner case (related to no logic violation in entailment context). Our investigation experiments three variations of eigenmarking on a two-qubit system using an IBM Aer simulator. The results show strong distinguishability in all schemes with the best relative distinguishabilities of 19 and 53 in worst case and in average case, respectively. Our findings reveal a viable quantum mechanism to differentiate a no-winner case from other scenarios, which could play a pivot role in entailment checking and logic reasoning in general.</description>
-    </item>
-    <item>
-      <title>Drawing with Distance</title>
-      <link>https://arxiv.org/abs/2405.18182</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2405.18182</guid>
-      <pubDate>Tue, 03 Jun 2025 00:00:00 -0000</pubDate>
-      <description>Drawing (a multiset of) coloured balls from an urn is one of the most basic models in discrete probability theory. Three modes of drawing are commonly distinguished: multinomial (draw-replace), hypergeometric (draw-delete), and Polya (draw-add). These drawing operations are represented as maps from urns to distributions over multisets of draws. The set of urns is a metric space via the Kantorovich distance. The set of distributions over draws is also a metric space, using Kantorovich-over-Kantorovich. It is shown that these three draw operations are all isometries, that is, they exactly preserve the Kantorovich distances. Further, drawing is studied in the limit, both for large urns and for large draws. First it is shown that, as the urn size increases, the Kantorovich distances go to zero between hypergeometric and multinomial draws, and also between Pólya and multinomial draws. Second, it is shown that, as the drawsize increases, the Kantorovich distance goes to zero (in probability) between an urn and (normalised) multinomial draws from the urn. These results are known, but here, they are formulated in a novel metric manner as limits of Kantorovich distances. We call these two limit results the law of large urns and the law of large draws.</description>
-    </item>
-    <item>
-      <title>Completions of Kleene's second model</title>
-      <link>https://arxiv.org/abs/2312.14656</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2312.14656</guid>
-      <pubDate>Tue, 03 Jun 2025 00:00:00 -0000</pubDate>
-      <description>We investigate completions of partial combinatory algebras (pcas), in particular of Kleene's second model $\mathcal{K}_2$ and generalizations thereof. We consider weak and strong notions of embeddability and completion that have been studied before in the literature. It is known that every countable pca can be weakly embedded into $\mathcal{K}_2$, and we generalize this to arbitrary cardinalities by considering generalizations of $\mathcal{K}_2$ for larger cardinals. This emphasizes the central role of $\mathcal{K}_2$ in the study of pcas. We also show that $\mathcal{K}_2$ and its generalizations have strong completions.</description>
-    </item>
-    <item>
-      <title>On Symbol Elimination and Uniform Interpolation in Theory Extensions</title>
-      <link>https://arxiv.org/abs/2506.01664</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2506.01664</guid>
-      <pubDate>Mon, 02 Jun 2025 00:00:00 -0000</pubDate>
-      <description>We define a notion of general uniform interpolant, generalizing the notions of cover and of uniform interpolant and identify situations in which symbol elimination can be used for computing general uniform interpolants. We investigate the limitations of the method we propose, and identify theory extensions for which the computation of general uniform interpolants can be reduced to symbol elimination followed by the computation of uniform quantifier-free interpolants in extensions with uninterpreted function symbols of theories allowing uniform quantifier-free interpolation.</description>
-    </item>
-    <item>
-      <title>Faithful Logic Embeddings in HOL -- Deep and Shallow</title>
-      <link>https://arxiv.org/abs/2502.19311</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2502.19311</guid>
-      <pubDate>Sun, 01 Jun 2025 00:00:00 -0000</pubDate>
-      <description>Deep and shallow embeddings of non-classical logics in classical higher-order logic have been explored, implemented, and used in various reasoning tools in recent years. This paper presents a method for the simultaneous deployment of deep and shallow embeddings of various degrees in classical higher-order logic. This enables flexible, interactive and automated theorem proving and counterexample finding at meta and object level, as well as automated faithfulness proofs between these logic embeddings. The method is beneficial for logic education, research and application and is illustrated here using a simple propositional modal logic. However, this approach is conceptual in nature and not limited to this simple logic context.</description>
-    </item>
-    <item>
-      <title>Efficient Neural Clause-Selection Reinforcement</title>
-      <link>https://arxiv.org/abs/2503.07792</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2503.07792</guid>
-      <pubDate>Fri, 30 May 2025 00:00:00 -0000</pubDate>
-      <description>Clause selection is arguably the most important choice point in saturation-based theorem proving. Framing it as a reinforcement learning (RL) task is a way to challenge the human-designed heuristics of state-of-the-art provers and to instead automatically evolve -- just from prover experiences -- their potentially optimal replacement. In this work, we present a neural network architecture for scoring clauses for clause selection that is powerful yet efficient to evaluate. Following RL principles to make design decisions, we integrate the network into the Vampire theorem prover and train it from successful proof attempts. An experiment on the diverse TPTP benchmark finds the neurally guided prover improve over a baseline strategy, from which it initially learns -- in terms of the number of in-training-unseen problems solved under a practically relevant, short CPU instruction limit -- by 20%.</description>
     </item>
   </channel>
 </rss>

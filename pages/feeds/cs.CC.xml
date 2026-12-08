@@ -5,6 +5,76 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Explicit Strongly Polynomial Bounds for Mean-Payoff and Parity Games</title>
+      <link>http://arxiv.org/abs/2612.09645v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09645v1</guid>
+      <pubDate>Sun, 06 Dec 2026 11:39:42 +0000</pubDate>
+      <description>We give explicit strongly polynomial bounds for finite deterministic turn-based games on $n$ vertices and $m$ directed edges. For integer-reward mean-payoff games, $O(m+n^{183})$ arithmetic operations suffice to compute all values and optimal positional strategies for both players. For parity games with $d$ distinct priorities, $O(m+n^{159}(d+1)^4)$ operations suffice to compute both winning regions and positional winning strategies. The worst-case parity bound is $O(m+n^{163})$. Intermediate numbers have bit length polynomial in the binary input length. We refine OpenAI's recursive search for the game values under discounting. At each trial the algorithm compares the proposed values with those obtained by looking one move ahead. The signs of the differences guide the search. A market of weighted predictions selects each proposal. We bound the number of trials by analyzing each recursive return at several thresholds. To reduce the cost per trial, we maintain the market weights across recursive calls and select each new trial vector using a deterministic weighted sample.</description>
+    </item>
+    <item>
+      <title>Computing the corank for finitely presented groups in polynomial space</title>
+      <link>http://arxiv.org/abs/2612.09599v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09599v1</guid>
+      <pubDate>Sun, 06 Dec 2026 10:33:36 +0000</pubDate>
+      <description>We present a polynomial-space algorithm for computing the corank of a finitely presented group, based on a modular criterion for detecting epimorphisms onto free groups. This improves the previously known upper bound of \emph{computability} by Razborov; in particular, this settles an open question raised by Elder, Shen and Weiß. In addition, we discuss lower bounds of classical and parametrised time complexity for computing the corank.</description>
+    </item>
+    <item>
+      <title>The class of tripods is a boundary class for upper domination and upper irredundance</title>
+      <link>http://arxiv.org/abs/2612.09553v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09553v1</guid>
+      <pubDate>Sun, 06 Dec 2026 09:33:59 +0000</pubDate>
+      <description>An upper dominating set of a graph is a minimal dominating set of maximum cardinality, and an upper irredundant set is an irredundant set of maximum cardinality. Finding either set is NP-hard. If P $\neq$ NP, a class of graphs defined by finitely many forbidden induced subgraphs is hard for a problem if and only if it contains a boundary class for the problem. Only one boundary class was known for upper domination, and it was suggested that the class $\mathcal{S}$ of forests of tripods is another one. We prove that $\mathcal{S}$ is a boundary class for upper domination and also for upper irredundance. The proof rests on an identity for subdivisions: if every edge of a graph $H$ with $m$ edges is replaced by a path with $4j$ internal vertices, then both the upper domination number and the upper irredundance number of the resulting graph are equal to $\mathrm{IR}(H)+2jm$. We prove the identity by describing minimal dominating sets and irredundant sets on paths through the gaps between their vertices. As a consequence, both problems are NP-hard on planar graphs of maximum degree $3$ with arbitrarily large girth in which the vertices of degree $3$ are arbitrarily far apart.</description>
+    </item>
+    <item>
+      <title>Undecidability of the square term matrix problem</title>
+      <link>http://arxiv.org/abs/2612.09162v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09162v1</guid>
+      <pubDate>Sat, 05 Dec 2026 20:33:08 +0000</pubDate>
+      <description>Can three given terms in three variables define a bijection of $A^3$ for some finite set $A$ with at least two elements, when each operation symbol can be assigned any table? This problem is undecidable, even for a fixed signature of one constant and three binary operations. The proof uses a marker lemma that makes bijectivity force a pointwise identity. With affine operations over finite vector spaces, the decision problem is polynomial-time solvable. For each fixed $d\ge3$, the undecidability theorem also gives a one-unit gap: deciding whether a term tuple can attain at least $n^d$ distinct outputs for some alphabet size $n\ge2$ is undecidable, whereas deciding whether it can attain at least $n^d+1$ is polynomial-time solvable. The main reduction and the padding argument have been formalised and verified in Lean 4.</description>
+    </item>
+    <item>
+      <title>The permanent as a sum of read-once determinants</title>
+      <link>http://arxiv.org/abs/2612.09083v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09083v1</guid>
+      <pubDate>Sat, 05 Dec 2026 17:55:15 +0000</pubDate>
+      <description>Over every field of characteristic different from two, the minimum number of read-once determinants whose sum is the m x m permanent is 2^ Θ(m). Each summand may use a matrix of any order, with each variable in at most one entry and arbitrary field elements elsewhere. To prove the lower bound, we construct an explicit multilinear polynomial F_{b,r} as a product of r blocks on disjoint variables. In each block, every multilinear monomial in b data variables has its own selector variable as its coefficient. For every sufficiently large fixed b, this product has a linear-size arithmetic formula and requires 2^Ω(N) read-once determinants in a sum over every field, where N=(b+2^b)r is the number of variables. The coefficient columns indexed by one selector per block form an identity matrix of order 2^{br}. For a single read-once determinant, the same columns have rank at most (eb)^{2r}. For these fixed block widths, approximating F_{b,r} over reals or complex numbers still requires 2^{Ω(N)} summands at any fixed relative error below one in the Euclidean norm of the coefficients. Outside characteristic two, we use a projection theorem from our earlier joint work to express one block as the permanent of a matrix whose order depends only on b and in which each variable occurs once. Placing r copies with disjoint variables on the diagonal gives F_{b,r} as a restriction of a permanent of order O(r). Under this restriction each summand stays read-once, so the lower bound transfers to the permanent. Ryser's formula gives the upper bound.</description>
+    </item>
+    <item>
+      <title>A Linear Separation Between Classical and Adversarial Half-Duplex Communication Complexity for Total Boolean Predicates</title>
+      <link>http://arxiv.org/abs/2612.08850v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.08850v1</guid>
+      <pubDate>Sat, 05 Dec 2026 12:47:25 +0000</pubDate>
+      <description>Vereshchagin and Dektiarev (Sb. Math. 216:6 (2025), 742-779; arXiv:2405.16881) refuted the conjecture that adversarial half-duplex communication complexity $C_a^{\mathrm{hd}}(f)$ equals classical communication complexity $\mathrm{CC}(f)$ on all total functions ($5$ vs. $6$ on a $13$-valued function), and asked whether $C_a^{\mathrm{hd}}(f) &lt; \mathrm{CC}(f)$ holds for a total Boolean predicate, whether the gap on total functions over a fixed alphabet can grow unboundedly, and whether partial functions admit a super-logarithmic gap in the local model. We resolve all three questions simultaneously in strong $Ω(n)$ linear form via an explicit family of total Boolean predicates $F_n\colon \{0,1\}^n \times \{0,1\}^n \to \{0,1\}$. We first construct a $4$-round protocol for a Boolean predicate $B_{16\times 14}$ with $C_a^{\mathrm{hd}} = 4 &lt; 5 = \mathrm{CC}$ and fractional covering number $\mathrm{Cov}_{\mathrm{frac}}(B_{16\times 14}) = 17 &gt; 2^4$. A dual-polarity Kronecker lifting $F_5 = \overline{B} \oplus B$ and $F_{5m} = F_5^{\otimes m}$ ($m = \lfloor n/5\rfloor$) then gives $C_a^{\mathrm{hd}}(F_n) \le \frac{4}{5}n + 2$ while one-sided non-deterministic and Las Vegas classical complexities satisfy $\mathrm{CC}_1^{\mathrm{ND}}(F_n) \ge R_0^{\mathrm{pub}}(F_n) \ge m\log_2 17$.</description>
+    </item>
+    <item>
+      <title>Partition-Rank Bounds for Adversarial Half-Duplex Communication and the Complexity of Inner Product</title>
+      <link>http://arxiv.org/abs/2612.08843v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.08843v1</guid>
+      <pubDate>Sat, 05 Dec 2026 12:40:17 +0000</pubDate>
+      <description>We study deterministic half-duplex communication complexity of total functions $f\colon X \times Y \to Z$ in the malicious-adversary model ($C_{\mathrm{a}}^{\mathrm{hd}}(f)$), where in every silent round (when both parties choose to receive) the adversary may deliver an arbitrary independent pair of bits to Alice and Bob. Our main result is the universal partition-rank lower bound $\sum_{z \in Z} \operatorname{rank}_{\mathbb{R}} I_z(f) \le 2^{C_{\mathrm{a}}^{\mathrm{hd}}(f)}$, where $I_z(f)[x,y] = \mathbf{1}[f(x,y) = z]$ is the indicator matrix of the output value $z \in Z$. The bound holds for arbitrary adaptive half-duplex protocols without structural restrictions on the players' schedules. Its proof combines a biorthogonal tensor decomposition of trajectory compatibility operators with a one-parameter family of rank-$2$ witness matrices $M(1 - \varepsilon)$ and the multiscale round-dependent substitution $\varepsilon_t(δ) = δ^{2^{t-1}}$ for rounds $t = 1, \dots, h$, which suppresses first-order poles in silent rounds and yields uniform convergence of the path-weight matrix to the all-ones matrix as $δ\to 0^+$. Within the same operator framework with a constant rank-$3$ witness matrix, we establish the exact analogue for the honest-adversary model: $\sum_{z \in Z} \operatorname{rank}_{\mathbb{R}} I_z(f) \le 3^{C_{\mathrm{h}}^{\mathrm{hd}}(f)}$. As an immediate consequence, we determine the exact malicious-adversary half-duplex complexity of the Boolean inner product $\mathrm{IP}_n(x,y) = \bigoplus_{i=1}^n x_i y_i$ for every $n \ge 1$: $C_{\mathrm{a}}^{\mathrm{hd}}(\mathrm{IP}_n) = n + 1$.</description>
+    </item>
+    <item>
+      <title>Optimal Bilinear Complexity for Thin Rectangular Matrix Multiplication</title>
+      <link>http://arxiv.org/abs/2612.07975v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07975v1</guid>
+      <pubDate>Fri, 04 Dec 2026 18:58:18 +0000</pubDate>
+      <description>We prove that multiplying an $N\times N$ matrix by an $N\times\lfloor N^α\rfloor$ matrix has bilinear rank $Θ_α(N^2)$ over any field, for any fixed $0\leα&lt;α_0=2/(5\log 5)\approx 0.172$. At the endpoint $α=α_0$, Coppersmith's 1982 algorithm gives an $O(N^2\log^2 N)$ rank bound over fields with at least $N$ elements, while later papers have focused on increasing the width of the second matrix under an $O(N^{2+\varepsilon})$ rank bound for every $\varepsilon&gt;0$. For any fixed $0\leα&lt;α_0$, we remove Coppersmith's $\log^2 N$ factor at width $\lfloor N^α\rfloor$, matching the $N^2$ lower bound from matrix--vector multiplication, up to a constant factor depending only on $α$.</description>
+    </item>
+    <item>
+      <title>A Simple 3-Query Locally Correctable Linear Code Over Arbitrary Fields</title>
+      <link>http://arxiv.org/abs/2612.07561v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07561v1</guid>
+      <pubDate>Fri, 04 Dec 2026 14:36:14 +0000</pubDate>
+      <description>We show the existence of constant-query locally-correctable linear codes with super-constant dimension over arbitrary fields. For an arbitrary abelian group $G$ and integer $n$, we show that the homogeneous degree-one code consisting of maps $\{0, \dots, 5n-1\}^n\rightarrow G$ is $(3, \frac{1}{60})$-locally correctable. When $G$ is the additive group of a field $\mathbb{F}$, this code is linear over $\mathbb{F}$. Barak, Dvir, Yehudayoff, and Wigderson [STOC '11] have shown that $(2, Ω(1))$-locally correctable linear codes with super-constant dimension do no exist over $\mathbb{R}$, so the upper bound of $3$ queries is tight.</description>
+    </item>
+    <item>
+      <title>Exponential Lower Bounds for Non-Commutative Circuits</title>
+      <link>http://arxiv.org/abs/2612.06725v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.06725v1</guid>
+      <pubDate>Fri, 04 Dec 2026 02:31:20 +0000</pubDate>
+      <description>We use techniques from OpenAI's recent breakthroughs in arithmetic circuit complexity to prove exponential lower bounds for non-commutative arithmetic circuits, over every field, and for arithmetic circuits over free non-commutative rings. Specifically, we give an explicit example for an $n$-variate degree-$n$ non-commutative polynomial $f$, such that any non-commutative circuit for $f$ is of size $\geq 2^{Ω(n)}$. We also prove the same lower bound for the determinant and the permanent of an $n \times n$ matrix. Using the reduction of [Raz26], this implies that over free non-commutative rings $R$, any arithmetic circuit that computes as a function the determinant or the permanent of a matrix, or the induced polynomial function $f: R^n \rightarrow R$, using the ring operations of addition and multiplication, is of size $\geq 2^{Ω(n)}$. AI Usage: All proofs in this paper are by the author. We used ChatGPT 6.2 Astra to assist in writing the paper, for minor calculations and for proofreading.</description>
+    </item>
+    <item>
       <title>An $Ω(n^{7/5})$ Randomized Query Lower Bound for Monotone Graph Properties</title>
       <link>http://arxiv.org/abs/2612.06110v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.06110v1</guid>
@@ -6933,76 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2403.12674</guid>
       <pubDate>Tue, 19 Mar 2024 00:00:00 -0000</pubDate>
       <description>We define various monoid versions of the R. Thompson group $V$, and prove connections with monoids of acyclic digital circuits. We show that the monoid $M_{2,1}$ (based on partial functions) is not embeddable into Thompson's monoid ${\sf tot}M_{2,1}$, but that ${\sf tot}M_{2,1}$ has a submonoid that maps homomorphically onto $M_{2,1}$. This leads to an efficient completion algorithm for partial functions and partial circuits. We show that the union of partial circuits with disjoint domains is an element of $M_{2,1}$, and conversely, every element of $M_{2,1}$ can be decomposed efficiently into a union of partial circuits with disjoint domains.</description>
-    </item>
-    <item>
-      <title>A constant time complexity algorithm for the unbounded knapsack problem with bounded coefficients</title>
-      <link>https://arxiv.org/abs/2403.11320</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2403.11320</guid>
-      <pubDate>Sun, 17 Mar 2024 00:00:00 -0000</pubDate>
-      <description>Benchmark instances for the unbounded knapsack problem are typically generated according to specific criteria within a given constant range $R$, and these instances can be referred to as the unbounded knapsack problem with bounded coefficients (UKPB). In order to increase the difficulty of solving these instances, the knapsack capacity $C$ is usually set to a very large value. Therefore, an exact algorithm that neither time complexity nor space complexity includes the capacity coefficient $C$ is highly anticipated. In this paper, we propose an exact algorithm with time complexity of $O(R^4)$ and space complexity of $O(R^3)$. The algorithm initially divides the multiset $N$ into two multisubsets, $N_1$ and $N_2$, based on the profit density of their types. For the multisubset $N_2$ composed of types with profit density lower than the maximum profit density type, we utilize a recent branch and bound (B\&amp;B) result by Dey et al. (Math. Prog., pp 569-587, 2023) to determine the maximum selection number for types in $N_2$. We then employ the Unbounded-DP algorithm to exactly solve for the types in $N_2$. For the multisubset $N_1$ composed of the maximum profit density type and its counterparts with the same profit density, we transform it into a linear Diophantine equation and leverage relevant conclusions from the Frobenius problem to solve it efficiently. In particular, the proof techniques required by the algorithm are primarily covered in the first-year mathematics curriculum, which is convenient for subsequent researchers to grasp.</description>
-    </item>
-    <item>
-      <title>An upper bound of the mutation probability in the genetic algorithm for general 0-1 knapsack problem</title>
-      <link>https://arxiv.org/abs/2403.11307</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2403.11307</guid>
-      <pubDate>Sun, 17 Mar 2024 00:00:00 -0000</pubDate>
-      <description>As an important part of genetic algorithms (GAs), mutation operators is widely used in evolutionary algorithms to solve $\mathcal{NP}$-hard problems because it can increase the population diversity of individual. Due to limitations in mathematical tools, the mutation probability of the mutation operator is primarily empirically set in practical applications. In this paper, we propose a novel reduction method for the 0-1 knapsack problem(0-1 KP) and an improved mutation operator (IMO) based on the assumption $\mathcal{NP}\neq\mathcal{P}$, along with the utilization of linear relaxation techniques and a recent result by Dey et al. (Math. Prog., pp 569-587, 2022). We employ this method to calculate an upper bound of the mutation probability in general instances of the 0-1 KP, and construct an instance where the mutation probability does not tend towards 0 as the problem size increases. Finally, we prove that the probability of the IMO hitting the optimal solution within only a single iteration in large-scale instances is superior to that of the traditional mutation operator.</description>
-    </item>
-    <item>
-      <title>Gap Amplification for Reconfiguration Problems</title>
-      <link>https://arxiv.org/abs/2310.14160</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2310.14160</guid>
-      <pubDate>Sun, 17 Mar 2024 00:00:00 -0000</pubDate>
-      <description>In this paper, we demonstrate gap amplification for reconfiguration problems. In particular, we prove an explicit factor of PSPACE-hardness of approximation for three popular reconfiguration problems only assuming the Reconfiguration Inapproximability Hypothesis (RIH) due to Ohsaka (STACS 2023). Our main result is that under RIH, Maxmin 2-CSP Reconfiguration is PSPACE-hard to approximate within a factor of $0.9942$. Moreover, the same result holds even if the constraint graph is restricted to $(d,λ)$-expander for arbitrarily small $\fracλ{d}$. The crux of its proof is an alteration of the gap amplification technique due to Dinur (J. ACM, 2007), which amplifies the $1$ vs. $1-\varepsilon$ gap for arbitrarily small $\varepsilon \in (0,1)$ up to the $1$ vs. $1-0.0058$ gap. As an application of the main result, we demonstrate that Minmax Set Cover Reconfiguration and Minmax Dominating Set Reconfiguratio} are PSPACE-hard to approximate within a factor of $1.0029$ under RIH. Our proof is based on a gap-preserving reduction from Label Cover to Set Cover due to Lund and Yannakakis (J. ACM, 1994). Unlike Lund--Yannakakis' reduction, the expander mixing lemma is essential to use. We highlight that all results hold unconditionally as long as "PSPACE-hard" is replaced by "NP-hard," and are the first explicit inapproximability results for reconfiguration problems without resorting to the parallel repetition theorem. We finally complement the main result by showing that it is NP-hard to approximate Maxmin 2-CSP Reconfiguration within a factor better than $\frac{3}{4}$.</description>
-    </item>
-    <item>
-      <title>Complexity Classification of Complex-Weighted Counting Acyclic Constraint Satisfaction Problems</title>
-      <link>https://arxiv.org/abs/2403.09145</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2403.09145</guid>
-      <pubDate>Thu, 14 Mar 2024 00:00:00 -0000</pubDate>
-      <description>We study the computational complexity of counting constraint satisfaction problems (#CSPs) whose constraints assign complex numbers to Boolean inputs when the corresponding constraint hypergraphs are acyclic. These problems are called acyclic #CSPs or succinctly, #ACSPs. We wish to determine the computational complexity of all such #ACSPs when arbitrary unary constraints are freely available. Depending on whether we further allow or disallow the free use of the specific constraint XOR (binary disequality), we present two complexity classifications of the #ACSPs according to the types of constraints used for the problems. When XOR is freely available, we first obtain a complete dichotomy classification. On the contrary, when XOR is not available for free, we then obtain a trichotomy classification. To deal with an acyclic nature of constraints in those classifications, we develop a new technical tool called acyclic-T-constructibility or AT-constructibility, and we exploit it to analyze a complexity upper bound of each #ACSPs.</description>
-    </item>
-    <item>
-      <title>Separation of PSPACE and EXP</title>
-      <link>https://arxiv.org/abs/2104.14316</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2104.14316</guid>
-      <pubDate>Mon, 11 Mar 2024 00:00:00 -0000</pubDate>
-      <description>This article shows that PSPACE not equal EXP. A simple but novel proof technique has been used to separate these two classes. Whether an arbitrary Turing machine accepts an input when the running time is limited has been computed in this paper. Then, the limit goes to infinity. Thus, methods of the recursion theory can be applied to problems of computational complexity theory without violating the relativization barrier.</description>
-    </item>
-    <item>
-      <title>Counting points with Riemann-Roch formulas</title>
-      <link>https://arxiv.org/abs/2402.18193</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2402.18193</guid>
-      <pubDate>Wed, 28 Feb 2024 00:00:00 -0000</pubDate>
-      <description>We provide an algorithm for computing the number of integral points lying in certain triangles that do not have integral vertices. We use techniques from Algebraic Geometry such as the Riemann-Roch formula for weighted projective planes and resolution of singularities. We analyze the complexity of the method and show that the worst case is given by the Fibonacci sequence. At the end of the manuscript a concrete example is developed in detail where the interplay with other invariants of singularity theory is also treated.</description>
-    </item>
-    <item>
-      <title>The Art of Staying Ahead of Deadlines: Improved Algorithms for the Minimum Tardy Processing Time</title>
-      <link>https://arxiv.org/abs/2402.16847</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2402.16847</guid>
-      <pubDate>Wed, 28 Feb 2024 00:00:00 -0000</pubDate>
-      <description>We study the fundamental scheduling problem $1\|\sum p_jU_j$. Given a set of $n$ jobs with processing times $p_j$ and deadlines $d_j$, the problem is to select a subset of jobs such that the total processing time is maximized without violating the deadlines. In the midst of a flourishing line of research, Fischer and Wennmann have recently devised the sought-after $\widetilde O(P)$-time algorithm, where $P = \sum p_j$ is the total processing time of all jobs. This running time is optimal as it matches conditional lower bounds based on popular conjectures. However, $P$ is not the sole parameter one could parameterize the running time by. Indeed, they explicitly leave open the question of whether a running time of $\widetilde O(n + \max d_j)$ or even $\widetilde O(n + \max p_j)$ is possible. In this work, we show, somewhat surprisingly, that by a refined implementation of their original algorithm, one can obtain the asked-for $\widetilde O(n + \max d_j)$-time algorithm.</description>
-    </item>
-    <item>
-      <title>Nondango is NP-Complete</title>
-      <link>https://arxiv.org/abs/2310.11447</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2310.11447</guid>
-      <pubDate>Mon, 26 Feb 2024 00:00:00 -0000</pubDate>
-      <description>Nondango is a pencil puzzle consisting of a rectangular grid partitioned into regions, with some cells containing a white circle. The player has to color some circles black such that every region contains exactly one black circle, and there are no three consecutive circles (horizontally, vertically, or diagonally) having the same color. In this paper, we prove that deciding solvability of a given Nondango puzzle is NP-complete.</description>
-    </item>
-    <item>
-      <title>Two Quantum Paradigms, but Still No Signal</title>
-      <link>https://arxiv.org/abs/2402.13049</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2402.13049</guid>
-      <pubDate>Tue, 20 Feb 2024 00:00:00 -0000</pubDate>
-      <description>An overwhelming majority of quantum (pure and mixed) states, when undertaking a POVM measurement, will result in a classical probability with no algorithmic information. Thus most quantum states produce white noise when measured. Furthermore most non-pointer states, when undergoing the decoherence process, will produce white noise. These results can be seen as consequences of the vastness of Hilbert spaces.</description>
-    </item>
-    <item>
-      <title>Alphabet Reduction for Reconfiguration Problems</title>
-      <link>https://arxiv.org/abs/2402.10627</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2402.10627</guid>
-      <pubDate>Fri, 16 Feb 2024 00:00:00 -0000</pubDate>
-      <description>We present a reconfiguration analogue of alphabet reduction à la Dinur (J. ACM, 2007) and its applications. Given a binary constraint graph $G$ and its two satisfying assignments $ψ^\mathsf{ini}$ and $ψ^\mathsf{tar}$, the Maxmin Binary CSP Reconfiguration problem requests to transform $ψ^\mathsf{ini}$ into $ψ^\mathsf{tar}$ by repeatedly changing the value of a single vertex so that the minimum fraction of satisfied edges is maximized. We demonstrate a polynomial-time reduction from Maxmin Binary CSP Reconfiguration with arbitrarily large alphabet size $W \in \mathbb{N}$ to itself with universal alphabet size $W_0 \in \mathbb{N}$ such that 1. the perfect completeness is preserved, and 2. if any reconfiguration for the former violates $\varepsilon$-fraction of edges, then $Ω(\varepsilon)$-fraction of edges must be unsatisfied during any reconfiguration for the latter. The crux of its construction is the reconfigurability of Hadamard codes, which enables to reconfigure between a pair of codewords, while avoiding getting too close to the other codewords. Combining this alphabet reduction with gap amplification due to Ohsaka (SODA 2024), we are able to amplify the $1$ vs. $1-\varepsilon$ gap for arbitrarily small $\varepsilon \in (0,1)$ up to the $1$ vs. $1-\varepsilon_0$ for some universal $\varepsilon_0 \in (0,1)$ without blowing up the alphabet size. In particular, a $1$ vs. $1-\varepsilon_0$ gap version of Maxmin Binary CSP Reconfiguration with alphabet size $W_0$ is PSPACE-hard only assuming the Reconfiguration Inapproximability Hypothesis posed by Ohsaka (STACS 2023), whose gap parameter can be arbitrarily small. This may not be achieved only by gap amplification of Ohsaka, which makes the alphabet size gigantic depending on the gap value of the hypothesis.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,97 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Dynamic Graph Orientation in $O(\log \log n)$ Amortized Time</title>
+      <link>http://arxiv.org/abs/2612.09982v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09982v1</guid>
+      <pubDate>Sun, 06 Dec 2026 19:58:58 +0000</pubDate>
+      <description>In 1999, Brodal and Fagerberg introduced an online algorithm that maintains an orientation of a fully dynamic graph of arboricity at most $α$ in which every vertex has $O(α)$ outgoing edges. Whenever an edge insertion pushes a vertex above the outdegree threshold, the algorithm flips all of its outgoing edges, repeating until every vertex is within the threshold. They showed that this online algorithm is $O(1)$-competitive with any offline algorithm maintaining $O(α)$ outdegree, and gave an offline strategy performing $O(\log n)$ amortized flips per update. In this paper, we show that Brodal and Fagerberg's algorithm maintains an $O(α)$ orientation while performing $O(\log\log n)$ amortized flips and taking $O(\log\log n)$ amortized time per update.</description>
+    </item>
+    <item>
+      <title>Multiplying Boolean Matrices on the GPU with Bicliques</title>
+      <link>http://arxiv.org/abs/2612.09930v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09930v1</guid>
+      <pubDate>Sun, 06 Dec 2026 18:19:19 +0000</pubDate>
+      <description>In a large graph, many vertices often point to the same neighbours. These vertices and their common neighbours form a biclique, which can be stored as two short lists. Araya, Zagal, Hernández and Navarro multiply Boolean matrices directly in this form. We bring their method to the GPU, where we also find the bicliques. On four large web graphs, once the bicliques are found, squaring the adjacency matrix is 4.8 to 123 times faster than with the same GPU code without bicliques.</description>
+    </item>
+    <item>
+      <title>Random Group Rerouting in Network-Design Games</title>
+      <link>http://arxiv.org/abs/2612.09624v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09624v1</guid>
+      <pubDate>Sun, 06 Dec 2026 11:10:31 +0000</pubDate>
+      <description>We prove two upper bounds on the price of stability of undirected Shapley network-design games with $n$ players. First, for \emph{multicast} games, in which all players share a common sink, the price of stability is $O(\log\log n)$, improving the long standing $O(\log n/\log\log n)$ bound of~\cite{Li2009}. Second, for the \emph{unrestricted} undirected game with arbitrary terminal pairs, the price of stability is $O\bigl((\log\log n)^2\bigr)$. This is the first $o(\log n)$ upper bound for the unrestricted undirected game. Both proofs use a common technique of \emph{group rerouting}: the cost of a global potential minimizer is bounded by comparing it against a polynomial-size family of simultaneous reroutings, in each of which an entire group of players is moved together through an optimal solution while the remaining players keep their original paths in place and let the movers use their paths.</description>
+    </item>
+    <item>
+      <title>Exact Counting and Cardinality Distribution of Minimal $s$-$t$ Cuts in Planar and Nearly Planar Infrastructure Networks via a Tree-Decomposition Binary-Addition-Tree Algorithm</title>
+      <link>http://arxiv.org/abs/2612.09453v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09453v1</guid>
+      <pubDate>Sun, 06 Dec 2026 06:46:33 +0000</pubDate>
+      <description>TD-BAT, a tree-decomposition binary-addition-tree (BAT) algorithm, counts minimal $s$-$t$ cuts (MCs) exactly without listing them, reaching $7.2\times10^{32}$ in a 333-intersection Berlin district and $6.5\times10^{134}$ in a 3,356-node water network. Local sub-BATs enumerate source/sink labels in tree-decomposition bags; a convolution combines separator connectivity. Separate modes compute the cut-size polynomial $F_G(z)$ and an upper bound $H_G(\mathbf{q})$ on $s$-$t$ unreliability from per-link failure probabilities. TD-BAT is exact for every connected undirected network, and its counting stage takes $n\cdot 2^{O(w\log w)}$ arithmetic operations given a tree decomposition of width $w$. All available cross-method comparisons among 324 finished count runs of eight exact methods agreed; 78 of the 92 TD-BAT counts had independent confirmation. TD-BAT completed all 40 planar benchmarks, up to $6.9\times10^{14}$ cuts, within 4.5 s each and recorded the lowest runtime on 31 in this campaign; a frontier-state code and the Graphillion library completed 34 and 27. It completed 11 of 12 public road and water models against 5 and 6, with Berlin districts within 0.24 s. On six road districts, $H_G(\mathbf{q})$ under illustrative length-based failure probabilities was within 3.1% of Monte Carlo estimates. Some width-11-12 instances exceeded the computing budget.</description>
+    </item>
+    <item>
+      <title>Unknown-scale sharp mean estimation under finite covariance</title>
+      <link>http://arxiv.org/abs/2612.09049v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09049v1</guid>
+      <pubDate>Sat, 05 Dec 2026 17:16:33 +0000</pubDate>
+      <description>We obtain the sharp Gaussian leading constant for mean estimation from $N$ iid observations in $\mathbb{R}^d$ with finite covariance and unknown scale as $L\to\infty$, $d=o(L)$ and $L=o(N)$. Write $σ^2=\|\operatorname{Cov}(X)\|_{\mathrm{op}}$, $L=\log(1/δ)$, and $R=L/d$. The estimator has radius $σ\sqrt{2L/N}[1+O(\log(2+R)/R+\sqrt{L/N}+L^{-1})]$ at failure probability $δ$, uniformly over finite-second-moment laws for sufficiently large $L$, $R$, and $N/L$. The explicit sample-size guards are large. Deterministic implementations take polynomial bit time on rational input and polynomially many unit-cost arithmetic operations and comparisons on exact-real input. The estimator fits hard-trimming weights with a spectral penalty and a mass tolerance. Trace-compensated Gaussian averaging controls the fitted weights. A Gaussian quantile lower bound matches the order of the dimension remainder for $d\ge4$.</description>
+    </item>
+    <item>
+      <title>Minimum-Energy Scheduling with Wake-Up Costs: Online Equivalence and Offline Complexity</title>
+      <link>http://arxiv.org/abs/2612.08972v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.08972v1</guid>
+      <pubDate>Sat, 05 Dec 2026 15:27:13 +0000</pubDate>
+      <description>We consider deadline scheduling on identical fixed-speed processors that can be powered down while idle. Jobs may be preempted and migrated. Offline, deciding whether a given energy budget suffices is NP-complete for binary-encoded times, resolving the longstanding complexity question for parallel processors. Hardness holds with two processors, unit wake-up cost, and only two jobs whose execution slots can be chosen. With at most one such job and unit wake-up cost, we give a polynomial-time exact algorithm. Online, with an unlimited supply of processors, a $ρ(m)$-competitive algorithm for machine minimization gives a $(9ρ(m)+4)$-competitive energy algorithm, where $m$ is the offline minimum processor count. A converse reduction holds even for an unknown horizon. Thus a deterministic constant competitive ratio exists for one problem exactly when it exists for the other. The forward reduction gives an $O(1+\log\log(2+m))$ energy ratio for arbitrary job sizes and releases, uniformly over wake-up costs and job counts.</description>
+    </item>
+    <item>
+      <title>Approximating Text-to-Pattern Hamming Distances via Sparse Colored Convolution</title>
+      <link>http://arxiv.org/abs/2612.08411v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.08411v1</guid>
+      <pubDate>Fri, 04 Dec 2026 23:18:32 +0000</pubDate>
+      <description>Given a length-$N$ pattern and a length-$2N$ text, we approximate the Hamming distance at every alignment to relative error $\varepsilon$ in expected time $\widetilde{O}(N+\varepsilon^{-2})$. All estimates are correct simultaneously with high probability. In particular, the running time is near-linear for every $\varepsilon \ge N^{-1/2}$. For two lists of colored positions with sizes $s_A \le s_B$, we estimate all equal-color convolution coefficients to additive error $δ$ in expected time $\widetilde{O}(N+s_A s_B/δ^2)$.</description>
+    </item>
+    <item>
+      <title>An EPTAS for Makespan Minimization on Uniform Machines</title>
+      <link>http://arxiv.org/abs/2612.07761v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07761v1</guid>
+      <pubDate>Fri, 04 Dec 2026 16:28:44 +0000</pubDate>
+      <description>We study the classical makespan minimization problems on identical and uniformly related machines. For both problems, we develop a deterministic efficient polynomial-time approximation scheme (EPTAS) with approximation ratio $1+\varepsilon$ for $0&lt;\varepsilon\le1/2$ and running time \[ 2^{O(1/\varepsilon \log(1/\varepsilon))}+O(n) \] arithmetic operations, where $n$ denotes the number of jobs. For uniformly related machines, no restriction on the ratio of machine speeds is required. This improves the running times of the best previously known approximation schemes for both problems. Our algorithms are based on a new integer linear programming (ILP) formulation. Instead of using variables that describe the entire set of jobs assigned to a machine, we introduce variables for operations that combine two groups of jobs, assign a group of jobs to a machine, or represent an empty machine. The resulting constraint matrix has columns of constant $\ell_1$-norm (the sum of the absolute values of the entries in a column). For identical machines, this formulation allows us to apply a known dynamic programming algorithm for integer programming based on discrepancy theory. For uniformly related machines, however, the number of linear constraints may be considerably larger. We therefore develop a dynamic program that enforces only a subset of the linear constraints in each state of the dynamic program. The main technical contribution for uniformly related machines is a reconstruction algorithm that transforms the resulting integer vector into a feasible schedule, even if some linear constraints are violated.</description>
+    </item>
+    <item>
+      <title>NP-hardness of the L(2, 1)-labeling problem on unit disk graphs</title>
+      <link>http://arxiv.org/abs/2612.07528v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07528v1</guid>
+      <pubDate>Fri, 04 Dec 2026 14:11:56 +0000</pubDate>
+      <description>The L(2, 1)-labeling problem is a classical distance-constrained labeling problem motivated by frequency assignment. Although several polynomial-time approximation algorithms are known for unit disk graphs, the computational complexity of the problem on this graph class has remained open. We prove that deciding whether a represented unit disk graph admits a 4-L(2, 1)-labeling is NP-complete. This gives, to the best of our knowledge, the first NP-hardness result for L(2, 1)-labeling on unit disk graphs, even when a unit disk representation is part of the input. In fact, NP-completeness holds even for subcubic grid graphs, and hence for subcubic bipartite penny graphs.</description>
+    </item>
+    <item>
+      <title>Identifiability of Node Attributes and Unlabeled Functional Partitions under Markov Equivalence</title>
+      <link>http://arxiv.org/abs/2612.08179v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.08179v1</guid>
+      <pubDate>Fri, 04 Dec 2026 11:40:29 +0000</pubDate>
+      <description>Observational data identify a Markov equivalence class (MEC) of directed acyclic graphs (DAGs). This paper studies when degree-based node attributes and the unlabeled partitions they induce are invariant across an MEC. Structural properties of joint direction-count supports in chordal graphs are established. For every pair of nonadjacent vertices, we prove that the joint support is row-convex and column-convex. The proof combines a two-branch boundary representation, discrete quasiconvexity and quasiconcavity of the branch boundaries, and a two-sided bridge between the branches. Another structural theorem guarantees that, for any chordal graph, vertex, forbidden set, and specified counting set, the attainable counts over prefix sets of perfect elimination orderings (PEOs) avoiding the forbidden set form an integer interval when nonempty. These structural results yield identifiability criteria. Node-attribute identifiability is equivalent to singleton marginal attribute support, while invariance of pairwise co-membership characterizes identifiability of the unlabeled partition. An exact target-pair dynamic program computes joint supports by merging PEO histories with the remaining vertex set and target counts. We demonstrate its correctness and show that the worst-case number of reachable states is $Θ(2^m m^2)$ with \(m\) the chordal component size. We test the results on 29,281 five-node DAGs and their 8,782 MECs, and enumerate 98,626 nonadjacent target pairs. In the unmanned aerial vehicle (UAV) experiments, no MEC in the 90-topology family has a fully identifiable partition. A replication confirms that within-component pair instability exceeds cross-component pair instability. Code and experimental materials are available at https://github.com/T98764321/identifiability-node-attributes</description>
+    </item>
+    <item>
+      <title>Pandora's Box with Disappearing Boxes: An Unconditional Half and Its Limits</title>
+      <link>http://arxiv.org/abs/2612.07197v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07197v1</guid>
+      <pubDate>Fri, 04 Dec 2026 10:03:11 +0000</pubDate>
+      <description>We study Pandora's box when rivals remove unopened boxes: after each round, every unopened box disappears independently with probability $q$. When opened boxes can also disappear, this is the case of free acquisition and a common removal rate in the model of Brown and Uru (2024), who obtain $1 - 1/e$ of the optimum under a condition on box types. We show that a competition-aware threshold rule obtains at least half of the optimum for every instance and removal rate, with no condition. The key step is a positive correlation between the events that a box survives until its turn and that no earlier box was accepted. On instances with large groups of identical boxes, every block-wise policy, which keeps each group in one block of a fixed list, can be held to half the optimum; this class contains the policies of Brown and Uru. When opened boxes may also disappear, their Lagrangian bound can be close to twice the optimum. If rivals only devalue opened boxes, the guarantee of Amanatidis et al. is unchanged.</description>
+    </item>
+    <item>
+      <title>Lattice-Augmented Rational Base Descent</title>
+      <link>http://arxiv.org/abs/2612.06588v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.06588v1</guid>
+      <pubDate>Thu, 03 Dec 2026 22:16:59 +0000</pubDate>
+      <description>The Rational Base Descent (RBD) algorithm of the author factors integers $N = P\,M$ in which the larger factor satisfies $P \approx c\,(a/b)^n$, by descending $Q \leftarrow \lfloor bQ/a\rfloor$ from $Q_0 = N$ and testing a constant-size gcd window at each step; over unknown bases the expected search is $\tildeΘ(M)$ candidates. This paper analyses the geometry of that search and then shrinks it. First, we prove a first-order \emph{miss-distance law}, $η\approx -c\,n\,M\,u$, relating the detection miss to the relative base error $u$, and use it to show that the success region in base space is a \emph{comb} of isolated teeth of relative width $\tilde{\mathcal{O}}(1/(nM))$: no monotone proximity signal can exist unless factoring is easy, so gradient methods on the base are ruled out. Second, we replace the constant gcd window with Howgrave-Graham's lattice detector for approximate common divisors, widening the per-step tolerance from $\mathcal{O}(a/(a-b))$ to $N^{β^2 - \varepsilon}$ where $M = N^β$, and reducing the search to $\tilde{\mathcal{O}}(N^{β(1-β)})$ candidates---at most $\tilde{\mathcal{O}}(N^{1/4})$, saturating at the classical deterministic factoring baseline. The fixed-base case recovers Coppersmith-style factoring with high bits known. Experiments with a \texttt{python-flint} implementation confirm each result; in particular a 197-bit balanced semiprime with a planted miss of $2^{29}$, invisible to the plain algorithm, is factored by the lattice-augmented descent in under a second.</description>
+    </item>
+    <item>
+      <title>Separating Binary Words with O(n^{1/3} log^2 n) States</title>
+      <link>http://arxiv.org/abs/2612.08169v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.08169v1</guid>
+      <pubDate>Thu, 03 Dec 2026 20:46:43 +0000</pubDate>
+      <description>Any two distinct binary words of length n can be separated by a deterministic finite automaton with O(n^{1/3} \log^2 n) states. The proof uses a low-degree polynomial to distinguish the sets of positions at which a short pattern occurs in the two words. I obtained this result with substantial AI assistance. I provided the general direction and mathematical intuition, and ChatGPT developed the details of the proof. I take responsibility for the full version of this work. The present preprint should be read with some caution, as it may still require corrections.</description>
+    </item>
+    <item>
       <title>Deterministic Combinatorial $k$-Dyck Edit Distance in $O(n)+\widetilde{O}(k^3)$ Time</title>
       <link>http://arxiv.org/abs/2612.06163v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.06163v1</guid>
@@ -6912,97 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2410.17821</guid>
       <pubDate>Mon, 20 Oct 2025 00:00:00 -0000</pubDate>
       <description>Previous papers give accounts of quests for satisfactory formalizations of the classical informal notion of an algorithm and the contemporary informal notion of an interactive algoritm. In this paper, an attempt is made to generalize the results of the former quest to the contemporary informal notion of a concurrent algorithm. The notion of a concurrent proto-algorithm is introduced. The thought is that concurrent algorithms are equivalence classes of concurrent proto-algorithms under an appropriate equivalence relation. Three equivalence relations are defined. Two of them are deemed to be bounds for an appropriate equivalence relation and the third is likely an appropriate one. The connection between concurrency and non-determinism in the presented setting is also addressed.</description>
-    </item>
-    <item>
-      <title>A Method for Generating Connected Erdos-Renyi Random Graphs</title>
-      <link>https://arxiv.org/abs/2504.05907</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2504.05907</guid>
-      <pubDate>Sun, 19 Oct 2025 00:00:00 -0000</pubDate>
-      <description>We propose a novel exact algorithm for generating connected Erdos-Renyi random graphs $G(n,p)$. The method couples the graph exploration process to an inhomogeneous Poisson random walk, which yields an exact sampler that runs in $O(n)$ time in the sparse regime $p=c/n$. We also show how the method extends to the $G(n,M)$ model via an additional acceptance-rejection step.</description>
-    </item>
-    <item>
-      <title>A Note on Algorithms for Computing $p_n$</title>
-      <link>https://arxiv.org/abs/2510.16285</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2510.16285</guid>
-      <pubDate>Sat, 18 Oct 2025 00:00:00 -0000</pubDate>
-      <description>We analyze algorithms for computing the $n$th prime $p_n$ and establish asymptotic bounds for several approaches. Using existing results on the complexity of evaluating the prime-counting function $π(x)$, we show that the binary search approach computes $p_n$ in $O(\sqrt{n} \, (\log n)^4)$ time. Assuming the Riemann Hypothesis and Cramér's conjecture, we construct a tighter interval around li$^{-1}(n)$, leading to an improved sieve-based algorithm running in $O(\sqrt{n} \, (\log ^{7/2} n) \, \log \log n)$ time. This improvement, though conditional, suggests that further refinements to prime gap estimates may yield provably faster methods for computing primes.</description>
-    </item>
-    <item>
-      <title>Is Zadeh's Least-Entered Pivot Rule Exponential?</title>
-      <link>https://arxiv.org/abs/2510.16055</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2510.16055</guid>
-      <pubDate>Thu, 16 Oct 2025 00:00:00 -0000</pubDate>
-      <description>In 2011, Friedmann [F 7] claimed to have proved that pathological linear programs existed for which the Simplex method using Zadeh's least-entered rule [Z 14] would take an exponential number of pivots. In 2019, Disser and Hopp [DH 5] argued that there were errors in Friedmann's 2011 construction. In 2020, Disser, Friedmann, and Hopp [DFH 3,4] again contended that the least-entered rule was exponential. We show that their arguments contain multiple flaws. In other words, the worst-case behavior of the least-entered rule has not been established. Neither [F 7] nor [DFH 3,4] provides pathological linear programs that can be tested. Instead, the authors contend that their pathological linear programs are of the form (P) as shown on page 12 of [DFH 3]. The authors contend that the constraints of (P) ensure that the probability of entering a vertex u is equal to the probability of exiting u. In fact, we note that the authors' constraints (P) are flawed in at least three ways: a) they require the probability of exiting u to exceed the probability of entering u, b) they require the probability of exiting some nodes to exceed 1, and c) they overlook flows from decision nodes to decision nodes. At my request, in August of 2025, Disser, Friedmann, and Hopp provided me with their first ten purportedly pathological LPs and the graph of their first purportedly pathological Markov Decision Process (MDP1). It is shown that: a) their first two pathological LPs are infeasible if the variables are supposed to be probabilities, as the authors contend, and b) their first purportedly pathological LP does not match up with their first purportedly pathological MDP. In other words, the authors have not come close to providing counterexamples to the least-entered rule.</description>
-    </item>
-    <item>
-      <title>Revoke vs. Restart in Unweighted Throughput Scheduling</title>
-      <link>https://arxiv.org/abs/2510.15318</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2510.15318</guid>
-      <pubDate>Thu, 16 Oct 2025 00:00:00 -0000</pubDate>
-      <description>We study the unweighted throughput scheduling problem on a single machine in the preemption-revoke model, where a running job may be aborted at any time, but all progress is permanently lost and the job cannot be restarted. Each job $J_i=(r_i,p_i,s_i)$ is defined by a release time $r_i$, a processing time $p_i$, and a slack $s_i$, and must start no later than $r_i+s_i$ to be feasible. We prove that no deterministic online algorithm can achieve a constant competitive ratio. The lower bound is established via an adversarial construction: starting from a three-job instance where $\textsf{ALG}$ completes at most one job while $\textsf{OPT}$ completes all three, we iteratively nest such constructions. By induction, for every $k\ge 3$, there exists an instance where $\textsf{ALG}$ completes at most one job, while $\textsf{OPT}$ completes at least $k$ jobs. Thus, the competitive ratio can be forced to $1/k$, and hence made arbitrarily close to zero. Our result stands in sharp contrast to the preemption-restart model, where Hoogeveen, Potts, and Woeginger (2000) gave a deterministic $1/2$-competitive algorithm.</description>
-    </item>
-    <item>
-      <title>k-SUM Hardness Implies Treewidth-SETH</title>
-      <link>https://arxiv.org/abs/2510.08185</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2510.08185</guid>
-      <pubDate>Wed, 15 Oct 2025 00:00:00 -0000</pubDate>
-      <description>We show that if k-SUM is hard, in the sense that the standard algorithm is essentially optimal, then a variant of the SETH called the Primal Treewidth SETH is true. Formally: if there is an $\varepsilon&gt;0$ and an algorithm which solves SAT in time $(2-\varepsilon)^{tw}|ϕ|^{O(1)}$, where $tw$ is the width of a given tree decomposition of the primal graph of the input, then there exists a randomized algorithm which solves k-SUM in time $n^{(1-δ)\frac{k}{2}}$ for some $δ&gt;0$ and all sufficiently large $k$. We also establish an analogous result for the k-XOR problem, where integer addition is replaced by component-wise addition modulo $2$. As an application of our reduction we are able to revisit tight lower bounds on the complexity of several fundamental problems parameterized by treewidth (Independent Set, Max Cut, $k$-Coloring). Our results imply that these bounds, which were initially shown under the SETH, also hold if one assumes the k-SUM or k-XOR Hypotheses, arguably increasing our confidence in their validity.</description>
-    </item>
-    <item>
-      <title>Lossless Derandomization for Undirected Single-Source Shortest Paths and Approximate Distance Oracles</title>
-      <link>https://arxiv.org/abs/2510.12598</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2510.12598</guid>
-      <pubDate>Tue, 14 Oct 2025 00:00:00 -0000</pubDate>
-      <description>A common step in algorithms related to shortest paths in undirected graphs is that, we select a subset of vertices as centers, then grow a ball around each vertex until a center is reached. We want the balls to be as small as possible. A randomized algorithm can uniformly sample $r$ centers to achieve the optimal (expected) ball size of $Θ(n/r)$. A folklore derandomization is to use the $O(\log n)$ approximation for the set cover problem in the hitting set version where we want to hit all the balls with the centers. However, the extra $O(\log n)$ factor is sometimes too expensive. For example, the recent $O(m\sqrt{\log n\log\log n})$ undirected single-source shortest path algorithm [DMSY23] beats Dijkstra's algorithm in sparse graphs, but the folklore derandomization would make it dominated by Dijkstra's. In this paper, we exploit the fact that the sizes of these balls can be adaptively chosen by the algorithm instead of fixed by the input. We propose a simple deterministic algorithm achieving the optimal ball size of $Θ(n/r)$ on average. Furthermore, given any polynomially large cost function of the ball size, we can still achieve the optimal cost on average. It allows us to derandomize [DMSY23], resulting in a deterministic $O(m\sqrt{\log n\log\log n})$ algorithm for undirected single-source shortest path. In addition, we show that the same technique can also be used to derandomize the seminal Thorup-Zwick approximate distance oracle [TZ05], also without any loss in the time/space complexity.</description>
-    </item>
-    <item>
-      <title>Thin Trees via $k$-Respecting Cut Identities</title>
-      <link>https://arxiv.org/abs/2510.12050</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2510.12050</guid>
-      <pubDate>Tue, 14 Oct 2025 00:00:00 -0000</pubDate>
-      <description>Thin spanning trees lie at the intersection of graph theory, approximation algorithms, and combinatorial optimization. They are central to the long-standing \emph{thin tree conjecture}, which asks whether every $k$-edge-connected graph contains an $O(1/k)$-thin tree, and they underpin algorithmic breakthroughs such as the $O(\log n/\log\log n)$-approximation for ATSP. Yet even the basic algorithmic task of \emph{verifying} that a given tree is thin has remained elusive: checking thinness requires reasoning about exponentially many cuts, and no efficient certificates have been known. We introduce a new machinery of \emph{$k$-respecting cut identities}, which express the weight of every cut that crosses a spanning tree in at most $k$ edges as a simple function of pairwise ($2$-respecting) cuts. This yields a tree-local oracle that, after $O(n^2)$ preprocessing, evaluates such cuts in $O_k(1)$ time. Building on this oracle, we give the first procedure to compute the exact $k$-thinness certificate $Θ_k(T)$ of any spanning tree for fixed $k$ in time $\tilde O(n^2+n^k)$, outputting both the certificate value and a witnessing cut. Beyond general graphs, our framework yields sharper guarantees in structured settings. In planar graphs, duality with cycles and dual girth imply that every spanning tree admits a verifiable certificate $Θ_k(T)\le k/λ$ (hence $O(1/λ)$ for constant $k$). In graphs embedded on a surface of genus $γ$, refined counting gives certified (per-cut) bounds $O((\log n+γ)/λ)$ via the same ensemble coverage.</description>
-    </item>
-    <item>
-      <title>Continual Release of Densest Subgraphs: Privacy Amplification &amp; Sublinear Space via Subsampling</title>
-      <link>https://arxiv.org/abs/2510.11640</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2510.11640</guid>
-      <pubDate>Mon, 13 Oct 2025 00:00:00 -0000</pubDate>
-      <description>We study the sublinear space continual release model for edge-differentially private (DP) graph algorithms, with a focus on the densest subgraph problem (DSG) in the insertion-only setting. Our main result is the first continual release DSG algorithm that matches the additive error of the best static DP algorithms and the space complexity of the best non-private streaming algorithms, up to constants. The key idea is a refined use of subsampling that simultaneously achieves privacy amplification and sparsification, a connection not previously formalized in graph DP. Via a simple black-box reduction to the static setting, we obtain both pure and approximate-DP algorithms with $O(\log n)$ additive error and $O(n\log n)$ space, improving both accuracy and space complexity over the previous state of the art. Along the way, we introduce graph densification in the graph DP setting, adding edges to trigger earlier subsampling, which removes the extra logarithmic factors in error and space incurred by prior work [ELMZ25]. We believe this simple idea may be of independent interest.</description>
-    </item>
-    <item>
-      <title>Online Allocation with Concave, Diminishing-Returns Objectives</title>
-      <link>https://arxiv.org/abs/2510.11266</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2510.11266</guid>
-      <pubDate>Mon, 13 Oct 2025 00:00:00 -0000</pubDate>
-      <description>Online resource allocation problems are central challenges in economics and computer science, modeling situations in which $n$ items arriving one at a time must each be immediately allocated among $m$ agents. In such problems, our objective is to maximize a monotone reward function $f(\mathbf{x})$ over the allocation vector $\mathbf{x} = (x_{ij})_{i, j}$, which describes the amount of each item given to each agent. In settings where $f$ is concave and has "diminishing returns" (monotone decreasing gradient), several lines of work over the past two decades have had great success designing constant-competitive algorithms, including the foundational work of Mehta et al. (2005) on the Adwords problem and many follow-ups. Notably, while a greedy algorithm is $\frac{1}{2}$-competitive in such settings, these works have shown that one can often obtain a competitive ratio of $1-\frac{1}{e} \approx 0.632$ in a variety of settings when items are divisible (i.e. allowing fractional allocations). However, prior works have thus far used a variety of problem-specific techniques, leaving open the general question: Does a $(1-\frac{1}{e})$-competitive fractional algorithm always exist for online resource allocation problems with concave, diminishing-returns objectives? In this work, we answer this question affirmatively, thereby unifying and generalizing prior results for special cases. Our algorithm is one which makes continuous greedy allocations with respect to an auxiliary objective $U(\mathbf{x})$. Using the online primal-dual method, we show that if $U$ satisfies a "balanced" property with respect to $f$, then one can bound the competitiveness of such an algorithm. Our crucial observation is that there is a simple expression for $U$ which has this balanced property for any $f$, yielding our general $(1-\frac{1}{e})$-competitive algorithm.</description>
-    </item>
-    <item>
-      <title>Nine lower bound conjectures on streaming approximation algorithms for CSPs</title>
-      <link>https://arxiv.org/abs/2510.10714</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2510.10714</guid>
-      <pubDate>Sun, 12 Oct 2025 00:00:00 -0000</pubDate>
-      <description>In this column, we overview recent progress by many authors on understanding the approximability of constraint satisfaction problems (CSPs) in low-space streaming models. Inspired by this recent progress, we collate nine conjectural lower bounds against streaming algorithms for CSPs, some of which appear here for the first time.</description>
-    </item>
-    <item>
-      <title>Optimizing Administrative Divisions: A Vertex $k$-Center Approach for Edge-Weighted Road Graphs</title>
-      <link>https://arxiv.org/abs/2510.09334</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2510.09334</guid>
-      <pubDate>Fri, 10 Oct 2025 00:00:00 -0000</pubDate>
-      <description>Efficient and equitable access to municipal services hinges on well-designed administrative divisions. It requires ongoing adaptation to changing demographics, infrastructure, and economic factors. This article proposes a novel transparent data-driven method for territorial division based on the Voronoi partition of edge-weighted road graphs and the vertex $k$-center problem as a special case of the minimax facility location problem. By considering road network structure and strategic placement of administrative centers, this method seeks to minimize travel time disparities and ensure a more balanced distribution of administrative time burden for the population. We show implementations of this approach in the context of Latvia, a country with complex geographical features and diverse population distribution.</description>
-    </item>
-    <item>
-      <title>On the Integrality Gap of Directed Steiner Tree LPs with Relatively Integral Solutions</title>
-      <link>https://arxiv.org/abs/2412.10744</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2412.10744</guid>
-      <pubDate>Fri, 10 Oct 2025 00:00:00 -0000</pubDate>
-      <description>The Directed Steiner Tree (DST) problem is defined on a directed graph $G=(V,E)$, where we are given a designated root vertex $r$ and a set of $k$ terminals $K \subseteq V \setminus {r}$. The goal is to find a minimum-cost subgraph that provides directed $r \rightarrow t$ paths for all terminals $t \in K$. The approximability of DST has long been a central open problem in network design. While there exist polylogarithmic-approximation algorithms with quasi-polynomial running times (Charikar et al. 1998; Grandoni, Laekhanukit, and Li 2019; Ghuge and Nagarajan 2020), the best known polynomial-time approximation until now has remained at $k^ε$, for any constant $ε&gt; 0$. Whether a polynomial-time algorithm achieving a polylogarithmic approximation exists has remained unresolved. In this paper, we present a flow-based LP-relaxation for DST that admits a polylogarithmic integrality gap under the relative integral condition -- there exists a fractional solution in which each edge $e$ either carries a zero flow ($f^t_e=0$) or uses its full capacity ($f^t_e=x_e$), where $f^t_e$ denotes the flow variable and $x_e$ denotes the indicator variable treated as capacities. This stands in contrast to known lower bounds, as the standard flow-based relaxation is known to exhibit a polynomial integrality gap even under relatively integral solutions. In fact, this relatively integral property is shared by all the known integrality gap instances of DST [Halperin~et~al., SODA'07; Zosin-Khuller, SODA'02; Li-Laekhanukit, SODA'22]. We further provide a randomized polynomial-time algorithm that gives an $O(\log^3 k)$-approximation, assuming access to a relatively integral fractional solution.</description>
-    </item>
-    <item>
-      <title>A convergent hierarchy of spectral gap certificates for qubit Hamiltonians</title>
-      <link>https://arxiv.org/abs/2510.08427</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2510.08427</guid>
-      <pubDate>Thu, 09 Oct 2025 00:00:00 -0000</pubDate>
-      <description>We give a convergent hierarchy of SDP certificates for bounding the spectral gap of local qubit Hamiltonians from below. Our approach is based on the NPA hierarchy applied to a polynomially-sized system of constraints defining the universal enveloping algebra of the Lie algebra $\mathfrak{su}(2^{n})$, as well as additional constraints which put restrictions on the corresponding representations of the algebra. We also use as input an upper bound on the ground state energy, either using a hierarchy introduced by Fawzi, Fawzi, and Scalet, or an analog for qubit Hamiltonians of the Lasserre hierarchy of upper bounds introduced by Klep, Magron, Massé, and Volčič. The convergence of the certificates does not require that the Hamiltonian be frustration-free. We prove that the resulting certificates have polynomial size at fixed degree and converge asymptotically (in fact, at level $n$), by showing that all allowed representations of the algebra correspond to the second exterior power $\wedge^2(\mathbb{C}^{2^n})$, which encodes the sum of the two smallest eigenvalues of the original Hamiltonian. We also give an example showing that for a commuting 1-local Hamiltonian, the hierarchy certifies a nontrivial lower bound on the spectral gap.</description>
     </item>
   </channel>
 </rss>

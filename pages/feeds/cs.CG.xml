@@ -5,6 +5,55 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>A PTAS for Square Covering in Orthogonal Polygonal Domains via Continuous Local Search</title>
+      <link>http://arxiv.org/abs/2612.10333v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.10333v1</guid>
+      <pubDate>Mon, 07 Dec 2026 04:50:31 +0000</pubDate>
+      <description>We give the first PTAS for finding the minimum cardinality cover of an orthogonal polygon $P$ with holes using arbitrary size axis-aligned squares. Our algorithm uses a simpler, more approachable version of the continuous local search technique used in Aamand, Abrahamsen, Browne, Goswami, Kasthurirangan, Kleist, Mitchell, Polishchuk and Stade [SOCG'26]. This expands the technique beyond coverage problems where the pieces are of constant diameter. Our algorithm returns a $(1+ε)$-approximate square cover that runs in polynomial time with respect to the number of vertices of $P$ and the minimum number of squares required. Additionally, we give an estimation algorithm which can compute a \emph{number} which is within a $(1+ε)$ factor of the minimum \emph{number} of squares to cover $P$ with runtime polynomial in just the number of vertices of $P$.</description>
+    </item>
+    <item>
+      <title>Subpolynomial Coloring of Rectangle Delaunay Graphs</title>
+      <link>http://arxiv.org/abs/2612.09149v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09149v1</guid>
+      <pubDate>Sat, 05 Dec 2026 20:04:41 +0000</pubDate>
+      <description>The rectangle Delaunay graph of a planar point set joins two points if some axis-parallel rectangle contains exactly those two points. We show that its chromatic number is at most $\exp(O(\log n/\log\log n))$ for every $n$-point set. This subpolynomial bound improves the best known $O(n^{0.368})$ upper bound obtained by Chan (2012) and narrows the gap to the best known lower bound of $\exp(Ω(\sqrt{\log n}))$, obtained recently by Tomon. Our result also shows that the independence number of the Delaunay graph of any planar set of $n$ points is $Ω(n^{1-o(1)})$, proving a conjecture of Chen, Pach, Szegedy and Tardos (2009).</description>
+    </item>
+    <item>
+      <title>Contours of edge- or vertex-connected objects in polygonal tilings</title>
+      <link>http://arxiv.org/abs/2612.08558v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.08558v1</guid>
+      <pubDate>Sat, 05 Dec 2026 04:30:59 +0000</pubDate>
+      <description>This paper provides theoretical foundations to determine the borders or boundaries of digital objects given as finite connected sets of convex tiles in a plane tiling modelled as an oriented adjacency graph. Connectivity in this graph relies on the edge- or vertex- adjacency, the orientation is given by the counterclockwise or clockwise order of all neighbours around each tile. Objects can have end tiles, narrow regions, and holes. The object border is described as a set of closed paths of object tiles, called contours, which generally are not digital Jordan curves. We determine the object contours via a border tracing algorithm and prove that each of these contours delimits the object with respect to a component of its complement, i.e., a hole or the background. Our analysis of contour properties illustrates the duality between the edge- and vertex- connectivities.</description>
+    </item>
+    <item>
+      <title>Sparse Point-Line Incidence Systems: Realizability, Universality, and Nilpotence</title>
+      <link>http://arxiv.org/abs/2612.08355v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.08355v1</guid>
+      <pubDate>Fri, 04 Dec 2026 22:00:22 +0000</pubDate>
+      <description>We study the expressive power of sparse planar point-line incidence systems. A linear-size transformation preserves signed-collinearity feasibility over every infinite field, including characteristic two, while imposing triple lines, exact point degree five, three-connected Levi graphs, and exclusion of the named eight-line Pappus antecedent and ten-line Desargues configuration. Strict and weak-injective full-line recognition are therefore $\exists\mathbb{R}$-complete. Rationally witnessed universal collinearity is $\mathrm{co}$-$\exists\mathbb{R}$-complete on the same antecedent class. We construct arbitrary downward-closed validity spectra on Boolean lattices of number fields and linear-size systems requiring exponential joint number-field degree. Marked peeling and block decomposition give fixed-parameter decision, forcing and weighted line-retention algorithms. Over $\mathbb{Z}[1/2]$ the maximum-degree-five compiler admits a smooth surjection from the entire realization scheme to the signed source, locally an open affine-space product with geometrically integral rational fibres. Separate smooth completion gives exact-five scheme universality on a specified open in characteristic zero. Every connected exact subcubic scheme in characteristic zero is a local complete intersection with square-zero nilradical; every nonreduced geometric component is generically double with rational reduced support. Geometric reducedness for cubic systems is in BPP via a polynomial identity testing reduction. Rational, three-connected, exactly four-regular full-matroid configurations have unbounded nilpotency index and generic multiplicity, and a 21-point example has embedded nilpotence. Degree four is thus the sharp threshold for higher nilpotence and failure of universal Cohen--Macaulayness and local complete-intersection properties. Cubic reducedness and degree-four universality remain open.</description>
+    </item>
+    <item>
+      <title>NP-hardness of the L(2, 1)-labeling problem on unit disk graphs</title>
+      <link>http://arxiv.org/abs/2612.07528v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07528v1</guid>
+      <pubDate>Fri, 04 Dec 2026 14:11:56 +0000</pubDate>
+      <description>The L(2, 1)-labeling problem is a classical distance-constrained labeling problem motivated by frequency assignment. Although several polynomial-time approximation algorithms are known for unit disk graphs, the computational complexity of the problem on this graph class has remained open. We prove that deciding whether a represented unit disk graph admits a 4-L(2, 1)-labeling is NP-complete. This gives, to the best of our knowledge, the first NP-hardness result for L(2, 1)-labeling on unit disk graphs, even when a unit disk representation is part of the input. In fact, NP-completeness holds even for subcubic grid graphs, and hence for subcubic bipartite penny graphs.</description>
+    </item>
+    <item>
+      <title>Decagon pairs and an improved upper bound for thrackleable graphs</title>
+      <link>http://arxiv.org/abs/2612.06932v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.06932v1</guid>
+      <pubDate>Fri, 04 Dec 2026 06:19:07 +0000</pubDate>
+      <description>In a thrackle drawing, every pair of edges meets exactly once, at a common endpoint or at a proper crossing. We prove that a thrackleable graph with $n\ge6$ vertices has at most $\lfloor(87n-90)/70\rfloor$ edges. For bipartite graphs with $n\ge11$ vertices the bound is $\lfloor(87n-180)/70\rfloor$. The leading coefficient improves Filković's $5/4$ by $1/140$. To prove the bound, we count copies of $T=Θ(2,8,8)$, the union of three internally disjoint paths of lengths $2,8,8$ between the same two vertices. In a connected core with the even-face embedding and $16$-vertex sparsity property used by Filković, the number of copies is at least $70m-87n+90χ$, where $m$ is the number of edges and $χ$ is the Euler characteristic of the surface. The proof weights corners at vertices of degree two and uses the excess degree at vertices of degree at least four. A subdivided truncated octahedron attains equality under the embedding and sparsity hypotheses. Finally, a SAT computation with seven LRAT refutations excludes $T$ from thrackleable graphs.</description>
+    </item>
+    <item>
+      <title>ShuffleSnap: strided windowed exact reassignment for point-to-grid layout</title>
+      <link>http://arxiv.org/abs/2612.06808v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.06808v1</guid>
+      <pubDate>Fri, 04 Dec 2026 03:47:04 +0000</pubDate>
+      <description>Giving each point of a 2D embedding its own grid cell with the least total squared displacement is a linear assignment problem too large for dense solvers at $10^5$ points. ShuffleSnap, inspired by Shellsort, solves small exact assignment problems in windows whose cells lie a stride apart, and shrinks the stride to one. Against certified optima it comes within hundredths of a percent on clustered layouts, including real UMAP embeddings, in seconds. Its errors are loops of one-cell shifts that no window can see, which make uniform points, concave masks and surplus cells hard.</description>
+    </item>
+    <item>
       <title>Programmable Geometry using Kirigami Derived from Auxetic Mechanisms</title>
       <link>http://arxiv.org/abs/2612.04740v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.04740v1</guid>
@@ -6954,55 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1505.07873</guid>
       <pubDate>Thu, 28 May 2015 00:00:00 -0000</pubDate>
       <description>The Gilbert-Johnson-Keerthi (GJK) algorithm is an iterative improvement technique for finding the minimum distance between two convex objects. It can easily be extended to work with concave objects and return the pair of closest points. [4] The key operation of GJK is testing whether a Voronoi region of a simplex contains the origin or not. In this paper we show that, in the context where one is interested only in the Boolean value of whether two convex objects intersect, and not in the actual distance between them, the number of test cases in GJK can be significantly reduced. This results in a simpler and more efficient algorithm that can be used in many computational geometry applications.</description>
-    </item>
-    <item>
-      <title>The Kuenneth formula for graphs</title>
-      <link>https://arxiv.org/abs/1505.07518</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1505.07518</guid>
-      <pubDate>Thu, 28 May 2015 00:00:00 -0000</pubDate>
-      <description>We construct a Cartesian product G x H for finite simple graphs. It satisfies the Kuenneth formula: H^k(G x H) is a direct sum of tensor products H^i(G) x H^j(G) with i+j=k and so p(G x H,x) = p(G,x) p(H,y) for the Poincare polynomial p(G,x) and X(G x H) = X(G) X(H) for the Euler characteristic X(G)=p(G,-1). G1=G x K1 has as vertices the simplices of G and a natural digraph structure. We show that dim(G1) is larger or equal than dim(G) and G1 is homotopic to G. The Kuenneth identity is proven using Hodge describing the harmonic forms by the product f g of harmonic forms of G and H and uses a discrete de Rham theorem given by a combinatorial chain homotopy between simplicial and de Rham cohomology. We show dim(G x H) = dim(G1) + dim(H1) implying that dim(G x H) is larger or equal than dim(G) + dim(H) as for Hausdorff dimension in the continuum. The chromatic number c(G1) is smaller or equal than c(G) and c(G x H) is bounded above by c(G)+c(H)-1. The automorphism group of G x H contains Aut(G) x Aut(H). If G~H and U~V then (G x U) ~ (H x V) if ~ means homotopic: homotopy classes can be multiplided. If G is k-dimensional geometric meaning that all unit spheres S(x) in G are (k-1)-discrete homotopy spheres, then G1 is k-dimensional geometric. If G is k-dimensional geometric and H is l-dimensional geometric, then G x H is geometric of dimension (l+k). The product extends to a ring of chains which unlike the category of graphs is closed under boundary operation taking quotients G/A with A subset Aut(G). As we can glue graphs or chains, joins or fibre bundles can be defined with the same features as in the continuum, allowing to build isomorphism classes of bundles.</description>
-    </item>
-    <item>
-      <title>Some old and new problems in combinatorial geometry I: Around Borsuk's problem</title>
-      <link>https://arxiv.org/abs/1505.04952</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1505.04952</guid>
-      <pubDate>Tue, 19 May 2015 00:00:00 -0000</pubDate>
-      <description>Borsuk asked in 1933 if every set of diameter 1 in $R^d$ can be covered by $d+1$ sets of smaller diameter. In 1993, a negative solution, based on a theorem by Frankl and Wilson, was given by Kahn and Kalai. In this paper I will present questions related to Borsuk's problem.</description>
-    </item>
-    <item>
-      <title>A light metric spanner</title>
-      <link>https://arxiv.org/abs/1505.03681</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1505.03681</guid>
-      <pubDate>Thu, 14 May 2015 00:00:00 -0000</pubDate>
-      <description>It has long been known that $d$-dimensional Euclidean point sets admit $(1+ε)$-stretch spanners with lightness $W_E = ε^{-O(d)}$, that is total edge weight at most $W_E$ times the weight of the minimum spaning tree of the set [DHN93]. Whether or not a similar result holds for metric spaces with low doubling dimension has remained an important open problem, and has resisted numerous attempts at resolution. In this paper, we resolve the question in the affirmative, and show that doubling spaces admit $(1+ε)$-stretch spanners with lightness $W_D = (ddim/ε)^{O(ddim)}$. Important in its own right, our result also implies a much faster polynomial-time approximation scheme for the traveling salesman problemin doubling metric spaces, improving upon the bound presented in [BGK-12].</description>
-    </item>
-    <item>
-      <title>Some Analytics for Steiner Minimal Tree Problem for Four Terminals</title>
-      <link>https://arxiv.org/abs/1505.03564</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1505.03564</guid>
-      <pubDate>Wed, 13 May 2015 00:00:00 -0000</pubDate>
-      <description>Given the coordinates of four terminals in the Euclidean plane we present explicit formulas for Steiner point coordinates for Steiner minimal tree problem. We utilize the obtained formulas for evaluation of the influence of terminal coordinates on the loci of Steiner points.</description>
-    </item>
-    <item>
-      <title>Flip Distance Between Triangulations of a Planar Point Set is APX-Hard</title>
-      <link>https://arxiv.org/abs/1206.3179</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1206.3179</guid>
-      <pubDate>Tue, 12 May 2015 00:00:00 -0000</pubDate>
-      <description>In this work we consider triangulations of point sets in the Euclidean plane, i.e., maximal straight-line crossing-free graphs on a finite set of points. Given a triangulation of a point set, an edge flip is the operation of removing one edge and adding another one, such that the resulting graph is again a triangulation. Flips are a major way of locally transforming triangular meshes. We show that, given a point set $S$ in the Euclidean plane and two triangulations $T_1$ and $T_2$ of $S$, it is an APX-hard problem to minimize the number of edge flips to transform $T_1$ to $T_2$.</description>
-    </item>
-    <item>
-      <title>Simultaneous straight-line drawing of a planar graph and its rectangular dual</title>
-      <link>https://arxiv.org/abs/1505.02708</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1505.02708</guid>
-      <pubDate>Mon, 11 May 2015 00:00:00 -0000</pubDate>
-      <description>A natural way to represent on the plane both a planar graph and its dual is to follow the definition of the dual, thus, to place vertices inside their corresponding primal faces, and to draw the dual edges so that they only cross their corresponding primal edges. The problem of constructing such drawings has a long tradition when the drawings of both primal and dual are required to be straight-line. We consider the same problem for a planar graph and its rectangular dual. We show that the rectangular dual can be resized to host a planar straight-line drawing of its primal.</description>
-    </item>
-    <item>
-      <title>Optimal Morse functions and $H(\mathcal{M}^2,\mathbb{A})$ in $\tilde{O}(N)$ time</title>
-      <link>https://arxiv.org/abs/1505.02230</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1505.02230</guid>
-      <pubDate>Sat, 09 May 2015 00:00:00 -0000</pubDate>
-      <description>In this work, we design a nearly linear time discrete Morse theory based algorithm for computing homology groups of 2-manifolds, thereby establishing the fact that computing homology groups of 2-manifolds is remarkably easy. Unlike previous algorithms of similar flavor, our method works with coefficients from arbitrary abelian groups. Another advantage of our method lies in the fact that our algorithm actually elucidates the topological reason that makes computation on 2-manifolds easy. This is made possible owing to a new simple homotopy based construct that is referred to as \emph{expansion frames}. To being with we obtain an optimal discrete gradient vector field using expansion frames. This is followed by a pseudo-linear time dynamic programming based computation of discrete Morse boundary operator. The efficient design of optimal gradient vector field followed by fast computation of boundary operator affords us near linearity in computation of homology groups. Moreover, we define a new criterion for nearly optimal Morse functions called pseudo-optimality. A Morse function is pseudo-optimal if we can obtain an optimal Morse function from it, simply by means of critical cell cancellations. Using expansion frames, we establish the surprising fact that an arbitrary discrete Morse function on 2-manifolds is pseudo-optimal.</description>
     </item>
   </channel>
 </rss>

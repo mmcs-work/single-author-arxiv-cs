@@ -5,6 +5,83 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>A Sharp Four-Point CAT(0)-Copositive Bound on the Petersen Graph and Its Conditional Consequence for Graph Tensor Rank</title>
+      <link>http://arxiv.org/abs/2612.10117v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.10117v1</guid>
+      <pubDate>Sun, 06 Dec 2026 23:48:28 +0000</pubDate>
+      <description>The Petersen graph has 15 edges and maximum cut 12. We prove unconditionally that for every 10-point CAT(0) pseudometric obeying Zhou's copositive mass bound, the sum of distances on the 15 Petersen edges is at most 12, with equality attained by the five cut metrics on maximum independent sets. More strongly, the edge sum of any 10-point pseudometric satisfying the Berg-Nikolaev (or Ptolemy) four-point CAT(0) inequality on 12 induced $2K_2$ edge pairs is bounded above by 24 times its quadratic form at one of five explicit rational distributions placing mass 1/2 on each side of the (4,6) cut with lightest complementary 3-edge matching. Unlike $C_5$, whose sharp CAT(0)-copositive bound $49/12$ exceeds $\mathrm{MaxCut}(C_5) = 4$, the Petersen graph collapses to 12 via four-point CAT(0) geometry alone, without Reshetnyak majorization or semidefinite programming. Reducing $S_5$ symmetry to $S_4$ yields an explicit 57-term homogeneous degree-2 integer polynomial identity verified in Lean 4 and exact rational arithmetic. We also give exact rational PSD witnesses showing that Anand's five-cycle inequalities on all 12 induced pentagons (in graph orderings) cannot reach 12: $325/27 \approx 12.037$ under the full longest-side selector and $280/23 \approx 12.174$ under its existential relaxation. Conditional on the unrefereed preprints of Zhou (arXiv:2610.34273v3) and OpenAI (Nov 24, 2026, build/curvature.tex) as combined in Anand (arXiv:2611.36285v1), this implies $\widetilde{\mathrm{R}}_{\mathbb{F}}(\mathrm{GT}_n(\mathrm{Petersen})) = n^{12}$ for every field $\mathbb{F}$ and $n \ge 2$, closing the $[12, 49/4]$ gap in Anand (Section 6.3).</description>
+    </item>
+    <item>
+      <title>Random Group Rerouting in Network-Design Games</title>
+      <link>http://arxiv.org/abs/2612.09624v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09624v1</guid>
+      <pubDate>Sun, 06 Dec 2026 11:10:31 +0000</pubDate>
+      <description>We prove two upper bounds on the price of stability of undirected Shapley network-design games with $n$ players. First, for \emph{multicast} games, in which all players share a common sink, the price of stability is $O(\log\log n)$, improving the long standing $O(\log n/\log\log n)$ bound of~\cite{Li2009}. Second, for the \emph{unrestricted} undirected game with arbitrary terminal pairs, the price of stability is $O\bigl((\log\log n)^2\bigr)$. This is the first $o(\log n)$ upper bound for the unrestricted undirected game. Both proofs use a common technique of \emph{group rerouting}: the cost of a global potential minimizer is bounded by comparing it against a polynomial-size family of simultaneous reroutings, in each of which an entire group of players is moved together through an optimal solution while the remaining players keep their original paths in place and let the movers use their paths.</description>
+    </item>
+    <item>
+      <title>The class of tripods is a boundary class for upper domination and upper irredundance</title>
+      <link>http://arxiv.org/abs/2612.09553v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09553v1</guid>
+      <pubDate>Sun, 06 Dec 2026 09:33:59 +0000</pubDate>
+      <description>An upper dominating set of a graph is a minimal dominating set of maximum cardinality, and an upper irredundant set is an irredundant set of maximum cardinality. Finding either set is NP-hard. If P $\neq$ NP, a class of graphs defined by finitely many forbidden induced subgraphs is hard for a problem if and only if it contains a boundary class for the problem. Only one boundary class was known for upper domination, and it was suggested that the class $\mathcal{S}$ of forests of tripods is another one. We prove that $\mathcal{S}$ is a boundary class for upper domination and also for upper irredundance. The proof rests on an identity for subdivisions: if every edge of a graph $H$ with $m$ edges is replaced by a path with $4j$ internal vertices, then both the upper domination number and the upper irredundance number of the resulting graph are equal to $\mathrm{IR}(H)+2jm$. We prove the identity by describing minimal dominating sets and irredundant sets on paths through the gaps between their vertices. As a consequence, both problems are NP-hard on planar graphs of maximum degree $3$ with arbitrarily large girth in which the vertices of degree $3$ are arbitrarily far apart.</description>
+    </item>
+    <item>
+      <title>Graph reconstruction from the colours observed along a random walk</title>
+      <link>http://arxiv.org/abs/2612.09407v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09407v1</guid>
+      <pubDate>Sun, 06 Dec 2026 05:12:58 +0000</pubDate>
+      <description>We consider a simple random walk on an unknown connected simple graph with $n$ vertices. The vertices are coloured independently and uniformly at random with $m$ colours, independently of the walk. We prove that, as $n\to\infty$, the graph can be reconstructed up to isomorphism from the sequence of colours observed along the walk, with probability tending to one uniformly over all such graphs and all starting vertices, if and only if $m/n^{4/3}\to\infty$. This addresses a question raised by Benjamini, Kozma, Lovász, Romik and Tardos (2006).</description>
+    </item>
+    <item>
+      <title>Crosscut Model for Discovery and Insight</title>
+      <link>http://arxiv.org/abs/2612.09146v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09146v1</guid>
+      <pubDate>Sat, 05 Dec 2026 19:56:31 +0000</pubDate>
+      <description>In a knowledge graph, discovery can arise by establishing a crosscut between distant branches of knowledge, making previously unrepresented relationships accessible in a new context. We develop a graph-based framework for guiding the search for such connections. Its central quantity is a nonnegative, generally directional pairwise relevance score, estimated by regression-based comparisons or supplied by another operational measure. Graph distance attenuates the modeled accessibility of these relationships, and proposed crosscuts are evaluated by the gain they produce in a graph-level functional. The framework yields results on first links between remote regions, including disconnected ones (insights, in the narrow sense used here, when a positively weighted relation is lifted from remote to accessible), redundancy and complementarity, intermediary interactions, the timing of connections, candidate rankings, and the dependence of these rankings on transferability and relevance profiles. Scores of all candidate first links follow from a single matrix expression and can be screened with a controlled error or pruned exactly. It combines operational relevance scores with structural analysis of how candidate connections change accessibility, providing a basis for AI-guided and autonomous discovery through the systematic generation, evaluation, and prioritization of new connections.</description>
+    </item>
+    <item>
+      <title>An Upper Bound of $L^* + \frac{5}{4}D$ for the Ring Loading Problem</title>
+      <link>http://arxiv.org/abs/2612.08877v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.08877v1</guid>
+      <pubDate>Sat, 05 Dec 2026 13:22:41 +0000</pubDate>
+      <description>In the Ring Loading Problem, nonnegative traffic demands between pairs of nodes on an undirected cycle must be routed unsplittably---either clockwise or counter-clockwise---so as to minimize the maximum edge load. Let $L$ and $L^*$ denote the minimum maximum edge load over all unsplittable and fractional (split) routings, respectively, and let $D$ denote the maximum single demand value. Improving upon the classical $L^* + \frac{3}{2}D$ bound of Schrijver, Seymour, and Winkler (1998), the $L^* + \frac{19}{14}D$ bound of Skutella (2016), and the $L^* + \frac{13}{10}D$ bound of Däubel (2022), we prove that every split routing can be converted into an unsplittable routing while increasing the load on any edge by at most $\frac{5}{4}D = 1.25\,D$; in particular, $L \le L^* + \frac{5}{4}D$. After uncrossing parallel demands and normalizing to $D = 1$, if some crossing demand equals $\frac{1}{2}$, a single modified greedy pattern of Skutella (2016) already achieves load increase at most $\frac{5}{4}$. Otherwise, we unwrap forward and backward greedy patterns from the unit strip $[-\frac{1}{2}, \frac{1}{2}]$ onto integer sheets of $\mathbb{R}$ across the $\pm\frac{1}{2}$ seam, establish pairwise lifted non-crossing invariants that certify closeness on $[-\frac{1}{2}, \frac{1}{2}]$, and exhibit an explicit finite family of greedy patterns and splices containing a rounding of load increase at most $\frac{5}{4}$.</description>
+    </item>
+    <item>
+      <title>The number of labeled partial orders and topologies on 20 points</title>
+      <link>http://arxiv.org/abs/2612.07927v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07927v1</guid>
+      <pubDate>Fri, 04 Dec 2026 18:31:50 +0000</pubDate>
+      <description>The number of labeled partial orders, or equivalently labeled $T_0$ topologies, on a set of twenty points is $P(20)=2318349898859360533546006682188851320190219$. The Stirling transform gives $T(20)=2444993644239788020763559347254270305422234$ labeled topologies in all. Our previous computation for nineteen points already supplied all but one term in the Erné-Stege formula for $P(20)$. The missing term, $G(17,3)$, counts the ways to choose a partially ordered set (poset) on seventeen labeled points and an ordered triple of its downward closed subsets. The same subset may occur more than once. To evaluate the sum, we distinguish two cases according to the number of minimal points, those with no point strictly below them. If just one point is minimal, deleting it leaves a sixteen-point poset, and the sums needed for this case are known from the nineteen-point computation. Otherwise we delete two or more specified minimal points and use inclusion-exclusion to account for the different choices. This leaves at most fifteen points. In the fifteen-point case, a fixed number of passes over the downward closed subsets of each remaining poset counts all ways to reattach the two points and choose the three subsets of the resulting poset. The results agree with the residues predicted by Tuffal for both $P(20)$ and $G(17,3)$. A table of partial sums permits reconstruction of both numbers from the residues of the individual blocks of the computation.</description>
+    </item>
+    <item>
+      <title>NP-hardness of the L(2, 1)-labeling problem on unit disk graphs</title>
+      <link>http://arxiv.org/abs/2612.07528v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07528v1</guid>
+      <pubDate>Fri, 04 Dec 2026 14:11:56 +0000</pubDate>
+      <description>The L(2, 1)-labeling problem is a classical distance-constrained labeling problem motivated by frequency assignment. Although several polynomial-time approximation algorithms are known for unit disk graphs, the computational complexity of the problem on this graph class has remained open. We prove that deciding whether a represented unit disk graph admits a 4-L(2, 1)-labeling is NP-complete. This gives, to the best of our knowledge, the first NP-hardness result for L(2, 1)-labeling on unit disk graphs, even when a unit disk representation is part of the input. In fact, NP-completeness holds even for subcubic grid graphs, and hence for subcubic bipartite penny graphs.</description>
+    </item>
+    <item>
+      <title>Identifiability of Node Attributes and Unlabeled Functional Partitions under Markov Equivalence</title>
+      <link>http://arxiv.org/abs/2612.08179v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.08179v1</guid>
+      <pubDate>Fri, 04 Dec 2026 11:40:29 +0000</pubDate>
+      <description>Observational data identify a Markov equivalence class (MEC) of directed acyclic graphs (DAGs). This paper studies when degree-based node attributes and the unlabeled partitions they induce are invariant across an MEC. Structural properties of joint direction-count supports in chordal graphs are established. For every pair of nonadjacent vertices, we prove that the joint support is row-convex and column-convex. The proof combines a two-branch boundary representation, discrete quasiconvexity and quasiconcavity of the branch boundaries, and a two-sided bridge between the branches. Another structural theorem guarantees that, for any chordal graph, vertex, forbidden set, and specified counting set, the attainable counts over prefix sets of perfect elimination orderings (PEOs) avoiding the forbidden set form an integer interval when nonempty. These structural results yield identifiability criteria. Node-attribute identifiability is equivalent to singleton marginal attribute support, while invariance of pairwise co-membership characterizes identifiability of the unlabeled partition. An exact target-pair dynamic program computes joint supports by merging PEO histories with the remaining vertex set and target counts. We demonstrate its correctness and show that the worst-case number of reachable states is $Θ(2^m m^2)$ with \(m\) the chordal component size. We test the results on 29,281 five-node DAGs and their 8,782 MECs, and enumerate 98,626 nonadjacent target pairs. In the unmanned aerial vehicle (UAV) experiments, no MEC in the 90-topology family has a fully identifiable partition. A replication confirms that within-component pair instability exceeds cross-component pair instability. Code and experimental materials are available at https://github.com/T98764321/identifiability-node-attributes</description>
+    </item>
+    <item>
+      <title>Closeness of Complementary Prism Graphs</title>
+      <link>http://arxiv.org/abs/2612.06989v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.06989v1</guid>
+      <pubDate>Fri, 04 Dec 2026 07:17:47 +0000</pubDate>
+      <description>Closeness centrality is a well-studied characteristic of networks. Residual closeness is one of the most sensitive measure of graphs robustness. Additional closeness is a measure of growth potentials of networks. In this article we calculate the closeness, residual closeness, and additional closeness of complementary prism graphs.</description>
+    </item>
+    <item>
+      <title>Dependence range in invariant three-colourings of regular trees</title>
+      <link>http://arxiv.org/abs/2612.08173v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.08173v1</guid>
+      <pubDate>Fri, 04 Dec 2026 05:47:10 +0000</pubDate>
+      <description>We prove that an automorphism-invariant proper three-colouring of the infinite $d$-regular tree has dependence range at least four for $d\ge3$, and at least eight for $d\ge6$, whenever its dependence range is finite. A one-colour spectral test rules out every finite range for $d\ge15$. The first bound follows from a local recolouring to two colours. For the second, binary-boundary forcing restricts the possible neighbourhoods of an edge, and an exact rational certificate combines these restrictions with path consistency and covariance inequalities. At range eight, a single marked-edge example shows that tests using the colour names can detect an obstruction missed by all colour-invariant star scores.</description>
+    </item>
+    <item>
       <title>A Formal Theory of Algebraic Field Extensions</title>
       <link>http://arxiv.org/abs/2612.05741v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.05741v1</guid>
@@ -6926,83 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2309.10943</guid>
       <pubDate>Tue, 19 Sep 2023 00:00:00 -0000</pubDate>
       <description>In this article we survey recent progress in the algorithmic theory of matrix semigroups. The main objective in this area of study is to construct algorithms that decide various properties of finitely generated subsemigroups of an infinite group $G$, often represented as a matrix group. Such problems might not be decidable in general. In fact, they gave rise to some of the earliest undecidability results in algorithmic theory. However, the situation changes when the group $G$ satisfies additional constraints. In this survey, we give an overview of the decidability and the complexity of several algorithmic problems in the cases where $G$ is a low-dimensional matrix group, or a group with additional structures such as commutativity, nilpotency and solvability.</description>
-    </item>
-    <item>
-      <title>Dissecting power of intersection of two context-free languages</title>
-      <link>https://arxiv.org/abs/2006.15160</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2006.15160</guid>
-      <pubDate>Mon, 18 Sep 2023 00:00:00 -0000</pubDate>
-      <description>We say that a language $L$ is \emph{constantly growing} if there is a constant $c$ such that for every word $u\in L$ there is a word $v\in L$ with $\vert u\vert&lt;\vert v\vert\leq c+\vert u\vert$. We say that a language $L$ is \emph{geometrically growing} if there is a constant $c$ such that for every word $u\in L$ there is a word $v\in L$ with $\vert u\vert&lt;\vert v\vert\leq c\vert u\vert$. Given two infinite languages $L_1,L_2$, we say that $L_1$ \emph{dissects} $L_2$ if $\vert L_2\setminus L_1\vert=\infty$ and $\vert L_1\cap L_2\vert=\infty$. In 2013, it was shown that for every constantly growing language $L$ there is a regular language $R$ such that $R$ dissects $L$. In the current article we show how to dissect a geometrically growing language by a homomorphic image of intersection of two context-free languages. Consider three alphabets $Γ$, $Σ$, and $Θ$ such that $\vert Σ\vert=1$ and $\vert Θ\vert=4$. We prove that there are context-free languages $M_1,M_2\subseteq Θ^*$, an erasing alphabetical homomorphism $π:Θ^*\rightarrow Σ^*$, and a nonerasing alphabetical homomorphism $φ: Γ^*\rightarrow Σ^*$ such that: If $L\subseteq Γ^*$ is a geometrically growing language then there is a regular language $R\subseteq Θ^*$ such that $φ^{-1}\left(π\left(R\cap M_1\cap M_2\right)\right)$ dissects the language $L$.</description>
-    </item>
-    <item>
-      <title>Two-Sided Capacitated Submodular Maximization in Gig Platforms</title>
-      <link>https://arxiv.org/abs/2309.09098</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.09098</guid>
-      <pubDate>Sat, 16 Sep 2023 00:00:00 -0000</pubDate>
-      <description>In this paper, we propose three generic models of capacitated coverage and, more generally, submodular maximization to study task-worker assignment problems that arise in a wide range of gig economy platforms. Our models incorporate the following features: (1) Each task and worker can have an arbitrary matching capacity, which captures the limited number of copies or finite budget for the task and the working capacity of the worker; (2) Each task is associated with a coverage or, more generally, a monotone submodular utility function. Our objective is to design an allocation policy that maximizes the sum of all tasks' utilities, subject to capacity constraints on tasks and workers. We consider two settings: offline, where all tasks and workers are static, and online, where tasks are static while workers arrive dynamically. We present three LP-based rounding algorithms that achieve optimal approximation ratios of $1-1/\mathsf{e} \sim 0.632$ for offline coverage maximization, competitive ratios of $(19-67/\mathsf{e}^3)/27\sim 0.580$ and $0.436$ for online coverage and online monotone submodular maximization, respectively.</description>
-    </item>
-    <item>
-      <title>Utilitarian Welfare Optimization in the Generalized Vertex Coloring Games: An Implication to Venue Selection in Events Planning</title>
-      <link>https://arxiv.org/abs/2206.09153</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2206.09153</guid>
-      <pubDate>Sat, 16 Sep 2023 00:00:00 -0000</pubDate>
-      <description>We consider a general class of multi-agent games in networks, namely the generalized vertex coloring games (G-VCGs), inspired by real-life applications of the venue selection problem in events planning. Certain utility responding to the contemporary coloring assignment will be received by each agent under some particular mechanism, who, striving to maximize his own utility, is restricted to local information thus self-organizing when choosing another color. Our focus is on maximizing some utilitarian-looking welfare objective function concerning the cumulative utilities across the network in a decentralized fashion. Firstly, we investigate on a special class of the G-VCGs, namely Identical Preference VCGs (IP-VCGs) which recovers the rudimentary work by \cite{chaudhuri2008network}. We reveal its convergence even under a completely greedy policy and completely synchronous settings, with a stochastic bound on the converging rate provided. Secondly, regarding the general G-VCGs, a greediness-preserved Metropolis-Hasting based policy is proposed for each agent to initiate with the limited information and its optimality under asynchronous settings is proved using theories from the regular perturbed Markov processes. The policy was also empirically witnessed to be robust under independently synchronous settings. Thirdly, in the spirit of ``robust coloring'', we include an expected loss term in our objective function to balance between the utilities and robustness. An optimal coloring for this robust welfare optimization would be derived through a second-stage MH-policy driven algorithm. Simulation experiments are given to showcase the efficiency of our proposed strategy.</description>
-    </item>
-    <item>
-      <title>On Supmodular Matrices</title>
-      <link>https://arxiv.org/abs/2309.07700</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.07700</guid>
-      <pubDate>Thu, 14 Sep 2023 00:00:00 -0000</pubDate>
-      <description>We consider the problem of determining which matrices are permutable to be supmodular. We show that for small dimensions any matrix is permutable by a universal permutation or by a pair of permutations, while for higher dimensions no universal permutation exists. We raise several questions including to determine the dimensions in which every matrix is permutable.</description>
-    </item>
-    <item>
-      <title>Loopless Algorithms to Generate Maximum Length Gray Cycles wrt. k-Character Substitution</title>
-      <link>https://arxiv.org/abs/2309.01556</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.01556</guid>
-      <pubDate>Wed, 13 Sep 2023 00:00:00 -0000</pubDate>
-      <description>Given a binary word relation $τ$ onto A * and a finite language X $\subseteq$ A * , a $τ$-Gray cycle over X consists in a permutation w [i] 0$\le$i$\le$|X|--1 of X such that each word w [i] is an image under $τ$ of the previous word w [i--1]. We define the complexity measure $λ$A,$τ$ (n), equal to the largest cardinality of a language X having words of length at most n, and st. some $τ$-Gray cycle over X exists. The present paper is concerned with $τ$ = $σ$ k , the so-called k-character substitution, st. (u, v) $\in$ $σ$ k holds if, and only if, the Hamming distance of u and v is k. We present loopless (resp., constant amortized time) algorithms for computing specific maximum length $σ$ k-Gray cycles.</description>
-    </item>
-    <item>
-      <title>On the Structure of the Linear Codes with a Given Automorphism</title>
-      <link>https://arxiv.org/abs/2309.05288</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.05288</guid>
-      <pubDate>Mon, 11 Sep 2023 00:00:00 -0000</pubDate>
-      <description>The purpose of this paper is to present the structure of the linear codes over a finite field with q elements that have a permutation automorphism of order m. These codes can be considered as generalized quasi-cyclic codes. Quasi-cyclic codes and almost quasi-cyclic codes are discussed in detail, presenting necessary and sufficient conditions for which linear codes with such an automorphism are self-orthogonal, self-dual, or linear complementary dual.</description>
-    </item>
-    <item>
-      <title>The Identity Problem in nilpotent groups of bounded class</title>
-      <link>https://arxiv.org/abs/2208.02164</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2208.02164</guid>
-      <pubDate>Mon, 11 Sep 2023 00:00:00 -0000</pubDate>
-      <description>Let $G$ be a unitriangular matrix group of nilpotency class at most ten. We show that the Identity Problem (does a semigroup contain the identity matrix?) and the Group Problem (is a semigroup a group?) are decidable in polynomial time for finitely generated subsemigroups of $G$. Our decidability results also hold when $G$ is an arbitrary finitely generated nilpotent group of class at most ten. This extends earlier work of Babai et al. on commutative matrix groups (SODA'96) and work of Bell et al. on $\mathsf{SL}(2, \mathbb{Z})$ (SODA'17). Furthermore, we formulate a sufficient condition for the generalization of our results to nilpotent groups of class $d &gt; 10$. For every such $d$, we exhibit an effective procedure that verifies this condition in case it is true.</description>
-    </item>
-    <item>
-      <title>Finite-sample analysis of rotation operator under $l_2$ norm and $l_\infty$ norm</title>
-      <link>https://arxiv.org/abs/2309.04867</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.04867</guid>
-      <pubDate>Sat, 09 Sep 2023 00:00:00 -0000</pubDate>
-      <description>In this article, we consider a special operator called the two-dimensional rotation operator and analyze its convergence and finite-sample bounds under the $l_2$ norm and $l_\infty$ norm with constant step size. We then consider the same problem with stochastic noise with affine variance. Furthermore, simulations are provided to illustrate our results. Finally, we conclude this article by proposing some possible future extensions.</description>
-    </item>
-    <item>
-      <title>Eigenvalues of some classes of signed complete graphs</title>
-      <link>https://arxiv.org/abs/2309.04726</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.04726</guid>
-      <pubDate>Sat, 09 Sep 2023 00:00:00 -0000</pubDate>
-      <description>In this work, we discuss some properties of the eigenvalues of some classes of signed complete graphs. We also obtain the form of characteristic polynomial for these graphs.</description>
-    </item>
-    <item>
-      <title>Alternative polynomial-time algorithm for Bipartite Matching</title>
-      <link>https://arxiv.org/abs/2211.00711</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2211.00711</guid>
-      <pubDate>Sat, 09 Sep 2023 00:00:00 -0000</pubDate>
-      <description>If $G$ is a bipartite graph, Hall's theorem \cite{H35} gives a condition for the existence of a matching of $G$ covering one side of the bipartition. This theorem admits a well-known algorithmic proof involving the repeated search of augmenting paths. We present here an alternative algorithm, using a game-theoretic formulation of the problem. We also show how to extend this formulation to the setting of balanced hypergraphs.</description>
-    </item>
-    <item>
-      <title>Note on polychromatic coloring of hereditary hypergraph families</title>
-      <link>https://arxiv.org/abs/2309.04603</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.04603</guid>
-      <pubDate>Fri, 08 Sep 2023 00:00:00 -0000</pubDate>
-      <description>We exhibit a 5-uniform hypergraph that has no polychromatic 3-coloring, but all its restricted subhypergraphs with edges of size at least 3 are 2-colorable. This disproves a bold conjecture of Keszegh and the author, and can be considered as the first step to understand polychromatic colorings of hereditary hypergraph families better since the seminal work of Berge. We also show that our method cannot give hypergraphs of arbitrary high uniformity, and mention some connections to panchromatic colorings.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Preserving Attention Normalization and Atomic Forces in Graph-Parallel Equiformer</title>
+      <link>http://arxiv.org/abs/2612.09504v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09504v1</guid>
+      <pubDate>Sun, 06 Dec 2026 08:21:37 +0000</pubDate>
+      <description>Each Equiformer attention head normalizes its scores over all edges entering an atom. The force on that atom also depends on edges where it serves as the source. We partition a single graph by assigning each destination's incoming edges to one GPU and sharing updated atom features between blocks. To recover forces, we differentiate one copy of the predicted energy and sum coordinate derivatives across devices. Across three consecutive FP64 updates on MD17 aspirin, the maximum scaled discrepancies from single-GPU training are below $10^{-12}$ for both forces and parameter gradients. On OC20 IS2RE 100k, with the same structures in each optimizer update, eight-GPU graph parallelism reaches $4.06\times$ the single-GPU median training throughput and cuts median peak allocation from 4.64 to 2.37 GiB per GPU. Whole-structure data parallelism reaches $6.70\times$ the single-GPU rate. The in-distribution validation mean absolute errors of the three selected checkpoints span 0.56 meV. On QM9 polarizability, the graph partition reduces median peak allocation per GPU by 65.1% relative to eight-GPU whole-structure training over the first 48 epochs. Code and numerical checks are available at https://github.com/Pukcuas/Graph-Parallel-Equiformer.</description>
+    </item>
+    <item>
+      <title>AIR: Agentic Inverse Rendering of Indoor Lighting and Materials</title>
+      <link>http://arxiv.org/abs/2612.08726v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.08726v1</guid>
+      <pubDate>Sat, 05 Dec 2026 09:29:04 +0000</pubDate>
+      <description>A photographed room can be relit only if its lights and materials are known separately. Optimization methods such as FIPT and IRIS choose the lights by fixed rules and treat every surface as opaque, and fail on small lamps, glass and translucent objects. We present AIR, which divides the work between a vision-language agent and physically based measurement tools. From photos with known cameras and the room's mesh, the agent outlines the regions that share one material, attaches to them facts that the photos cannot determine, such as metal, glass, translucent or uniform, and places the lights. The tools then fit the light strengths and the materials with their uncertainty. To separate light from reflectance, they fit the strengths mainly on regions declared uniform, where the brightness pattern depends only on the incoming light. They read the indirect part of this light from the photos, which fixes the scale of the strengths. An agent can write the code for these fits itself during a run, but we find that tools built and tested in advance give more accurate results. Under new light, AIR reaches the highest PSNR in all four synthetic rooms, on average 7.5 dB above the best optimization method and 6.7 dB above the same agent without our tools.</description>
+    </item>
+    <item>
       <title>Pollock Visual Algebra: Prime-Factor Drip Paintings with Homomorphic Composition and Geometric Resilience</title>
       <link>http://arxiv.org/abs/2612.05811v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.05811v1</guid>

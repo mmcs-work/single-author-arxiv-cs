@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Universality of Unrestricted Cap Set Expressions</title>
+      <link>http://arxiv.org/abs/2612.07102v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07102v1</guid>
+      <pubDate>Fri, 04 Dec 2026 08:55:53 +0000</pubDate>
+      <description>We reduce universality of arbitrary cap set expressions to universality of a single restricted expression over the same alphabet, answering a question left open by Niehren and Priesnitz in 2001. The input is a finite union $\bigcup_i M_i L_i^\circ$, where $M_i,L_i$ are regular and $L^\circ$ consists of the prefixes of powers of individual words in $L$. Shortening a prefix of a shortest counterexample gives a finite list of possible periodic continuations. Applying Sato's decision procedure to the output of the reduction yields decidability for the unrestricted class.</description>
+    </item>
+    <item>
+      <title>Separating Binary Words with O(n^{1/3} log^2 n) States</title>
+      <link>http://arxiv.org/abs/2612.08169v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.08169v1</guid>
+      <pubDate>Thu, 03 Dec 2026 20:46:43 +0000</pubDate>
+      <description>Any two distinct binary words of length n can be separated by a deterministic finite automaton with O(n^{1/3} \log^2 n) states. The proof uses a low-degree polynomial to distinguish the sets of positions at which a short pattern occurs in the two words. I obtained this result with substantial AI assistance. I provided the general direction and mathematical intuition, and ChatGPT developed the details of the proof. I take responsibility for the full version of this work. The present preprint should be read with some caution, as it may still require corrections.</description>
+    </item>
+    <item>
       <title>DFAs with Exponential Width</title>
       <link>http://arxiv.org/abs/2612.05989v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.05989v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1609.03148</guid>
       <pubDate>Sun, 11 Sep 2016 00:00:00 -0000</pubDate>
       <description>In computer science, divide and conquer (D&amp;C) is an algorithm design paradigm based on multi-branched recursion. A D&amp;C algorithm works by recursively and monotonically breaking down a problem into sub problems of the same (or a related) type, until these become simple enough to be solved directly. The solutions to the sub problems are then combined to give a solution to the original problem. The present work identifies D&amp;C algorithms assumed within contemporary syntactic theory, and discusses the limits of their applicability in the realms of the syntax semantics and syntax morphophonology interfaces. We will propose that D&amp;C algorithms, while valid for some processes, fall short on flexibility given a mixed approach to the structure of linguistic phrase markers. Arguments in favour of a computationally mixed approach to linguistic structure will be presented as an alternative that offers advantages to uniform D&amp;C approaches.</description>
-    </item>
-    <item>
-      <title>ω-Automata</title>
-      <link>https://arxiv.org/abs/1609.03062</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1609.03062</guid>
-      <pubDate>Sat, 10 Sep 2016 00:00:00 -0000</pubDate>
-      <description>This paper gives a concise introduction into the basic theory of ω-automata (as of March 2014). The starting point are the different types of recurrence conditions, modes of operation (deterministic, nondeterministic, alternating automata), and directions (forward or backward automata). The main focus is on fundamental automata constructions, for instance, for boolean operations, determinization, disambiguation, and removing alternation. It also covers some algebraic aspects such as congruences for ω-automata (and ω-languages), basic structure theory (loops), and applications in mathematical logic. This paper may eventually become a chapter in a handbook of automata theory.</description>
-    </item>
-    <item>
-      <title>The Garden of Eden Theorem for Cellular Automata on Group Sets</title>
-      <link>https://arxiv.org/abs/1603.07272</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1603.07272</guid>
-      <pubDate>Mon, 05 Sep 2016 00:00:00 -0000</pubDate>
-      <description>We prove the Garden of Eden theorem for cellular automata with finite set of states and finite neighbourhood on right amenable left homogeneous spaces with finite stabilisers. It states that the global transition function of such an automaton is surjective if and only if it is pre-injective. Pre-Injectivity means that two global configurations that differ at most on a finite subset and have the same image under the global transition function must be identical.</description>
     </item>
   </channel>
 </rss>

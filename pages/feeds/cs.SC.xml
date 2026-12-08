@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Algebraic Properties of Integer Division for Compilers</title>
+      <link>http://arxiv.org/abs/2612.09449v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09449v1</guid>
+      <pubDate>Sun, 06 Dec 2026 06:39:24 +0000</pubDate>
+      <description>Integer quotient and remainder are pervasive in compiler-generated code. nvFuser, a GPU tensor compiler, uses them to recover tensor coordinates from linearized GPU indices and construct memory-access predicates. Simplifying them can reduce address arithmetic and remove division from bounds checks, but requires laws that vary with the division convention. We unify and extend integer quotient and remainder algebra across Euclidean, truncating, floor, and ceiling division. Using unrounded rational division as a common reference, we develop fourteen law families: preserved identities, conditional laws, replacement formulas, and properties arising from discreteness. Remainder constraints connect quotient and remainder laws and their conditions. The catalogue identifies equivalent formulations and distinguishes exact characterizations from simpler sufficient tests. New truncating results characterize remainder equality for congruent inputs and quotient additivity exactly. For addition with an exactly divisible addend and remainder reduction of sums, we strengthen sufficient sign conditions to necessary and sufficient conditions. We formalize and prove the laws in a public Lean package. An audit of LLVM, MLIR, TVM, GCC, HotSpot, and Binaryen produces 30 proposed changes: 8 correctness repairs and 22 optimizations. The repairs expose omitted premises in rules, analyses, and lowering code; the optimizations relax guards and enable additional rewrites using the theorem conditions. The algebra also underpins nvFuser's scalar simplifier: selected truncating laws become rewrites and their conditions become fact checks. A complete simplification trace shows how the rewrites compose. An ablation study examines effects on index hoisting, generated code, GPU performance, and compilation time.</description>
+    </item>
+    <item>
       <title>Flip Graphs in Higher Dimensions: Searching for One-Step Multiplication Algorithms</title>
       <link>http://arxiv.org/abs/2612.03901v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.03901v1</guid>

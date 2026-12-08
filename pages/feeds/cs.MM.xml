@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>3DGS Compression Framework: A Tutorial for the curious</title>
+      <link>http://arxiv.org/abs/2612.09004v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09004v1</guid>
+      <pubDate>Sat, 05 Dec 2026 16:07:12 +0000</pubDate>
+      <description>3DGSComp is a small, readable codec built to teach how 3D Gaussian Splatting (3DGS) scenes are compressed, using simple, well-known building blocks rather than state-of-the-art tools. The framework is developed as part of an effort for tutoring compression of 3D data. To this end, a simple framework is set. The pipeline applies per-channel affine quantization with attribute-specific bit depths, an optional smallest-three quaternion transform, and per-channel static rANS entropy coding. The framework demonstrates how the bitstream in a real codec may form. Hence, the output is a NAL-unit bitstream modelled on the high-level syntax of video codecs: typed, size-prefixed units that a decoder can skip, which keeps the format forward-compatible. Because our purpose is educational, the codec is deliberately simple and hardware-friendly: integer-only entropy decoding, a fixed 32-bit rANS state, and independent channels. You could find the source code regarding this tutorial at https://github.com/hrtavakoli/3DGSComp</description>
+    </item>
+    <item>
+      <title>Trade-off Experiments in Efficient Blind Video Quality Assessment: An Analysis on Sampling Strategies across CPU and GPU</title>
+      <link>http://arxiv.org/abs/2612.07235v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07235v1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:57:32 +0000</pubDate>
+      <description>Video dominates mobile internet traffic, and blind video quality assessment (BVQA) based on convolutional neural networks (CNNs) evaluates received video without the original. CNN-based BVQA methods such as VSFA feed every frame to the CNN, so prediction on a CPU can take longer than the video itself. This paper measures the trade-off between accuracy and prediction time when VSFA takes only every n-th frame, on both a CPU and a GPU. We introduce the Efficient BVQA coefficient, which weighs the reduction in prediction time against the loss in SROCC. On KoNViD-1k, the coefficient peaks at an interval of 4 on both devices. At this interval the SROCC drops by only 0.20% (0.7553 to 0.7538). The prediction time falls from 44.73 s to 13.68 s on an Intel Xeon CPU and from 5.70 s to 4.02 s on an NVIDIA A100 GPU. When the prediction must finish within the 8 s playback time, an interval of 16 brings the CPU time to 6.07 s at an SROCC loss of 0.77%. Frame sampling thus makes CNN-based BVQA practical for real-time quality assessment on CPU-only and low-spec GPU devices.</description>
+    </item>
+    <item>
       <title>FrontierVideo: Benchmarking Coding Agents for Professional Video Production</title>
       <link>http://arxiv.org/abs/2611.39988v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2611.39988v1</guid>

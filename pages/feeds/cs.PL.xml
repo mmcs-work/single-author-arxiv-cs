@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Algebraic Properties of Integer Division for Compilers</title>
+      <link>http://arxiv.org/abs/2612.09449v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09449v1</guid>
+      <pubDate>Sun, 06 Dec 2026 06:39:24 +0000</pubDate>
+      <description>Integer quotient and remainder are pervasive in compiler-generated code. nvFuser, a GPU tensor compiler, uses them to recover tensor coordinates from linearized GPU indices and construct memory-access predicates. Simplifying them can reduce address arithmetic and remove division from bounds checks, but requires laws that vary with the division convention. We unify and extend integer quotient and remainder algebra across Euclidean, truncating, floor, and ceiling division. Using unrounded rational division as a common reference, we develop fourteen law families: preserved identities, conditional laws, replacement formulas, and properties arising from discreteness. Remainder constraints connect quotient and remainder laws and their conditions. The catalogue identifies equivalent formulations and distinguishes exact characterizations from simpler sufficient tests. New truncating results characterize remainder equality for congruent inputs and quotient additivity exactly. For addition with an exactly divisible addend and remainder reduction of sums, we strengthen sufficient sign conditions to necessary and sufficient conditions. We formalize and prove the laws in a public Lean package. An audit of LLVM, MLIR, TVM, GCC, HotSpot, and Binaryen produces 30 proposed changes: 8 correctness repairs and 22 optimizations. The repairs expose omitted premises in rules, analyses, and lowering code; the optimizations relax guards and enable additional rewrites using the theorem conditions. The algebra also underpins nvFuser's scalar simplifier: selected truncating laws become rewrites and their conditions become fact checks. A complete simplification trace shows how the rewrites compose. An ablation study examines effects on index hoisting, generated code, GPU performance, and compilation time.</description>
+    </item>
+    <item>
       <title>Towards Formalizing the Semantics of Lifting Argument Frames When Evaluating Remora Expressions</title>
       <link>http://arxiv.org/abs/2612.05775v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.05775v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1902.06146</guid>
       <pubDate>Sat, 16 Feb 2019 00:00:00 -0000</pubDate>
       <description>Encrypted computing is an emerging technology based on a processor that `works encrypted', taking encrypted inputs to encrypted outputs while data remains in encrypted form throughout. It aims to secure user data against possible insider attacks by the operator and operating system (who do not know the user's encryption key and cannot access it in the processor). Formally `obfuscating' compilation for encrypted computing is such that on each recompilation of the source code, machine code of the same structure is emitted for which runtime traces also all have the same structure but each word beneath the encryption differs from nominal with maximal possible entropy across recompilations. That generates classic cryptographic semantic security for data, relative to the security of the encryption, but it guarantees only single words and an adversary has more than that on which to base decryption attempts. This paper extends the existing integer-based technology to doubles, floats, arrays, structs and unions as data structures, covering ANSI C. A single principle drives compiler design and improves the existing security theory to quantitative results: every arithmetic instruction that writes must vary to the maximal extent possible.</description>
-    </item>
-    <item>
-      <title>We should Stop Claiming Generality in our Domain-Specific Language Papers</title>
-      <link>https://arxiv.org/abs/1902.05464</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1902.05464</guid>
-      <pubDate>Thu, 14 Feb 2019 00:00:00 -0000</pubDate>
-      <description>Our community believes that new domain-specific languages should be as general as possible to increase their impact. However, I argue in this essay that we should stop claiming generality for new domain-specific languages. More general domain-specific languages induce more boilerplate code. Moreover, domain-specific languages are co-developed with their applications in practice, and tend to be specific for these applications. Thus, I argue we should stop claiming generality in favor of documenting how domain-specific language based software development is beneficial to the overall software development process. The acceptance criteria for scientific literature should make the same shift: accepting good domain-specific language engineering practice, instead of the next language to rule them all.</description>
     </item>
   </channel>
 </rss>

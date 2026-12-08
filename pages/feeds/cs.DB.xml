@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>SLIM: Synthesizing Bespoke Streaming Jobs under Guarded Invariants</title>
+      <link>http://arxiv.org/abs/2612.09179v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09179v1</guid>
+      <pubDate>Sat, 05 Dec 2026 21:11:57 +0000</pubDate>
+      <description>Continuous queries run for months, yet stream processors plan each one once, before any data arrive. The plan must therefore retain state for any possible input, in a generic keyed state backend behind generic operators. A job specialized to one query and the invariants of its data, such as unique keys or bounded out-of-order arrival, could keep far less state and run faster operators written for it. Yet such jobs have been too costly to build, one query at a time. We present SLIM, a synthesis pipeline in which an LLM agent writes such specialized jobs, which use an order of magnitude less CPU than the original plans. Its key idea is to ground the agent in lower bounds on the state an exact job must keep under the data's invariants: each of five stages produces one object of this analysis, and an orchestrator outside the agent's control checks every one. Each invariant is a contract, like the watermark delay that already lets stream processors free window state. The job checks it on every record and sets aside and reports any record that breaks it, so its answer is exact on the input it admits. It was on every fault-injected stream, each breaking an invariant of the data, with no false alarm. SLIM synthesizes a job for a median $3.01 of LLM cost; the job is an ordinary program on an unmodified stream processor and keeps its exactly-once checkpointing and rescaling. On the 15 stateful Nexmark queries, SLIM's jobs use 25x less CPU than stock Apache Flink in geometric mean, from state reduction and operator specialization together, and 7.8x less on the seven stateless ones; on a real NYC taxi trace, they use 56-59x less CPU on join queries. Code, prompts, generated jobs, agent transcripts and all measurements will be released upon acceptance.</description>
+    </item>
+    <item>
       <title>Isolation-Aware Migration from Legacy Relational Databases to Distributed SQL: Measuring and Containing Transaction Retry Risk in AI-Assisted Modernization</title>
       <link>http://arxiv.org/abs/2612.04651v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.04651v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1212.6640</guid>
       <pubDate>Sat, 29 Dec 2012 00:00:00 -0000</pubDate>
       <description>Spinlocks are widely used in database engines for processes synchronization. KGX mutexes is new retrial spinlocks appeared in contemporary Oracle versions for submicrosecond synchronization. The mutex contention is frequently observed in highly concurrent OLTP environments. This work explores how Oracle mutexes operate, spin, and sleep. It develops predictive mathematical model and discusses parameters and statistics related to mutex performance tuning, as well as results of contention experiments.</description>
-    </item>
-    <item>
-      <title>A Data Warehouse Design for a Typical University Information System</title>
-      <link>https://arxiv.org/abs/1212.2071</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1212.2071</guid>
-      <pubDate>Mon, 10 Dec 2012 00:00:00 -0000</pubDate>
-      <description>Presently, large enterprises rely on database systems to manage their data and information. These databases are useful for conducting daily business transactions. However, the tight competition in the marketplace has led to the concept of data mining in which data are analyzed to derive effective business strategies and discover better ways in carrying out business. In order to perform data mining, regular databases must be converted into what so called informational databases also known as data warehouse. This paper presents a design model for building data warehouse for a typical university information system. It is based on transforming an operational database into an informational warehouse useful for decision makers to conduct data analysis, predication, and forecasting. The proposed model is based on four stages of data migration: Data extraction, data cleansing, data transforming, and data indexing and loading. The complete system is implemented under MS Access 2010 and is meant to serve as a repository of data for data mining operations.</description>
     </item>
   </channel>
 </rss>

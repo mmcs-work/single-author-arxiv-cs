@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Random Group Rerouting in Network-Design Games</title>
+      <link>http://arxiv.org/abs/2612.09624v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.09624v1</guid>
+      <pubDate>Sun, 06 Dec 2026 11:10:31 +0000</pubDate>
+      <description>We prove two upper bounds on the price of stability of undirected Shapley network-design games with $n$ players. First, for \emph{multicast} games, in which all players share a common sink, the price of stability is $O(\log\log n)$, improving the long standing $O(\log n/\log\log n)$ bound of~\cite{Li2009}. Second, for the \emph{unrestricted} undirected game with arbitrary terminal pairs, the price of stability is $O\bigl((\log\log n)^2\bigr)$. This is the first $o(\log n)$ upper bound for the unrestricted undirected game. Both proofs use a common technique of \emph{group rerouting}: the cost of a global potential minimizer is bounded by comparing it against a polynomial-size family of simultaneous reroutings, in each of which an entire group of players is moved together through an optimal solution while the remaining players keep their original paths in place and let the movers use their paths.</description>
+    </item>
+    <item>
+      <title>Pandora's Box with Disappearing Boxes: An Unconditional Half and Its Limits</title>
+      <link>http://arxiv.org/abs/2612.07197v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07197v1</guid>
+      <pubDate>Fri, 04 Dec 2026 10:03:11 +0000</pubDate>
+      <description>We study Pandora's box when rivals remove unopened boxes: after each round, every unopened box disappears independently with probability $q$. When opened boxes can also disappear, this is the case of free acquisition and a common removal rate in the model of Brown and Uru (2024), who obtain $1 - 1/e$ of the optimum under a condition on box types. We show that a competition-aware threshold rule obtains at least half of the optimum for every instance and removal rate, with no condition. The key step is a positive correlation between the events that a box survives until its turn and that no earlier box was accepted. On instances with large groups of identical boxes, every block-wise policy, which keeps each group in one block of a fixed list, can be held to half the optimum; this class contains the policies of Brown and Uru. When opened boxes may also disappear, their Lagrangian bound can be close to twice the optimum. If rivals only devalue opened boxes, the guarantee of Amanatidis et al. is unchanged.</description>
+    </item>
+    <item>
       <title>Two Paths to Core+</title>
       <link>http://arxiv.org/abs/2612.06283v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.06283v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2001.04216</guid>
       <pubDate>Thu, 10 Feb 2022 00:00:00 -0000</pubDate>
       <description>We consider synchronous iterative voting, where voters are given the opportunity to strategically choose their ballots depending on the outcome deduced from the previous collective choices.We propose two settings for synchronous iterative voting, one of classical flavor with a discrete space of states, and a more general continuous-space setting extending the first one. We give a general robustness result for cycles not relying on a tie-breaking rule, showing that they persist under small enough perturbations of the behavior of voters. Then we give examples in Approval Voting of electorates applying simple, sincere and consistent heuristics (namely Laslier's Leader Rule or a modification of it) leading to cycles with bad outcomes, either not electing an existing Condorcet winner, or possibly electing a candidate ranked last by a majority of voters. Using the robustness result, it follows that those "bad cycles" persist even if only a (large enough) fraction of the electorate updates its choice of ballot at each iteration.We complete these results with examples in other voting methods, including ranking methods satisfying the Condorcet criterion; an in silico experimental study of the rarity of preference profiles exhibiting bad cycles; and an example exhibiting chaotic behavior.</description>
-    </item>
-    <item>
-      <title>Constructing games on networks for controlling the inequalities in the capital distribution</title>
-      <link>https://arxiv.org/abs/2201.10913</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2201.10913</guid>
-      <pubDate>Wed, 26 Jan 2022 00:00:00 -0000</pubDate>
-      <description>The inequality in capital or resource distribution is among the important phenomena observed in populations. The sources of inequality and methods for controlling it are of practical interest. To study this phenomenon, we introduce a model of interaction between agents in the network designed for reducing the inequality in the distribution of capital. To achieve the effect of inequality reduction, we interpret the outcome of the elementary game played in the network such that the wining of the game is translated into the reduction of the inequality. We study different interpretations of the introduced scheme and their impact on the behaviour of agents in the terms of the capital distribution, and we provide examples based on the capital dependent Parrondo's paradox. The results presented in this study provide insight into the mechanics of the inequality formation in the society.</description>
-    </item>
-    <item>
-      <title>State Complexity of Chromatic Memory in Infinite-Duration Games</title>
-      <link>https://arxiv.org/abs/2201.09297</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2201.09297</guid>
-      <pubDate>Sun, 23 Jan 2022 00:00:00 -0000</pubDate>
-      <description>A major open problem in the area of infinite-duration games is to characterize winning conditions that are determined in finite-memory strategies. Infinite-duration games are usually studied over edge-colored graphs, with winning conditions that are defined in terms of sequences of colors. In this paper, we investigate a restricted class of finite-memory strategies called chromatic finite-memory strategies. While general finite-memory strategies operate with sequences of edges of a game graph, chromatic finite-memory strategies observe only colors of these edges. Recent results in this area show that studying finite-memory determinacy is more tractable when we restrict ourselves to chromatic strategies. On the other hand, as was shown by Le Roux (CiE 2020), determinacy in general finite-memory strategies implies determinacy in chromatic finite-memory strategies. Unfortunately, this result is quite inefficient in terms of the state complexity: to replace a winning strategy with few states of general memory, we might need much more states of chromatic memory. The goal of the present paper is to find out the exact state complexity of this transformation. For every winning condition and for every game graph with $n$ nodes we show the following: if this game graph has a winning strategy with $q$ states of general memory, then it also has a winning strategy with $(q + 1)^n$ states of chromatic memory. We also show that this bound is almost tight. For every $q$ and $n$, we construct a winning condition and a game graph with $n + O(1)$ nodes, where one can win with $q$ states of general memory, but not with $q^n - 1$ states of chromatic memory.</description>
     </item>
   </channel>
 </rss>
