@@ -5,6 +5,34 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Closed-walk criteria for equations and inequalities on graphs</title>
+      <link>http://arxiv.org/abs/2612.11522v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.11522v1</guid>
+      <pubDate>Mon, 07 Dec 2026 17:18:07 +0000</pubDate>
+      <description>Kirchhoff's voltage law, gain-graph balance, and the negative-cycle criterion for difference constraints all characterize global solvability by testing closed walks one at a time. What survives when the edges of a graph carry arbitrary maps? We study assignments of vertex values for which each edge map sends its source value to its target value or, for inequalities, below it. Two affine loops on the real line show that separate tests can fail: every closed-walk composite sends some value below itself, yet no value satisfies both inequalities. We give conditions under which a value at a vertex extends to a solution exactly when every closed-walk composite there fixes it, for equations, or sends it below itself, for inequalities. For monotone maps of totally ordered sets on finitely many edges, we also characterize solvability by testing cycles jointly at each vertex and compatibility along paths. Our main result shows how closed walks determine an entire solution. Suppose the graph has finitely many edges and each vertex takes the maximum of its lower bound and the values arriving along incoming edges. Tracing a value back along the edges that attain it leads to a lower bound or to a closed walk. Propagating the bounds and the values on these nonempty closed walks recovers the solution within as many rounds as there are edges. This extends the critical-cycle description of max-plus solutions to arbitrary monotone maps of totally ordered sets, with no continuity assumed. The theorems were developed with extensive AI assistance and formalized in Lean 4.</description>
+    </item>
+    <item>
+      <title>Techniques for taming temporal graphs</title>
+      <link>http://arxiv.org/abs/2612.11340v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.11340v1</guid>
+      <pubDate>Mon, 07 Dec 2026 15:51:00 +0000</pubDate>
+      <description>Temporal graphs, in which the vertex-set remains fixed but the edge-set is subject to discrete changes over time, provide a useful formalism for modelling many real-world datasets, from social networks to transport networks. However, many fundamental concepts and results in graph theory do not transfer in a natural way to the temporal setting, and, in particular, even basic algorithmic questions become much more computationally challenging. In this article, we provide an overview of recent attempts to identify tractable cases for computational problems on temporal graphs, via the framework of parameterised complexity, and reflect on the major challenges in addressing this goal.</description>
+    </item>
+    <item>
+      <title>Reversing piles of two cards by adjacent transpositions: values of OEIS A013927 up to $n=27$</title>
+      <link>http://arxiv.org/abs/2612.11309v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.11309v1</guid>
+      <pubDate>Mon, 07 Dec 2026 15:31:59 +0000</pubDate>
+      <description>Sequence A013927 of the OEIS asks for the minimal number $a(n)$ of transpositions of single cards in adjacent piles needed to reverse the order of $n$ piles of two cards, $\{1,1\},\dots,\{n,n\}$; this is Winkler's puzzle \emph{Sorting pairs in bins}. We give a short self-contained proof of Winkler's lower bound $a(n)\ge\lceil n(2n-1)/3\rceil$, a new, time-symmetric construction attaining it for all $n=2^m+1$ (a case first settled by Ito, Teruyama and Yoshida), and explicit, machine-checkable optimal solutions for $9\le n\le 23$ and $n=25,27$. The bound is attained in all these cases, which extends the known terms of A013927 from $n\le 8$ to $n\le23$ and $n=25,27$. The smallest open case is $n=24$.</description>
+    </item>
+    <item>
+      <title>Non-Isomorphic Groups with Isomorphic Prime Order Element Graphs</title>
+      <link>http://arxiv.org/abs/2612.10812v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.10812v1</guid>
+      <pubDate>Mon, 07 Dec 2026 10:44:13 +0000</pubDate>
+      <description>The recognition of finite groups through their associated graphs is a fundamental problem in algebraic graph theory. We explore this problem through prime order element (POE) graphs, focusing on their realisations by non-isomorphic finite groups. For finite groups $N$ and $K$ of coprime orders with $|K|$ odd, we prove that $N\rtimes_αK$ and $N\times K$ have isomorphic POE graphs if and only if every prime-order element of $K$ acts trivially on $N$. For distinct odd primes $p&lt;q$, we completely classify POE-equivalence at orders $p^2q$ and $pq^2$ and establish an exact existence criterion at order $p^2q^2$. More generally, for distinct odd primes $p,q$, we characterise POE-equivalence among semidirect products $\mathbb{F}_p^n\rtimes_T\mathbb{Z}_q$ through the dimension of the fixed-point space and enumerate the group isomorphism types in each equivalence class. Furthermore, we establish the existence of non-isomorphic finite groups admitting bijections that preserve both individual element orders and all pairwise product orders.</description>
+    </item>
+    <item>
       <title>A Sharp Four-Point CAT(0)-Copositive Bound on the Petersen Graph and Its Conditional Consequence for Graph Tensor Rank</title>
       <link>http://arxiv.org/abs/2612.10117v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.10117v1</guid>
@@ -6975,34 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2309.13804</guid>
       <pubDate>Mon, 25 Sep 2023 00:00:00 -0000</pubDate>
       <description>The number of linear independent algebraic relations among elementary symmetric polynomial functions over finite fields is computed. An algorithm able to find all such relations is described. It is proved that the basis of the ideal of algebraic relations found by the algorithm consists of polynomials having coefficients in the prime field F_p.</description>
-    </item>
-    <item>
-      <title>A New Lower Bound in the $abc$ Conjecture</title>
-      <link>https://arxiv.org/abs/2301.11056</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2301.11056</guid>
-      <pubDate>Mon, 25 Sep 2023 00:00:00 -0000</pubDate>
-      <description>We prove that there exist infinitely many coprime numbers $a$, $b$, $c$ with $a+b=c$ and $c&gt;\operatorname{rad}(abc)\exp(6.563\sqrt{\log c}/\log\log c)$. These are the most extremal examples currently known in the $abc$ conjecture, thereby providing a new lower bound on the tightest possible form of the conjecture. This builds on work of van Frankenhuysen (1999) who proved the existence of examples satisfying the above bound with the constant $6.068$ in place of $6.563$. We show that the constant $6.563$ may be replaced by $4\sqrt{2δ/e}$ where $δ$ is a constant such that all full-rank unimodular lattices of sufficiently large dimension $n$ contain a nonzero vector with $\ell_1$ norm at most $n/δ$.</description>
-    </item>
-    <item>
-      <title>Algorithmic complexity and soficness of shifts in dimension two</title>
-      <link>https://arxiv.org/abs/2309.12241</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.12241</guid>
-      <pubDate>Thu, 21 Sep 2023 00:00:00 -0000</pubDate>
-      <description>In this manuscript we study properties of multidimensional shifts. More precisely, we study the necessary and sufficient conditions for a shift to be sofic, i.e. the boundary between sofic shifts and effective ones. To this end, we use different versions of algorithmic complexity (a.k.a. Kolmogorov complexity). In the first part of the work we suggest new necessary conditions of soficness for multidimensional shift. These conditions are expressed in terms of Kolmogorov complexity with bounded ressources. We discuss several applications of this technique. In particular, we construct an example of a two-dimensional effective and non sofic shift that has a very low combinatorial complexity : the number of global admissible N x N patterns grows only polynomially in N. We also show that the technique developed by S.Kass and K.Madden is equivalent to a special case of our method. In the second part, we discuss properties of subshifts defined in terms of density of letters. More specifically, we study two-dimensional subshifts $S(ρ)$ in the binary alphabet (white and black cells) where a configuration is admissible if every pattern of size N x N contains at most $N^ρ$ black cells. We show that $S(^ρ)$ is sofic for every $ρ&lt;1$. Moreover, all effectif subshifts of these shifts are also sofic. The proof of this result is principally based on the construction of a self-simulating point-fixed tile set, with several new ingredients: an ad hoc model of computation based on a non deterministic cellular automaton (which allows to implement efficiently massively parallel calculations) and some properties of flows in a specific type of planar graphs.</description>
-    </item>
-    <item>
-      <title>Robert's theorem and graphs on complete lattices</title>
-      <link>https://arxiv.org/abs/2309.11363</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.11363</guid>
-      <pubDate>Wed, 20 Sep 2023 00:00:00 -0000</pubDate>
-      <description>Automata networks, and in particular Boolean networks, are used to model diverse networks of interacting entities. The interaction graph of an automata network is its most important parameter, as it represents the overall architecture of the network. A continuous amount of work has been devoted to infer dynamical properties of the automata network based on its interaction graph only. Robert's theorem is the seminal result in this area; it states that automata networks with an acyclic interaction graph converge to a unique fixed point. The feedback bound can be viewed as an extension of Robert's theorem; it gives an upper bound on the number of fixed points of an automata network based on the size of a minimum feedback vertex set of its interaction graph. Boolean networks can be viewed as self-mappings on the power set lattice of the set of entities. In this paper, we consider self-mappings on a general complete lattice. We make two conceptual contributions. Firstly, we can view a digraph as a residuated mapping on the power set lattice; as such, we define a graph on a complete lattice as a residuated mapping on that lattice. We extend and generalise some results on digraphs to our setting. Secondly, we introduce a generalised notion of dependency whereby any mapping $ϕ$ can depend on any other mapping $α$. In fact, we are able to give four kinds of dependency in this case. We can then vastly expand Robert's theorem to self-mappings on general complete lattices; we similarly generalise the feedback bound. We then obtain stronger results in the case where the lattice is a complete Boolean algebra. We finally show how our results can be applied to prove the convergence of automata networks.</description>
-    </item>
-    <item>
-      <title>Recent advances in algorithmic problems for semigroups</title>
-      <link>https://arxiv.org/abs/2309.10943</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.10943</guid>
-      <pubDate>Tue, 19 Sep 2023 00:00:00 -0000</pubDate>
-      <description>In this article we survey recent progress in the algorithmic theory of matrix semigroups. The main objective in this area of study is to construct algorithms that decide various properties of finitely generated subsemigroups of an infinite group $G$, often represented as a matrix group. Such problems might not be decidable in general. In fact, they gave rise to some of the earliest undecidability results in algorithmic theory. However, the situation changes when the group $G$ satisfies additional constraints. In this survey, we give an overview of the decidability and the complexity of several algorithmic problems in the cases where $G$ is a low-dimensional matrix group, or a group with additional structures such as commutativity, nilpotency and solvability.</description>
     </item>
   </channel>
 </rss>

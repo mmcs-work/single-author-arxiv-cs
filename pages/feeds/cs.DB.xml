@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Can Bag Semantics Be Declarative?</title>
+      <link>http://arxiv.org/abs/2612.10929v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.10929v1</guid>
+      <pubDate>Mon, 07 Dec 2026 12:19:24 +0000</pubDate>
+      <description>While first-order logic has a well-established declarative semantics that aligns with relational algebra under set interpretation, semantics under the common bag-based model of database relations is usually given via algebraic operations. We ask whether it is possible to extend declarative semantics of first-order formulas to the bag setting. Our results indicate that this is impossible. We show that no Tarskian-style declarative bag semantics can be consistent with basic Boolean operations, nor can it reconcile bag-join with bag-intersection. We look at alternative semantics of first-order and show that they do not help either. Bag semantics therefore exists only in the realm of procedural languages, making it a fundamental mismatch for declarative querying.</description>
+    </item>
+    <item>
       <title>SLIM: Synthesizing Bespoke Streaming Jobs under Guarded Invariants</title>
       <link>http://arxiv.org/abs/2612.09179v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.09179v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1301.1003</guid>
       <pubDate>Sun, 06 Jan 2013 00:00:00 -0000</pubDate>
       <description>An uncertain database is defined as a relational database in which primary keys need not be satisfied. A repair (or possible world) of such database is obtained by selecting a maximal number of tuples without ever selecting two distinct tuples with the same primary key value. For a Boolean query q, the decision problem CERTAINTY(q) takes as input an uncertain database db and asks whether q is satisfied by every repair of db. Our main focus is on acyclic Boolean conjunctive queries without self-join. Previous work has introduced the notion of (directed) attack graph of such queries, and has proved that CERTAINTY(q) is first-order expressible if and only if the attack graph of q is acyclic. The current paper investigates the boundary between tractability and intractability of CERTAINTY(q). We first classify cycles in attack graphs as either weak or strong, and then prove among others the following. If the attack graph of a query q contains a strong cycle, then CERTAINTY(q) is coNP-complete. If the attack graph of q contains no strong cycle and every weak cycle of it is terminal (i.e., no edge leads from a vertex in the cycle to a vertex outside the cycle), then CERTAINTY(q) is in P. We then partially address the only remaining open case, i.e., when the attack graph contains some nonterminal cycle and no strong cycle. Finally, we establish a relationship between the complexities of CERTAINTY(q) and evaluating q on probabilistic databases.</description>
-    </item>
-    <item>
-      <title>Exploring mutexes, the Oracle RDBMS retrial spinlocks</title>
-      <link>https://arxiv.org/abs/1212.6640</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1212.6640</guid>
-      <pubDate>Sat, 29 Dec 2012 00:00:00 -0000</pubDate>
-      <description>Spinlocks are widely used in database engines for processes synchronization. KGX mutexes is new retrial spinlocks appeared in contemporary Oracle versions for submicrosecond synchronization. The mutex contention is frequently observed in highly concurrent OLTP environments. This work explores how Oracle mutexes operate, spin, and sleep. It develops predictive mathematical model and discusses parameters and statistics related to mutex performance tuning, as well as results of contention experiments.</description>
     </item>
   </channel>
 </rss>

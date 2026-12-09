@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>firru: A Continuous Pipeline for Making Firewall Policy Meet Practice</title>
+      <link>http://arxiv.org/abs/2612.10437v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.10437v1</guid>
+      <pubDate>Mon, 07 Dec 2026 06:40:13 +0000</pubDate>
+      <description>Firewall policy in mature environments is aspirational. It is written from intent, deployed partially, and left to drift. This paper presents a pipeline that derives policy from the state of the hosts. Listening sockets from every host, containers included, are annotated with their owning process and synthesized into vendor-neutral policy, which observed traffic tightens. Matching a candidate against the same traffic shows before deployment what it would block, and matching the committed policy against red-team activity measures where intent met practice. The policy compiles into per-term BPF detectors and into test cases that probe it, the latter not evaluated here. In Locked Shields 2026, with 210 hosts, the network blocked 68% of the red-team attacker-service pairs that the committed policy denied on a listening service every time they were tried (736 of 1,089), centralized firewall included. Inside a zone, the host firewall alone blocked 26 of 79 denied pairs from internal sources. The management heuristic denied 71% of the pairs, and no denied pair that was admitted traces to a term the pipeline derived. Review, not generation, was the bottleneck: operators adopted 52 of 232 tightening proposals. Stock-image baselines, added since, shrink what is left to review.</description>
+    </item>
+    <item>
       <title>QueueRecall: Host-Side Issuance Frontiers for RoCE-Class GPU Fabrics</title>
       <link>http://arxiv.org/abs/2612.10348v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.10348v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1804.00524</guid>
       <pubDate>Tue, 27 Mar 2018 00:00:00 -0000</pubDate>
       <description>In the last decade, following the emergence of the mobile applications domain, the significance of location information has changed radically. Nowadays, location data not only is a key component of geospatial databases, but also a critical resource for a broad spectrum of applications, including Location-based Services and IOT solutions. This change of perspective has been made possible by the availability of localization technologies providing accurate and reliable location information on moving entities in real time. We refer to real-time location as positioning data. Positioning data has unique characteristics, such as the strong dependency from both the localization technology and the environmental context, which make the specification of standard quality metrics and quality assessment procedures a complex task. In this paper, we elaborate on such an aspect, focusing in particular on indoor positioning data.</description>
-    </item>
-    <item>
-      <title>Age of Information in a Network of Preemptive Servers</title>
-      <link>https://arxiv.org/abs/1803.07993</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1803.07993</guid>
-      <pubDate>Wed, 21 Mar 2018 00:00:00 -0000</pubDate>
-      <description>A source submits status updates to a network for delivery to a destination monitor. Updates follow a route through a series of network nodes. Each node is a last-come-first-served queue supporting preemption in service. We characterize the average age of information at the input and output of each node in the route induced by the updates passing through. For Poisson arrivals to a line network of preemptive memoryless servers, we show that average age accumulates through successive network nodes.</description>
     </item>
   </channel>
 </rss>

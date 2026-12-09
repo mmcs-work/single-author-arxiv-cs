@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Just Point Transformers</title>
+      <link>http://arxiv.org/abs/2612.11389v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.11389v1</guid>
+      <pubDate>Mon, 07 Dec 2026 16:15:07 +0000</pubDate>
+      <description>Point cloud Transformers achieve strong performance but often rely on specialized spatial data structures, sparse convolutions, and multiscale backbones. We present Just Point Transformers (JPT), a flat Transformer backbone with fixed spatial resolution and channel width, built from standard attention and tensor operations. We aggregate local geometry with progressive patch projections and use cross-attention to reduce the number of tokens processed by the Transformer. A single z-order serialization supports both patch projection and attention, while axial 3D rotary positional encoding captures relative geometry without sparse convolutions. We evaluate JPT on indoor and outdoor benchmarks for semantic segmentation, instance segmentation, and object detection. JPT achieves state-of-the-art segmentation performance on larger datasets with tens of thousands of training samples, including Waymo, nuScenes, and Structured3D. It remains competitive on smaller datasets with around 1k training samples, such as ScanNet and ScanNet200. These results demonstrate that a simple 3D Transformer can deliver strong performance across diverse point cloud understanding tasks. Our code and models are available at https://github.com/octree-nn/jpt.</description>
+    </item>
+    <item>
       <title>Preserving Attention Normalization and Atomic Forces in Graph-Parallel Equiformer</title>
       <link>http://arxiv.org/abs/2612.09504v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.09504v1</guid>

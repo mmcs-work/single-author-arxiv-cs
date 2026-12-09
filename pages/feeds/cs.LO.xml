@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Unraveling Loops, Recognizing Cycles: Cyclic Nested Sequents for (Intuitionistic) Grzegorczyk Logic</title>
+      <link>http://arxiv.org/abs/2612.11111v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.11111v1</guid>
+      <pubDate>Mon, 07 Dec 2026 13:52:14 +0000</pubDate>
+      <description>We introduce intuitionistic Grzegorczyk logic IGrz, an intuitionistic counterpart of Grzegorczyk's modal logic Grz. It is interpreted over the bi-relational frames of intuitionistic Gödel--Löb logic, with the modalities read through the reflexive closure of the modal relation. We then introduce the formalism of non-wellfounded and cyclic nested sequents and use it to give calculi for Grz and IGrz in a uniform manner. To our knowledge, these are the first non-wellfounded and cyclic calculi based on nested sequents. Our main contributions solve the two central problems linking cyclic and non-wellfounded proofs: unraveling, which transforms cyclic proofs into non-wellfounded ones, and cycle recognition, which extracts cyclic proofs from non-wellfounded ones. Although these transformations are well understood for Gentzen sequents, they have received less attention for more expressive sequent formalisms and become more challenging in the nested sequent setting. For unraveling, we show that the loops of cyclic proofs are homomorphisms of nested sequents along which derivations can be lifted rule by rule. This yields a syntactic transformation of cyclic proofs into non-wellfounded proofs, from which the soundness of the cyclic calculi follows. For cycle recognition, we prove an infinite path lemma via Kruskal's tree theorem, which guarantees that loops arise along proof-search, so that search-based non-wellfounded proofs can be pruned to cyclic proofs. To our knowledge, this is the first use of Kruskal's tree theorem for cycle recognition. Combined with a proof-search game with an open winning condition, the lemma also yields cut-free completeness of our calculi.</description>
+    </item>
+    <item>
+      <title>Homotopy Type Theory as the Internal Language of Elementary $\infty$-Toposes</title>
+      <link>http://arxiv.org/abs/2612.10708v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.10708v1</guid>
+      <pubDate>Mon, 07 Dec 2026 09:44:22 +0000</pubDate>
+      <description>We prove the internal language conjecture for homotopy type theory and elementary $\infty$-toposes as formulated by Kapulkin and Lumsdaine. Assuming sufficiently many inaccessible cardinals, we show that the $\infty$-localisation induces an equivalence between the $\infty$-category of models of homotopy type theory, localised at the type-theoretic equivalences, and the $\infty$-category of elementary $\infty$-toposes. Here, a model of homotopy type theory has $Σ$-, $Π$-, and intensional identity types, function extensionality, and a cumulative hierarchy of univalent universes containing every type, and, correspondingly, an elementary $\infty$-topos is a finitely complete, locally cartesian closed $\infty$-category equipped with a cumulative sequence of univalent morphisms classifying all morphisms. The proof extends the $\infty$-type theories of Nguyen and Uemura by univalent universes and builds on the fact that models of homotopy type theory present elementary $\infty$-toposes. As a byproduct, we obtain a complete proof of the corresponding result of Nguyen and Uemura for locally cartesian closed $\infty$-categories.</description>
+    </item>
+    <item>
       <title>Completeness for Modal Counting on Several Frame Classes</title>
       <link>http://arxiv.org/abs/2612.10277v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.10277v1</guid>
@@ -164,6 +178,13 @@
       <guid isPermaLink="true">http://arxiv.org/abs/2612.05731v1</guid>
       <pubDate>Thu, 03 Dec 2026 14:01:43 +0000</pubDate>
       <description>Stirling's approximation to the factorial function is used extensively in science, appearing, for example, in thermal physics, where it is used to calculate entropy. It is also relevant to computer science, where it can be used to estimate the log of the factorial function, resulting in the familiar O(n log n) bound for sorting. This paper describes a formalization in ACL2(r) of Stirling's approximation to the factorial function and its logarithm. Following the original mathematical derivation, the proofs proceed by first showing that Stirling's formula is correct up to a constant factor, then showing what the value of the constant must be. Along the way, an important equation due to Wallis is needed. This equation is especially significant to the ACL2 community, since its proof relies heavily on induction. The proof of Stirling's theorem and Wallis's formula also rely on the calculation of many integrals and the principle of integration by parts. As such, this formal proof serves both to validate ACL2(r)'s theory of integration, and to suggest some possible improvements.</description>
+    </item>
+    <item>
+      <title>Categorical Semantics of Ingressing Patterns</title>
+      <link>http://arxiv.org/abs/2612.11091v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.11091v1</guid>
+      <pubDate>Thu, 03 Dec 2026 11:17:42 +0000</pubDate>
+      <description>In "Ingressing Minds" (Levin, Philosophies 11(5):161, 2026), Michael Levin proposes that organisms, synthetic biobots, and computational systems act as pointers through which substrate-independent patterns ingress into physical history -- yielding unselected "free lunches" while dissolving organism-machine boundaries. Yet this framework lacks a formal calculus specifying what pattern space is, how unprogrammed bodies tap into it, and when free lunches hold versus fail. We formalize Levin's structural core via Lawvere's functorial semantics, polynomial coalgebras $\mathbf{Coalg}(\mathbf{Poly})$, typed wiring operads, and bi-temporal epistemic logic: (1) pattern spaces as wiring specifications generating free traced symmetric monoidal syntax $\mathbf{Syn}(D)$ with replayable obligations and coalgebraic eigenforms $\mathcal{P} = (D, \mathcal{A}, \mathcal{K})$, proving exact macro-eigenform horizon preservation and a critical contraction-breakdown threshold; (2) embodiments as symmetric monoidal functors $Φ\colon \mathbf{Syn}(D) \to (\mathcal{S}, \otimes, I)$ across natural ($\mathcal{S}_{\mathsf{Nat}}$), synthetic ($\mathcal{S}_{\mathsf{Art}}$), and hybrid ($\mathcal{S}_{\mathsf{Hyb}}$) substrates with an axiom-indexed defect profile $\vecδ_Φ\in \mathbb{R}_{\ge 0}^{\mathcal{A}}$; (3) free lunches vs. failure boundaries via exact certificate transfer ($\vecδ_Φ= \vec{0}$) versus bounds for Markov correlation $ρ$, serial DPI loss $ΔI$, and readout compression; and (4) cognitive light cones (uniting bi-temporal epistemic horizons with teleological eigenforms) plus bottom-up ingression and polycomputing via $\varepsilon$-approximate fibers $\mathrm{Fib}_\varepsilon(X)$. We validate these primitives in operon-ai v0.40 under methodological structuralism, reserving Levin's non-physicalist consciousness claims for future work.</description>
     </item>
     <item>
       <title>A proof-theoretic generalization of the Logic of Proofs to sequent calculus</title>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2506.16015</guid>
       <pubDate>Thu, 19 Jun 2025 00:00:00 -0000</pubDate>
       <description>The exponential expansion of scientific literature has surpassed the epistemic processing capabilities of both human experts and current artificial intelligence systems. This paper introduces Bayesian Epistemology with Weighted Authority (BEWA), a formally structured architecture that operationalises belief as a dynamic, probabilistically coherent function over structured scientific claims. Each claim is contextualised, author-attributed, and evaluated through a system of replication scores, citation weighting, and temporal decay. Belief updates are performed via evidence-conditioned Bayesian inference, contradiction processing, and epistemic decay mechanisms. The architecture supports graph-based claim propagation, authorial credibility modelling, cryptographic anchoring, and zero-knowledge audit verification. By formalising scientific reasoning into a computationally verifiable epistemic network, BEWA advances the foundation for machine reasoning systems that promote truth utility, rational belief convergence, and audit-resilient integrity across dynamic scientific domains.</description>
-    </item>
-    <item>
-      <title>Notes on applicative matching logic</title>
-      <link>https://arxiv.org/abs/2506.10088</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2506.10088</guid>
-      <pubDate>Wed, 18 Jun 2025 00:00:00 -0000</pubDate>
-      <description>Matching logic (ML) was developed by Grigore Roşu and collaborators as a logic for defining the formal semantics of programming languages and for specifying and reasoning about the behavior of programs. These lecture notes present basic definitions and results on applicative matching logic (AML), a functional variant of ML introduced recently by Xiaohong Chen and Grigore Roşu. They can be used as an introductory text in the theory of AML. Monk's textbook on mathematical logic has an enormous influence on the notes.</description>
-    </item>
-    <item>
-      <title>A Logic of Knowledge and Justifications, with an Application to Computational Trust</title>
-      <link>https://arxiv.org/abs/2405.15647</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2405.15647</guid>
-      <pubDate>Wed, 18 Jun 2025 00:00:00 -0000</pubDate>
-      <description>We present a logical framework that enables us to define a formal theory of computational trust in which this notion is analysed in terms of epistemic attitudes towards the possible objects of trust and in relation to existing evidence in favour of the trustworthiness of these objects. The framework is based on a quantified epistemic and justification logic featuring a non-standard handling of identities. Thus, the theory is able to account for the hyperintensional nature of computational trust. We present a proof system and a frame semantics for the logic, we prove soundness and completeness results and we introduce the syntactical machinery required to define a theory of trust.</description>
-    </item>
-    <item>
-      <title>A Non-Wellfounded and Labelled Sequent Calculus for Bimodal Provability Logic</title>
-      <link>https://arxiv.org/abs/2506.14307</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2506.14307</guid>
-      <pubDate>Tue, 17 Jun 2025 00:00:00 -0000</pubDate>
-      <description>We present a labelled and non-wellfounded calculus for the bimodal provability logic CS. The system is obtained by modelling the Kripke-like semantics of this logic. As in arXiv:2309.00532, we enforce the second-order property of converse wellfoundedness by using techniques from cyclic proof theory. We will prove soundness and completeness of this system with respect to the semantics and provide a primitive decision procedure together with a way to extract countermodels.</description>
     </item>
   </channel>
 </rss>

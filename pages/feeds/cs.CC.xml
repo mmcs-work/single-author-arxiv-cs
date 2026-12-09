@@ -5,6 +5,34 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>The monotone polynomial-time hierarchy</title>
+      <link>http://arxiv.org/abs/2612.11558v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.11558v1</guid>
+      <pubDate>Mon, 07 Dec 2026 17:39:39 +0000</pubDate>
+      <description>The monotone polynomial-time hierarchy $\textbf{mPH}$ is the monotone analogue of the polynomial-time hierarchy $\textbf{PH}$. In this paper, we introduce three characterizations of $\textbf{mPH}$, based on logical operators, on alternating Turing machines and on oracle Turing machines. As it turns out, a natural construction of $\textbf{mPH}$ via relativization does not work: $\textbf{mNP}^\textbf{mNP} = \textbf{mNP}$. We apply this result to improve a recent recursion-theoretic characterization of $\textbf{mNP}$.</description>
+    </item>
+    <item>
+      <title>Techniques for taming temporal graphs</title>
+      <link>http://arxiv.org/abs/2612.11340v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.11340v1</guid>
+      <pubDate>Mon, 07 Dec 2026 15:51:00 +0000</pubDate>
+      <description>Temporal graphs, in which the vertex-set remains fixed but the edge-set is subject to discrete changes over time, provide a useful formalism for modelling many real-world datasets, from social networks to transport networks. However, many fundamental concepts and results in graph theory do not transfer in a natural way to the temporal setting, and, in particular, even basic algorithmic questions become much more computationally challenging. In this article, we provide an overview of recent attempts to identify tractable cases for computational problems on temporal graphs, via the framework of parameterised complexity, and reflect on the major challenges in addressing this goal.</description>
+    </item>
+    <item>
+      <title>declarativeNetRequest is Turing-complete</title>
+      <link>http://arxiv.org/abs/2612.11089v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.11089v1</guid>
+      <pubDate>Mon, 07 Dec 2026 13:47:25 +0000</pubDate>
+      <description>Chrome Extensions Manifest V3 replaces the JavaScript-based webRequest blocking API with declarativeNetRequest (DNR), a static JSON rule engine evaluated natively by the browser without executing extension code per request. Pattern matching is restricted to Google's RE2 regular expression engine, which runs in linear time and forbids backreferences and lookarounds. We prove that DNR's redirect mechanism is nevertheless Turing-complete under idealized unbounded-redirect semantics, with zero JavaScript, zero service workers, and zero backend servers. Any deterministic single-tape Turing machine with transition function δcompiles directly into 2|δ|+1 static DNR rules with 1:1 step count and linear tape encoding. Furthermore, by simulating Cook's Cyclic Tag Systems, we exhibit a fixed universal ruleset requiring only two static JSON rules in the abstract model (plus one optional display rule in real browsers, for three rules in practice), bypassing Manifest V3's cap of 1,000 static regexFilter rules altogether. In real Chromium browsers, where kMaxRedirects = 20 aborts chains of pure HTTP redirects, we combine zero-JS DNR with a non-computing, state-carrying data:text/html HTML meta-refresh trampoline and B-step redirect batching to achieve unbounded step counts. We verify all constructions end-to-end in Microsoft Edge 158 (Chromium 158), including full step-by-step Chrome DevTools Protocol (CDP) trace verification for the universal machine.</description>
+    </item>
+    <item>
+      <title>Beyond The Natural Range Of Unambiguous-SAT</title>
+      <link>http://arxiv.org/abs/2612.10474v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.10474v1</guid>
+      <pubDate>Mon, 07 Dec 2026 07:06:52 +0000</pubDate>
+      <description>We investigate the relationship between clause counts and the number of satisfying truth assignments of Boolean formulas in Precise Conjunctive Normal Form (PCNF) through combinatorial counting principles. Extending our previous results, we establish a sound and complete algorithm for deciding Unambiguous-SAT within its natural range in linear time. We introduce the Gamma function, $Γ_n(s)=3^n-2^n\sum_{i=0}^{s-1}2^{-w(i)}$, where $w(i)$ denotes the binary Hamming weight of $i$, and prove that it determines the greatest number of distinct clauses simultaneously satisfiable by $s$ distinct truth assignments. The resulting Gamma hierarchy characterizes the maximum number of satisfying truth assignments permitted by a given clause count, establishes the natural ranges of some promise SAT problems, and identifies the endpoints of Yes-instances for SAT problems associated with various syntactic and semantic complexity classes. We establish additional counting properties and structural theorems leading to a sound and complete polynomial time algorithm for the natural range of Promise-UP$_n$-SAT, which asks whether a formula is satisfiable under the promise of at most $n$ satisfying truth assignments, where $n$ is the number of variables. This algorithm recovers all satisfying truth assignments. Both of our algorithms rely on counting principles, including clause, variable, and signed literal counts, rather than conventional satisfiability solving or model counting procedures. Finally, we present the following conjecture: there exists a collection of deterministic algorithms, whose number is polynomially bounded with respect to $n$, that collectively cover the entire Gamma hierarchy, where each algorithm employs counting principles as its underlying mathematical framework and determines the complete set of satisfying truth assignments within its designated range in subexponential time.</description>
+    </item>
+    <item>
       <title>Explicit Strongly Polynomial Bounds for Mean-Payoff and Parity Games</title>
       <link>http://arxiv.org/abs/2612.09645v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.09645v1</guid>
@@ -6975,34 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2404.03272</guid>
       <pubDate>Thu, 04 Apr 2024 00:00:00 -0000</pubDate>
       <description>We show that $L^2$-accurate score estimation, in the absence of strong assumptions on the data distribution, is computationally hard even when sample complexity is polynomial in the relevant problem parameters. Our reduction builds on the result of Chen et al. (ICLR 2023), who showed that the problem of generating samples from an unknown data distribution reduces to $L^2$-accurate score estimation. Our hard-to-estimate distributions are the "Gaussian pancakes" distributions, originally due to Diakonikolas et al. (FOCS 2017), which have been shown to be computationally indistinguishable from the standard Gaussian under widely believed hardness assumptions from lattice-based cryptography (Bruna et al., STOC 2021; Gupte et al., FOCS 2022).</description>
-    </item>
-    <item>
-      <title>Symmetric Exponential Time Requires Near-Maximum Circuit Size: Simplified, Truly Uniform</title>
-      <link>https://arxiv.org/abs/2310.17762</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2310.17762</guid>
-      <pubDate>Thu, 04 Apr 2024 00:00:00 -0000</pubDate>
-      <description>In a recent breakthrough, Chen, Hirahara and Ren prove that $\mathsf{S_2E}/_1 \not\subset \mathsf{SIZE}[2^n/n]$ by giving a single-valued $\mathsf{FS_2P}$ algorithm for the Range Avoidance Problem ($\mathsf{Avoid}$) that works for infinitely many input size $n$. Building on their work, we present a simple single-valued $\mathsf{FS_2P}$ algorithm for $\mathsf{Avoid}$ that works for all input size $n$. As a result, we obtain the circuit lower bound $\mathsf{S_2E} \not\subset {i.o.}$-$\mathsf{SIZE}[2^n/n]$ and many other corollaries: 1. Almost-everywhere near-maximum circuit lower bound for $\mathsf{Σ_2E} \cap \mathsf{Π_2E}$ and $\mathsf{ZPE}^{\mathsf{NP}}$. 2. Pseudodeterministic $\mathsf{FZPP}^{\mathsf{NP}}$ constructions for: Ramsey graphs, rigid matrices, pseudorandom generators, two-source extractors, linear codes, hard truth tables, and $K^{poly}$-random strings.</description>
-    </item>
-    <item>
-      <title>Exploring P versus NP</title>
-      <link>https://arxiv.org/abs/2209.15410</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2209.15410</guid>
-      <pubDate>Mon, 25 Mar 2024 00:00:00 -0000</pubDate>
-      <description>In this article, we discuss the question of whether P equals NP, we do not follow the line of research of many researchers, which is to try to find such a problem Q, and the problem Q belongs to the class of NP-complete, if the problem Q is proved to belong to P, then P and NP are the same, if the problem Q is proved not to belong to P, then P and NP are separated. Our research strategy in this article: Select a problem S of EXP-complete and reduce it to a problem of NP in polynomial time, then S belongs to NP, so EXP = NP, and then from the well-known P neq NP, derive P neq NP.</description>
-    </item>
-    <item>
-      <title>Enhancing Grover's Search Algorithm: A Modified Approach to Increase the Probability of Good States</title>
-      <link>https://arxiv.org/abs/2402.00082</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2402.00082</guid>
-      <pubDate>Sun, 24 Mar 2024 00:00:00 -0000</pubDate>
-      <description>This article introduces an enhancement to the Grover search algorithm to speed up computing the probability of finding good states. It suggests incorporating a rotation phase angle determined mathematically from the derivative of the model during the initial iteration. At each iteration, a new phase angle is computed and used in a rotation gate around y+z axis in the diffusion operator. The computed phase angles are optimized through an adaptive adjustment based on the estimated increasing ratio of the consecutive amplitudes. The findings indicate an average decrease of 28% in the required number of iterations resulting in a faster overall process and fewer number of quantum gates. For large search space, this improvement rises to 29.58%. Given the computational capabilities of the computer utilized for the simulation, the approach is applied to instances with up to 12 qubits or 4096 possible combination of search entries.</description>
-    </item>
-    <item>
-      <title>Some properties of Higman-Thompson monoids and digital circuits</title>
-      <link>https://arxiv.org/abs/2403.12674</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2403.12674</guid>
-      <pubDate>Tue, 19 Mar 2024 00:00:00 -0000</pubDate>
-      <description>We define various monoid versions of the R. Thompson group $V$, and prove connections with monoids of acyclic digital circuits. We show that the monoid $M_{2,1}$ (based on partial functions) is not embeddable into Thompson's monoid ${\sf tot}M_{2,1}$, but that ${\sf tot}M_{2,1}$ has a submonoid that maps homomorphically onto $M_{2,1}$. This leads to an efficient completion algorithm for partial functions and partial circuits. We show that the union of partial circuits with disjoint domains is an element of $M_{2,1}$, and conversely, every element of $M_{2,1}$ can be decomposed efficiently into a union of partial circuits with disjoint domains.</description>
     </item>
   </channel>
 </rss>

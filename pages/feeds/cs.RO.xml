@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Memory-Augmented MPC for Human-Following robot in Cluttered Environments</title>
+      <link>http://arxiv.org/abs/2612.11313v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.11313v1</guid>
+      <pubDate>Mon, 07 Dec 2026 15:33:26 +0000</pubDate>
+      <description>This study introduces Memory-Augmented Model Predictive Controller (MAMPC), which enhances safe naviga- tion in cluttered environments during human-following scenario by utilizing a buffer of previous optimal control inputs and their associated costs. By strategically reusing partial solutions and refining critical segments of the prediction horizon in real time, MAMPC demonstrates superior obstacle anticipation and collision avoidance compared to traditional Model Predictive Controllers across various complex scenes.</description>
+    </item>
+    <item>
+      <title>Input-Output Identification of Rhythmic Hybrid Dynamical Systems via Discrete-Time Harmonic Transfer Functions and Lifting</title>
+      <link>http://arxiv.org/abs/2612.11291v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.11291v1</guid>
+      <pubDate>Mon, 07 Dec 2026 15:22:22 +0000</pubDate>
+      <description>Legged locomotion and other rhythmic behaviours are well described as hybrid dynamical systems with stable limit cycles. Near such a cycle, the response to small inputs is governed by a linear time-periodic system whose state dimension may change along the cycle, for example between flight and stance. This report shows how to identify that system from input-output data in the frequency domain. Sampling the motion on a set of Poincaré sections gives a discrete-time periodic system, which is described in two equivalent ways: by its harmonic transfer functions, which can be measured directly with multisine experiments, and by its lifted cycle-to-cycle model, whose eigenvalues are the Floquet multipliers. The report derives the exact link between the two and uses it to build a complete procedure: excitation design, nonparametric estimation of the harmonic transfer functions and of the limit cycle itself, and identification of a state-space model whose eigenvalues are the multipliers. It also examines how errors in the phase used to place the sections affect the result. The report is written to be self-contained and to serve as teaching material: the background is developed from first principles, and a small example is worked out by hand through every step. Two simulated legged systems, a hopper and a rimless wheel with compliant legs, show the method at work.</description>
+    </item>
+    <item>
+      <title>Inferring person-specific physiological controllers from gait and using them to predict changes with a body-aware CVAE</title>
+      <link>http://arxiv.org/abs/2612.10739v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.10739v1</guid>
+      <pubDate>Mon, 07 Dec 2026 10:01:10 +0000</pubDate>
+      <description>Predictive simulations generate human movement from a model of the body and a rule for how it is controlled. They can be used to study how humans would walk after a change in the body or in the neural control. Current frameworks generate gait in two ways. The first is optimisation, in which gait is the solution that minimises a cost such as metabolic energy. The second is imitation, in which a neural network learns to reproduce recorded movement. Optimisation produces a gait that is plausible but generic, and does not yet reproduce the walking of a specific person. Imitation reproduces the person, but stores control in network weights that cannot be changed to simulate an impairment or a recovery. Here we propose to infer, from a person's gait, the parameters of a physiologically constrained controller made of central pattern generators and spinal reflexes. We trained body-aware conditional variational autoencoders on large databases of simulated walking. One network used joint kinematics only, and the other also used EMG. We tested both on healthy adults who were not used for training. The inferred controllers walked on the models of almost all participants. Their accuracy was close to that of tracking each person, at a small fraction of the computational cost. Participants who walked alike received similar controllers. We then used the latent space as the space in which a person's controller can change. In three participants, a search in this space, with walking as the only criterion, predicted gaits with weak plantarflexors, with altered stretch reflexes and with merged CPG bursts. A search on energy cost found cheaper gaits at the same speed. This methodology represents a new framework for predictive simulation where a person's gait is first mapped to a space of physiological controllers, and changes are then predicted by searching that space, without assuming a cost.</description>
+    </item>
+    <item>
       <title>Between Policy and Controller: Post-Training Position Correction for a Frozen VLA</title>
       <link>http://arxiv.org/abs/2612.09961v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.09961v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2407.02500</guid>
       <pubDate>Sat, 08 Jun 2024 00:00:00 -0000</pubDate>
       <description>In this paper I present a practical approach for coupling machine learning (ML) algorithms with knowledge bases (KB) ontology formalism. The lack of availability of prior knowledge in dynamic scenarios is without doubt a major barrier for scalable machine intelligence. My view of the interaction between the two tiers intelligence is based on the idea that when knowledge is not readily available at the knowledge base tier, more knowledge can be extracted from the other tier, which has access to trained models from machine learning algorithms. To analyse this hypothesis, I create two experiments based on different datasets, which are related directly to risk-awareness of autonomous systems, analysed by different machine learning algorithms (namely; multi-layer feedforward backpropagation, Naive Bayes, and J48 decision tree). My analysis shows that the two-tiers intelligence approach for coupling ML and KB is computationally valid and the time complexity of the algorithms during the robot mission is linear with the size of the data and knowledge.</description>
-    </item>
-    <item>
-      <title>Improving Physics-Augmented Continuum Neural Radiance Field-Based Geometry-Agnostic System Identification with Lagrangian Particle Optimization</title>
-      <link>https://arxiv.org/abs/2406.04155</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2406.04155</guid>
-      <pubDate>Thu, 06 Jun 2024 00:00:00 -0000</pubDate>
-      <description>Geometry-agnostic system identification is a technique for identifying the geometry and physical properties of an object from video sequences without any geometric assumptions. Recently, physics-augmented continuum neural radiance fields (PAC-NeRF) has demonstrated promising results for this technique by utilizing a hybrid Eulerian-Lagrangian representation, in which the geometry is represented by the Eulerian grid representations of NeRF, the physics is described by a material point method (MPM), and they are connected via Lagrangian particles. However, a notable limitation of PAC-NeRF is that its performance is sensitive to the learning of the geometry from the first frames owing to its two-step optimization. First, the grid representations are optimized with the first frames of video sequences, and then the physical properties are optimized through video sequences utilizing the fixed first-frame grid representations. This limitation can be critical when learning of the geometric structure is difficult, for example, in a few-shot (sparse view) setting. To overcome this limitation, we propose Lagrangian particle optimization (LPO), in which the positions and features of particles are optimized through video sequences in Lagrangian space. This method allows for the optimization of the geometric structure across the entire video sequence within the physical constraints imposed by the MPM. The experimental results demonstrate that the LPO is useful for geometric correction and physical identification in sparse-view settings.</description>
-    </item>
-    <item>
-      <title>Virtual avatar generation models as world navigators</title>
-      <link>https://arxiv.org/abs/2406.01056</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2406.01056</guid>
-      <pubDate>Mon, 03 Jun 2024 00:00:00 -0000</pubDate>
-      <description>We introduce SABR-CLIMB, a novel video model simulating human movement in rock climbing environments using a virtual avatar. Our diffusion transformer predicts the sample instead of noise in each diffusion step and ingests entire videos to output complete motion sequences. By leveraging a large proprietary dataset, NAV-22M, and substantial computational resources, we showcase a proof of concept for a system to train general-purpose virtual avatars for complex tasks in robotics, sports, and healthcare.</description>
-    </item>
-    <item>
-      <title>Learning to Play Air Hockey with Model-Based Deep Reinforcement Learning</title>
-      <link>https://arxiv.org/abs/2406.00518</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2406.00518</guid>
-      <pubDate>Sat, 01 Jun 2024 00:00:00 -0000</pubDate>
-      <description>In the context of addressing the Robot Air Hockey Challenge 2023, we investigate the applicability of model-based deep reinforcement learning to acquire a policy capable of autonomously playing air hockey. Our agents learn solely from sparse rewards while incorporating self-play to iteratively refine their behaviour over time. The robotic manipulator is interfaced using continuous high-level actions for position-based control in the Cartesian plane while having partial observability of the environment with stochastic transitions. We demonstrate that agents are prone to overfitting when trained solely against a single playstyle, highlighting the importance of self-play for generalization to novel strategies of unseen opponents. Furthermore, the impact of the imagination horizon is explored in the competitive setting of the highly dynamic game of air hockey, with longer horizons resulting in more stable learning and better overall performance.</description>
     </item>
   </channel>
 </rss>

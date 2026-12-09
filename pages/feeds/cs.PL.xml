@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>declarativeNetRequest is Turing-complete</title>
+      <link>http://arxiv.org/abs/2612.11089v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.11089v1</guid>
+      <pubDate>Mon, 07 Dec 2026 13:47:25 +0000</pubDate>
+      <description>Chrome Extensions Manifest V3 replaces the JavaScript-based webRequest blocking API with declarativeNetRequest (DNR), a static JSON rule engine evaluated natively by the browser without executing extension code per request. Pattern matching is restricted to Google's RE2 regular expression engine, which runs in linear time and forbids backreferences and lookarounds. We prove that DNR's redirect mechanism is nevertheless Turing-complete under idealized unbounded-redirect semantics, with zero JavaScript, zero service workers, and zero backend servers. Any deterministic single-tape Turing machine with transition function δcompiles directly into 2|δ|+1 static DNR rules with 1:1 step count and linear tape encoding. Furthermore, by simulating Cook's Cyclic Tag Systems, we exhibit a fixed universal ruleset requiring only two static JSON rules in the abstract model (plus one optional display rule in real browsers, for three rules in practice), bypassing Manifest V3's cap of 1,000 static regexFilter rules altogether. In real Chromium browsers, where kMaxRedirects = 20 aborts chains of pure HTTP redirects, we combine zero-JS DNR with a non-computing, state-carrying data:text/html HTML meta-refresh trampoline and B-step redirect batching to achieve unbounded step counts. We verify all constructions end-to-end in Microsoft Edge 158 (Chromium 158), including full step-by-step Chrome DevTools Protocol (CDP) trace verification for the universal machine.</description>
+    </item>
+    <item>
       <title>Algebraic Properties of Integer Division for Compilers</title>
       <link>http://arxiv.org/abs/2612.09449v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.09449v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1902.08420</guid>
       <pubDate>Fri, 22 Feb 2019 00:00:00 -0000</pubDate>
       <description>We report on the automation of a technique to prove the correctness of program transformations in higher-order program calculi which may permit recursive let-bindings as they occur in functional programming languages. A program transformation is correct if it preserves the observational semantics of programs. In our LRSX Tool the so-called diagram method is automated by combining unification, matching, and reasoning on alpha-renamings on the higher-order meta-language, and automating induction proofs via an encoding into termination problems of term rewrite systems. We explain the techniques, we illustrate the usage of the tool, and we report on experiments.</description>
-    </item>
-    <item>
-      <title>Compiled Obfuscation for Data Structures in Encrypted Computing</title>
-      <link>https://arxiv.org/abs/1902.06146</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1902.06146</guid>
-      <pubDate>Sat, 16 Feb 2019 00:00:00 -0000</pubDate>
-      <description>Encrypted computing is an emerging technology based on a processor that `works encrypted', taking encrypted inputs to encrypted outputs while data remains in encrypted form throughout. It aims to secure user data against possible insider attacks by the operator and operating system (who do not know the user's encryption key and cannot access it in the processor). Formally `obfuscating' compilation for encrypted computing is such that on each recompilation of the source code, machine code of the same structure is emitted for which runtime traces also all have the same structure but each word beneath the encryption differs from nominal with maximal possible entropy across recompilations. That generates classic cryptographic semantic security for data, relative to the security of the encryption, but it guarantees only single words and an adversary has more than that on which to base decryption attempts. This paper extends the existing integer-based technology to doubles, floats, arrays, structs and unions as data structures, covering ANSI C. A single principle drives compiler design and improves the existing security theory to quantitative results: every arithmetic instruction that writes must vary to the maximal extent possible.</description>
     </item>
   </channel>
 </rss>

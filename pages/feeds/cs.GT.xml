@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>A Square-Root Revenue Shortfall in First-Price Auctions</title>
+      <link>http://arxiv.org/abs/2612.11418v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.11418v1</guid>
+      <pubDate>Mon, 07 Dec 2026 16:28:57 +0000</pubDate>
+      <description>Ipsen and Skoulakis (ICML 2026) conjecture a bound of $O(1/k+ε)$ on the expected revenue loss relative to the second-highest value in a first-price auction with known values, on the grid $\{0,1/k,\ldots,1\}$ and with swap regret at most $ε$ per bidder. I give a counterexample with two bidders, both of value one. For $ε=1/k$, independent bids give an expected loss of at least $2\sqrt{2/k}-4/k$. The largest loss in this case is $Θ(k^{-1/2})$. I also give a bound for any number of bidders. It uses only the gains of the two bidders with the highest values when they raise their bids to a fixed floor. With two bidders of value $M$ and continuous bids, the largest expected loss is $2\sqrt{2Mε}-2ε$ for $0\leε\le M/2$, and $M$ for $ε\ge M/2$. On a grid of step $η$ with at least two intervals up to $M$, this maximum changes by at most $2η$. At zero regret the difference is exactly $2η$. The maximum on the grid is therefore of order $\min\{M,η+\sqrt{Mε}\}$, uniformly in $ε$.</description>
+    </item>
+    <item>
       <title>Random Group Rerouting in Network-Design Games</title>
       <link>http://arxiv.org/abs/2612.09624v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.09624v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2202.08102</guid>
       <pubDate>Fri, 11 Feb 2022 00:00:00 -0000</pubDate>
       <description>This note tries to study how hospital behaviors, with reference to interhospital collaboration or competition, could be affected by hospital financing systems. For that this note simulates two scenarios which start with the following baseline scenario: a State, with a set of hospitals, each with all types of wards at a basic level. The evolution of this baseline scenario consists in the evolution of hospitals, that is, in the possibility of hospitals to make some of their wards excel. The State has a budget, for the evolution of this baseline scenario, which can be used by two financing systems: either by a "local financing", i.e., by splitting the budget among the hospitals so that each hospital is managing its own portion of the budget by pursuing the individual benefit, or by a "central financing", i.e., by not splitting the budget among the hospitals so that the State is the sole manager of the budget, by pursuing the benefit of the whole community. The conclusions seem to be that: in the local financing system hospitals tend to diversify their excellences, while in the central financing system the State tends to create poles of excellence.</description>
-    </item>
-    <item>
-      <title>Cycles in synchronous iterative voting: general robustness and examples in Approval Voting</title>
-      <link>https://arxiv.org/abs/2001.04216</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2001.04216</guid>
-      <pubDate>Thu, 10 Feb 2022 00:00:00 -0000</pubDate>
-      <description>We consider synchronous iterative voting, where voters are given the opportunity to strategically choose their ballots depending on the outcome deduced from the previous collective choices.We propose two settings for synchronous iterative voting, one of classical flavor with a discrete space of states, and a more general continuous-space setting extending the first one. We give a general robustness result for cycles not relying on a tie-breaking rule, showing that they persist under small enough perturbations of the behavior of voters. Then we give examples in Approval Voting of electorates applying simple, sincere and consistent heuristics (namely Laslier's Leader Rule or a modification of it) leading to cycles with bad outcomes, either not electing an existing Condorcet winner, or possibly electing a candidate ranked last by a majority of voters. Using the robustness result, it follows that those "bad cycles" persist even if only a (large enough) fraction of the electorate updates its choice of ballot at each iteration.We complete these results with examples in other voting methods, including ranking methods satisfying the Condorcet criterion; an in silico experimental study of the rarity of preference profiles exhibiting bad cycles; and an example exhibiting chaotic behavior.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Flagging Invalid Abstracts and Title-Abstract Mismatches in OpenAlex: A Scalable and Reproducible Screening Pipeline</title>
+      <link>http://arxiv.org/abs/2612.10843v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.10843v1</guid>
+      <pubDate>Mon, 07 Dec 2026 11:06:42 +0000</pubDate>
+      <description>Abstracts support large-scale scholarly retrieval and analysis, but text in an abstract field may contain non-abstract material or belong to a different publication. This study develops and evaluates a scalable, multilingual screening pipeline for these distinct problems in OpenAlex. An inclusive abstract-validity definition retains incomplete, noisy, and unconventional descriptions when they convey meaningful publication-related information. LLM-generated weak labels for 20,000 records are used to fine-tune an mmBERT-base validity classifier. A separate title-abstract workflow combines multilingual embedding similarity with LLM mismatch judgments, using similarity thresholds to control LLM processing volume. Independent, blinded single-annotator evaluation comprises a 300-record random validity test, 100 targeted diagnostic cases, and a 470-record stratified mismatch sample representing 18,770 pairs that passed validity screening. On the random test, the classifier detects invalid abstracts with a precision of 0.818, a recall of 0.900, and an F1 score of 0.857; 288 of 290 reference-valid records are retained. Targeted diagnostic F1 is 0.733. Weighted all-pairs mismatch precision, recall, and F1 are 0.814, 0.663, and 0.731. A similarity cutoff below 0.55 routes only 6.7% of pairs to Qwen while retaining 56 of its 57 human-confirmed mismatch flags, with estimated human-reference recall of 0.651. These recall estimates remain sensitive to unobserved errors in sparsely annotated high-similarity records. Small rare-class samples and single-annotator judgments further limit inference. The framework provides adaptable screening rules and auditable outputs for human review or application-specific filtering, rather than definitive assessments of abstract usability or bibliographic correctness.</description>
+    </item>
+    <item>
       <title>Metadata and Discovery Features in Ten Institutional Repositories: A Comparison of Selected Chinese and U.S. Cases</title>
       <link>http://arxiv.org/abs/2612.10085v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.10085v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1212.1709</guid>
       <pubDate>Fri, 07 Dec 2012 00:00:00 -0000</pubDate>
       <description>By determining which were the most common English words and phrases since the beginning of the 16th century, we obtain a unique large-scale view of the evolution of written text. We find that the most common words and phrases in any given year had a much shorter popularity lifespan in the 16th than they had in the 20th century. By measuring how their usage propagated across the years, we show that for the past two centuries the process has been governed by linear preferential attachment. Along with the steady growth of the English lexicon, this provides an empirical explanation for the ubiquity of the Zipf's law in language statistics and confirms that writing, although undoubtedly an expression of art and skill, is not immune to the same influences of self-organization that are known to regulate processes as diverse as the making of new friends and World Wide Web growth.</description>
-    </item>
-    <item>
-      <title>The Clustering of Author's Texts of English Fiction in the Vector Space of Semantic Fields</title>
-      <link>https://arxiv.org/abs/1212.1478</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1212.1478</guid>
-      <pubDate>Thu, 06 Dec 2012 00:00:00 -0000</pubDate>
-      <description>The clustering of text documents in the vector space of semantic fields and in the semantic space with orthogonal basis has been analysed. It is shown that using the vector space model with the basis of semantic fields is effective in the cluster analysis algorithms of author's texts in English fiction. The analysis of the author's texts distribution in cluster structure showed the presence of the areas of semantic space that represent the author's ideolects of individual authors. SVD factorization of the semantic fields matrix makes it possible to reduce significantly the dimension of the semantic space in the cluster analysis of author's texts.</description>
     </item>
   </channel>
 </rss>
