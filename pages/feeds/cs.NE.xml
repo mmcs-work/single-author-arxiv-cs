@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>CMA-MAPPO: Integrating Covariance Matrix Adaptation Evolution Strategy with Multi-Agent Proximal Policy Optimization for enhanced exploration in sparse-reward environments</title>
+      <link>http://arxiv.org/abs/2612.14101v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.14101v1</guid>
+      <pubDate>Tue, 08 Dec 2026 23:47:25 +0000</pubDate>
+      <description>CMA-MAPPO combines multi-agent Proximal Policy Optimization (MAPPO) with the Covariance Matrix Adaptation Evolution Strategy (CMA-ES) to improve exploration in dynamic environments with sparse rewards. An inner PPO loop trains a shared policy with agent identity embeddings and local and joint-state critics under centralized training with decentralized execution. An outer CMA-ES loop periodically adapts the distribution of initial agent states. Training draws 70% of initial states from the default task distribution and 30% from the curriculum, while evaluation uses only the default distribution. We evaluate CMA-MAPPO on six dynamic optimization benchmarks in three dimensions, with additional experiments in up to 100 dimensions. We compare it with eight baselines: MAPPO, IPPO, MAPPO-RND, ALP-GMM, GoExplore-Restart, MERL, CMA-ES, and Differential Evolution. CMA-MAPPO achieves the best overall mean rank (1.000). A Friedman test finds differences among the algorithms ($p &lt; 0.001$), and comparisons on individual benchmarks show significant gains over evolutionary baselines.</description>
+    </item>
+    <item>
       <title>Evolutionary Neuro-Fluid Morphogenesis: A Differentiable Agent-Based Framework for Open-Ended Behavioral Adaptation in Mass-Conserving Cellular Automata</title>
       <link>http://arxiv.org/abs/2612.09488v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.09488v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2201.07742</guid>
       <pubDate>Wed, 19 Jan 2022 00:00:00 -0000</pubDate>
       <description>This document is focused on computing systems implemented in technologies that communicate and compute with temporal transients. Although described in general terms, implementations of spiking neural networks are of primary interest. As background, an algebra for constructing temporal networks is summarized. Then, a system organization consisting of synchronized segments is described. The segments are feedforward internally with feedback between segments. A synchronizing clock resets network segments at the end of each computation step or cycle. In its basic form, the synchronizing clock merely performs a reset function. In the context of neural networks, this satisfies biological plausibility. However, functional completeness is restricted. This restriction is removed by allowing use of the synchronizing clock as an additional function input that acts as a temporal reference value.</description>
-    </item>
-    <item>
-      <title>Including STDP to eligibility propagation in multi-layer recurrent spiking neural networks</title>
-      <link>https://arxiv.org/abs/2201.07602</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2201.07602</guid>
-      <pubDate>Wed, 05 Jan 2022 00:00:00 -0000</pubDate>
-      <description>Spiking neural networks (SNNs) in neuromorphic systems are more energy efficient compared to deep learning-based methods, but there is no clear competitive learning algorithm for training such SNNs. Eligibility propagation (e-prop) offers an efficient and biologically plausible way to train competitive recurrent SNNs in low-power neuromorphic hardware. In this report, previous performance of e-prop on a speech classification task is reproduced, and the effects of including STDP-like behavior are analyzed. Including STDP to the ALIF neuron model improves the classification performance, but this is not the case for the Izhikevich e-prop neuron. Finally, it was found that e-prop implemented in a single-layer recurrent SNN consistently outperforms a multi-layer variant.</description>
     </item>
   </channel>
 </rss>

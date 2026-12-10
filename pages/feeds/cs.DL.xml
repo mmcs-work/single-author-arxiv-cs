@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>The Planetary Nebulae Morphology Literature: Temporal Co-citation Geometry and Higher-Order Structure</title>
+      <link>http://arxiv.org/abs/2612.12112v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.12112v1</guid>
+      <pubDate>Mon, 07 Dec 2026 21:28:49 +0000</pubDate>
+      <description>Small (1974) used triple overlaps in a circle model of co-citation for a single snapshot. We extend the model to annual epochs (1996--2025), using NASA Astrophysics Data System citations to eight planetary nebulae morphology papers, and test it at triple and quadruple order. Triple-overlap areas computed from single and pairwise counts reconstruct all 56 observed tri-citation counts (Pearson $r = 0.955$; RMSE 4.2 citations), outperforming local lower-order baselines and approaching a global eight-seed maximum-entropy model that uses all 28 pairwise counts (RMSE 3.5). Raw pairwise cohesion on a fixed core of 14 pairs decays as a power law (exponent 0.31--0.40, depending on the time origin), but mean radius growth accounts for about 92\% of the endpoint logarithmic decline (a descriptive decomposition), and size-normalized cohesion changes by only $-5$\% (95\% CI $-10$ to $-1$\%), while cosine and Jaccard similarities fall by 15--16\%. Size normalization also changes the interpretation of an individual paper: the raw centrality lead of Soker and Livio (1994) is largely a size effect. Quadruple results depend on placement order and are exploratory. Raw geometric distance therefore conflates scale growth with changes in relative co-citation structure.</description>
+    </item>
+    <item>
       <title>Flagging Invalid Abstracts and Title-Abstract Mismatches in OpenAlex: A Scalable and Reproducible Screening Pipeline</title>
       <link>http://arxiv.org/abs/2612.10843v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.10843v1</guid>
@@ -24,6 +31,13 @@
       <guid isPermaLink="true">http://arxiv.org/abs/2612.08443v1</guid>
       <pubDate>Sat, 05 Dec 2026 00:21:48 +0000</pubDate>
       <description>Discussion of AI-written papers is largely normative. We implement an enforceable mechanism, run it on a fifty-paper corpus, and report its true and false positives, including defects it found in our own drafts. The gate is adversarially tested against deliberately corrupted manuscripts with known injected errors, so detection rate and false-alarm rate are both measured. The claim holds in part: 2 of the 3 predicates the experiment computed in advance hold, so we report the split rather than an overall verdict, and identify which parts of the claim the data establish. Principal quantities: detection rate = 1; detection uplift over structural = 1; false alarm rate = 0.0, with intervals where shown being 95% half-widths over the repetitions run. We provide the complete formal specification of the NumberBank abstract syntax tree (AST) validator, state the canonical IEEE-754 rounding and token-binding equations that map manuscript literals to cryptographic experiment ledgers, explicitly reconcile the two-stage evaluation funnel connecting our 50-manuscript research repository to the 5 fully gated NumberBank manuscripts (404 gated numerals, $μ= 80.800$ per paper), prove formal soundness and completeness properties under bounded precision, and establish exact Clopper-Pearson binomial confidence intervals and threat-model boundaries for automated scientific verification.</description>
+    </item>
+    <item>
+      <title>Five measurement traps that can manufacture an AI era in bibliometric data</title>
+      <link>http://arxiv.org/abs/2612.11827v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.11827v1</guid>
+      <pubDate>Fri, 04 Dec 2026 21:45:01 +0000</pubDate>
+      <description>Claims that generative AI is reshaping how much, how fast and what kind of science gets produced often rely on open bibliographic databases, keyword queries, model-generated scores and recent cohorts. Because these measurement instruments were themselves changing rapidly after 2022, shifts in the data pipeline can be mistaken for changes in science. Using frozen OpenAlex, PubMed, ClinicalTrials.gov and SciNet extracts from December 2026, we audit five stages of a typical bibliometric workflow. Restricting a cross-field OpenAlex growth analysis from all venues to 7,802 continuously publishing journals reverses the sign of an apparent post-2022 shift away from physical-world fields (from -2.17 to +0.87 percentage points per year per SD), while OpenAlex corpus settings alone move 2024-25 growth by 5.4 percentage points. In PubMed, a standard text phrase for randomised trials climbs 67% between 2016 and 2022 while indexed trials remain flat (-0.3%). Model-generated waiting times sit 20.6 times below real clinical-trial durations, and measuring only completed trials creates an apparent 56% speed-up by ignoring ongoing studies. We turn these audits into a reusable five-trap stress test (16 flags and three passing controls across 19 checks) that helps researchers separate measurement artefacts from findings that hold across databases.</description>
     </item>
     <item>
       <title>EIDORA: The Embedding Space Explorer for Collection Data</title>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1301.2060</guid>
       <pubDate>Thu, 10 Jan 2013 00:00:00 -0000</pubDate>
       <description>The h-index has been shown to have predictive power. Here I report results of an empirical study showing that the increase of the h-index with time often depends for a long time on citations to rather old publications. This inert behavior of the h-index means that it is difficult to use it as a measure for predicting future scientific output.</description>
-    </item>
-    <item>
-      <title>Protecting Online Documents from an Unauthorized External Access (in Bulgarian)</title>
-      <link>https://arxiv.org/abs/1301.1262</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1301.1262</guid>
-      <pubDate>Mon, 17 Dec 2012 00:00:00 -0000</pubDate>
-      <description>The modern multi-tier web applications and information systems store and process various types of data. Some of them are stored in a database, controlled by an external database management system, while other data are stored directly within the server's file system. The database is secured by the database management system itself, but it is a programmer's responsibility to design and develop a security protection of the files managed by the information system. This paper summarizes the existing and suggests new rules for design and implementation of an in-depth security protection of file resources, published on the Internet, from an unauthorized external access. The paper is in Bulgarian.</description>
-    </item>
-    <item>
-      <title>Evolution of the most common English words and phrases over the centuries</title>
-      <link>https://arxiv.org/abs/1212.1709</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1212.1709</guid>
-      <pubDate>Fri, 07 Dec 2012 00:00:00 -0000</pubDate>
-      <description>By determining which were the most common English words and phrases since the beginning of the 16th century, we obtain a unique large-scale view of the evolution of written text. We find that the most common words and phrases in any given year had a much shorter popularity lifespan in the 16th than they had in the 20th century. By measuring how their usage propagated across the years, we show that for the past two centuries the process has been governed by linear preferential attachment. Along with the steady growth of the English lexicon, this provides an empirical explanation for the ubiquity of the Zipf's law in language statistics and confirms that writing, although undoubtedly an expression of art and skill, is not immune to the same influences of self-organization that are known to regulate processes as diverse as the making of new friends and World Wide Web growth.</description>
     </item>
   </channel>
 </rss>

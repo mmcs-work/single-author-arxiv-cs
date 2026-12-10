@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Envelopes of Nonlinear Geometry</title>
+      <link>http://arxiv.org/abs/2612.14059v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.14059v1</guid>
+      <pubDate>Tue, 08 Dec 2026 22:40:14 +0000</pubDate>
+      <description>Envelopes enclose a nonlinear function from above and below by simpler, typically piecewise linear, functions. They make guaranteed computations possible, for example in rendering, intersection tests and optimization problems with continuous constraints. This dissertation develops a general framework for computing envelopes of functions represented as linear combinations over a given basis, such as splines and subdivision schemes, by comparing them with a simpler object such as their control polygon. The difference between a function and its control polygon is factored into differences of the coefficients and an antidifference basis that depends only on the given basis. Bounds on the antidifferences are computed once per basis; enveloping a particular function then only requires a few differences and scalar products. Bounds do not require special properties of the given basis, such as the convex hull property or a particular smoothness. The framework yields sharp envelopes for univariate B-splines over arbitrary knots that shrink quadratically under refinement, recovers the bound of Nairn, Peters and Lutterkort for Bernstein polynomials, and gives envelopes for the four-point (cubic interpolatory) subdivision scheme, tensor-product polynomials and bivariate Bernstein polynomials (Bézier triangles). Since the envelopes can be expressed as linear constraints on the control points, they turn continuously constrained spline problems into finite linear and quadratic programs whose solutions satisfy the constraints everywhere, not only at sample points. This yields smooth paths that avoid forbidden regions, as needed for cutting tools or robots: splines above a polygon (Support) or between two polygons (Channel). Such envelopes are also called enclosures; related later constructions are known as slefes.</description>
+    </item>
+    <item>
+      <title>ShenBao: Dynamic Discrete Lower Envelopes under Structured Function Updates</title>
+      <link>http://arxiv.org/abs/2612.12944v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.12944v1</guid>
+      <pubDate>Tue, 08 Dec 2026 11:07:46 +0000</pubDate>
+      <description>We study dynamic discrete lower envelopes on a fixed strictly increasing integer grid with arbitrary integer ordinates. A full query at integer slope s returns the rightmost minimizer of Y_i-sx_i, its ordinate, the minimum value, and the maximal half-open integer slope interval where it remains the rightmost winner. Updates add piecewise integer-affine functions with discontinuities and independent point overrides, changing up to Theta(n) ordinates. Under the exact constant-word RAM premise (indices and scalar operands use O(1) words; exact integer operations cost O(1)), ShenBao (C4.0) is a deterministic O(n)-word reversible scalar bridge tree with worst-case O(n) initialization, materialization, and rebuild, O(1) global affine additions, and O(log n) full slope queries. For k breakpoints inducing r internal cuts and sampled secant amplitude delta, one update takes worst-case O(k+log n) if r=0 and O(k+log n+min{n,rH(1+min{delta,H})}) otherwise, with H=log_2(2n/r). Single-breakpoint updates take O(log n) time for bounded amplitude and O(log^2 n) for arbitrary amplitude. We encode word-scale residues by pairs of unit-slope hinges or signed demand kernels, deriving cell-probe trade-offs for deterministic and zero-error Las Vegas online structures from partial-sums bounds. Even if every state remains strictly convex, O(log n) full numerical slope queries require Omega(log n) update time for both update families; O(1) updates force polynomial query time. In contrast, minimizer-index-only queries on convex arrays and global-minimum queries under bounded range jumps on non-convex arrays admit deterministic O(log n/log log n) Word-RAM updates. Finally, ShenBao solves offline chain machine-survival in O((n+q)log^2 n) time and O(n+q) peak live space, and online fixed-universe survival with O(log D) updates and O(log^2 D) queries.</description>
+    </item>
+    <item>
       <title>A PTAS for Square Covering in Orthogonal Polygonal Domains via Continuous Local Search</title>
       <link>http://arxiv.org/abs/2612.10333v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.10333v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1412.6619</guid>
       <pubDate>Sat, 04 Jul 2015 00:00:00 -0000</pubDate>
       <description>A simple linear search algorithm running in $O(n+mk)$ time is proposed for constructing the lower envelope of $k$ vertices from $m$ monotone polygonal chains in 2D with $n$ vertices in total. This can be applied to output-sensitive construction of lower envelopes for arbitrary line segments in optimal $O(n\log k)$ time, where $k$ is the output size. Compared to existing output-sensitive algorithms for lower envelopes, this is simpler to implement, does not require complex data structures, and is a constant factor faster.</description>
-    </item>
-    <item>
-      <title>The Jordan-Brouwer theorem for graphs</title>
-      <link>https://arxiv.org/abs/1506.06440</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1506.06440</guid>
-      <pubDate>Mon, 22 Jun 2015 00:00:00 -0000</pubDate>
-      <description>We prove a discrete Jordan-Brouwer-Schoenflies separation theorem telling that a (d-1)-sphere H embedded in a d-sphere G defines two different connected graphs A,B in G such a way that the intersection of A and B is H and the union is G and such that the complementary graphs A,B are both d-balls. The graph theoretic definitions are due to Evako: the unit sphere of a vertex x of a graph G=(V,E) is the graph generated by {y | (x,y) in E} Inductively, a finite simple graph is called contractible if there is a vertex x such that both its unit sphere S(x) as well as the graph generated by V-{x} are contractible. Inductively, still following Evako, a d-sphere is a finite simple graph for which every unit sphere is a (d-1)-sphere and such that removing a single vertex renders the graph contractible. A d-ball B is a contractible graph for which each unit sphere S(x) is either a (d-1)-sphere in which case x is called an interior point, or S(x) is a (d-1)-ball in which case x is called a boundary point and such that the set of boundary point vertices generates a (d-1)-sphere. These inductive definitions are based on the assumption that the empty graph is the unique (-1)-sphere and that the one-point graph K_1 is the unique 0-ball and that K_1 is contractible. The theorem needs the following notion of embedding: a sphere H is embedded in a graph G if it is a sub-graph of G and if any intersection with any finite set of mutually adjacent unit spheres is a sphere. A knot of co-dimension k in G is a (d-k)-sphere H embedded in a d-sphere G.</description>
-    </item>
-    <item>
-      <title>A Geometric Interpretation of the Boolean Gilbert-Johnson-Keerthi Algorithm</title>
-      <link>https://arxiv.org/abs/1505.07873</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1505.07873</guid>
-      <pubDate>Thu, 28 May 2015 00:00:00 -0000</pubDate>
-      <description>The Gilbert-Johnson-Keerthi (GJK) algorithm is an iterative improvement technique for finding the minimum distance between two convex objects. It can easily be extended to work with concave objects and return the pair of closest points. [4] The key operation of GJK is testing whether a Voronoi region of a simplex contains the origin or not. In this paper we show that, in the context where one is interested only in the Boolean value of whether two convex objects intersect, and not in the actual distance between them, the number of test cases in GJK can be significantly reduced. This results in a simpler and more efficient algorithm that can be used in many computational geometry applications.</description>
     </item>
   </channel>
 </rss>

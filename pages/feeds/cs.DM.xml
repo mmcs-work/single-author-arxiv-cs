@@ -5,6 +5,48 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Generation of Matroids with Ten Elements</title>
+      <link>http://arxiv.org/abs/2612.14521v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.14521v1</guid>
+      <pubDate>Wed, 09 Dec 2026 07:56:50 +0000</pubDate>
+      <description>We complete the generation of all non-isomorphic matroids with $10$ elements. Let $\mathcal{M}_{r,n}$ denote the number of non-isomorphic matroids of rank $r$ over a ground set of $n$ elements. In particular, we determine the previously unknown values of $\mathcal{M}_{5,10}$ and $\mathcal{M}_{3,13}$, and we generate the corresponding matroids. In order to achieve this, we implement the orderly algorithm described by Matsumoto, Moriyama, Imai, and Bremner, with extended pruning of the search space, and a DFS search over partial permutations for the expensive canonicity check. The implementation is made publicly available at https://github.com/gmou3/matroid-generator. We also design a fast procedure for the determination of some standard matroid properties, for which we provide the enumeration results.</description>
+    </item>
+    <item>
+      <title>Simplified Analysis of Random $k$-Out Subgraphs</title>
+      <link>http://arxiv.org/abs/2612.14121v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.14121v1</guid>
+      <pubDate>Wed, 09 Dec 2026 00:32:37 +0000</pubDate>
+      <description>An influential result of Holm, King, Thorup, Zamir, and Zwick (FOCS,~2019) says that a random $k$-out subgraph of a simple $n$-vertex graph leaves $O(n/k)$ inter-component edges in expectation, for all $k \ge c \log n$ with $c$ large enough. I give a short proof of this result with small, explicit constants.</description>
+    </item>
+    <item>
+      <title>Real step maps: a Terras theorem and a map whose orbits almost all diverge</title>
+      <link>http://arxiv.org/abs/2612.13882v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.13882v1</guid>
+      <pubDate>Tue, 08 Dec 2026 19:13:46 +0000</pubDate>
+      <description>We study maps of the positive reals that multiply $x$ by $3/2$ when $x/P$ lies, modulo 1, in a fixed set $A$, and by $1/2$ otherwise. For every such shape we prove an exact form of Terras' theorem: when $x$ is uniform on an interval of length $2^T P$, the first $T+1$ up-or-down decisions have exactly the law of an explicit random process on the circle. Typical orbits therefore grow when this process goes up more than $\log_3 2\approx 0.631$ of the time, and shrink when it goes up less. Because the maps are purely multiplicative, a simple scale lemma carries this beyond the window: if the up-frequency exceeds $\log_3 2$ with exponential large deviations, the starts in $[L,2L)$ whose orbits do not tend to infinity have measure $O(L^{1-δ})$. For the centered map whose up-set has width $2/3$, the decisions form a two-state Markov chain with up-frequency $3/4$. So almost all of its orbits diverge, although the interval $(0,2P/3)$ is invariant and carries only bounded orbits. For equal widths the decisions are fair coin flips at every shift, and Inselmann's theorem that almost every orbit attains bounded values holds at every shift. Exact interval computations show that no orbit of the centered map above $2P/3$ stays below $2\cdot 3^{12}P$, and that, for five equal-width maps with cells of length 1, every orbit that stays below $10^6$ is eventually trapped.</description>
+    </item>
+    <item>
+      <title>The Sophie Taeuber-Arp Problem: Partitioning Hexagons into Non-Congruent Convex Polyiamonds</title>
+      <link>http://arxiv.org/abs/2612.12915v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.12915v1</guid>
+      <pubDate>Tue, 08 Dec 2026 10:50:41 +0000</pubDate>
+      <description>The Mondrian art puzzle asks to cut a square into pairwise non-congruent rectangles with integer sides whose areas are as close as possible. We introduce the analogous problem on the triangular lattice, the Sophie Taeuber-Arp problem: cut the regular hexagon of side $n$, made of $6n^2$ unit triangles, into at least two pairwise non-congruent convex polyiamonds (convex unions of unit triangles) whose areas are as close as possible. A partition is perfect when the difference between its largest and smallest piece areas, its defect, is zero. Our main results rule out perfect partitions into two, three or four pairwise non-congruent convex polyiamonds, for every $n$. Every partition of the hexagon into three convex polyiamonds is made either by two straight cuts or by three cuts meeting at $120^\circ$. Using this description we show that, for $n \ge 2$, every partition into three pairwise non-congruent convex polyiamonds has defect at least 3, and that one of defect exactly 3 exists if and only if the Pell equation $x^2 - 3n^2 = -2$ has a solution in positive integers with $4 \mid x - n$; this happens for infinitely many $n$, first at $n = 11$. With four pairwise non-congruent pieces, defect 2 is reached whenever $x^2 - 10m^2 = 1$ has a solution in positive integers and $n = 2m$, hence for infinitely many $n$, first at $n = 12$. Two exhaustive searches, each run by independent programs, give the minimum defect for every $n \le 12$ and find no perfect partition for $n \le 38$.</description>
+    </item>
+    <item>
+      <title>Causal distance: comparing randomized computations that must be matched in time</title>
+      <link>http://arxiv.org/abs/2612.12703v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.12703v1</guid>
+      <pubDate>Tue, 08 Dec 2026 08:10:49 +0000</pubDate>
+      <description>Two randomized programs can produce identically distributed outputs while committing to them at different moments: one reads its answer off the first coin, the other off the last. Comparing output distributions cannot see this. Before each fair input bit arrives, let a matching of the two runs choose, from the two pasts only, whether the second tape copies that bit or flips it. The causal distance is the least probability that the outputs then disagree. On $N$ fair bits it is Hamming distance minimized over automorphisms of the complete binary tree, the dyadic case of the adapted (bicausal) Wasserstein distance, and distance zero is isomorphism of labelled trees. We prove that the prediction-process rank hierarchy on $N$ fair bits has exactly $\lfloor N/2\rfloor$ levels, against $N-1$ for general processes, and that at even height $2r$ exactly one pair of orbits agrees through rank $r-1$, at distance $2^{-r}$. We show what the distance measures. The value of an interactive proof is an affine function of the distance between two explicit programs. Deciding whether a coupling computed by small circuits reaches a given disagreement is MA-complete at inverse-polynomial gaps and NP^PP-complete in general. Exact memory after time-respecting recoding is the number of residual types, and a computation far from its complement must reveal its output gradually. We then map the complexity of computing the distance, where reading the random bits out of time order is the main source of hardness: exact polynomial-time algorithms for chronological branching programs, PSPACE-completeness at several gaps, the picture for polynomials of degree two and three over $\mathbb{F}_2$, counting-hierarchy bounds, and an unconditional query lower bound. We close with open problems.</description>
+    </item>
+    <item>
+      <title>A Sharp Threshold for Reconfiguring $k$-Edge-Connected Orientations by Single-Edge Flips</title>
+      <link>http://arxiv.org/abs/2612.12239v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.12239v1</guid>
+      <pubDate>Tue, 08 Dec 2026 00:22:21 +0000</pubDate>
+      <description>An orientation of an undirected graph $G$ is $k$-edge-connected if every nonempty proper vertex set has at least $k$ outgoing edges. In the edge-flip graph, two $k$-edge-connected orientations of $G$ are adjacent if one is obtained from the other by reversing a single edge. We prove that this graph is nonempty and connected if and only if $G$ is $(2k+1)$-edge-connected. This answers a question of Ito et al., who proved sufficiency for $(2k+2)$-edge-connected graphs. To prove the new bound, we introduce a rooted version of the problem and apply a sequence of contractions. For the graphs that remain, we prove an analogue of Nash-Williams' orientation theorem. It gives an orientation with at least $k+1$ edges in each direction across every cut with at least two vertices on each side. We use its outdegrees as a common target when transforming one orientation into another.</description>
+    </item>
+    <item>
       <title>Closed-walk criteria for equations and inequalities on graphs</title>
       <link>http://arxiv.org/abs/2612.11522v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.11522v1</guid>
@@ -6961,48 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2310.06203</guid>
       <pubDate>Mon, 09 Oct 2023 00:00:00 -0000</pubDate>
       <description>In this paper, we aim to address the open questions raised in various recent papers regarding characterization of circulant graphs with three or four distinct eigenvalues in their spectra. Our focus is on providing characterizations and constructing classes of graphs falling under this specific category. We present a characterization of circulant graphs with prime number order and unitary Cayley graphs with arbitrary order, both of which possess spectra displaying three or four distinct eigenvalues. Various constructions of circulant graphs with composite orders are provided whose spectra consist of four distinct eigenvalues. These constructions primarily utilize specific subgraphs of circulant graphs that already possess two or three eigenvalues in their spectra, employing graph operations like the tensor product, the union, and the complement. Finally, we characterize the iterated line graphs of unitary Cayley graphs whose spectra contain three or four distinct eigenvalues, and we show their non-circulant nature.</description>
-    </item>
-    <item>
-      <title>Isomorphism Testing Parameterized by Genus and Beyond</title>
-      <link>https://arxiv.org/abs/2106.14869</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2106.14869</guid>
-      <pubDate>Mon, 02 Oct 2023 00:00:00 -0000</pubDate>
-      <description>We give an isomorphism test for graphs of Euler genus $g$ running in time $2^{O(g^4 \log g)}n^{O(1)}$. Our algorithm provides the first explicit upper bound on the dependence on $g$ for an fpt isomorphism test parameterized by the Euler genus of the input graphs. The only previous fpt algorithm runs in time $f(g)n$ for some function $f$ (Kawarabayashi 2015). Actually, our algorithm even works when the input graphs only exclude $K_{3,h}$ as a minor. For such graphs, no fpt isomorphism test was known before. The algorithm builds on an elegant combination of simple group-theoretic, combinatorial, and graph-theoretic approaches. In particular, we introduce $(t,k)$-WL-bounded graphs which provide a powerful tool to combine group-theoretic techniques with the standard Weisfeiler-Leman algorithm. This concept may be of independent interest.</description>
-    </item>
-    <item>
-      <title>Equitable [[2,10],[6,6]]-partitions of the 12-cube</title>
-      <link>https://arxiv.org/abs/2012.00038</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2012.00038</guid>
-      <pubDate>Sun, 01 Oct 2023 00:00:00 -0000</pubDate>
-      <description>We describe the computer-aided classification of equitable partitions of the $12$-cube with quotient matrix $[[2,10],[6,6]]$, or, equivalently, simple orthogonal arrays OA$(1536,12,2,7)$, or order-$7$ correlation-immune Boolean functions in $12$ variables with $1536$ ones (which completes the classification of unbalanced order-$7$ correlation-immune Boolean functions in $12$ variables). We find that there are $103$ equivalence classes of the considered objects, and there are only two almost-OA$(1536,12,2,8)$ among them. Additionally, we find that there are $40$ equivalence classes of pairs of disjoint simple OA$(1536,12,2,7)$ (equivalently, equitable partitions of the $12$-cube with quotient matrix $[[2,6,4], [6,2,4], [6,6,0]]$) and discuss the existence of a non-simple OA$(1536,12,2,7)$. Keywords: orthogonal arrays, correlation-immune Boolean functions, equitable partitions, perfect colorings, intriguing sets.</description>
-    </item>
-    <item>
-      <title>Chromatic Community Structure Detection</title>
-      <link>https://arxiv.org/abs/2303.15404</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2303.15404</guid>
-      <pubDate>Fri, 29 Sep 2023 00:00:00 -0000</pubDate>
-      <description>The detection of community structure is probably one of the hottest trends in complex network research as it reveals the internal organization of people, molecules or processes behind social, biological or computer networks\dots The issue is to provide a network partition representative of this organization so that each community presumably gathers nodes sharing a common mission, purpose or property. Usually the identification is based on the difference between the connectivity density of the interior and the boundary of a community. Indeed, nodes sharing a common purpose or property are expected to interact closely. Although this rule appears mostly relevant, some fundamental scientific problems like disease module detection highlight the inability to determine significantly the communities under this connectivity rule. The main reason is that the connectivity density is not correlated to a shared property or purpose. Therefore, another paradigm is required for properly formalize this issue in order to meaningfully detect these communities. In this article we study the community formation from this new principle. Considering colors formally figures the shared properties, the issue is thus to maximize group of nodes with the same color within communities.. We study this novel community framework by introducing new measurement called \emph{chromarity} assessing the quality of the community structure regarding this constraint. Next we propose an algorithm solving the community structure detection based on this new community formation paradigm.</description>
-    </item>
-    <item>
-      <title>Closeness Centralities of Lollipop Graphs</title>
-      <link>https://arxiv.org/abs/2307.06738</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2307.06738</guid>
-      <pubDate>Thu, 28 Sep 2023 00:00:00 -0000</pubDate>
-      <description>Closeness is one of the most studied characteristics of networks. Residual closeness is a very sensitive measure of graphs robustness. Additional closeness is a measure of growth potentials of networks. In this article we calculate the closeness, vertex residual closeness, link residual closeness, and additional closeness of lollipop graphs.</description>
-    </item>
-    <item>
-      <title>Subgroup and Coset Intersection in abelian-by-cyclic groups</title>
-      <link>https://arxiv.org/abs/2309.08811</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.08811</guid>
-      <pubDate>Wed, 27 Sep 2023 00:00:00 -0000</pubDate>
-      <description>We consider two decision problems in infinite groups. The first problem is Subgroup Intersection: given two finitely generated subgroups $\langle \mathcal{G} \rangle, \langle \mathcal{H} \rangle$ of a group $G$, decide whether the intersection $\langle \mathcal{G} \rangle \cap \langle \mathcal{H} \rangle$ is trivial. The second problem is Coset Intersection: given two finitely generated subgroups $\langle \mathcal{G} \rangle, \langle \mathcal{H} \rangle$ of a group $G$, as well as elements $g, h \in G$, decide whether the intersection of the two cosets $g \langle \mathcal{G} \rangle \cap h \langle \mathcal{H} \rangle$ is empty. We show that both problems are decidable in finitely generated abelian-by-cyclic groups. In particular, we reduce them to the Shifted Monomial Membership problem (whether an ideal of the Laurent polynomial ring over integers contains any element of the form $X^z - f,\; z \in \mathbb{Z} \setminus \{0\}$). We also point out some obstacles for generalizing these results from abelian-by-cyclic groups to arbitrary metabelian groups.</description>
-    </item>
-    <item>
-      <title>Symmetric Functions over Finite Fields</title>
-      <link>https://arxiv.org/abs/2309.13804</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.13804</guid>
-      <pubDate>Mon, 25 Sep 2023 00:00:00 -0000</pubDate>
-      <description>The number of linear independent algebraic relations among elementary symmetric polynomial functions over finite fields is computed. An algorithm able to find all such relations is described. It is proved that the basis of the ideal of algebraic relations found by the algorithm consists of polynomials having coefficients in the prime field F_p.</description>
     </item>
   </channel>
 </rss>

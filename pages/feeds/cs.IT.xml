@@ -5,6 +5,55 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>A Group Entropy for Factorially Growing Systems via the Inverse of the Gamma Function</title>
+      <link>http://arxiv.org/abs/2612.15356v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.15356v1</guid>
+      <pubDate>Wed, 09 Dec 2026 17:40:33 +0000</pubDate>
+      <description>We introduce a two-parameter entropy, generalizing the Rényi and Shannon entropies, which is defined in terms of the principal inverse of the Euler Gamma function. It is designed for systems whose state space grows factorially with the number $N$ of constituents, as in the analysis of ordinal patterns of noisy time series. For such systems the Shannon and Rényi entropies do not satisfy the extensivity requirement: on the uniform distribution they grow as $N\ln N$. The new entropy, instead, is linear in $N$, up to an additive constant. It is derived within the theory of group entropies and is composable: the composition rule for two independent systems is governed by a formal group law, written explicitly in terms of the Gamma function; interestingly, its coefficients involve the values of the Riemann zeta function at the integers. A topological version of the entropy is also introduced for ordinal patterns.</description>
+    </item>
+    <item>
+      <title>The weight hierarchy of projective Reed-Muller codes</title>
+      <link>http://arxiv.org/abs/2612.15073v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.15073v1</guid>
+      <pubDate>Wed, 09 Dec 2026 14:38:04 +0000</pubDate>
+      <description>We determine the complete weight hierarchy of projective Reed--Muller codes, proving the formula conjectured by the author in earlier work. We map the rational points of projective space to a monomial curve and use its numerical semigroup to compute the minimum Hilbert function among sets with a prescribed number of points. We prove that the resulting semigroup form of the Andersen--Geil bound (Feng--Rao bound for primary codes) is sharp for every generalized Hamming weight.</description>
+    </item>
+    <item>
+      <title>Counterexamples to Füredi's exponent conjecture</title>
+      <link>http://arxiv.org/abs/2612.15013v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.15013v1</guid>
+      <pubDate>Wed, 09 Dec 2026 14:01:27 +0000</pubDate>
+      <description>For an integer $k\ge1$ and $L\subset\{0,\ldots,k-1\}$, let $m(n,k,L)$ denote the largest size of a family of $k$-subsets of an $n$-element set whose distinct two members have intersection sizes in $L$. A $(k,L)$-closure system on a $k$-element set $U$ is an intersection-closed family $\mathcal C\subset2^U$ containing $U$ such that every proper member has size in $L$. Its rank is the minimum size of a subset of $U$ contained in no proper member of $\mathcal C$, and ${\rm rk}(k,L)$ is the maximum rank of such systems. For every $j\geq 1$, we construct explicit pairs $(k_j,L_j)$ such that ${\rm rk}(k_j,L_j)=2j$ and $m(n,k_j,L_j)=Θ_j(n^{4j/3})$. For $j\geq2$, these pairs disprove Füredi's exponent conjecture that $m(n,k,L)=Ω_k(n^{{\rm rk}(k,L)-1+ε})$ for some $ε=ε(k,L)&gt;0$.</description>
+    </item>
+    <item>
+      <title>SRNLJSCC: Adaptive Deep Joint Source-Channel Coding with Self-Referential Nested Learning</title>
+      <link>http://arxiv.org/abs/2612.14817v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.14817v1</guid>
+      <pubDate>Wed, 09 Dec 2026 11:36:33 +0000</pubDate>
+      <description>Joint source-channel coding (JSCC)is a key technique of semantic communications. This paper proposes SRNLJSCC. Structurally, self-referential nested learning (SRNL) is adopted as the sequence operator, and the encoder and decoder are built from SRNL-CA blocks (SRNL with channel adaptation) in a multi-stage structure whose resolution decreases stage by stage. The operator takes matrix memories as its state, and the key, value, update step size and retention factor are each generated from its own memory, so that the stored content and the rule that updates it evolve together. For channel adaptation, an additive memory injection of channel state information (CSI-AMI) is proposed: the channel state information is written into the entry of every chunk of the matrix memories with learnable coefficients; the channel condition thus reaches the key, value and readout through the generation path of the operator itself, and no adaptation module has to be added. The decay rate across chunks is analyzed, and the refresh interval of the channel state information writes is determined from it. Experiments on CelebA show that, under the same channel bandwidth ratio, SRNLJSCC attains higher peak signal-to-noise ratio (PSNR) and multi-scale structural similarity (MSSSIM) than MambaJSCC, whose sequence operator is a generalized state space model, and than SwinJSCC with adaptive modules over the 1--20 dB test range, while its learned perceptual image patch similarity (LPIPS) is comparable to the former and better than the latter; at 20 dB the PSNR gain over MambaJSCC is $0.71$ dB, and the number of parameters is $71\%$ of that of SwinJSCC w/ SA.</description>
+    </item>
+    <item>
+      <title>On Strong Data Processing Coefficients for Jeffreys-Rényi Divergences</title>
+      <link>http://arxiv.org/abs/2612.13851v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.13851v1</guid>
+      <pubDate>Tue, 08 Dec 2026 19:00:58 +0000</pubDate>
+      <description>We study strong data processing inequality (SDPI) coefficients for Jeffreys-Rényi divergences, i.e., symmetrized Rényi divergences, associated with channels between finite alphabets. For every finite positive order, we show that the defining supremum can be restricted to pairs of input distributions with a common support of two symbols. We establish that the coefficient is non-decreasing in the order and equals the chi-squared coefficient for orders up to one. For orders above one, the binary reduction follows from a product inequality that controls the two directional power sums simultaneously. We then apply these results to $q$-ary symmetric channels with positive, unequal diagonal and off-diagonal transition probabilities. For $q=2$, the coefficient equals its order-one value up to $ρ_\star=(1+\sqrt{3})/2$ and strictly exceeds this value at every higher finite order. For $q\geq 3$, we give an explicit threshold $ρ_c&lt;ρ_\star$ above which the coefficient strictly exceeds its order-one value, and our numerical results suggest that this threshold is exact.</description>
+    </item>
+    <item>
+      <title>On the Scheduling Value of Semantic CSI</title>
+      <link>http://arxiv.org/abs/2612.12711v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.12711v1</guid>
+      <pubDate>Tue, 08 Dec 2026 08:18:37 +0000</pubDate>
+      <description>Isolating genuine channel-to-layout matching from mere scheduling-frequency shifts, this paper establishes the exact information-theoretic and physical-layer laws governing when ultra-low-rate semantic channel state information (CSI) improves deadline-constrained multiuser MIMO and how to carry it over coded uplinks. First, we prove that distributed scheduling gain scales universally as $Θ(r^{d^\star/2})$ with minimal active ANOVA order $d^\star$---mandating single-terminal concentration ($d^\star=1$) before common CQI and equal-split multi-terminal reporting ($d^\star\ge 2$) afterward---while decoding latency and 3GPP transport-block modularity partition physical carriers into early orthogonal control, unpunctured Walsh overlay, and joint coding. Second, across 24 3GPP TR 38.901 sites and coded fading uplinks, we isolate pure state matching ($43.61$ of $128.04$ bits/frame), verify $\le 10\%$ BLER adaptive power gating (up to $+28.31$ bits/frame) and $+5.3$--$11.4$ pp modular Walsh gains, and show that once 4-bit CQI collapses phase-blind probes $6.2\times$, zero-turnaround 2-bit coherent feedback adds $+24.73\%$ and outperforms sequential cascades at every realistic turnaround ($τ\ge 0.5$ ms).</description>
+    </item>
+    <item>
+      <title>The Approximation Complexity of Minimum-Entropy and Concave-Cost Couplings</title>
+      <link>http://arxiv.org/abs/2612.12535v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.12535v1</guid>
+      <pubDate>Tue, 08 Dec 2026 06:12:28 +0000</pubDate>
+      <description>Minimum-entropy coupling seeks a joint distribution of least entropy with prescribed marginals. Previous approximation schemes for Shannon entropy treated a fixed number of marginals. We give a deterministic additive EPTAS for arbitrarily many marginals and every finite positive rational Rényi order. For fixed order $α$, the running time is $2^{\widetilde O_α(\varepsilon^{-1-1/\min\{α,1\}})}L^{O(1)}$, where $L$ is the input length. Under ETH, the precision exponent cannot be smaller than $1/\min\{α,1\}$, even for two marginals. Our algorithm combines common deletion, binary refinement, and local configuration rounding. For separable concave costs, we give a multiplicative EPTAS under effective inverse-scale bounds and constant-factor hardness for wide accessible cost plateaus. For costs proportional to $\exp(-(2+\ln(1/x))^β)$ with rational $0&lt;β&lt;1$, this yields an EPTAS above $β=1/2$ and constant-factor hardness at or below it. Under $\mathrm P\ne\mathrm{NP}$, we show that effectiveness cannot be omitted even for sublinear inverse-scale increments, and that fixed-accuracy approximation can have intermediate complexity.</description>
+    </item>
+    <item>
       <title>Frenkel's formula without complex analysis</title>
       <link>http://arxiv.org/abs/2612.11682v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.11682v1</guid>
@@ -6954,55 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2109.02997</guid>
       <pubDate>Wed, 07 Jan 2026 00:00:00 -0000</pubDate>
       <description>We give the first algorithm for adaptive alphabetic prefix-free coding that is worst-case optimal in terms of time and compression when $σ\in o \left( \frac{n^{1 / 2}}{\log n} \right)$, where $σ$ is the size of the alphabet and $n$ is the length of the input.</description>
-    </item>
-    <item>
-      <title>Finite Memory Belief Approximation for Optimal Control in Partially Observable Markov Decision Processes</title>
-      <link>https://arxiv.org/abs/2601.03132</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2601.03132</guid>
-      <pubDate>Tue, 06 Jan 2026 00:00:00 -0000</pubDate>
-      <description>We study finite memory belief approximation for partially observable (PO) stochastic optimal control (SOC) problems. While belief states are sufficient for SOC in partially observable Markov decision processes (POMDPs), they are generally infinite-dimensional and impractical. We interpret truncated input-output (IO) histories as inducing a belief approximation and develop a metric-based theory that directly relates information loss to control performance. Using the Wasserstein metric, we derive policy-conditional performance bounds that quantify value degradation induced by finite memory along typical closed-loop trajectories. Our analysis proceeds via a fixed-policy comparison: we evaluate two cost functionals under the same closed-loop execution and isolate the effect of replacing the true belief by its finite memory approximation inside the belief-level cost. For linear quadratic Gaussian (LQG) systems, we provide closed-form belief mismatch evaluation and empirically validate the predicted mechanism, demonstrating that belief mismatch decays approximately exponentially with memory length and that the induced performance mismatch scales accordingly. Together, these results provide a metric-aware characterization of what finite memory belief approximation can and cannot achieve in PO settings.</description>
-    </item>
-    <item>
-      <title>Dualities for finite abelian groups and applications to coding theory</title>
-      <link>https://arxiv.org/abs/2601.03126</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2601.03126</guid>
-      <pubDate>Tue, 06 Jan 2026 00:00:00 -0000</pubDate>
-      <description>The choice of an isomorphism, a duality, between a finite abelian group $A$ and its character group allows one to define dual codes of additive codes over $A$. Properties of dualities and dual codes are studied, continuing work of Delsarte from 1973 and more recent work of Dougherty and his collaborators.</description>
-    </item>
-    <item>
-      <title>State-Dependent Fading Gaussian Channel with Common Reconstruction Constraints</title>
-      <link>https://arxiv.org/abs/2601.02802</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2601.02802</guid>
-      <pubDate>Tue, 06 Jan 2026 00:00:00 -0000</pubDate>
-      <description>The task of jointly communicating a message and reconstructing a common estimate of the channel state is examined for a fading Gaussian model with additive state interference. The state is an independent and identically distributed Gaussian sequence known noncausally at the transmitter, and the instantaneous fading coefficient is perfectly known at both the transmitter and the receiver. The receiver is required to decode the transmitted message and, in addition, reconstruct the state under a common reconstruction constraint ensuring that its estimate coincides with that at the transmitter. A complete characterization of the optimal rate distortion tradeoff region for this setting is the main result of our work. The analytical results are also validated through numerical examples illustrating the rate distortion and power distortion tradeoffs.</description>
-    </item>
-    <item>
-      <title>Weights on finite fields and failures of the MacWilliams identities</title>
-      <link>https://arxiv.org/abs/2601.02608</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2601.02608</guid>
-      <pubDate>Mon, 05 Jan 2026 00:00:00 -0000</pubDate>
-      <description>In the 1960s, MacWilliams proved that the Hamming weight enumerator of a linear code over a finite field completely determines, and is determined by, the Hamming weight enumerator of its dual code. In particular, if two linear codes have the same Hamming weight enumerator, then their dual codes have the same Hamming weight enumerator. In contrast, there is a wide class of weights on finite fields whose weight enumerators have the opposite behavior: there exist two linear codes having the same weight enumerator, but their dual codes have different weight enumerators.</description>
-    </item>
-    <item>
-      <title>Information Geometry of Imaging Operators</title>
-      <link>https://arxiv.org/abs/2601.02111</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2601.02111</guid>
-      <pubDate>Mon, 05 Jan 2026 00:00:00 -0000</pubDate>
-      <description>Imaging systems are represented as linear operators, and their singular value spectra describe the structure recoverable at the operator level. Building on an operator-based information-theoretic framework, this paper introduces a minimal geometric structure induced by the normalised singular spectra of imaging operators. By identifying spectral equivalence classes with points on a probability simplex, and equipping this space with the Fisher--Rao information metric, a well-defined Riemannian geometry can be obtained that is invariant under unitary transformations and global rescaling. The resulting geometry admits closed-form expressions for distances and geodesics, and has constant positive curvature. Under explicit restrictions, composition enforces boundary faces through rank constraints and, in an aligned model with stated idealisations, induces a non-linear re-weighting of spectral states. Fisher--Rao distances are preserved only in the spectrally uniform case. The construction is abstract and operator-level, introducing no optimisation principles, stochastic models, or modality-specific assumptions. It is intended to provide a fixed geometric background for subsequent analysis of information flow and constraints in imaging pipelines.</description>
-    </item>
-    <item>
-      <title>ChaosBench-Logic: A Benchmark for Logical and Symbolic Reasoning on Chaotic Dynamical Systems</title>
-      <link>https://arxiv.org/abs/2601.01982</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2601.01982</guid>
-      <pubDate>Mon, 05 Jan 2026 00:00:00 -0000</pubDate>
-      <description>Large language models (LLMs) excel at natural language tasks but remain brittle in domains requiring precise logical and symbolic reasoning. Chaotic dynamical systems provide an especially demanding test because chaos is deterministic yet often misinterpreted as randomness or complexity. We introduce ChaosBench-Logic, a benchmark that evaluates LLM reasoning across 30 diverse dynamical systems using a unified first-order logic (FOL) ontology. Each system is annotated with truth assignments for 11 semantic predicates, and 621 questions are generated across seven reasoning categories, including multi-hop implications, cross-system analogies, counterfactual reasoning, bias probes, and multi-turn dialogues. We define metrics for logical accuracy, implication consistency, dialogue coherence, and contradiction, and we release an open-source evaluation pipeline. Initial experiments show that frontier LLMs such as GPT-4, Claude 3.5 Sonnet, Gemini 2.5 Flash, and the open-source LLaMA-3 70B achieve 91-94% per-item accuracy, yet still score 0% on compositional items and exhibit fragile global coherence. Dialogue-level accuracy ranges from 53.1% (GPT-4 CoT) to 75.5% (LLaMA-3 zero-shot). ChaosBench-Logic provides a rigorous testbed for diagnosing such failures and a foundation for developing neuro-symbolic approaches that improve scientific reasoning in LLMs.</description>
-    </item>
-    <item>
-      <title>Information Flow in geophysical systems</title>
-      <link>https://arxiv.org/abs/2601.01795</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2601.01795</guid>
-      <pubDate>Mon, 05 Jan 2026 00:00:00 -0000</pubDate>
-      <description>We present a new framework for analyzing the evolution of information in geophysical systems. Understanding how information, and its counterpart, uncertainty, propagates is central to predictability studies and has significant implications for applications such as forecast uncertainty quantification and risk management. It also offers valuable insight into the underlying physics of the system. Information propagation is closely linked to causality: how one part of a system influences another, and how some regions remain dynamically isolated. We apply this framework to the one-dimensional, highly nonlinear Kuramoto-Sivashinsky model and to the shallow-water equations, representing a mid-latitude atmospheric strip. Notably, we observe that information can propagate against the fluid flow, and that different model variables exhibit distinct patterns of information evolution. For example, pressure-related information propagates differently from relative vorticity, reflecting the influence of gravity waves versus balanced flow dynamics. This new framework offers a promising addition to the diagnostic tools available for studying complex dynamical systems.</description>
     </item>
   </channel>
 </rss>

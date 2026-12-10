@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests</title>
+      <link>http://arxiv.org/abs/2612.14080v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.14080v1</guid>
+      <pubDate>Tue, 08 Dec 2026 23:20:11 +0000</pubDate>
+      <description>AI agents act under a declaration: a task, a mandate, or an objective announced to another agent. Prompt injection, a compromised tool or a misaligned model can make an agent pursue something else while every individual action remains permitted. We present GAIT, which tests a declaration against conduct. A goal-conditioned world model, trained self-supervised on honest traffic in a joint-embedding predictive architecture, gives a predictive density for the agent's next move under any objective. The same model scores each move under every objective the declaration allows and, by inverse planning, under candidate alternatives; their likelihood ratio accumulates in an anytime-valid e-process, so the false-alarm probability is bounded over the whole session by Ville's inequality. Undeclared private preferences are profiled under the null, so concealment cannot register as deception. When evidence crosses the threshold the next action is blocked and the incident names the objective that best explains the conduct. On simulated tool-using agents GAIT keeps false alarms at 0.3% while catching 71% of misuse carried out through permitted calls, 100% of unrequested changes and 94% of misuse on unseen task types, where task-specific detectors miss it or exceed their budget; such detectors win in-distribution, and mid-session hijacks remain the weakest case (43%). In simulated negotiation GAIT comes within 1.4 points of a supervised classifier trained on labelled lies, without seeing any, and generalises to unseen lie types. Code, models and benchmarks are released.</description>
+    </item>
+    <item>
       <title>Talk Is Not Coordination: Testing LLM-Collusion Detectors Against a Causal Control</title>
       <link>http://arxiv.org/abs/2612.08633v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.08633v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2007.03575</guid>
       <pubDate>Tue, 07 Jul 2020 00:00:00 -0000</pubDate>
       <description>Conflict-Based Search (CBS) is a popular framework for solving the Multi-Agent Path Finding problem. Some of the conflicts incur a foreseeable conflict in one or both of the children nodes when splitting on them. This paper introduces a new technique, namely the head-on technique that finds out such conflicts, so they can be processed more efficiently by resolving the conflict with the potential conflict all together in one split. The proposed technique applies to all CBS-based solvers. Experimental results show that the head-on technique improves the state-of-the-art MAPF solver CBSH.</description>
-    </item>
-    <item>
-      <title>The Effects of Taxes on Wealth Inequality in Artificial Chemistry Models of Economic Activity</title>
-      <link>https://arxiv.org/abs/2007.02934</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2007.02934</guid>
-      <pubDate>Fri, 03 Jul 2020 00:00:00 -0000</pubDate>
-      <description>We consider a number of Artificial Chemistry models for economic activity and what consequences they have for the formation of economic inequality. We are particularly interested in what tax measures are effective in dampening economic inequality. By starting from well-known kinetic exchange models, we examine different scenarios for reducing the tendency of economic activity models to form unequal wealth distribution in equilibrium.</description>
     </item>
   </channel>
 </rss>

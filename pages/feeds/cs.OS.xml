@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Understanding the Effectiveness and Limitations of Resource-Aware Routing in LLM Serving</title>
+      <link>http://arxiv.org/abs/2612.13943v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.13943v1</guid>
+      <pubDate>Tue, 08 Dec 2026 20:22:28 +0000</pubDate>
+      <description>The effectiveness of a routing decision in distributed LLM serving depends on the availability of cached context and the inference load at each serving instance. However, external resource pressure can affect inference performance independently of these routing metrics. We develop PressureCache, an experimental framework that integrates external resource pressure with KV-cache locality and inference load. Through four controlled studies comprising 320 runs and 169,908 requests, we characterize routing effectiveness across contention detection, routing response, and latency improvement. We examine these dimensions alongside execution variability using policy-equivalent configurations under homogeneous resource conditions. External CPU pressure changes between 16.7% and 30.0% of routing decisions during contention, but only one of the four primary comparisons satisfies the predefined latency improvement criteria. Independent executions of equivalent routing policies exhibit relative within-seed P95 latency standard deviations of 3.6% for Qwen2.5-7B and 12.5% for Mistral-7B. Our analysis characterizes the relationship between resource measurements, routing behavior, and serving performance, and examines the statistical resolution required to establish dependable latency improvements. These results indicate that evaluating resource-aware routing requires accounting for execution variability in addition to measuring contention, routing response, and latency differences.</description>
+    </item>
+    <item>
       <title>Implementing AUTOSAR OS Schedule Tables in an OSEK-Compatible Real-Time Operating System</title>
       <link>http://arxiv.org/abs/2612.07017v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.07017v1</guid>

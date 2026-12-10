@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Unsafe Higher-Order Recursion Schemes Can Generate Non-Context-Sensitive Word Languages</title>
+      <link>http://arxiv.org/abs/2612.15314v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.15314v1</guid>
+      <pubDate>Wed, 09 Dec 2026 17:07:35 +0000</pubDate>
+      <description>We construct a fixed unsafe word recursion scheme of order at most seven whose language is \textbf{2-EXPTIME}-complete and hence not context-sensitive. More generally, for every integer $m\geq1$, we construct a fixed scheme of order at most $m+5$ whose word language is $m$-\textbf{EXPTIME}-complete. Safe word languages at every order and unsafe word languages up to order three were already known to be context-sensitive. Our result gives a negative answer to the open question of whether all unsafe higher-order word languages are context-sensitive.</description>
+    </item>
+    <item>
+      <title>Type-Theoretic Habitation Checks in Symbolic Finite Automata under Three-Valued Subtyping</title>
+      <link>http://arxiv.org/abs/2612.15072v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.15072v1</guid>
+      <pubDate>Wed, 09 Dec 2026 14:35:12 +0000</pubDate>
+      <description>In classical automata theory, questions of language inclusion and overlap reduce to the vacuity or habitation of an automaton's language, which are decidable. Over symbolic automata whose transition labels are type designators, and whose subtype predicates are semi-Boolean (answering true, false, or dont-know), as in ordinary dynamic-language code, satisfiability may be undecided. Nevertheless every definite verdict remains correct, given a sound subtype procedure. We show which classical results survive without a decidability assumption (the correspondence with classical automata, completion, determinization, complementation, and the XOR criterion for equivalence), and what is lost: the ability always to compute the label classes or the minimal automaton, and a two-valued answer to habitation and equivalence. We also show that the three-valued habitation question for a complete deterministic symbolic automaton reduces to a single shortest-path search on a weighted graph (the Habitation Theorem). The verdict is vacuous; inhabited, with a shortest determined accepting computation; or indeterminate, with an accepting computation having the fewest indeterminate transitions. The same search detects unreachable clauses in pattern-dispatch macros, and differential testing of symbolic-automata libraries relies on its verdict. We apply two oracles, a round-trip check and a check of each operation against its specification, to three implementations (Clojure, Scala, Python). The check against the specification exposes a defect, present in one implementation, that a single-implementation round trip cannot see. We also introduce a spine-first generator of random automata whose labels include opaque predicates, so that it exercises the three-valued case.</description>
+    </item>
+    <item>
+      <title>Separating words with $O(n^{1/4+o(1)})$ states</title>
+      <link>http://arxiv.org/abs/2612.13417v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.13417v1</guid>
+      <pubDate>Tue, 08 Dec 2026 15:57:37 +0000</pubDate>
+      <description>For any two distinct binary words of length $n$ we construct a deterministic finite automaton with $O(n^{1/4}\log^8 n)$ states that accepts exactly one of them. This improves the polynomial exponent from $1/3$ to $1/4$. Chase records the occurrences of a short binary word and separates the inputs by a power moment of the occurrence times. We apply this idea twice. The occurrences form a stream of reports, and we look for a second pattern in that stream. The two levels of spacing reduce the size of the clock that the moment argument needs. The second pattern can span up to $2\lceil n^{1/4}\rceil$ reports. We use short counter programs to select a trace of $O(\log^3 n)$ reports whose timed matches still have different counts on the two inputs. Even when matches overlap, following one token through permutations of the scanner cells gives a tally that separates the inputs. The proof is formalized in Lean~4.</description>
+    </item>
+    <item>
       <title>Universality of Unrestricted Cap Set Expressions</title>
       <link>http://arxiv.org/abs/2612.07102v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.07102v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1609.04101</guid>
       <pubDate>Wed, 14 Sep 2016 00:00:00 -0000</pubDate>
       <description>We introduce p-equivalence by asymptotic probabilities, which is a weak almost-equivalence based on zero-one laws in finite model theory. In this paper, we consider the computational complexities of p-equivalence problems for regular languages and provide the following details. First, we give an robustness of p-equivalence and a logical characterization for p-equivalence. The characterization is useful to generate some algorithms for p-equivalence problems by coupling with standard results from descriptive complexity. Second, we give the computational complexities for the p-equivalence problems by the logical characterization. The computational complexities are the same as for the (fully) equivalence problems. Finally, we apply the proofs for p-equivalence to some generalized equivalences.</description>
-    </item>
-    <item>
-      <title>Alternation Is Strict For Higher-Order Modal Fixpoint Logic</title>
-      <link>https://arxiv.org/abs/1609.04092</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1609.04092</guid>
-      <pubDate>Wed, 14 Sep 2016 00:00:00 -0000</pubDate>
-      <description>We study the expressive power of Alternating Parity Krivine Automata (APKA), which provide operational semantics to Higher-Order Modal Fixpoint Logic (HFL). APKA consist of ordinary parity automata extended by a variation of the Krivine Abstract Machine. We show that the number and parity of priorities available to an APKA form a proper hierarchy of expressive power as in the modal mu-calculus. This also induces a strict alternation hierarchy on HFL. The proof follows Arnold's (1999) encoding of runs into trees and subsequent use of the Banach Fixpoint Theorem.</description>
-    </item>
-    <item>
-      <title>Efficient Completion of Weighted Automata</title>
-      <link>https://arxiv.org/abs/1609.03645</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1609.03645</guid>
-      <pubDate>Tue, 13 Sep 2016 00:00:00 -0000</pubDate>
-      <description>We consider directed graphs with edge labels from a semiring. We present an algorithm that allows efficient execution of queries for existence and weights of paths, and allows updates of the graph: adding nodes and edges, and changing weights of existing edges. We apply this method in the construction of matchbound certificates for automatically proving termination of string rewriting. We re-implement the decomposition/completion algorithm of Endrullis et al. (2006) in our framework, and achieve comparable performance.</description>
-    </item>
-    <item>
-      <title>Divide and...conquer? On the limits of algorithmic approaches to syntactic semantic structure</title>
-      <link>https://arxiv.org/abs/1609.03148</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1609.03148</guid>
-      <pubDate>Sun, 11 Sep 2016 00:00:00 -0000</pubDate>
-      <description>In computer science, divide and conquer (D&amp;C) is an algorithm design paradigm based on multi-branched recursion. A D&amp;C algorithm works by recursively and monotonically breaking down a problem into sub problems of the same (or a related) type, until these become simple enough to be solved directly. The solutions to the sub problems are then combined to give a solution to the original problem. The present work identifies D&amp;C algorithms assumed within contemporary syntactic theory, and discusses the limits of their applicability in the realms of the syntax semantics and syntax morphophonology interfaces. We will propose that D&amp;C algorithms, while valid for some processes, fall short on flexibility given a mixed approach to the structure of linguistic phrase markers. Arguments in favour of a computationally mixed approach to linguistic structure will be presented as an alternative that offers advantages to uniform D&amp;C approaches.</description>
     </item>
   </channel>
 </rss>

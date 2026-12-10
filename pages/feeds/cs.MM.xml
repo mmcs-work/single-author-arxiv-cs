@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>How much room for a product? A slot census of English microdramas</title>
+      <link>http://arxiv.org/abs/2612.12923v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.12923v1</guid>
+      <pubDate>Tue, 08 Dec 2026 10:58:42 +0000</pubDate>
+      <description>Microdramas are vertical short-drama series that cut about every 2 seconds. A product can be added to such a series after filming only if some shots keep a free, steady, visible place for it. We measure how many shots do. We collect 105 English-audio videos (42.9 hours) from the official YouTube channels of 10 microdrama apps, detect 67,277 shots, and sample 2,996 of them. A cheap vision model (gemini-3.1-flash-lite) reports 4.6 placeable seconds per minute with the subtitle band excluded, and 10.9 with the band ignored. We then label 296 shots by hand. The hand-labelled estimate is 2.0 placeable seconds per minute (95% interval 0.6 to 3.7). It rests on 9 shots with a usable slot. A second, independent rater gives the same value (1.9, interval 0.7 to 3.7), and the two people agree well on which shots hold a usable slot (kappa 0.70). On the same shots the model says 3.7 and 9.7. The model finds most of the slots people find, but it adds many hands and seats that people do not count, and its boxes rarely match theirs. A standard prevalence correction fails because it has too few positives. We conclude that model labels are not ground truth for this task. In an insertion test, a person confirmed 51 of 104 slots the model called usable. A consumer image-editing tool then placed a generic product cleanly in 30 of 50, on one try each (60%, interval 46 to 72%). Scale was the most common failure.</description>
+    </item>
+    <item>
       <title>3DGS Compression Framework: A Tutorial for the curious</title>
       <link>http://arxiv.org/abs/2612.09004v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.09004v1</guid>

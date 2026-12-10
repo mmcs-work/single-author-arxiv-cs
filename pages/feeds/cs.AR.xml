@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>What Does 100% Functional Coverage Guarantee? Measuring and Achieving Closure Soundness in RTL Verification</title>
+      <link>http://arxiv.org/abs/2612.14358v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.14358v1</guid>
+      <pubDate>Wed, 09 Dec 2026 05:18:29 +0000</pubDate>
+      <description>Coverage closure is the signoff gate of RTL verification and, increasingly, the reward that LLM-driven stimulus generators optimize. Yet 100% coverage says only that every bin was hit, not which bugs it guarantees to expose. We define closure soundness: the fraction of faults for which a covergroup has a revealing bin, where every legal test exposes the fault. We derive bins from the map that determines hardware behavior: the compiler pullback of register-level regimes when firmware lowers user descriptors, and kill-region partitioning (KRP) of 2QBF robust-kill cubes when parameters reach RTL directly. On 45 deduplicated non-trivial mutants of three open-source modules, 1D covergroups guarantee none of the held-out axi_addr faults; KRP guarantees 92.3-100.0% and 85.7-100.0% on two modules (54.5-63.6% on the third) while partitioning the legal space; pinned covering arrays guarantee every fault but cover only 1.6-11.1%. On StridedTile-6L, a synthetic tiling compiler with 1.35M configurations and 750 random defects, a mechanical pullback guarantees 62.8% of mixed register defects in 11.8K bins, versus at most 44.8% for user-space crosses up to 30.6K bins. On an industrial block, both real bugs are mode-level and pullback bins grow only 1.008-1.21x under 4.8x scale-out. We release all code and data.</description>
+    </item>
+    <item>
+      <title>Blaze: Portable ML Compilation From Plain Loops for Humans and Agents</title>
+      <link>http://arxiv.org/abs/2612.13627v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.13627v1</guid>
+      <pubDate>Tue, 08 Dec 2026 18:14:05 +0000</pubDate>
+      <description>Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix instructions, and thread synchronization. Existing kernel languages mix these hardware details directly into operator source code: changing a tile size forces coordinated edits across pointer math, shared-memory swizzles, and barriers, leaving memory safety and backward passes unverified and locked to a single vendor. We present Blaze, a typed loop language (.blz), declarative schedule language (Lum, .lum), and MLIR compiler targeting six native backends: NVIDIA CUDA/PTX, AMD ROCm/HSACO, Apple Metal, Arm SME, x86-64/NEON CPUs, and the Apple Neural Engine (ANE). Blaze lowers plain scalar loops over typed views and a 23-format quantization registry into one hardware-neutral tile program (blaze_tile.program), differentiating loops ahead of fusion (--autodiff) and scheduling execution pipelines (blaze_tile.pipeline) from probed hardware tables. Four verification stages guard compilation and execution (checkpoint header checks via verify-spec, 22 hash-anchored Lean 4 compiler theorems, per-compile Z3 and IR checks via --verify, and dual-emitted float64 shadow runs), producing standalone C-ABI shared libraries with @graph capture and replay. Across NVIDIA Blackwell and Ada GPUs, AMD Instinct MI350X, Apple Silicon, and x86-64 CPUs with zero vendor math libraries linked, Blaze matches or outperforms specialized inference engines, torch.compile (TorchInductor), and on-device training frameworks, while enabling live C++17 online speculative draft training and compact, safe schedule search for coding agents.</description>
+    </item>
+    <item>
+      <title>A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs</title>
+      <link>http://arxiv.org/abs/2612.12722v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.12722v1</guid>
+      <pubDate>Tue, 08 Dec 2026 08:24:06 +0000</pubDate>
+      <description>Grouped-query attention (GQA) reduces LLM KV-cache overhead via KV-head sharing, but conventional head-centric sparse-attention accelerators underutilize cross-head data reuse. We propose THiS: a tile-based hierarchical sparse GQA algorithm and accelerator. Tile-major execution supports independent per-head pruning and on-demand cross-head K reuse. Online-updated attention-score maxima enable in-tile block-level filtering and progressive token pruning. High-bit QK partial sums guide token pruning and are reused for full-score computation, reducing memory traffic and computation. THiS-Acc shares cross-stage computation, memory-access, and pruning-control resources; per-head state management enables efficient tiled execution. THiS achieves 10.91$\times$ speedup and 17.26$\times$ higher energy efficiency over Sanger.</description>
+    </item>
+    <item>
       <title>DualSize: GPU-Batched Primal-Dual Gate Sizing and Buffering Across All Eight Public ISPD 2026 Benchmarks</title>
       <link>http://arxiv.org/abs/2612.10129v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.10129v1</guid>
