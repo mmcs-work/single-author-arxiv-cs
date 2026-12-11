@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>How Far May the Assistant Go? Reading Delegation Limits and Testing Conditional Instructions with Their Authors</title>
+      <link>http://arxiv.org/abs/2612.17008v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17008v1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:10:17 +0000</pubDate>
+      <description>A request to a phone assistant often states how far the assistant may go: only look, prepare and stop, act only if a condition holds, or do it all. Seventeen people wrote 255 such requests and labelled the limit they meant. Frozen code rules matched 181 labels and a prompted 1.7B on-device model 54, but the rules matched only 17 of the 55 requests that reserved a final step or imposed a condition, and 37 of their 99 readings of "do it all" went beyond what the writer allowed. We treat clarifying a conditional request as identifying one reading in a finite family by whether it acts on concrete scenarios, and require every nonconstant reading to be shown both acting and not acting. For independent conditions, each with an unrestricted reading and a non-empty strictest one, the readings multiply while the minimum fixed suite grows by a sum: it is one more than the sum of the per-condition separation costs, and the extra case is one on which the strictest reading acts. On 20 parsed conditions, enlarging the families from 67 to 81 readings left the fixed suites at 63 cases. In a held-out run fixed in advance, an earlier compiler covered two of four clean conditions and both writers confirmed its scenarios; no one has yet answered the stronger suites. Yes answers to price scenarios cannot establish that a limit should be removed when any finite cap is possible, so we propose that a reading wider than the strictest take effect only after explicit confirmation. In tablet trials with stand-in apps, re-evaluating the limit inside the app's write let no over-limit write through (0 of 15) and refused no permitted one (0 of 16), while the version counters covering the decision refused every permitted write, 22 after a smaller cut and 21 after an unrelated edit. Completion of people's own tasks remains to be tested.</description>
+    </item>
+    <item>
       <title>From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision?</title>
       <link>http://arxiv.org/abs/2612.15331v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.15331v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2504.12593</guid>
       <pubDate>Thu, 17 Apr 2025 00:00:00 -0000</pubDate>
       <description>Learning is an active process that is deeply tied to physical and social contexts. Yet schools traditionally place learners in a passive role and focus on decontextualizing knowledge. Situating learning in more authentic tasks and contexts typically requires taking it outside the classroom via field trips and apprenticeships, but virtual reality (VR) is a promising tool to bring more authentically situated learning experiences into classrooms. In this position paper, I discuss how one of VR's primary affordances for learning is heightening agenct, and how such heightened agency can facilitate more authenticlaly situated learning by allowing learners legitimate peripheral participation.</description>
-    </item>
-    <item>
-      <title>InjectLab: A Tactical Framework for Adversarial Threat Modeling Against Large Language Models</title>
-      <link>https://arxiv.org/abs/2505.18156</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2505.18156</guid>
-      <pubDate>Wed, 16 Apr 2025 00:00:00 -0000</pubDate>
-      <description>Large Language Models (LLMs) are changing the way people interact with technology. Tools like ChatGPT and Claude AI are now common in business, research, and everyday life. But with that growth comes new risks, especially prompt-based attacks that exploit how these models process language. InjectLab is a security framework designed to address that problem. This paper introduces InjectLab as a structured, open-source matrix that maps real-world techniques used to manipulate LLMs. The framework is inspired by MITRE ATT&amp;CK and focuses specifically on adversarial behavior at the prompt layer. It includes over 25 techniques organized under six core tactics, covering threats like instruction override, identity swapping, and multi-agent exploitation. Each technique in InjectLab includes detection guidance, mitigation strategies, and YAML-based simulation tests. A Python tool supports easy execution of prompt-based test cases. This paper outlines the framework's structure, compares it to other AI threat taxonomies, and discusses its future direction as a practical, community-driven foundation for securing language models.</description>
     </item>
   </channel>
 </rss>

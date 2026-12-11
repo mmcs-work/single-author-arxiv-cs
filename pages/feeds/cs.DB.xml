@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling</title>
+      <link>http://arxiv.org/abs/2612.16509v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.16509v1</guid>
+      <pubDate>Thu, 10 Dec 2026 10:33:48 +0000</pubDate>
+      <description>As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying strict legal, safety, and privacy boundaries. Designing a minimal cognitive core for DTs that derives structured beliefs, causal inferences, and self-awareness without conflating empirical evidence with exogenous norms remains an open problem. Current DT and cognitive-architecture literature either relies on opaque neural models lacking formal guarantees or assembles ad-hoc reasoning pipelines without proving faculty minimality, normative dominance, or self-model consistency. We introduce DTBrain, a seven-faculty cognitive framework comprising Raw Observation Sources (ROS), observations (Obs), a Knowledge Graph (KG), a Bayesian Network (BN), a Normative Reasoning Engine (NRE), Production Rules (PRE), and a Self-Model (SELF), partitioned across a Private ROS Compartment, a Public Epistemic Core, and a blind-to-ROS Shared Governance Spine. Using algebraic derivation, unclamped log-odds belief revision with temporal decay and 2-Wasserstein drift detection, and Kleene-Tarski fixed-point theory, we prove faculty minimality, generative sufficiency, and normative dominance. We formally verify twelve theorems and eleven lemmas in Lean 4 and evaluate a live engine across nine Digital Twin Query Language (DTQL) verbs on industrial (AI4I 2020), smart-home (Appliances Energy 2017), and human (Twin-2K-500) cohorts. All proofs check completely; experiments achieve a 0.1200 Brier score and 0.7994 area under the ROC curve (AUROC), deterministic NRE overrides over optimistic BN predictions, causal intervention, and HTTP 403 peer refusal, demonstrating that strict governance coexists with calibrated inference. This paper contributes a provably minimal seven-faculty DT architecture, verified proofs, and a reproducible artifact.</description>
+    </item>
+    <item>
       <title>Can Bag Semantics Be Declarative?</title>
       <link>http://arxiv.org/abs/2612.10929v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.10929v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1301.1332</guid>
       <pubDate>Tue, 08 Jan 2013 00:00:00 -0000</pubDate>
       <description>The discovery, representation and reconstruction of (technical) integration networks from Network Mining (NM) raw data is a difficult problem for enterprises. This is due to large and complex IT landscapes within and across enterprise boundaries, heterogeneous technology stacks, and fragmented data. To remain competitive, visibility into the enterprise and partner IT networks on different, interrelated abstraction levels is desirable. We present an approach to represent and reconstruct the integration networks from NM raw data using logic programming based on first-order logic. The raw data expressed as integration network model is represented as facts, on which rules are applied to reconstruct the network. We have built a system that is used to apply this approach to real-world enterprise landscapes and we report on our experience with this system.</description>
-    </item>
-    <item>
-      <title>Charting the Tractability Frontier of Certain Conjunctive Query Answering</title>
-      <link>https://arxiv.org/abs/1301.1003</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1301.1003</guid>
-      <pubDate>Sun, 06 Jan 2013 00:00:00 -0000</pubDate>
-      <description>An uncertain database is defined as a relational database in which primary keys need not be satisfied. A repair (or possible world) of such database is obtained by selecting a maximal number of tuples without ever selecting two distinct tuples with the same primary key value. For a Boolean query q, the decision problem CERTAINTY(q) takes as input an uncertain database db and asks whether q is satisfied by every repair of db. Our main focus is on acyclic Boolean conjunctive queries without self-join. Previous work has introduced the notion of (directed) attack graph of such queries, and has proved that CERTAINTY(q) is first-order expressible if and only if the attack graph of q is acyclic. The current paper investigates the boundary between tractability and intractability of CERTAINTY(q). We first classify cycles in attack graphs as either weak or strong, and then prove among others the following. If the attack graph of a query q contains a strong cycle, then CERTAINTY(q) is coNP-complete. If the attack graph of q contains no strong cycle and every weak cycle of it is terminal (i.e., no edge leads from a vertex in the cycle to a vertex outside the cycle), then CERTAINTY(q) is in P. We then partially address the only remaining open case, i.e., when the attack graph contains some nonterminal cycle and no strong cycle. Finally, we establish a relationship between the complexities of CERTAINTY(q) and evaluating q on probabilistic databases.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Coarse Learning in Markov Decision Problems</title>
+      <link>http://arxiv.org/abs/2612.17088v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17088v1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:55:00 +0000</pubDate>
+      <description>We study coarse Q-learning in finite communicating Markov decision processes. A decision maker partitions state-action pairs into similarity classes and updates the chosen class's valuation using its realized reward and the discounted continuation value she assigns to the next menu. Her stochastic choices shape both the observations she pools today and the states she learns from tomorrow. We derive continuous-time dynamics for valuations and class visit frequencies. Their steady states are precisely the smooth Markov valuation equilibria, which exist at every finite sensitivity. In equilibrium, valuations guide choices, and each valuation equals the expected dynamic payoff conditional on choosing its class under the stationary state distribution those choices induce. As exploration vanishes, a rarely chosen class is assessed where the combined rarity of reaching a state and choosing the class is lowest. This can sustain both adoption and non-adoption of a profitable technology, since infrequent trials primarily reveal what the technology pays a novice. Under self-correcting feedback, as when overtime improves the performance of subsequent regular shifts, learning converges almost surely to a unique equilibrium. In a three-state economy, learning can instead approach a cycle almost surely despite a unique equilibrium. Greater patience can lower long-run reward and, in a two-state job market, destabilize a unique equilibrium and give rise to an attracting cycle. Even when the coarse representation admits the Bellman-optimal policy, learning with a more informative diagnostic can worsen patient outcomes by concentrating home visits on patients already in a flare, and a public benchmark can become less informative about the skills LLMs bring to training as an AI lab learns to fine-tune to it.</description>
+    </item>
+    <item>
+      <title>AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery</title>
+      <link>http://arxiv.org/abs/2612.16331v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.16331v1</guid>
+      <pubDate>Thu, 10 Dec 2026 08:23:00 +0000</pubDate>
+      <description>In 2026, vulnerability disclosures multiplied as AI-assisted search spread, while AI coding promised software nearly free for anyone to build; we find neither apocalypse nor paradise. In our model attackers and defenders share one discovery capability, early users' incidents produce the repairs that protect later users, and we compare environments differing only in that capability. Software in use stays safe if repair keeps pace. When fixes ship as fast as flaws are found, more capable attackers compress incidents into a component's early life and lifetime losses grow only logarithmically in capability; when rollout or fix capacity does not scale, losses grow in proportion to capability. For new components the wave arrives before any repairs exist. Above a launch cutoff nobody adopts without a sponsor, and the attack surface that can launch bottom-up shrinks in proportion to capability. A sponsor's audit bill has a finite ceiling, but many worthwhile components never launch, because hardening costs too much for small audiences or because nobody captures enough value to pay. The second reason weighs more when attacks need a target pool, a condition we derive from attackers' costs of using what they find. We calibrate from vulnerability-lifetime data and state eight predictions.</description>
+    </item>
+    <item>
+      <title>Asymptotically optimal regret in stochastic bandits via log-optimal asymptotic e-values</title>
+      <link>http://arxiv.org/abs/2612.15875v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.15875v1</guid>
+      <pubDate>Wed, 09 Dec 2026 22:45:09 +0000</pubDate>
+      <description>The Burnetas--Katehakis lower bound on expected regret in a stochastic bandit problem requires every consistent bandit policy to pull an inferior arm $i$ at least $(\log T)/I_i$ times to first order in expectation. Here $I_i$ is the infimum of the Kullback--Leibler divergence from the law of $i$ to a law that would make it strictly best (assumed nonzero). We prove that a single anytime policy matches this bound on every instance if and only if there exists a two-arm asymptotic e-process (or e-value) that can accumulate log evidence at the optimal rate. This result gives us a reason to study asymptotic e-processes (and e-values), a concept only recently introduced by Chugg et al.\ (2026) (and Ignatiadis et al.\ (2024)). We show that for i.i.d.\ testing at a fixed alternative $Q$, the supremal growth rate of any e-process (and e-value) under (pointwise strongly) asymptotic validity is $\inf_{P\in\mathcal P}D(Q\Vert P)$, which is in general larger than the nonasymptotic rate, though the supremum can be unattainable. For unknown alternatives, we precisely characterize when a single e-process (or e-value) attains these rates despite not knowing the alternative. This gives us a complete characterization of when there exists a stochastic bandit policy that can achieve the information-theoretic lower bound.</description>
+    </item>
+    <item>
       <title>Finite-Sample Limits of Clone-Invariant Game-Theoretic AI Evaluation</title>
       <link>http://arxiv.org/abs/2612.14727v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.14727v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2202.12767</guid>
       <pubDate>Fri, 25 Feb 2022 00:00:00 -0000</pubDate>
       <description>We consider two-player stochastic games played on a finite graph for infinitely many rounds. Stochastic games generalize both Markov decision processes (MDP) by adding an adversary player, and two-player deterministic games by adding stochasticity. The outcome of the game is a sequence of distributions over the states of the game graph. We consider synchronizing objectives, which require the probability mass to accumulate in a set of target states, either always, once, infinitely often, or always after some point in the outcome sequence; and the winning modes of sure winning (if the accumulated probability is equal to 1) and almost-sure winning (if the accumulated probability is arbitrarily close to 1). We present algorithms to compute the set of winning distributions for each of these synchronizing modes, showing that the corresponding decision problem is PSPACE-complete for synchronizing once and infinitely often, and PTIME-complete for synchronizing always and always after some point. These bounds are remarkably in line with the special case of MDPs, while the algorithmic solution and proof technique are considerably more involved, even for deterministic games. This is because those games have a flavour of imperfect information, in particular they are not determined and randomized strategies need to be considered, even if there is no stochastic choice in the game graph. Moreover, in combination with stochasticity in the game graph, finite-memory strategies are not sufficient in general (for synchronizing infinitely often).</description>
-    </item>
-    <item>
-      <title>Sign representation of single-peaked preferences and Bruhat orders</title>
-      <link>https://arxiv.org/abs/2202.11352</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2202.11352</guid>
-      <pubDate>Wed, 23 Feb 2022 00:00:00 -0000</pubDate>
-      <description>Single-peaked preferences and domains are extensively researched in social science and economics. In this study, we examine the interval property as well as combinatorial structure of single-peaked preferences on a fixed Left-Right social axis. We introduce a sign representation of single-peaked preferences; consequently, some cardinalities of single-peaked domains are easily obtained. Basic operations on the sign representation, which completely define the Bruhat poset, are also provided. The applications to known results and an isomorphic relation with associated rhombus tiling are given. Finally, we some discussions of related topics.</description>
-    </item>
-    <item>
-      <title>Reduced-Form Allocations with Complementarity: A 2-Person Case</title>
-      <link>https://arxiv.org/abs/2202.06245</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2202.06245</guid>
-      <pubDate>Tue, 22 Feb 2022 00:00:00 -0000</pubDate>
-      <description>We investigate the implementation of reduced-form allocation probabilities in a two-person bargaining problem without side payments, where the agents have to select one alternative from a finite set of social alternatives. We provide a necessary and sufficient condition for the implementability. We find that the implementability condition in bargaining has some new feature compared to Border's theorem. Our results have applications in compromise problems and package exchange problems where the agents barter indivisible objects and the agents value the objects as complements.</description>
-    </item>
-    <item>
-      <title>Cooperative Artificial Intelligence</title>
-      <link>https://arxiv.org/abs/2202.09859</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2202.09859</guid>
-      <pubDate>Sun, 20 Feb 2022 00:00:00 -0000</pubDate>
-      <description>In the future, artificial learning agents are likely to become increasingly widespread in our society. They will interact with both other learning agents and humans in a variety of complex settings including social dilemmas. We argue that there is a need for research on the intersection between game theory and artificial intelligence, with the goal of achieving cooperative artificial intelligence that can navigate social dilemmas well. We consider the problem of how an external agent can promote cooperation between artificial learners by distributing additional rewards and punishments based on observing the actions of the learners. We propose a rule for automatically learning how to create the right incentives by considering the anticipated parameter updates of each agent. Using this learning rule leads to cooperation with high social welfare in matrix games in which the agents would otherwise learn to defect with high probability. We show that the resulting cooperative outcome is stable in certain games even if the planning agent is turned off after a given number of episodes, while other games require ongoing intervention to maintain mutual cooperation. Finally, we reflect on what the goals of multi-agent reinforcement learning should be in the first place, and discuss the necessary building blocks towards the goal of building cooperative AI.</description>
     </item>
   </channel>
 </rss>

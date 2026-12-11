@@ -5,6 +5,48 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Two-Element Extension Dichotomy for Conway-Guy Tails and a Machine-Checked Classification for n = 11</title>
+      <link>http://arxiv.org/abs/2612.17291v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17291v1</guid>
+      <pubDate>Thu, 10 Dec 2026 18:49:39 +0000</pubDate>
+      <description>A finite set of positive integers is sum-distinct if all of its subset sums are pairwise distinct. For the Conway-Guy sequence $u_0 = 0$, $u_1 = 1$, $u_n = 2u_{n-1} - u_{p(n)}$ with $p(n) = n - 1 - \operatorname{round}(\sqrt{2(n-1)})$ ($n \ge 2$), let $S_n = \{a_0(n) &lt; \dots &lt; a_{n-1}(n) = u_n\}$ ($a_i(n) = u_n - u_{n-1-i}$) and $C_{n-2} = S_n \setminus \{a_0(n), a_1(n)\}$. Building on the signed subset-sum interval bounds of Lunnon (1988, Theorem 3.9), we give a self-contained Lean 4 formalization of the two contiguous forbidden bands $[1, a_1(n)-a_0(n)-1]$ and $[a_1(n)+1, a_0(n)+a_1(n)-1]$ in the difference set of $C_{n-2}$ for all $n \ge 5$. From these bands we derive a sharp all-$n$ dichotomy for every $n$-element sum-distinct extension $C_{n-2} \cup \{x, y\}$ with $x, y \notin C_{n-2}$ and $0 &lt; x &lt; y &lt; a_0(n) + a_1(n)$: away from the triangular transitions $p(n) = p(n-1)$ ($n \in \{5, 8, 12, 17, 23, \dots\}$), $(x, y) = (a_0(n), a_1(n))$ is unique; at every transition, the sole alternative is the same-height twin $(a_1(n)-a_0(n), a_0(n))$, which always exists by a universal $\{2d, 3d\} \mapsto \{d, 2d\}$ swap lemma (unifying the known twins at $n = 5, 8$). For $n = 11$ ($u_{11} = 594$, $a_0 + a_1 = 718$), we further establish across all $\binom{11}{2} = 55$ nine-element cores (allowing arbitrary permutations, unbounded replacements, and subset-sum reordering) that every $11$-element sum-distinct set sharing at least nine elements with $S_{11}$ and bounded by $718$ is either $S_{11}$ or one of exactly $15$ explicit sets attaining $718$. All main results are formally verified by the Lean 4.19.0 kernel with standard axioms only (zero sorry, admit, or native_decide). A separate dual-verified computation (not formalized in Lean) shows that even under three replacements ($165$ cores), the minimum non-seed maximum remains $718$. Neither result alters $526 \le f(11) \le 594$.</description>
+    </item>
+    <item>
+      <title>The Erdős Matching Conjecture for families with no three pairwise disjoint edges: the cases r = 4, 5 and 6</title>
+      <link>http://arxiv.org/abs/2612.17085v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17085v1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:53:31 +0000</pubDate>
+      <description>Let $f(n;r,k)$ be the largest number of edges in an $r$-uniform hypergraph on $n$ vertices with no $k$ pairwise disjoint edges. Erdős conjectured in 1965 that, for $n\ge rk-1$, the value $f(n;r,k)$ equals $\max\{\binom{rk-1}{r},\binom{n}{r}-\binom{n-k+1}{r}\}$. We prove the case $k=3$ for $r\in\{4,5,6\}$ and all $n\ge 3r-1$. The intermediate cases $r=4$, $13\le n\le 17$; $r=5$, $16\le n\le 22$; and $r=6$, $19\le n\le 27$ lie between Kleitman's theorem for $n=rk$ and Frankl's bound for $n\ge (2k-1)r-k+1$. To our knowledge, for $r=5$ and $r=6$ we give the first unconditional proof of these cases, and for $r=4$ the first formally verified one. The proof combines shifting, a link recursion for shifted families, $f(n;r,3)\le f(n-1;r,3)+f(n-1;r-1,3)$, and five exact linear programming certificates for the base cases $(r,n)=(2,7)$, $(3,10)$, $(4,13)$, $(5,16)$ and $(6,19)$. The key new ingredient is a family of valid inequalities for shifted families, which we call pair inequalities. With them, the LP relaxation of each base case is exactly tight; without them, the relaxation for $(5,16)$ is off by more than $138$. All certificates are checked in exact integer arithmetic. The whole proof, including the cases $n\le 3r$, is formalized in Lean 4, with every certificate evaluated in the kernel.</description>
+    </item>
+    <item>
+      <title>Tight Adjacency Labeling for Bounded-Degree Graphs</title>
+      <link>http://arxiv.org/abs/2612.16638v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.16638v1</guid>
+      <pubDate>Thu, 10 Dec 2026 12:21:04 +0000</pubDate>
+      <description>We show that the family $\mathcal{G}_D$ of $n$-vertex graphs of maximum degree at most $D$ admits adjacency labeling schemes matching the information-theoretic lower bound up to $O(\log n)$ bits for every $D$. This reduces the $O(\sqrt{D\log D}\log(n/D))$-bit overhead of Abrahamsen, Alstrup, Holm, Knudsen and Stöckel (ICALP 2017) to $O(\log n)$ bits across all growing degrees. We prove via Janson's version of Suen's correlation inequality that an Erdős-Rényi random graph $G(N,D/n)$ is induced-universal for $\mathcal{G}_D$ with high probability. For graphs whose large induced subgraphs have at most $2^n$ automorphisms, the overhead drops to $O(1)$ bits, while a disjoint union of $(D+1)$-cliques forces an $Ω(D)$ factor in $G(N,D/n)$. Finally, antipodal pairing on $\mathbb{Z}_n$ and deterministic discrepancy minimization embed $\mathcal{G}_D$ into the explicit cyclic universal graph of Abrahamsen et al. with $O(\sqrt{n}\log(n/D))$ bits of overhead in polynomial time.</description>
+    </item>
+    <item>
+      <title>The Minimum Size and Classification of Local Identifying Codes in the Binary Eight-Cube</title>
+      <link>http://arxiv.org/abs/2612.16099v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.16099v1</guid>
+      <pubDate>Thu, 10 Dec 2026 04:34:37 +0000</pubDate>
+      <description>A local identifying code dominates a graph and distinguishes the endpoints of each edge by their intersections with the code in their closed neighborhoods. In the binary eight-cube, Duong constructed a 40-word code and proved that 40 is optimal among antipodal codes. We prove that every local identifying code has at least 40 words. Exactly two optimal codes occur up to coordinate permutations and translations. One is total dominating and has 645,120 labelled copies. The other has sixteen isolated codewords and is precisely the orbit that Duong enumerated for his construction, with 26,880 labelled copies. The proof separates a code into its two parity halves and bounds the cost of completing a half to a cover. This reduction permits an exhaustive search that excludes size 39 and classifies the solutions at size 40. The accompanying archive reproduces the searches and checks the SAT contradictions by reverse unit propagation.</description>
+    </item>
+    <item>
+      <title>Planar support recognition is $\mathrm{NP}$-complete for linear $3$-uniform hypergraphs</title>
+      <link>http://arxiv.org/abs/2612.15782v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.15782v1</guid>
+      <pubDate>Wed, 09 Dec 2026 20:55:42 +0000</pubDate>
+      <description>A support of a hypergraph is a graph on the same vertex set in which every hyperedge induces a connected subgraph. We prove that deciding whether a hypergraph has a planar support is $\mathrm{NP}$-complete even when every hyperedge contains exactly three vertices, any two distinct hyperedges intersect in at most one vertex and every vertex belongs to at most four hyperedges. This answers a question of Johnson and Pollak from 1987 in the negative, unless $\mathrm{P}=\mathrm{NP}$.</description>
+    </item>
+    <item>
+      <title>The permanent in the squarefree Nullsack and Knapsack polynomials</title>
+      <link>http://arxiv.org/abs/2612.15716v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.15716v1</guid>
+      <pubDate>Wed, 09 Dec 2026 19:26:29 +0000</pubDate>
+      <description>Let $N_n$ be the product of the $2^n-1$ nonempty subset sums of $n$ variables. From a size-$s$ division-free circuit for $N_n$ we construct a circuit of size $O((k+1)^3(s+n+1))$ over $\mathbb C(\varepsilon)$ whose homogeneous output specializes coefficientwise to the ordinary permanent of order $k=\lfloor\sqrt{n-1}\rfloor$ at $\varepsilon=0$. An integer encoding selects perfect matchings among the poles of a logarithmic derivative. A truncated logarithm recovers the product of the entries in each matching. The degree-component border bound for the permanent gives an exact circuit lower bound of $\exp(Ω((\log n)^2/(\log\log n)^2))$ for $N_n$ and the Knapsack polynomial over every characteristic-zero integral domain. A second permanent theorem gives $\exp(Ω((\log n)^{4/3}))$ independently. For a polynomial with the same complex zero set, the construction retains the multiplicity of each selected factor. This identifies the obstruction to applying the reduction to an arbitrary equality test.</description>
+    </item>
+    <item>
       <title>Generation of Matroids with Ten Elements</title>
       <link>http://arxiv.org/abs/2612.14521v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.14521v1</guid>
@@ -6961,48 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2305.15110</guid>
       <pubDate>Tue, 24 Oct 2023 00:00:00 -0000</pubDate>
       <description>A bond in a graph is a minimal nonempty edge-cut. A connected graph $G$ is dual Hamiltonian if the vertex set can be partitioned into two subsets $X$ and $Y$ such that the subgraphs induced by $X$ and $Y$ are both trees. There is much interest in studying the longest cycles and largest bonds in graphs. H. Wu conjectured that any longest cycle must meet any largest bond in a simple 3-connected graph. In this paper, the author proves that the above conjecture is true for certain classes of 3-connected graphs: Let $G$ be a simple 3-connected graph with $n$ vertices and $m$ edges. Suppose $c(G)$ is the size of a longest cycle, and $c^*(G)$ is the size of a largest bond. Then each longest cycle meets each largest bond if either $c(G) \geq n - 3$ or $c^*(G) \geq m - n - 1$. Sanford determined in her Ph.D. thesis the cycle spectrum of the well-known generalized Petersen graph $P(n, 2)$ ($n$ is odd) and $P(n, 3)$ ($n$ is even). Flynn proved in her honors thesis that any generalized Petersen graph $P(n, k)$ is dual Hamiltonian. The author studies the bond spectrum (called the co-spectrum) of the generalized Petersen graphs and extends Flynn's result by proving that in any generalized Petersen graph $P(n, k)$, $1 \leq k &lt; \frac{n}{2}$, the co-spectrum of $P(n, k)$ is $\{3, 4, 5, ..., n+2\}$.</description>
-    </item>
-    <item>
-      <title>Graph decomposition via edge edits into a union of regular graphs</title>
-      <link>https://arxiv.org/abs/2310.15401</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2310.15401</guid>
-      <pubDate>Mon, 23 Oct 2023 00:00:00 -0000</pubDate>
-      <description>Suppose a finite, unweighted, combinatorial graph $G = (V,E)$ is the union of several (degree-)regular graphs which are then additionally connected with a few additional edges. $G$ will then have only a small number of vertices $v \in V$ with the property that one of their neighbors $(v,w) \in E$ has a higher degree $\mbox{deg}(w) &gt; \mbox{deg}(v)$. We prove the converse statement: if a graph has few vertices having a neighbor with higher degree and satisfies a mild regularity condition, then, via adding and removing a few edges, the graph can be turned into a disjoint union of (distance-)regular graphs. The number of edge operations depends on the maximum degree and number of vertices with a higher degree neighbor but is independent of the size of $|V|$.</description>
-    </item>
-    <item>
-      <title>On a class of strong valid inequalities for the connected matching polytope</title>
-      <link>https://arxiv.org/abs/2309.14019</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.14019</guid>
-      <pubDate>Sun, 22 Oct 2023 00:00:00 -0000</pubDate>
-      <description>We identify a family of $O(|E(G)|^2)$ nontrivial facets of the connected matching polytope of a graph $G$, that is, the convex hull of incidence vectors of matchings in $G$ whose covered vertices induce a connected subgraph. Accompanying software to further inspect the polytope of an input graph is available.</description>
-    </item>
-    <item>
-      <title>Trifferent codes with small lengths</title>
-      <link>https://arxiv.org/abs/2310.13563</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2310.13563</guid>
-      <pubDate>Fri, 20 Oct 2023 00:00:00 -0000</pubDate>
-      <description>A code $C \subseteq \{0, 1, 2\}^n$ of length $n$ is called trifferent if for any three distinct elements of $C$ there exists a coordinate in which they all differ. By $T(n)$ we denote the maximum cardinality of trifferent codes with length. $T(5)=10$ and $T(6)=13$ were recently determined. Here we determine $T(7)=16$, $T(8)=20$, and $T(9)=27$. For the latter case $n=9$ there also exist linear codes attaining the maximum possible cardinality $27$.</description>
-    </item>
-    <item>
-      <title>Analogical proportions in monounary algebras</title>
-      <link>https://arxiv.org/abs/2208.06829</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2208.06829</guid>
-      <pubDate>Wed, 11 Oct 2023 00:00:00 -0000</pubDate>
-      <description>This paper studies analogical proportions in monounary algebras consisting only of a universe and a single unary function. We show that the analogical proportion relation is characterized in the infinite monounary algebra formed by the natural numbers together with the successor function via difference proportions.</description>
-    </item>
-    <item>
-      <title>Sequential composition of propositional logic programs</title>
-      <link>https://arxiv.org/abs/2009.05774</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2009.05774</guid>
-      <pubDate>Wed, 11 Oct 2023 00:00:00 -0000</pubDate>
-      <description>This paper introduces and studies the sequential composition and decomposition of propositional logic programs. We show that acyclic programs can be decomposed into single-rule programs and provide a general decomposition result for arbitrary programs. We show that the immediate consequence operator of a program can be represented via composition which allows us to compute its least model without any explicit reference to operators. This bridges the conceptual gap between the syntax and semantics of a propositional logic program in a mathematically satisfactory way.</description>
-    </item>
-    <item>
-      <title>Graphs with three and four distinct eigenvalues based on circulants</title>
-      <link>https://arxiv.org/abs/2310.06203</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2310.06203</guid>
-      <pubDate>Mon, 09 Oct 2023 00:00:00 -0000</pubDate>
-      <description>In this paper, we aim to address the open questions raised in various recent papers regarding characterization of circulant graphs with three or four distinct eigenvalues in their spectra. Our focus is on providing characterizations and constructing classes of graphs falling under this specific category. We present a characterization of circulant graphs with prime number order and unitary Cayley graphs with arbitrary order, both of which possess spectra displaying three or four distinct eigenvalues. Various constructions of circulant graphs with composite orders are provided whose spectra consist of four distinct eigenvalues. These constructions primarily utilize specific subgraphs of circulant graphs that already possess two or three eigenvalues in their spectra, employing graph operations like the tensor product, the union, and the complement. Finally, we characterize the iterated line graphs of unitary Cayley graphs whose spectra contain three or four distinct eigenvalues, and we show their non-circulant nature.</description>
     </item>
   </channel>
 </rss>

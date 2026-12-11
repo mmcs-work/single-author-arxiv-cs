@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Blue-Red Hackenbush is PSPACE-complete</title>
+      <link>http://arxiv.org/abs/2612.16682v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.16682v1</guid>
+      <pubDate>Thu, 10 Dec 2026 12:50:19 +0000</pubDate>
+      <description>Blue-Red Hackenbush is a fundamental ruleset in combinatorial game theory, played on a finite undirected graph with blue and red edges. Berlekamp, Conway, and Guy showed that determining whether Left has a first-player winning strategy from a given position under normal play is NP-hard. Whether this problem is PSPACE-hard has long been an open question. This paper resolves the question by proving PSPACE-completeness via a polynomial-time reduction from the Maker-Breaker game.</description>
+    </item>
+    <item>
+      <title>Good Multiplicative Locally Testable Codes from Coset Complexes over Matrix Algebras</title>
+      <link>http://arxiv.org/abs/2612.16305v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.16305v1</guid>
+      <pubDate>Thu, 10 Dec 2026 08:04:12 +0000</pubDate>
+      <description>We construct locally testable codes (LTCs) with constant rate, relative distance, soundness, and locality within the framework of codes on simplicial high-dimensional expanders (HDXs) of Dinur, Liu, and Zhang. Moreover, our construction naturally gives triples of LTCs $(C_1,C_2,C_3)$ that admit a common transitive group action and satisfy the multiplication property: the coordinatewise product of any codeword of $C_1$ and any codeword of $C_2$ lies in $C_3$. Our codes are obtained by equipping a variant of the Kaufman-Oppenheim coset complex over a matrix algebra with lifted Reed-Solomon codes. In our construction, the local code at each vertex of the complex is a tensor code, and the codes $C_1$, $C_2$, and $C_3$ can all be taken to be high-degree polynomial codes.</description>
+    </item>
+    <item>
+      <title>Quantum Algorithms for Matrix Multiplication Verification under Sparsity Assumptions</title>
+      <link>http://arxiv.org/abs/2612.16272v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.16272v1</guid>
+      <pubDate>Thu, 10 Dec 2026 07:37:00 +0000</pubDate>
+      <description>We study quantum algorithms for matrix multiplication verification in two input models. In the first model, $A,B,C$ are $n\times n$ integer matrices with binary-string entries, and each query reads one bit of an entry. We verify $AB=C$ when every row of $A$ or every column of $B$ has at most a constant number of nonzero entries. The nonzero positions are not supplied. Let $d$ be the maximum magnitude bit length in $A,B$, with $\log n=O(d)$. For $AB\ne C$, our quantum walk algorithm has expected running time and bit query complexity $\widetilde O(n\sqrt d+nd/\sqrt{h(W)})$, where $|W|$ counts incorrect entries of $C$ and $h(W)=\min\{|W|,n\}$. Worst-case bounds are $\widetilde O(nd)$. The algorithm has one-sided error. Every reported mismatch identifies an erroneous bit and the correct product entry. For $1\le t_C\le n^2d$ erroneous output bits, a sparse family requires $Ω(n\sqrt{d/\lceil t_C/(nd)\rceil})$ bit queries. For every $d\le w\le n$, the worst expected cost at $|W|=w$ is $\widetildeΘ(n\sqrt d)$. In the second model, we verify the unitary matrix product $U_1(t)U_2(t)=U(t)$ for all $t\ge0$ using forward time evolution queries. The unknown traceless Hamiltonians $H_1,H_2,H$ each have at most $M$ nonzero coefficients in the Pauli basis, all bounded in absolute value by a known $Λ$. When $H_1$ and $H_2$ commute, verification reduces to checking $H_1+H_2=H$. We assume either this equality holds or the maximum coefficient magnitude of $H_1+H_2-H$ is at least $Δ&gt;0$. Learning the coefficients takes expected total evolution time $\widetilde O(M/Δ)$. After storage preparation, Grover search verifies the coefficient relation in $\widetilde O(\sqrt M)$ time.</description>
+    </item>
+    <item>
       <title>Step Recursion: Exact Oracle Degrees, Clock Capacity and Adaptive Query Lower Bounds</title>
       <link>http://arxiv.org/abs/2612.14818v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.14818v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2404.17492</guid>
       <pubDate>Fri, 26 Apr 2024 00:00:00 -0000</pubDate>
       <description>Backreferences and lookaheads are vital features to make classical regular expressions (REGEX) practical. Although these features have been widely used, understanding of the unrestricted combination of them has been limited. Practically, most likely no implementation fully supports them. Theoretically, while some studies have addressed these features separately, few have dared to combine them. In those few studies, it has been made clear that the amalgamation of these features renders REGEX significantly expressive. However, no acceptable expressivity bound for REWBLk$\unicode{x2014}$REGEX with backreferences and lookaheads$\unicode{x2014}$has been established. We elucidate this by establishing that REWBLk coincides with NLOG, the class of languages accepted by log-space nondeterministic Turing machines (NTMs). In translating REWBLk to log-space NTMs, negative lookaheads are the most challenging part since it essentially requires complementing log-space NTMs in nondeterministic log-space. To address this problem, we revisit Immerman$\unicode{x2013}$Szelepcsényi theorem. In addition, we employ log-space nested-oracles NTMs to naturally handle nested lookaheads of REWBLk. Utilizing such oracle machines, we also present the new result that the membership problem of REWBLk is PSPACE-complete.</description>
-    </item>
-    <item>
-      <title>On the formalization of the notion of an algorithm</title>
-      <link>https://arxiv.org/abs/2401.08366</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.08366</guid>
-      <pubDate>Fri, 26 Apr 2024 00:00:00 -0000</pubDate>
-      <description>The starting point of this paper is a collection of properties of an algorithm that have been distilled from the informal descriptions of what an algorithm is that are given in standard works from the mathematical and computer science literature. Based on that, the notion of a proto-algorithm is introduced. The thought is that algorithms are equivalence classes of proto-algorithms under some equivalence relation. Three equivalence relations are defined. Two of them give bounds between which an appropriate equivalence relation must lie. The third lies in between these two and is likely an appropriate equivalence relation. A sound method is presented to prove, using an imperative process algebra based on ACP, that this equivalence relation holds between two proto-algorithms.</description>
-    </item>
-    <item>
-      <title>A Brief Note on a Recent Claim About NP-Hard Problems and BQP</title>
-      <link>https://arxiv.org/abs/2406.08495</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2406.08495</guid>
-      <pubDate>Thu, 25 Apr 2024 00:00:00 -0000</pubDate>
-      <description>This short note outlines some of the issues in Czerwinski's paper [Cze23] claiming that NP-hard problems are not in BQP. We outline one major issue and two minor issues, and conclude that their paper does not establish what they claim it does.</description>
-    </item>
-    <item>
-      <title>A nearly-$4\log n$ depth lower bound for formulas with restriction on top</title>
-      <link>https://arxiv.org/abs/2404.15613</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2404.15613</guid>
-      <pubDate>Wed, 24 Apr 2024 00:00:00 -0000</pubDate>
-      <description>One of the major open problems in complexity theory is to demonstrate an explicit function which requires super logarithmic depth, a.k.a, the $\mathbf{P}$ versus $\mathbf{NC^1}$ problem. The current best depth lower bound is $(3-o(1))\cdot \log n$, and it is widely open how to prove a super-$3\log n$ depth lower bound. Recently Mihajlin and Sofronova (CCC'22) show if considering formulas with restriction on top, we can break the $3\log n$ barrier. Formally, they prove there exist two functions $f:\{0,1\}^n \rightarrow \{0,1\},g:\{0,1\}^n \rightarrow \{0,1\}^n$, such that for any constant $0&lt;α&lt;0.4$ and constant $0&lt;ε&lt;α/2$, their XOR composition $f(g(x)\oplus y)$ is not computable by an AND of $2^{(α-ε)n}$ formulas of size at most $2^{(1-α/2-ε)n}$. This implies a modified version of Andreev function is not computable by any circuit of depth $(3.2-ε)\log n$ with the restriction that top $0.4-ε$ layers only consist of AND gates for any small constant $ε&gt;0$. They ask whether the parameter $α$ can be push up to nearly $1$ thus implying a nearly-$3.5\log n$ depth lower bound. In this paper, we provide a stronger answer to their question. We show there exist two functions $f:\{0,1\}^n \rightarrow \{0,1\},g:\{0,1\}^n \rightarrow \{0,1\}^n$, such that for any constant $0&lt;α&lt;2-o(1)$, their XOR composition $f(g(x)\oplus y)$ is not computable by an AND of $2^{αn}$ formulas of size at most $2^{(1-α/2-o(1))n}$. This implies a $(4-o(1))\log n$ depth lower bound with the restriction that top $2-o(1)$ layers only consist of AND gates. We prove it by observing that one crucial component in Mihajlin and Sofronova's work, called the well-mixed set of functions, can be significantly simplified thus improved. Then with this observation and a more careful analysis, we obtain these nearly tight results.</description>
     </item>
   </channel>
 </rss>

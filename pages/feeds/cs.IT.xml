@@ -5,6 +5,48 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>A Tilted Entropy Lemma for Union-Closed Families</title>
+      <link>http://arxiv.org/abs/2612.17059v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17059v1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:35:15 +0000</pubDate>
+      <description>The entropy method of Gilmer, in the sharp form due to Sawin, shows that a finite union-closed family $\mathcal F$ has an element of frequency at least $α=(3-\sqrt5)/2$. The proof compares two facts about independent samples $A,B$ from the \emph{uniform} measure on $\mathcal F$: the union $A\cup B$ has entropy at most $\log|\mathcal F|=\mathsf H(A)$, while Sawin's inequality forces $\mathsf H(A\cup B)&gt;\mathsf H(A)$ if every element is rare. We observe that the uniform measure can be replaced by a one-parameter family of \emph{tilted} measures: fix a pivot element $i$ and sample from the fibre containing $i$ with probability $β$ and from the fibre not containing $i$ with probability $1-β$, uniformly within each fibre. An explicit scalar inequality $D_r(β)\ge0$, where $r$ is the frequency of $i$, certifies that the entropy comparison survives. Under it, some element $j$ satisfies $β\mathbb P(j\in X\mid i\in X)+(1-β)\mathbb P(j\in X\mid i\notin X)\geα$. Sawin's theorem is the single point $β=r$ of this family, and the admissible $β$ extend strictly below $r$. We also give a quantitative version, whose consequence is a finite-size correction $α+0.07/\ln|\mathcal F|$ to the frequency bound, and a multi-pivot generalization. We explain why the method cannot move the constant $α$ itself.</description>
+    </item>
+    <item>
+      <title>Good Multiplicative Locally Testable Codes from Coset Complexes over Matrix Algebras</title>
+      <link>http://arxiv.org/abs/2612.16305v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.16305v1</guid>
+      <pubDate>Thu, 10 Dec 2026 08:04:12 +0000</pubDate>
+      <description>We construct locally testable codes (LTCs) with constant rate, relative distance, soundness, and locality within the framework of codes on simplicial high-dimensional expanders (HDXs) of Dinur, Liu, and Zhang. Moreover, our construction naturally gives triples of LTCs $(C_1,C_2,C_3)$ that admit a common transitive group action and satisfy the multiplication property: the coordinatewise product of any codeword of $C_1$ and any codeword of $C_2$ lies in $C_3$. Our codes are obtained by equipping a variant of the Kaufman-Oppenheim coset complex over a matrix algebra with lifted Reed-Solomon codes. In our construction, the local code at each vertex of the complex is a tensor code, and the codes $C_1$, $C_2$, and $C_3$ can all be taken to be high-degree polynomial codes.</description>
+    </item>
+    <item>
+      <title>Uncertainty as an Underconstrained Axis in Lossy Compression</title>
+      <link>http://arxiv.org/abs/2612.16217v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.16217v1</guid>
+      <pubDate>Thu, 10 Dec 2026 06:38:00 +0000</pubDate>
+      <description>Classical rate-distortion theory minimises expected distortion at a given coding rate but does not constrain the uncertainty of the reconstructed signal at the decoder. Predictive uncertainty U is here formalised as the conditional variance of the reconstruction given the source, and shown to be an underconstrained degree of freedom of RD-optimal compression with a measurable downstream effect: at matched rate and matched injected decoder-noise variance, moving a quarter of that variance from the background to the foreground costs up to 25 mIoU points on average in downstream segmentation while pixel-space U stays within 11%, with 89% of (image, quality) pairs showing a significantly negative within-image slope of mIoU on U. A closed-form Uncertainty-Rate-Distortion surface and a single-letter converse for additive-noise channels under a Gaussian assumption with linear regression are derived. A region-importance spatial-URD functional also converts the spatial-allocation finding into a within-image predictor that generalises across two segmentation architectures, three rates, two codecs, and a different segmentation foundation model on a different dataset. Cross-task and cross-modality probes (BLIP captioning, CLIP zero-shot, NYU depth, LibriSpeech speech recognition) show that the spatial-URD prediction transfers to captioning and to speech recognition, and is weak or absent for zero-shot CLIP and monocular depth. Code and data are available at https://github.com/enzotarta/uncertainty-rate-distortion.</description>
+    </item>
+    <item>
+      <title>The Geometry of Correspondence Entropy in Poisson Displacement Channels</title>
+      <link>http://arxiv.org/abs/2612.16082v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.16082v1</guid>
+      <pubDate>Thu, 10 Dec 2026 04:11:43 +0000</pubDate>
+      <description>Let $X$ be a Poisson point process and $Y$ an independently displaced copy. An observer sees both point patterns but does not know which point of $X$ produced each point of $Y$. We call the uncertainty about this hidden matching $M$ the correspondence entropy, $H(M\mid X,Y)$. We prove that correspondence entropy grows linearly with the observation volume at every positive intensity. At low intensity $λ$, its rate is $a_2(k)λ^2+O(λ^3)$ for compactly supported and Gaussian displacement densities $k$. The coefficient detects geometry that noise entropy misses: two uniform displacement laws with the same differential entropy can have leading coefficients in the ratio $3/4$. We also show that the mutual information $I(X;Y)$ between the two observed patterns exceeds the classical paired entropy expression by exactly $H(M\mid X,Y)$. The paired expression uses the joint entropy of the matched point pairs and can therefore be negative even when the observed patterns are dependent. The posterior on matchings is a Gibbs law normalized by the permanent of $K_{ij}=k(y_j-x_i)$, and $I(X;Y)=λV(1-\logλ)+\mathbb{E}\log\operatorname{per}(K)$. The rate also limits recovery. For compactly supported and Gaussian displacement kernels, every estimator has a positive asymptotic lower bound on its expected fraction of misassigned points at each fixed positive intensity. For subcritical finite-range kernels, the normalized log-size of the smallest list carrying posterior mass $1-ε$ converges in probability to the correspondence entropy rate.</description>
+    </item>
+    <item>
+      <title>Practical Streaming Decoding of Surface Codes on a Single CPU</title>
+      <link>http://arxiv.org/abs/2612.16049v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.16049v1</guid>
+      <pubDate>Thu, 10 Dec 2026 03:38:55 +0000</pubDate>
+      <description>When a gate depends on a logical measurement, the controller must wait for the decoded outcome. We study this delay for two streaming decoders built on the Beyond Blossom matching engine. Exact fusion can revise earlier matches to recover a global minimum-weight correction. A sliding window commits corrections after one block of lookahead. On a single CPU, we decode $X$- and $Z$-check syndromes from rotated surface-code $X$-memory circuits at distances 13, 15 and 17. At a circuit noise rate of $p$ = 0.1%, both decoders averaged less than 1 $μ$s per round on one core at all three distances, fast enough to keep pace with a 1 MHz syndrome stream. With two decoder cores at distance 15, the mean delay from the scheduled final round to result delivery was below 8 $μ$s for both methods. Across 100 million 10,000-round trajectories at $p$ = 0.1% circuit noise, both decoders and a full-graph reference using the same engine agreed on every logical bit and matching weight.</description>
+    </item>
+    <item>
+      <title>Asymptotically optimal regret in stochastic bandits via log-optimal asymptotic e-values</title>
+      <link>http://arxiv.org/abs/2612.15875v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.15875v1</guid>
+      <pubDate>Wed, 09 Dec 2026 22:45:09 +0000</pubDate>
+      <description>The Burnetas--Katehakis lower bound on expected regret in a stochastic bandit problem requires every consistent bandit policy to pull an inferior arm $i$ at least $(\log T)/I_i$ times to first order in expectation. Here $I_i$ is the infimum of the Kullback--Leibler divergence from the law of $i$ to a law that would make it strictly best (assumed nonzero). We prove that a single anytime policy matches this bound on every instance if and only if there exists a two-arm asymptotic e-process (or e-value) that can accumulate log evidence at the optimal rate. This result gives us a reason to study asymptotic e-processes (and e-values), a concept only recently introduced by Chugg et al.\ (2026) (and Ignatiadis et al.\ (2024)). We show that for i.i.d.\ testing at a fixed alternative $Q$, the supremal growth rate of any e-process (and e-value) under (pointwise strongly) asymptotic validity is $\inf_{P\in\mathcal P}D(Q\Vert P)$, which is in general larger than the nonasymptotic rate, though the supremum can be unattainable. For unknown alternatives, we precisely characterize when a single e-process (or e-value) attains these rates despite not knowing the alternative. This gives us a complete characterization of when there exists a stochastic bandit policy that can achieve the information-theoretic lower bound.</description>
+    </item>
+    <item>
       <title>A Group Entropy for Factorially Growing Systems via the Inverse of the Gamma Function</title>
       <link>http://arxiv.org/abs/2612.15356v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.15356v1</guid>
@@ -31,6 +73,13 @@
       <guid isPermaLink="true">http://arxiv.org/abs/2612.14817v1</guid>
       <pubDate>Wed, 09 Dec 2026 11:36:33 +0000</pubDate>
       <description>Joint source-channel coding (JSCC)is a key technique of semantic communications. This paper proposes SRNLJSCC. Structurally, self-referential nested learning (SRNL) is adopted as the sequence operator, and the encoder and decoder are built from SRNL-CA blocks (SRNL with channel adaptation) in a multi-stage structure whose resolution decreases stage by stage. The operator takes matrix memories as its state, and the key, value, update step size and retention factor are each generated from its own memory, so that the stored content and the rule that updates it evolve together. For channel adaptation, an additive memory injection of channel state information (CSI-AMI) is proposed: the channel state information is written into the entry of every chunk of the matrix memories with learnable coefficients; the channel condition thus reaches the key, value and readout through the generation path of the operator itself, and no adaptation module has to be added. The decay rate across chunks is analyzed, and the refresh interval of the channel state information writes is determined from it. Experiments on CelebA show that, under the same channel bandwidth ratio, SRNLJSCC attains higher peak signal-to-noise ratio (PSNR) and multi-scale structural similarity (MSSSIM) than MambaJSCC, whose sequence operator is a generalized state space model, and than SwinJSCC with adaptive modules over the 1--20 dB test range, while its learned perceptual image patch similarity (LPIPS) is comparable to the former and better than the latter; at 20 dB the PSNR gain over MambaJSCC is $0.71$ dB, and the number of parameters is $71\%$ of that of SwinJSCC w/ SA.</description>
+    </item>
+    <item>
+      <title>Removing the condition $3\nmid m$ from bivariate APN families</title>
+      <link>http://arxiv.org/abs/2612.15617v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.15617v1</guid>
+      <pubDate>Wed, 09 Dec 2026 10:30:11 +0000</pubDate>
+      <description>Several infinite families of quadratic APN functions on $\mathbb F_{2^{2m}}$, written in bivariate form, require the condition $3\nmid m$. This restriction comes from the order-three matrix associated with the polynomial $x^{q+1}+xy^q+y^{q+1}$. Following an idea of Calderini, Li and Villa, we replace this polynomial by $x^{q+1}+xy^q+αy^{q+1}$, where $x^{q+1}+x+α$ has no root in $\mathbb F_{2^m}$, and determine suitable second components. We prove that the resulting extension of G{ö}lo{ğ}lu's family $\mathcal F_2$ is APN for every odd $m$, including $3\mid m$, and that it is linearly equivalent to case i) of the relative-trace family of Zheng, Kan, Li, Peng and Tang. We show that every member is $3$-to-$1$ and hence has the classical Walsh spectrum, that the parameter $α$ does not affect the CCZ-class, and that for odd $m\ge5$ the family contains exactly $\varphi(m)/2$ CCZ-inequivalent functions. The last result confirms, for case i), a conjecture of Zheng et al. We also extend the switching family $F_1$ of Helleseth, Ichanska and Kaleyski to all $m$, odd or even, and the switching-type families $\ mathcal G_0,\ mathcal G_1$, whose APN property was proved by Shi, Qu and Li, to all odd $m$, in both cases including $3\mid m$. The proofs rely on a matrix approach based on twisted conjugacy. Finally, for $m=9$, ortho-derivative differential spectra show that the extensions of the switching families give three APN functions on $\mathbb F_2^{18}$ that are pairwise CCZ-inequivalent and inequivalent to all known infinite families defined in this dimension.</description>
     </item>
     <item>
       <title>On Strong Data Processing Coefficients for Jeffreys-Rényi Divergences</title>
@@ -6954,55 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2601.15303</guid>
       <pubDate>Sat, 10 Jan 2026 00:00:00 -0000</pubDate>
       <description>Platform giants in China have operated with persistently compressed margins in highly concentrated markets for much of the past decade, despite market shares exceeding 60\% in core segments. Standard theory predicts otherwise: either the weaker firm exits, or survivors raise prices to monopoly levels. We argue the puzzle dissolves once firms are viewed as ecosystem optimizers rather than single-market profit maximizers. We develop a dynamic game in which a firm's willingness to subsidize depends on the spillover value its users generate in adjacent markets -- what we call \textit{ecosystem complementarity}. When this complementarity is strong enough, perpetual below-cost pricing emerges as the unique stable equilibrium. The result is not predation in the classical sense; there is no recoupment phase. It is a permanent state of subsidized competition, rational for each firm individually but potentially inefficient in aggregate. We characterize the equilibrium, establish its dynamic stability, and show that welfare losses compound over time as capital flows into subsidy wars rather than innovation. The model's predictions are consistent with observed patterns in Chinese platform markets and suggest that effective antitrust intervention should target cross-market capital flows rather than prices.</description>
-    </item>
-    <item>
-      <title>Error correction methods based on two-faced processes</title>
-      <link>https://arxiv.org/abs/2601.06447</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2601.06447</guid>
-      <pubDate>Sat, 10 Jan 2026 00:00:00 -0000</pubDate>
-      <description>A new approach to the problem of error correction in communication channels is proposed, in which the input sequence is transformed in such a way that the interdependence of symbols is significantly increased. Then, after the sequence is transmitted over the channel, this property is used for error correction so that the remaining error rate is significantly reduced. The complexity of encoding and decoding is linear.</description>
-    </item>
-    <item>
-      <title>Characterizing Agent-Based Model Dynamics via $ε$-Machines and Kolmogorov-Style Complexity</title>
-      <link>https://arxiv.org/abs/2510.12729</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2510.12729</guid>
-      <pubDate>Sat, 10 Jan 2026 00:00:00 -0000</pubDate>
-      <description>We propose a two-level information-theoretic framework for characterizing the informational organization of Agent-Based Model (ABM) dynamics within the broader paradigm of Complex Adaptive Systems (CAS). At the macro level, a pooled $\varepsilon$-machine is reconstructed as a reference model summarizing the system-wide informational regime. At the micro level, $\varepsilon$-machines are reconstructed for each caregiver--elder dyad and variable, complemented by algorithm-agnostic Kolmogorov-style measures, including normalized LZ78 complexity and bits per symbol from lossless compression. The resulting feature set, $\{h_μ, C_μ, E, \mathrm{LZ78}, \mathrm{bps}\}$, enables distributional analysis, stratified comparisons, and unsupervised clustering across agents and scenarios. Empirical results show that coupling $\varepsilon$-machines with compression diagnostics yields a coherent picture of where predictive information resides in the caregiving ABM. Global reconstructions provide a memoryless baseline ($L{=}0$ under coarse symbolizations), whereas per-dyad models reveal localized structure, particularly for walkability under ordinal encodings ($m{=}3$). Compression metrics corroborate these patterns: dictionary compressors agree on algorithmic redundancy, while normalized LZ78 captures statistical novelty. Socioeconomic variables display cross-sectional heterogeneity and near-memoryless dynamics, whereas spatial interaction induces bounded temporal memory and recurrent regimes. The framework thus distinguishes semantic organization (predictive causation and memory) from syntactic simplicity (description length) and clarifies how emergence manifests at different system layers. It is demonstrated on a caregiver--elder case study with dyad-level $\varepsilon$-machine reconstructions and compression-based diagnostics.</description>
-    </item>
-    <item>
-      <title>Refinements of Jensen's Inequality for Twice-Differentiable Convex Functions with Bounded Hessian</title>
-      <link>https://arxiv.org/abs/2601.05030</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2601.05030</guid>
-      <pubDate>Thu, 08 Jan 2026 00:00:00 -0000</pubDate>
-      <description>Jensen's inequality, attributed to Johan Jensen -- a Danish mathematician and engineer noted for his contributions to the theory of functions -- is a ubiquitous result in convex analysis, providing a fundamental lower bound for the expectation of a convex function. In this paper, we establish rigorous refinements of this inequality specifically for twice-differentiable functions with bounded Hessians. By utilizing Taylor expansions with integral remainders, we tried to bridge the gap between classical variance-based bounds and higher-precision estimates. We also discover explicit error terms governed by Gruss-type inequalities, allowing for the incorporation of skewness and kurtosis into the bound. Using these new theoretical tools, we improve upon existing estimates for the Shannon entropy of continuous distributions and the ergodic capacity of Rayleigh fading channels, demonstrating the practical efficacy of our refinements.</description>
-    </item>
-    <item>
-      <title>Why Does Stochastic Gradient Descent Slow Down in Low-Precision Training?</title>
-      <link>https://arxiv.org/abs/2508.07142</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2508.07142</guid>
-      <pubDate>Thu, 08 Jan 2026 00:00:00 -0000</pubDate>
-      <description>Low-precision training has become crucial for reducing the computational and memory costs of large-scale deep learning. However, quantizing gradients introduces magnitude shrinkage, which can change how stochastic gradient descent (SGD) converges. In this study, we explore SGD convergence under a gradient shrinkage model, where each stochastic gradient is scaled by a factor \( q_k \in (0,1] \). We show that this shrinkage affect the usual stepsize \( μ_k \) with an effective stepsize \( μ_k q_k \), slowing convergence when \( q_{\min} &lt; 1 \). With typical smoothness and bounded-variance assumptions, we prove that low-precision SGD still converges, but at a slower pace set by \( q_{\min} \), and with a higher steady error level due to quantization effects. We analyze theoretically how lower numerical precision slows training by treating it as gradient shrinkage within the standard SGD convergence setup.</description>
-    </item>
-    <item>
-      <title>The strong topological Rokhlin property and Medvedev degrees of SFTs</title>
-      <link>https://arxiv.org/abs/2601.03501</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2601.03501</guid>
-      <pubDate>Wed, 07 Jan 2026 00:00:00 -0000</pubDate>
-      <description>We prove that if a recursively presented group admits a (nonempty) subshift of finite type with nonzero Medvedev degree then it fails to have the strong topological Rokhlin property. This result simplifies a known criterion and provides new examples of recursively presented groups without this property.</description>
-    </item>
-    <item>
-      <title>Short-time Fourier Transform-based Signal Recovery for Modulo Analog-to-Digital Converters</title>
-      <link>https://arxiv.org/abs/2410.18757</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2410.18757</guid>
-      <pubDate>Wed, 07 Jan 2026 00:00:00 -0000</pubDate>
-      <description>This study introduces a short-time Fourier transform-based method for reconstructing signals encoded using modulo analog-to-digital converters with 1-bit folding information. In contrast to existing Fourier-based reconstruction approaches that require complete access to the entire observation, the proposed technique performs reconstruction over short, overlapping segments, enabling significantly lower latency while preserving the recovery accuracy. We also address the spectral leakage introduced by the windowing operation by selecting window parameters that balance the leakage suppression and the computational complexity of the algorithm. In addition, we establish conditions under which the correct unfolding of the modulo samples is guaranteed, leading to a reconstruction error determined solely by the quantization noise at the output. The numerical results demonstrate that the proposed method enables modulo analog-to-digital converters to surpass the mean squared error performance of conventional analog-to-digital converters. Furthermore, the proposed recovery method offers improved reconstruction performance compared with higher-order difference-based recovery, particularly in low-resolution and low-sampling rate regimes.</description>
-    </item>
-    <item>
-      <title>Worst-case optimal adaptive alphabetic prefix-free coding</title>
-      <link>https://arxiv.org/abs/2109.02997</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2109.02997</guid>
-      <pubDate>Wed, 07 Jan 2026 00:00:00 -0000</pubDate>
-      <description>We give the first algorithm for adaptive alphabetic prefix-free coding that is worst-case optimal in terms of time and compression when $σ\in o \left( \frac{n^{1 / 2}}{\log n} \right)$, where $σ$ is the size of the alphabet and $n$ is the length of the input.</description>
     </item>
   </channel>
 </rss>

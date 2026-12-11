@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design</title>
+      <link>http://arxiv.org/abs/2612.16837v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.16837v1</guid>
+      <pubDate>Thu, 10 Dec 2026 14:33:41 +0000</pubDate>
+      <description>Large language models made it possible to design metaheuristics automatically. These automated algorithm design methods use these language models as a black-box variation operator. Unlike classical evolutionary operators, we do not know what information it uses or how to control it. In this work, we open this operator with mechanistic interpretability, reading and editing the model's activations while it generates optimization heuristics. We investigate what it knows, what it listens to and how to control it. We can read from the model's state of the code it writes, if a generated algorithm will crash or not (AUROC 0.85) and this transfers to an unseen problem. We also show that the models do not act on the score of a single parent, they mostly follow the parent code and the error trace in the prompt. Finally, we propose to steer the language model mechanistically to generate either more exploration or exploitation focused algorithms. Steering towards exploitation narrows the design space and lowers performance on MA-BBOB (-0.19 AOCC), while exploring after an unsteered start improves it. Which steering strength and direction help depends on the problem. Steering gives us a continuous parameter to control next to the prompt and the temperature.</description>
+    </item>
+    <item>
+      <title>Ask Before You Guess: Using Belief Rule Bases of Expert Knowledge to Warm Start EMO</title>
+      <link>http://arxiv.org/abs/2612.16759v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.16759v1</guid>
+      <pubDate>Thu, 10 Dec 2026 13:35:54 +0000</pubDate>
+      <description>Evolutionary multiobjective optimization (EMO) methods often start from a random population, assuming minimal prior knowledge on the problem being solved. However, in some cases, an expert with rich knowledge on the problem is available. For instance, an engineer who modeled the problem knows from past attempts which way each variable pushes each output, which designs fail, and what to change first when they do. We propose a semi-structured interview that can be used to elicit this knowledge from an engineer. The answers are then turned into a belief rule base that carries the information as beliefs with explicit ignorance. The rule base then warm starts an EMO method by walking an initial population to a promising region in the search space without any evaluations of the problem being solved. We validate the warm start with a simulated engineer answering the interview. Assuming a limited evaluation budget, we show the warm start provides a significant search boost on most of the twelve engineering problems we consider across three EMO methods. After an EMO method is done, the same rule base also reads the final population back to the engineer. The read shows the engineer, in the vocabulary they gave during the interview, whether their knowledge matches the found non-dominated solutions, where it differs, and where it provides new information the engineer never stated. This information could be used to validate the optimization model and find defects that have been overlooked.</description>
+    </item>
+    <item>
+      <title>What Is a Domain Theory Worth? Data Efficiency of Rule-Compiled Networks Trained by Abductive Local Credit</title>
+      <link>http://arxiv.org/abs/2612.16069v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.16069v1</guid>
+      <pubDate>Thu, 10 Dec 2026 03:56:45 +0000</pubDate>
+      <description>Many problems come with expert rules but few labelled examples. We ask what such rules are worth to a neural network, measured in data, parameters and computation. Rules written as AND/OR/m-of-n theories are compiled into a network whose units carry a learned certainty and a possibly non-monotone verdict. The network is trained by abductive local credit: the repair logic of symbolic theory revision assigns targets to its rule units, example by example, and each unit learns toward its target with a local delta rule. No gradient is propagated during training; the feedback weights are initialised once with a single backward pass over at most 64 examples. In ten preregistered studies and a preregistered re-analysis, on promoters, splice junctions, tic-tac-toe, the MONK problems and three UCI domain theories held out from the method's development, we separate what supplying the theory is worth from what the training adds. The rule-compiled network crossed the 80, 85 and 90% accuracy thresholds first in significantly more splits in all 18 comparisons with models trained only on data, with 1.3 to 10 times fewer labelled examples (median 5), but at 10 to 20 examples the theory itself contributes substantially: on three of five domains the theory alone beat every trained model. On the same compiled network, local credit was 7.3 points more accurate than tuned backpropagation on splice with 20 examples and 12.7 points with corrupted antecedents; tuned backpropagation was more accurate on two low-data MONK conditions. The advantage narrows as training sets grow. Stopping once the training predictions stabilise cuts computation up to tenfold. All comparisons resample fixed benchmarks; with a test corrected for the overlap between splits, none of seven selected accuracy contrasts was significant, so they describe these benchmarks rather than new samples.</description>
+    </item>
+    <item>
       <title>CMA-MAPPO: Integrating Covariance Matrix Adaptation Evolution Strategy with Multi-Agent Proximal Policy Optimization for enhanced exploration in sparse-reward environments</title>
       <link>http://arxiv.org/abs/2612.14101v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.14101v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2201.09132</guid>
       <pubDate>Sat, 22 Jan 2022 00:00:00 -0000</pubDate>
       <description>X-ray computed tomographic infrastructures are medical imaging modalities that rely on the acquisition of rays crossing examined objects while measuring their intensity decrease. Physical measurements are post-processed by mathematical reconstruction algorithms that may offer weaker or top-notch consistency guarantees on the computed volumetric field. Superior results are provided on the account of an abundance of low-noise measurements being supplied. Nonetheless, such a scanning process would expose the examined body to an undesirably large-intensity and long-lasting ionising radiation, imposing severe health risks. One main objective of the ongoing research is the reduction of the number of projections while keeping the quality performance stable. Due to the under-sampling, the noise occurring inherently because of photon-electron interactions is now supplemented by reconstruction artifacts. Recently, deep learning methods, especially fully convolutional networks have been extensively investigated and proven to be efficient in filtering such deviations. In this report algorithms are presented that take as input a slice of a low-quality reconstruction of the volume in question and aim to map it to the reconstruction that is considered ideal, the ground truth. Above that, the first system comprises two additional elements: firstly, it ensures the consistency with the measured sinogram, secondly it adheres to constraints proposed in classical compressive sampling theory. The second one, inspired by classical ways of solving the inverse problem of reconstruction, takes an iterative approach to regularise the hypothesis in the direction of the correct result.</description>
-    </item>
-    <item>
-      <title>Cross-Domain Few-Shot Graph Classification</title>
-      <link>https://arxiv.org/abs/2201.08265</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2201.08265</guid>
-      <pubDate>Thu, 20 Jan 2022 00:00:00 -0000</pubDate>
-      <description>We study the problem of few-shot graph classification across domains with nonequivalent feature spaces by introducing three new cross-domain benchmarks constructed from publicly available datasets. We also propose an attention-based graph encoder that uses three congruent views of graphs, one contextual and two topological views, to learn representations of task-specific information for fast adaptation, and task-agnostic information for knowledge transfer. We run exhaustive experiments to evaluate the performance of contrastive and meta-learning strategies. We show that when coupled with metric-based meta-learning frameworks, the proposed encoder achieves the best average meta-test classification accuracy across all benchmarks. The source code and data will be released here: https://github.com/kavehhassani/metagrl</description>
-    </item>
-    <item>
-      <title>Reinforcement Learning Textbook</title>
-      <link>https://arxiv.org/abs/2201.09746</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2201.09746</guid>
-      <pubDate>Wed, 19 Jan 2022 00:00:00 -0000</pubDate>
-      <description>This textbook covers principles behind main modern deep reinforcement learning algorithms that achieved breakthrough results in many domains from game AI to robotics. All required theory is explained with proofs using unified notation and emphasize on the differences between different types of algorithms and the reasons why they are constructed the way they are.</description>
-    </item>
-    <item>
-      <title>Temporal Computer Organization</title>
-      <link>https://arxiv.org/abs/2201.07742</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2201.07742</guid>
-      <pubDate>Wed, 19 Jan 2022 00:00:00 -0000</pubDate>
-      <description>This document is focused on computing systems implemented in technologies that communicate and compute with temporal transients. Although described in general terms, implementations of spiking neural networks are of primary interest. As background, an algebra for constructing temporal networks is summarized. Then, a system organization consisting of synchronized segments is described. The segments are feedforward internally with feedback between segments. A synchronizing clock resets network segments at the end of each computation step or cycle. In its basic form, the synchronizing clock merely performs a reset function. In the context of neural networks, this satisfies biological plausibility. However, functional completeness is restricted. This restriction is removed by allowing use of the synchronizing clock as an additional function input that acts as a temporal reference value.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>QuadGlyph-JEPA: Visual Market Encodings, Matched Pretraining Controls, and an Empirical Test of Target Alignment on Listed Equities</title>
+      <link>http://arxiv.org/abs/2612.16795v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.16795v1</guid>
+      <pubDate>Thu, 10 Dec 2026 13:57:15 +0000</pubDate>
+      <description>Near a trailing price high, a stock may be absorbing supply ahead of a sustained breakout or forming a thin-liquidity bull trap, and scalar indicators often score the two alike. Joint-embedding predictive architectures (JEPAs) promise to separate such regimes, but whether their context-target alignment adds predictive value in equity markets has not been isolated under controlled conditions. We study QuadGlyph-JEPA, a patch-mixer encoder pretrained to predict the embedding of one quadrant of a deterministic four-quadrant market image from the other three. Six arms share architecture, epoch budget, 25 numerical features, and seeds, and differ only in the pretraining signal: the example's own target, a shuffled target, the minibatch-mean target, variance-covariance regularization alone, supervised training alone, or a numerical-feature model. Each arm drives a self-financing portfolio on 100 listed U.S. equities from September 2024 to December 2026, with an external panel of 30 non-U.S. ADRs. The numerical model earns the highest primary-panel return among the arms (+22.6%, Sharpe 0.88), though equal-weight buy-and-hold earns more (+30.4%). The aligned JEPA earns +3.0%, trails the shuffled control (95% block-bootstrap interval for the difference [-15.9%, -0.3%]), and ranks at the 15th percentile of random entry. Its learned predictor does not beat a constant training-mean target on held-out data. A pre-registered test excludes an alignment gain of 0.020 ROC-AUC on all three panels, while a planted-signal simulation with the same loss weights recovers a +0.036 ROC-AUC alignment benefit that shrinks as numerical features become redundant. On daily listed-equity data, example-level target pairing adds no detectable value.</description>
+    </item>
+    <item>
       <title>Market-Merit-Preserving Control Selection for AC Optimal Power Flow Using Explainable and Physics-Informed Graph Neural Networks</title>
       <link>http://arxiv.org/abs/2612.14794v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.14794v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/0911.3125</guid>
       <pubDate>Sun, 22 Nov 2009 00:00:00 -0000</pubDate>
       <description>The data describing a process of echo-image formation in bottlenose dolphin sonar perception were accumulated in our experimental explorations. These data were formalized mathematically and used in the computational model, comparative testing of which in echo-discrimination tasks revealed no less capabilities then those of bottlenose dolphins.</description>
-    </item>
-    <item>
-      <title>Global communications in multiprocessor simulations of flames</title>
-      <link>https://arxiv.org/abs/0911.2889</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/0911.2889</guid>
-      <pubDate>Sun, 15 Nov 2009 00:00:00 -0000</pubDate>
-      <description>In this paper we investigate performance of global communications in a particular parallel code. The code simulates dynamics of expansion of premixed spherical flames using an asymptotic model of Sivashinsky type and a spectral numerical algorithm. As a result, the code heavily relies on global all-to-all interprocessor communications implementing transposition of the distributed data array in which numerical solution to the problem is stored. This global data interdependence makes interprocessor connectivity of the HPC system as important as the floating-point power of the processors of which the system is built. Our experiments show that efficient numerical simulation of this particular model, with global data interdependence, on modern HPC systems is possible. Prospects of performance of more sophisticated models of flame dynamics are analysed as well.</description>
     </item>
   </channel>
 </rss>

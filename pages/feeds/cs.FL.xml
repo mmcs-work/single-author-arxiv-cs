@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Structure, Complexity, and Sharp Boundaries of Meta-Automatic and Meta-Regular Sequences</title>
+      <link>http://arxiv.org/abs/2612.17056v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17056v1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:34:01 +0000</pubDate>
+      <description>Self-referential divide-and-conquer sequences look up earlier terms at indices shifted by their own values. Over a finite alphabet, any such base-$q$ recurrence of finite nesting depth collapses to an ordinary $q$-automatic sequence whenever every nested call shrinks the index by a factor of at least $q$; the same collapse holds for unbounded integer recurrences driven by linear modulo-$m$ feedback ($m \geq 2$), giving $k$-regularity. When power scaling or this strict index contraction fails, explicit counterexamples break $b$-automaticity and $b$-regularity for every base $b \geq 2$, whereas within the contractive class we find exact factor complexity formulas for the balanced families $\mathcal{M}_1$ and $\mathcal{M}_2^{(m)}$, the rank law $\operatorname{rank}_2(a_m) = 2ψ(m)$, and exact joint spectral radii for branching mod-$2$ Stern sequences.</description>
+    </item>
+    <item>
       <title>Unsafe Higher-Order Recursion Schemes Can Generate Non-Context-Sensitive Word Languages</title>
       <link>http://arxiv.org/abs/2612.15314v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.15314v1</guid>
@@ -24,6 +31,13 @@
       <guid isPermaLink="true">http://arxiv.org/abs/2612.13417v1</guid>
       <pubDate>Tue, 08 Dec 2026 15:57:37 +0000</pubDate>
       <description>For any two distinct binary words of length $n$ we construct a deterministic finite automaton with $O(n^{1/4}\log^8 n)$ states that accepts exactly one of them. This improves the polynomial exponent from $1/3$ to $1/4$. Chase records the occurrences of a short binary word and separates the inputs by a power moment of the occurrence times. We apply this idea twice. The occurrences form a stream of reports, and we look for a second pattern in that stream. The two levels of spacing reduce the size of the clock that the moment argument needs. The second pattern can span up to $2\lceil n^{1/4}\rceil$ reports. We use short counter programs to select a trace of $O(\log^3 n)$ reports whose timed matches still have different counts on the two inputs. Even when matches overlap, following one token through permutations of the scanner cells gives a tally that separates the inputs. The proof is formalized in Lean~4.</description>
+    </item>
+    <item>
+      <title>QUBO Formulations of Optimized Finite State Machine Sequences</title>
+      <link>http://arxiv.org/abs/2612.15594v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.15594v1</guid>
+      <pubDate>Mon, 07 Dec 2026 22:49:48 +0000</pubDate>
+      <description>We present a means of creating optimal state transition sequences as an ordered set of distinct actions. We expand our earlier work on cellular automata by considering the selection of operations on the state from multiple options, with examples presented for unconstrained operations on fixed-size states (Rubik's cube), constrained operations on fixed-size states (sliding tile puzzles), pattern matching replacement operations on variable-size states (automated proof generation), and multiple input, multiple output algorithm construction on variable-size states (the Minimum Circuit Size Problem).</description>
     </item>
     <item>
       <title>Universality of Unrestricted Cap Set Expressions</title>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1606.02975</guid>
       <pubDate>Fri, 23 Sep 2016 00:00:00 -0000</pubDate>
       <description>We introduce tree stack automata as a new class of automata with storage and identify a restricted form of tree stack automata that recognises exactly the multiple context-free languages.</description>
-    </item>
-    <item>
-      <title>Approximating the Maximum Number of Synchronizing States in Automata</title>
-      <link>https://arxiv.org/abs/1608.00889</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1608.00889</guid>
-      <pubDate>Sun, 18 Sep 2016 00:00:00 -0000</pubDate>
-      <description>We consider the problem {\sc Max Sync Set} of finding a maximum synchronizing set of states in a given automaton. We show that the decision version of this problem is PSPACE-complete and investigate the approximability of {\sc Max Sync Set} for binary and weakly acyclic automata (an automaton is called weakly acyclic if it contains no cycles other than self-loops). We prove that, assuming $P \ne NP$, for any $\varepsilon &gt; 0$, the {\sc Max Sync Set} problem cannot be approximated in polynomial time within a factor of $O(n^{1 - \varepsilon})$ for weakly acyclic $n$-state automata with alphabet of linear size, within a factor of $O(n^{\frac{1}{2} - \varepsilon})$ for binary $n$-state automata, and within a factor of $O(n^{\frac{1}{3} - \varepsilon})$ for binary weakly acyclic $n$-state automata. Finally, we prove that for unary automata the problem becomes solvable in polynomial time.</description>
-    </item>
-    <item>
-      <title>The Almost Equivalence by Asymptotic Probabilities for Regular Languages and Its Computational Complexities</title>
-      <link>https://arxiv.org/abs/1609.04101</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1609.04101</guid>
-      <pubDate>Wed, 14 Sep 2016 00:00:00 -0000</pubDate>
-      <description>We introduce p-equivalence by asymptotic probabilities, which is a weak almost-equivalence based on zero-one laws in finite model theory. In this paper, we consider the computational complexities of p-equivalence problems for regular languages and provide the following details. First, we give an robustness of p-equivalence and a logical characterization for p-equivalence. The characterization is useful to generate some algorithms for p-equivalence problems by coupling with standard results from descriptive complexity. Second, we give the computational complexities for the p-equivalence problems by the logical characterization. The computational complexities are the same as for the (fully) equivalence problems. Finally, we apply the proofs for p-equivalence to some generalized equivalences.</description>
     </item>
   </channel>
 </rss>

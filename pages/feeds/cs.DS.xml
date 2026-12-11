@@ -5,6 +5,34 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Exact Tverberg Partitions and Colorful Caratheodory in Polynomial Time</title>
+      <link>http://arxiv.org/abs/2612.17339v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17339v1</guid>
+      <pubDate>Thu, 10 Dec 2026 18:59:46 +0000</pubDate>
+      <description>For dimension d and a number r of at least two parts, Tverberg's theorem states that any (r-1)(d+1)+1 points admit a partition into those parts whose convex hulls intersect. We give a polynomial-time algorithm for finding such a partition for rational input, with both the dimension and the number of parts variable. The algorithm returns an exact rational point in the common intersection and exact convex coefficients certifying its membership in every part. Every returned answer is correct. A version with a fixed polynomial running-time bound succeeds with probability at least three quarters; independent repetition gives logarithmic dependence on the inverse failure probability, and repetition until success gives a Las Vegas algorithm with polynomial expected running time.</description>
+    </item>
+    <item>
+      <title>A Time-randomness Trade-off for Search on a Line</title>
+      <link>http://arxiv.org/abs/2612.17040v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17040v1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:25:28 +0000</pubDate>
+      <description>We study the classical problem of searching for a target at an unknown position on a line (the cow path problem) when the searcher has access to only a limited number of random bits. Without randomness the optimal competitive ratio is $9$, and with an unlimited supply of random bits it is $R^* =1+ r^* \approx 4.5911$, where $r^* \approx 3.5911$ is the unique solution of $\ln r=(1+r)/r$, $r&gt;1$. We show that with a single unbiased random bit the optimal competitive ratio is $4+2\sqrt2 \approx 6.8284$, and more generally that the optimal competitive ratio of an algorithm that uses $k$ unbiased random bits is exactly \[ f(k) = 1+\frac{2}{2^k}\,\min_{x&gt;1}\frac{x\,(x^{2^{k-1}}+1)}{x-1} = R^* (1+2^{-k})+O(4^{-k}). \] Thus every additional random bit asymptotically halves the distance to the optimal randomized competitive ratio, and $\log_2(R^* / δ)+O(1)$ random bits are necessary and sufficient to achieve a competitive ratio of $R^* +δ$. The upper bound is achieved by a geometric search that uses its random bits to choose one of $2^k$ equally spaced offsets; the lower bound is proved by a standard argument that reduces the problem to a linear recurrence inequality.</description>
+    </item>
+    <item>
+      <title>Tight Adjacency Labeling for Bounded-Degree Graphs</title>
+      <link>http://arxiv.org/abs/2612.16638v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.16638v1</guid>
+      <pubDate>Thu, 10 Dec 2026 12:21:04 +0000</pubDate>
+      <description>We show that the family $\mathcal{G}_D$ of $n$-vertex graphs of maximum degree at most $D$ admits adjacency labeling schemes matching the information-theoretic lower bound up to $O(\log n)$ bits for every $D$. This reduces the $O(\sqrt{D\log D}\log(n/D))$-bit overhead of Abrahamsen, Alstrup, Holm, Knudsen and Stöckel (ICALP 2017) to $O(\log n)$ bits across all growing degrees. We prove via Janson's version of Suen's correlation inequality that an Erdős-Rényi random graph $G(N,D/n)$ is induced-universal for $\mathcal{G}_D$ with high probability. For graphs whose large induced subgraphs have at most $2^n$ automorphisms, the overhead drops to $O(1)$ bits, while a disjoint union of $(D+1)$-cliques forces an $Ω(D)$ factor in $G(N,D/n)$. Finally, antipodal pairing on $\mathbb{Z}_n$ and deterministic discrepancy minimization embed $\mathcal{G}_D$ into the explicit cyclic universal graph of Abrahamsen et al. with $O(\sqrt{n}\log(n/D))$ bits of overhead in polynomial time.</description>
+    </item>
+    <item>
+      <title>Approximating optimal labelings for temporal connectivity in doubling and other graphs</title>
+      <link>http://arxiv.org/abs/2612.15766v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.15766v1</guid>
+      <pubDate>Wed, 09 Dec 2026 20:38:46 +0000</pubDate>
+      <description>A temporal graph is a graph in which each edge is assigned a set of discrete time labels, representing time points at which the edge can be used in a path. A temporal graph is temporally connected if there is a temporal path from every vertex to every other vertex. Minimum Aged Labeling (MAL) is the following problem: given a connected undirected graph $G$ and a age parameter $a$, what is the minimal number of time labels required in order to make $G$ temporally connected, such that the maximum time label is at most $a$? Minimum Labeling is the problem obtained by setting $a = \infty$. Carnevale et. al. (AAAI25) have shown that MAL is hard to approximate by a factor of $2^{\log^{1-δ}n}$ for any $δ\in (0,1)$ even for fixed diameter graphs when $a = diam(G)$. In this paper we generalize these problems to Weighted MAL (WMAL) and Weighted ML (WML), in which each edge is given a weight and the time it takes to traverse an edge depends on its weight. We give a $2$-approximation algorithm for WMAL on trees for any age parameter $a \geq diam(G)$, and use this algorithm to obtain a constant factor approximation for WMAL with $a \geq C diam(G)$ for any constant $C \in (1,2)$ in graphs with constant doubling dimension. In cycle graphs, we provide a constant factor approximation for MAL, and characterize the weight of the optimal solution. We also provide an exact algorithm for WML in cactus graphs, highlighting structural differences from the unweighted problem. This work was fully created by me personally, without any use of AI tools - I finished working on it long before AI became good at mathematical research, but it wasn't published. I choose to publish it now as it was written, without editing it or expanding it using AI, since it was the first research project I did by myself, and it is a remnant of a vanishing academic era which I deeply miss.</description>
+    </item>
+    <item>
       <title>A Constant-Competitive Algorithm for Online Metric Matching on the Line with $o(\log n)$ Amortized Recourse</title>
       <link>http://arxiv.org/abs/2612.15455v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.15455v1</guid>
@@ -6975,34 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2402.13139</guid>
       <pubDate>Fri, 07 Nov 2025 00:00:00 -0000</pubDate>
       <description>Given a dynamic graph $G$ with $n$ vertices and $m$ edges subject to insertion an deletions of edges, we show how to maintain a $(1+\varepsilon)Δ$-edge-colouring of $G$ without the use of randomisation. More specifically, we show a deterministic dynamic algorithm with an amortised update time of $2^{\tilde{O}_{\log \varepsilon^{-1}}(\sqrt{\log n})}$ using $(1+\varepsilon)Δ$ colours. If $\varepsilon^{-1} \in 2^{O(\log^{0.49} n)}$, then our update time is sub-polynomial in $n$. While there exists randomised algorithms maintaining colourings with the same number of colours [Christiansen STOC'23, Duan, He, Zhang SODA'19, Bhattacarya, Costa, Panski, Solomon SODA'24] in polylogarithmic and even constant update time, this is the first deterministic algorithm to go below the greedy threshold of $2Δ-1$ colours for all input graphs. On the way to our main result, we show how to dynamically maintain a shallow hierarchy of degree-splitters with both recourse and update time in $n^{o(1)}$. We believe that this algorithm might be of independent interest.</description>
-    </item>
-    <item>
-      <title>A General Metric-Space Formulation of the Time Warp Edit Distance (TWED)</title>
-      <link>https://arxiv.org/abs/2601.05263</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2601.05263</guid>
-      <pubDate>Thu, 06 Nov 2025 00:00:00 -0000</pubDate>
-      <description>This short technical note presents a formal generalization of the Time Warp Edit Distance (TWED) proposed by Marteau (2009) to arbitrary metric spaces. By viewing both the observation and temporal domains as metric spaces $(X, d)$ and $(T, Δ)$, we define a Generalized TWED (GTWED) that remains a true metric under mild assumptions. We provide self-contained proofs of its metric properties and show that the classical TWED is recovered as a special case when $X = \mathbb{R}^d$, $T \subset \mathbb{R}$, and $g(x) = x$. This note focuses on the theoretical structure of GTWED and its implications for extending elastic distances beyond time series, which enables the use of TWED-like metrics on sequences over arbitrary domains such as symbolic data, manifolds, or embeddings.</description>
-    </item>
-    <item>
-      <title>Improved Bounds with a Simple Algorithm for Edge Estimation for Graphs of Unknown Size</title>
-      <link>https://arxiv.org/abs/2511.03650</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.03650</guid>
-      <pubDate>Wed, 05 Nov 2025 00:00:00 -0000</pubDate>
-      <description>We propose a randomized algorithm with query access that given a graph $G$ with arboricity $α$, and average degree $d$, makes $\widetilde{O}\left(\fracα{\varepsilon^2d}\right)$ \texttt{Degree} and $\widetilde{O}\left(\frac{1}{\varepsilon^2}\right)$ \texttt{Random Edge} queries to obtain an estimate $\widehat{d}$ satisfying $\widehat{d} \in (1\pm\varepsilon)d$. This improves the $\widetilde{O}_{\varepsilon,\log n}\left(\sqrt{\frac{n}{d}}\right)$ query algorithm of [Beretta et al., SODA 2026] that has access to \texttt{Degree}, \texttt{Neighbour}, and \texttt{Random Edge} queries. Our algorithm does not require any graph parameter as input, not even the size of the vertex set, and attains both simplicity and practicality through a new estimation technique. We complement our upper bounds with a lower bound that shows for all valid $n,d$, and $α$, any algorithm that has access to \texttt{Degree}, \texttt{Neighbour}, and \texttt{Random Edge} queries, must make at least $Ω\left(\min\left(d,\fracα{d}\right)\right)$ queries to obtain a $(1\pm\varepsilon)$-multiplicative estimate of $d$, even with the knowledge of $n$ and $α$. We also show that even with \texttt{Pair} and \texttt{FullNbr} queries, an algorithm must make $Ω\left(\min\left(d,\fracα{d}\right)\right)$ queries to obtain a $(1\pm\varepsilon)$-multiplicative estimate of $d$. Our work addresses both the questions raised by the work of [Beretta et al., SODA 2026].</description>
-    </item>
-    <item>
-      <title>Attractors Is All You Need: Parity Games In Polynomial Time</title>
-      <link>https://arxiv.org/abs/2511.03752</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.03752</guid>
-      <pubDate>Tue, 04 Nov 2025 00:00:00 -0000</pubDate>
-      <description>This paper provides a polynomial-time algorithm for solving parity games that runs in $\mathcal{O}(n^{2}\cdot(n + m))$ time-ending a search that has taken decades. Unlike previous attractor-based algorithms, the presented algorithm only removes regions with a determined winner. The paper introduces a new type of attractor that can guarantee finding the minimal dominion of a parity game. The attractor runs in polynomial time and can peel the graph empty.</description>
-    </item>
-    <item>
-      <title>A Simple and Fast $(3+\varepsilon)$-approximation for Constrained Correlation Clustering</title>
-      <link>https://arxiv.org/abs/2511.02705</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.02705</guid>
-      <pubDate>Tue, 04 Nov 2025 00:00:00 -0000</pubDate>
-      <description>In Constrained Correlation Clustering, the goal is to cluster a complete signed graph in a way that minimizes the number of negative edges inside clusters plus the number of positive edges between clusters, while respecting hard constraints on how to cluster certain friendly or hostile node pairs. Fischer et al. [FKKT25a] recently developed a $\tilde{O}(n^3)$-time 16-approximation algorithm for this problem. We settle an open question posed by these authors by designing an algorithm that is equally fast but brings the approximation factor down to $(3+\varepsilon)$ for arbitrary constant $\varepsilon &gt; 0$. Although several new algorithmic steps are needed to obtain our improved approximation, our approach maintains many advantages in terms of simplicity. In particular, it relies mainly on rounding a (new) covering linear program, which can be approximated quickly and combinatorially. Furthermore, the rounding step amounts to applying the very familiar Pivot algorithm to an auxiliary graph. Finally, we develop much simpler algorithms for instances that involve only friendly or only hostile constraints.</description>
     </item>
   </channel>
 </rss>
