@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Satisfiability of Depth-One HyperLTL</title>
+      <link>http://arxiv.org/abs/2612.18053v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.18053v1</guid>
+      <pubDate>Fri, 11 Dec 2026 06:48:53 +0000</pubDate>
+      <description>HyperLTL extends linear temporal logic with quantifiers over traces, and it can express information-flow policies and other properties that relate several executions of a system. A model of a HyperLTL sentence is a set of traces that satisfies it. It is undecidable whether a given sentence has a model, and it is also undecidable whether some finite-state system satisfies it. Mascle and Zimmermann therefore studied depth-one sentences, which use only the temporal operators F and G and do not nest them. They left two questions open. Is finite-state satisfiability decidable for depth-one sentences? How hard is satisfiability with a single universal quantifier, which they proved decidable? We answer both questions. Finite-state satisfiability is undecidable, even for sentences of the form $\forall x \forall y \exists z. ψ$ that are known to have a model. Satisfiability with a single universal quantifier is 2EXPTIME-complete. It is already 2EXPTIME-hard for the prefix $\forall\exists\exists$, and it is EXPSPACE-complete for the prefix $\forall\exists$. We also determine the complexity of satisfiability by arbitrary and by finite sets of traces for every fixed quantifier prefix. The set of traces of a finite-state system is closed, that is, it contains every trace whose finite prefixes all occur in the set. To prove undecidability, we construct sentences that have a closed model only if a given two-counter machine halts. We show that, over all closed sets, satisfiability of depth-one sentences is equivalent to truth in second-order arithmetic. If such traces may be missing, depth-one sentences behave like first-order logic. For this case, we give a sound and complete finitary proof system and prove that satisfiability is $Π^0_1$-complete.</description>
+    </item>
+    <item>
+      <title>A polynomial bound on Shelah 2-rank</title>
+      <link>http://arxiv.org/abs/2612.17912v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17912v1</guid>
+      <pubDate>Fri, 11 Dec 2026 03:11:09 +0000</pubDate>
+      <description>We prove Littlestone dimension (i.e. the Shelah 2-rank) is bounded polynomially by threshold dimension (i.e. the maximum length of an order property). Specifically, if a bipartite graph $G$ has threshold dimension less than $k$, then its Littlestone dimension is at most $O(k^6)$. Put another way, if $G$ is $k$-stable then the Shelah 2-rank is at most $O(k^6)$. This improves on the previously known bound of $O(2^k)$, published by Hodges in 1981.</description>
+    </item>
+    <item>
       <title>Two-Element Extension Dichotomy for Conway-Guy Tails and a Machine-Checked Classification for n = 11</title>
       <link>http://arxiv.org/abs/2612.17291v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.17291v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2508.00003</guid>
       <pubDate>Wed, 02 Jul 2025 00:00:00 -0000</pubDate>
       <description>This report proposes a formal specification for organising all buildings, streets and administrative areas in the world into a hierarchical space-partitioning tree using data from OpenStreetMap. This hierarchical structure is encoded into a bigraph, serving as a digital twin of the world and capturing complete street connectivity. It presents a tool implemented in OCaml (source code at https://github.com/royangkr/bigraph-of-the-world ) that constructs bigraphs for regions from any part of the world. In addition, it contributes algorithmic improvements to open-source bigraph-building tools that enable them to efficiently construct and transform extremely large bigraphs, achieving up to a 97x speedup among other gains.</description>
-    </item>
-    <item>
-      <title>The Boolean Solution Problem from the Perspective of Predicate Logic -- Extended Version</title>
-      <link>https://arxiv.org/abs/1706.08329</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1706.08329</guid>
-      <pubDate>Wed, 02 Jul 2025 00:00:00 -0000</pubDate>
-      <description>Finding solution values for unknowns in Boolean equations was a principal reasoning mode in the Algebra of Logic of the 19th century. Schröder investigated it as Auflösungsproblem (solution problem). It is closely related to the modern notion of Boolean unification. Today it is commonly presented in an algebraic setting, but seems potentially useful also in knowledge representation based on predicate logic. We show that it can be modeled on the basis of first-order logic extended by second-order quantification. A wealth of classical results transfers, foundations for algorithms unfold, and connections with second-order quantifier elimination and Craig interpolation become apparent. Although for first-order inputs the set of solutions is recursively enumerable, the development of constructive methods remains a challenge. We identify some cases that allow constructions, most of them based on Craig interpolation.</description>
-    </item>
-    <item>
-      <title>Higher-Order Weakest Precondition Transformers via a CPS Transformation</title>
-      <link>https://arxiv.org/abs/2301.09997</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2301.09997</guid>
-      <pubDate>Tue, 01 Jul 2025 00:00:00 -0000</pubDate>
-      <description>Weakest preconditions are a useful notion for program verification as they reduce a problem of program verification to a problem of constraint solving. Category-theoretic generalisations of weakest preconditions have been studied to capture various computational effects and various properties in a unified framework. In this paper, we propose a novel and general relationship between weakest precondition transformers and CPS transformations for higher-order functional languages with general computational effects and recursion. Technically, this gives a syntactic counterpart of the categorically-defined generic weakest precondition transformer in [Aguirre &amp; Katsumata, 2020]. The usefulness of our results is threefold. (1) Since CPS transformations purify effectful programs, various verification problems for effectful programs can be reduced to verification problems for pure programs. This syntactic reduction makes it easier to solve the verification problems and potentially facilitates combinations with other sophisticated verification methods tailored for pure programs. (2) We capture two existing verification methods, namely, verification of event sequences [Kobayashi et al., 2018] and expected cost [Avanzini et al., 2021] as instances of our framework. (3) Our results streamline the process of extending weakest precondition transformers for imperative programs to those for higher-order programs. We show two such extensions: analysis of higher moments of cost and the conditional weakest pre-expectation for higher-order probabilistic programs. These extensions demonstrate that our theoretical framework can produce novel verification methods.</description>
     </item>
   </channel>
 </rss>

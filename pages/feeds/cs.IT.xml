@@ -5,6 +5,34 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Random Puncturings of MRD Codes and the Ultimate GM-MRD Conjecture</title>
+      <link>http://arxiv.org/abs/2612.18372v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.18372v1</guid>
+      <pubDate>Fri, 11 Dec 2026 11:37:56 +0000</pubDate>
+      <description>Guo, Xing, Yuan and Zhang conjectured that the generic-kernel-pattern property of Gabidulin codes, the rank-metric analogue of the GM-MDS property of Reed-Solomon codes, is shared by random puncturings of arbitrary maximum rank distance (MRD) codes. We prove this Ultimate GM-MRD conjecture whenever the base field $\mathbb{F}_q$ has at least $k$ elements, where $k$ is the dimension of the code. Let $\mathcal{C}$ be an arbitrary $[N,k]$ MRD code over $\mathbb{F}_{q^m}$ and let $A$ be a uniformly random full-rank $N\times n$ matrix over $\mathbb{F}_q$. Then $\mathcal{C} A$ attains every generic kernel pattern except with probability exponentially small in $N$, with an explicit bound that is uniform in $m$ and in $\mathcal{C}$. By higher-order duality, the dual of $\mathcal{C} A$ is average-radius list decodable up to the generalized Singleton bound for every list size. Applied to full-length Gabidulin codes, the theorem also gives a proof of the GM-MRD theorem for Gabidulin codes with random evaluation points that does not use linearized polynomials. The proof combines two ingredients. The first is a low-degree determinant attached to each maximal generic kernel pattern, based on the matrix representation of Guo, Xing, Yuan and Zhang; we show that it is nonzero and has degree at most $k-1$ in each block of variables. The second is a Schwartz-Zippel lemma for MRD codes, proved by additive polarization: a nonzero polynomial of degree less than $k$ in each block rarely vanishes at random points of the $q$-system of an MRD code, even though these points form an exponentially small subset of the ambient space.</description>
+    </item>
+    <item>
+      <title>Cubic Information Rates for I.I.D. Inputs at High Deletion Probabilities</title>
+      <link>http://arxiv.org/abs/2612.17815v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17815v1</guid>
+      <pubDate>Fri, 11 Dec 2026 00:52:51 +0000</pubDate>
+      <description>With retention probability $a \in (0,1)$, we prove that the mutual information rate of fair i.i.d. binary inputs over the binary deletion channel $\mathrm{Del}_{1-a}$ is $Θ(a^3)$ nats per input bit as $a \downarrow 0$. Combining a shifted coarse-block test via the Donsker-Varadhan variational formula with a quantized starting-grid boundary argument (at most $\ln(8e)$ nats per segment, independent of $a$) yields an elementary lower bound $C_{\mathrm{unif}}(1-a) \ge a^3/(2\times 10^6)$, recovering positivity $C_{\mathrm{unif}}(ρ) &gt; 0$ for all $ρ\in [0,1)$ without spin-glass machinery and sharpening Jeong and Pernice's $Ω(a^{362})$ lower bound to the optimal order. Together with our self-contained upper bound $\overline{R}_{\mathrm{JP}}(a) = a^3/4 + O(a^4)$, this determines the exact asymptotic order of the nontrivial excess $f_{\mathrm{pl}}(a) - f_{\mathrm{null}}^{\mathrm{ann}}(a) = C_{\mathrm{unif}}(1-a)$ in their Section 5.3 open problem. The same proof establishes $R(P_X, W; 1-a) = Θ_{P_X,W}(a^3)$ for every fixed nondegenerate finite-alphabet i.i.d. input $P_X$ and discrete memoryless channel $W$ (with a uniform two-parameter bound $Θ((1-2δ)^4 a^3)$ for $\mathrm{BSC}_δ\circ \mathrm{Del}_{1-a}$), while a $χ^2$ collision second-moment bound proves that every i.i.d. binary input $\mathrm{Bern}(p)$ ($p \in [0,1]$) obeys $R(\mathrm{Bern}(p), \mathrm{id}; 1-a) \le \overline{R}_{\mathrm{JP}}(a) = a^3/4 + O(a^4)$.</description>
+    </item>
+    <item>
+      <title>Quantum MDS codes with $d&gt;q+1$</title>
+      <link>http://arxiv.org/abs/2612.17724v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17724v1</guid>
+      <pubDate>Thu, 10 Dec 2026 22:02:03 +0000</pubDate>
+      <description>Let $q=p^h$ be a prime power and $N=(q^2-1)/(p+1)$. We give a construction of pure quantum MDS stabilizer codes over $\mathbb{F}_q$ which can have minimum distance up to $N+2$. The construction provides infinitely many quantum MDS codes with $d&gt;q+1$, whereas up to now only five sporadic examples were known. The proof exploits the fact that the stabilizers do not need to be $\mathbb{F}_q$-linear, they are only required to be $\mathbb{F}_p$-linear. We include tables of codes for small $q$ and $n$.</description>
+    </item>
+    <item>
+      <title>New Converse for the Multiterminal Hypothesis Testing Problem</title>
+      <link>http://arxiv.org/abs/2612.17624v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17624v1</guid>
+      <pubDate>Thu, 10 Dec 2026 20:14:43 +0000</pubDate>
+      <description>In this study, we consider a communication system in which data generated at two points with correlation is separately encoded at each point and sent to an information processing center. At the information processing center, a simple hypothesis test is conducted for the simultaneous distribution of the data generated at the two points. We deal with the case where one of the two distributed encoders is an identity map. In this case we explicitly derive an upper bound of the optimum power exponent. This upper bound together with some analytical argument yields the converse coding theorem for the multiterminal zero rate hypothesis testing problem.</description>
+    </item>
+    <item>
       <title>A Tilted Entropy Lemma for Union-Closed Families</title>
       <link>http://arxiv.org/abs/2612.17059v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.17059v1</guid>
@@ -6975,34 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2601.07137</guid>
       <pubDate>Mon, 12 Jan 2026 00:00:00 -0000</pubDate>
       <description>Let $g(X)$ be a polynomial over a finite field ${\mathbb F}_q$ with degree $o(q^{1/2})$, and let $χ$ be the quadratic residue character. We give a polynomial time algorithm to recover $g(X)$ (up to perfect square factors) given the values of $χ\circ g$ on ${\mathbb F}_q$, with up to a constant fraction of the values having errors. This was previously unknown even for the case of no errors. We give a similar algorithm for additive characters of polynomials over fields of characteristic $2$. This gives the first polynomial time algorithm for decoding dual-BCH codes of polynomial dimension from a constant fraction of errors. Our algorithms use ideas from Stepanov's polynomial method proof of the classical Weil bounds on character sums, as well as from the Berlekamp-Welch decoding algorithm for Reed-Solomon codes. A crucial role is played by what we call *pseudopolynomials*: high degree polynomials, all of whose derivatives behave like low degree polynomials on ${\mathbb F}_q$. Both these results can be viewed as algorithmic versions of the Weil bounds for this setting.</description>
-    </item>
-    <item>
-      <title>Modern Neuromorphic AI: From Intra-Token to Inter-Token Processing</title>
-      <link>https://arxiv.org/abs/2601.00245</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2601.00245</guid>
-      <pubDate>Mon, 12 Jan 2026 00:00:00 -0000</pubDate>
-      <description>The rapid growth of artificial intelligence (AI) has brought novel data processing and generative capabilities but also escalating energy requirements. This challenge motivates renewed interest in neuromorphic computing principles, which promise brain-like efficiency through discrete and sparse activations, recurrent dynamics, and non-linear feedback. In fact, modern AI architectures increasingly embody neuromorphic principles through heavily quantized activations, state-space dynamics, and sparse attention mechanisms. This paper elaborates on the connections between neuromorphic models, state-space models, and transformer architectures through the lens of the distinction between intra-token processing and inter-token processing. Most early work on neuromorphic AI was based on spiking neural networks (SNNs) for intra-token processing, i.e., for transformations involving multiple channels, or features, of the same vector input, such as the pixels of an image. In contrast, more recent research has explored how neuromorphic principles can be leveraged to design efficient inter-token processing methods, which selectively combine different information elements depending on their contextual relevance. Implementing associative memorization mechanisms, these approaches leverage state-space dynamics or sparse self-attention. Along with a systematic presentation of modern neuromorphic AI models through the lens of intra-token and inter-token processing, training methodologies for neuromorphic AI models are also reviewed. These range from surrogate gradients leveraging parallel convolutional processing to local learning rules based on reinforcement learning mechanisms.</description>
-    </item>
-    <item>
-      <title>On the uniqueness of the coupled entropy</title>
-      <link>https://arxiv.org/abs/2511.17684</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.17684</guid>
-      <pubDate>Mon, 12 Jan 2026 00:00:00 -0000</pubDate>
-      <description>The coupled entropy, $H_κ,$ is proven to uniquely satisfy the requirement that a generalized entropy be a measure of the uncertainty at the scale, $σ,$ for a class of non-exponential distributions. The coupled stretched exponential distributions, including the generalized Pareto and Student's t distributions, are uniquely parameterized to quantify linear uncertainty with the scale and nonlinear uncertainty with the tail shape for a broad class of complex systems. Thereby, the coupled entropy optimizes the representation of the uncertainty due to linear sources. Lemmas for the composability and extensivity of the coupled entropy are proven. The uniqueness of the coupled entropy is further supported by demonstrating consistent thermodynamic relationships, which correspond to a model used for the momentum of high-energy particle collisions. Applications of the coupled entropy in measuring statistical complexity, training variational inference algorithms, and designing communication channels are reviewed.</description>
-    </item>
-    <item>
-      <title>Quantum Optical Integrated Sensing and Communication with Homodyne BPSK Detection</title>
-      <link>https://arxiv.org/abs/2601.07034</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2601.07034</guid>
-      <pubDate>Sun, 11 Jan 2026 00:00:00 -0000</pubDate>
-      <description>In this letter, we propose a quantum integrated sensing and communication scheme for a quantum optical link using binary phase-shift keying modulation and homodyne detection. The link operates over a phase-insensitive Gaussian channel with an unknown deterministic phase rotation, where the homodyne receiver jointly carries out symbol detection and phase estimation. We formulate a design problem that minimizes the bit-error rate subject to a Fisher information-based constraint on estimation accuracy. To solve it, we develop an iterative algorithm composed of an inner expectation-maximization loop for joint detection and estimation and an outer loop that adaptively retunes the local oscillator phase. Numerical results confirm the effectiveness of the proposed approach and demonstrate a fundamental trade-off between communication reliability and sensing accuracy.</description>
-    </item>
-    <item>
-      <title>Ecosystem Competition and Cross-Market Subsidization: A Dynamic Theory of Platform Pricing</title>
-      <link>https://arxiv.org/abs/2601.15303</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2601.15303</guid>
-      <pubDate>Sat, 10 Jan 2026 00:00:00 -0000</pubDate>
-      <description>Platform giants in China have operated with persistently compressed margins in highly concentrated markets for much of the past decade, despite market shares exceeding 60\% in core segments. Standard theory predicts otherwise: either the weaker firm exits, or survivors raise prices to monopoly levels. We argue the puzzle dissolves once firms are viewed as ecosystem optimizers rather than single-market profit maximizers. We develop a dynamic game in which a firm's willingness to subsidize depends on the spillover value its users generate in adjacent markets -- what we call \textit{ecosystem complementarity}. When this complementarity is strong enough, perpetual below-cost pricing emerges as the unique stable equilibrium. The result is not predation in the classical sense; there is no recoupment phase. It is a permanent state of subsidized competition, rational for each firm individually but potentially inefficient in aggregate. We characterize the equilibrium, establish its dynamic stability, and show that welfare losses compound over time as capital flows into subsidy wars rather than innovation. The model's predictions are consistent with observed patterns in Chinese platform markets and suggest that effective antitrust intervention should target cross-market capital flows rather than prices.</description>
     </item>
   </channel>
 </rss>

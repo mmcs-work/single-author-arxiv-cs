@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Satisfiability of Depth-One HyperLTL</title>
+      <link>http://arxiv.org/abs/2612.18053v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.18053v1</guid>
+      <pubDate>Fri, 11 Dec 2026 06:48:53 +0000</pubDate>
+      <description>HyperLTL extends linear temporal logic with quantifiers over traces, and it can express information-flow policies and other properties that relate several executions of a system. A model of a HyperLTL sentence is a set of traces that satisfies it. It is undecidable whether a given sentence has a model, and it is also undecidable whether some finite-state system satisfies it. Mascle and Zimmermann therefore studied depth-one sentences, which use only the temporal operators F and G and do not nest them. They left two questions open. Is finite-state satisfiability decidable for depth-one sentences? How hard is satisfiability with a single universal quantifier, which they proved decidable? We answer both questions. Finite-state satisfiability is undecidable, even for sentences of the form $\forall x \forall y \exists z. ψ$ that are known to have a model. Satisfiability with a single universal quantifier is 2EXPTIME-complete. It is already 2EXPTIME-hard for the prefix $\forall\exists\exists$, and it is EXPSPACE-complete for the prefix $\forall\exists$. We also determine the complexity of satisfiability by arbitrary and by finite sets of traces for every fixed quantifier prefix. The set of traces of a finite-state system is closed, that is, it contains every trace whose finite prefixes all occur in the set. To prove undecidability, we construct sentences that have a closed model only if a given two-counter machine halts. We show that, over all closed sets, satisfiability of depth-one sentences is equivalent to truth in second-order arithmetic. If such traces may be missing, depth-one sentences behave like first-order logic. For this case, we give a sound and complete finitary proof system and prove that satisfiability is $Π^0_1$-complete.</description>
+    </item>
+    <item>
+      <title>Recognizing Completely Reachable Automata in Linear Time</title>
+      <link>http://arxiv.org/abs/2612.17865v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17865v1</guid>
+      <pubDate>Fri, 11 Dec 2026 02:15:19 +0000</pubDate>
+      <description>An automaton is completely reachable if every nonempty subset of its states is the image of the whole state set under some input word. For a complete deterministic automaton with $n\ge2$ states and $σ\ge2$ letters, we improve the $O(σn^2)$ bound of Ferens and Szykula to optimal worst-case time $Θ(σn)$, retaining their representation of all nonempty unreachable subsets of maximum cardinality through pairwise disjoint complements. For binary automata, the resulting $Θ(n)$ bound improves the $O(n\log\log n)$ bound of Casas and Volkov. Our implementation uses $Θ(σn)$ words of working space in the worst case. The main results are verified in Lean 4.</description>
+    </item>
+    <item>
       <title>Structure, Complexity, and Sharp Boundaries of Meta-Automatic and Meta-Regular Sequences</title>
       <link>http://arxiv.org/abs/2612.17056v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.17056v1</guid>
@@ -24,6 +38,13 @@
       <guid isPermaLink="true">http://arxiv.org/abs/2612.15072v1</guid>
       <pubDate>Wed, 09 Dec 2026 14:35:12 +0000</pubDate>
       <description>In classical automata theory, questions of language inclusion and overlap reduce to the vacuity or habitation of an automaton's language, which are decidable. Over symbolic automata whose transition labels are type designators, and whose subtype predicates are semi-Boolean (answering true, false, or dont-know), as in ordinary dynamic-language code, satisfiability may be undecided. Nevertheless every definite verdict remains correct, given a sound subtype procedure. We show which classical results survive without a decidability assumption (the correspondence with classical automata, completion, determinization, complementation, and the XOR criterion for equivalence), and what is lost: the ability always to compute the label classes or the minimal automaton, and a two-valued answer to habitation and equivalence. We also show that the three-valued habitation question for a complete deterministic symbolic automaton reduces to a single shortest-path search on a weighted graph (the Habitation Theorem). The verdict is vacuous; inhabited, with a shortest determined accepting computation; or indeterminate, with an accepting computation having the fewest indeterminate transitions. The same search detects unreachable clauses in pattern-dispatch macros, and differential testing of symbolic-automata libraries relies on its verdict. We apply two oracles, a round-trip check and a check of each operation against its specification, to three implementations (Clojure, Scala, Python). The check against the specification exposes a defect, present in one implementation, that a single-implementation round trip cannot see. We also introduce a spine-first generator of random automata whose labels include opaque predicates, so that it exercises the three-valued case.</description>
+    </item>
+    <item>
+      <title>What Is Language? An Algebraic Approach to Its Geometry</title>
+      <link>http://arxiv.org/abs/2612.17492v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17492v1</guid>
+      <pubDate>Tue, 08 Dec 2026 23:17:50 +0000</pubDate>
+      <description>We introduce the foundations for a formal theory of language organized in two parts: a geometry of possible languages and the principles of optimization, within the constraints of that geometry, through which particular languages are realized. This article develops the first aspect and leaves the second, namely optimization procedures, largely open. Our starting hypothesis is that the ability to perceive abstract symbols superposed on a discrete sequence is fundamental to human language; fundamental and nearly sufficient. We formalize this capacity using $γ$-spaces, which generalize strings in a free monoid by allowing superposition as well as concatenation. These spaces carry a natural partial order and support mappings we call $γ$-transformations. Using graph rewriting rules that can compare $γ$-spaces under this order and apply $γ$-transformations, we define a sequence of language classes and show how the same formalism can recognize sentences, decompose them, and use context to reconstruct implicit material. We show how learning under these constraints can be formulated as a search for a model of minimum description length that recognizes the observed sentences and preserves their assigned meaning classes.</description>
     </item>
     <item>
       <title>Separating words with $O(n^{1/4+o(1)})$ states</title>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1610.07535</guid>
       <pubDate>Mon, 24 Oct 2016 00:00:00 -0000</pubDate>
       <description>While automata theory often concerns itself with regular predicates, relations corresponding to acceptance by a finite state automaton, in this article we study the regular functions, such relations which are also functions in the set-theoretic sense. Here we present a small (but necessarily infinite) collection of (multi-ary) functions which generate the regular functions under composition. To this end, this paper presents an interpretation of the powerset determinization construction in terms of compositions of input-to-run maps. Furthermore, known results using the Krohn-Rhodes theorem to further decompose our generating set are spelled out in detail, alongside some coding tricks for dealing with variable length words. This will include two clear proofs of the Krohn-Rhodes Theorem in modern notation.</description>
-    </item>
-    <item>
-      <title>An analogue to Dixon's theorem for automaton groups</title>
-      <link>https://arxiv.org/abs/1610.03301</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1610.03301</guid>
-      <pubDate>Tue, 11 Oct 2016 00:00:00 -0000</pubDate>
-      <description>Dixon's famous theorem states that the group generated by two random permutations of a finite set is generically either the whole symmetric group or the alternating group. In the context of random generation of finite groups this means that it is hopeless to wish for a uniform distribution -- or even a non-trivial one -- by drawing random permutations and looking at the generated group. Mealy automata are a powerful tool to generate groups, including all finite groups and many interesting infinite ones, whence the idea of generating random finite groups by drawing random Mealy automata. In this paper we show that, for a special class of Mealy automata that generate only finite groups, the distribution is far from being uniform since the obtained groups are generically a semi-direct product between a direct product of alternating groups and a group generated by a tuple of transpositions.</description>
-    </item>
-    <item>
-      <title>Generating Candidate Busy Beaver Machines (Or How to Build the Zany Zoo)</title>
-      <link>https://arxiv.org/abs/1610.03184</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1610.03184</guid>
-      <pubDate>Tue, 11 Oct 2016 00:00:00 -0000</pubDate>
-      <description>The busy beaver problem is a well-known example of a non-computable function. In order to determine a particular value of this function, it is necessary to generate and classify a large number of Turing machines. Previous work on this problem has described the processes used for the generation and classification of these machines, but unfortunately has generally not provided details of the machines considered. While there is no reason to doubt the veracity of the results known so far, it is difficult to accept such results as scientifically proven without being able to inspect the appropriate evidence. In addition, a list of machines and their classifications can be used for other results, such as variations on the busy beaver problem and related problems such as the placid platypus problem. In this paper we investigate how to generate classes of machines to be considered for the busy beaver problem. We discuss the relationship between quadruple and quintuple variants of Turing machines, and show that the latter are more general than the former. We give some formal results to justify our strategy for minimising the number of machines generated, and define a process reflecting this strategy for generating machines. We describe our implementation, and the results of generating various classes of machines with up to 5 states or up to 5 symbols, all of which (together with our code) are available on the author's website.</description>
-    </item>
-    <item>
-      <title>An automata characterisation for multiple context-free languages</title>
-      <link>https://arxiv.org/abs/1606.02975</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1606.02975</guid>
-      <pubDate>Fri, 23 Sep 2016 00:00:00 -0000</pubDate>
-      <description>We introduce tree stack automata as a new class of automata with storage and identify a restricted form of tree stack automata that recognises exactly the multiple context-free languages.</description>
     </item>
   </channel>
 </rss>

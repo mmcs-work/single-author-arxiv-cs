@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Algorithm-Architecture-Front-End Co-Design for Streaming Keyword Spotting and Barge-In on Non-Cacheable-Memory IoT Microcontrollers</title>
+      <link>http://arxiv.org/abs/2612.18764v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.18764v1</guid>
+      <pubDate>Fri, 11 Dec 2026 16:16:56 +0000</pubDate>
+      <description>Continuous streaming keyword spotting (KWS) and full-duplex barge-in on IoT microcontrollers remain challenging despite strong offline accuracy when long-context models spill into non-cacheable external PSRAM inside sealed enclosures. To resolve cross-layer latency and echo bottlenecks without a neural processing unit (NPU), we present a tri-layer algorithm-architecture-front-end co-design evaluated across public benchmarks, three ARM Cortex-M33 BK7258 boards in two enclosures, and bit-exact Cortex-M33 QEMU emulation. We combine causal eight-frame block-max binary Kullback-Leibler distillation with negative clamping (12.5-&gt;100 Hz, 40K multiscale temporal convolution), a bitmasked ring with ARMv8-M INT8 SIMD packing state into SRAM (weights in XIP Flash), and state-gated raw-mic routing isolating standby KWS from nonlinear echo cancellation, bounded gain control, and full per-turn state reset. Experimental results show causal INT8 quantization-aware training (3.83 MMAC/s) leads 5.43-21.02x-heavier causal baselines on Google Speech Commands v2 Official 11K (94.27%) while trading 0.40 pp on balanced GSC-12 (94.72%) and 2.33 pp at 0 dB (70.94%), achieves 17.44% per-keyword false rejection at 1.0 FA/h/kw under causal MA(7) (41.10% raw / 40.03% MA(7) at 10-head 0.10 FA/h/kw), and attains 1.57 FA/h across 354 human speakers. On Cortex-M33 QEMU, INT8 SIMD cuts instructions 4.13-fold (QEMU-estimated 3.13 cycles/MAC, 0.50 ms/20 ms at CPI=1.2) in 22.74 KiB SRAM with zero KWS state-cache PSRAM traffic; live boards run overflow-free under lightweight AP (3.024 h, 23 boots, &lt;1.00 ovf/h, RTF 0.696-0.730) and heavy WebRTC+Silero AP (1,153 steady / 1,489 cumulative 20 ms packets, RTF 0.900), and Stage B QEMU gain reset reaches 48.02 dB echo cancellation. These invariants enable reproducible voice interaction on non-NPU microcontrollers.</description>
+    </item>
+    <item>
       <title>Benchmark Gains in End-of-Turn Detection Only Partly Transfer: Seven Training Sources Tested on Independent Calls</title>
       <link>http://arxiv.org/abs/2612.17185v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.17185v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1707.08438</guid>
       <pubDate>Wed, 26 Jul 2017 00:00:00 -0000</pubDate>
       <description>Many of the recent approaches to polyphonic piano note onset transcription require training a machine learning model on a large piano database. However, such approaches are limited by dataset availability; additional training data is difficult to produce, and proposed systems often perform poorly on novel recording conditions. We propose a method to quickly synthesize arbitrary quantities of training data, avoiding the need for curating large datasets. Various aspects of piano note dynamics - including nonlinearity of note signatures with velocity, different articulations, temporal clustering of onsets, and nonlinear note partial interference - are modeled to match the characteristics of real pianos. Our method also avoids the disentanglement problem, a recently noted issue affecting machine-learning based approaches. We train a feed-forward neural network with two hidden layers on our generated training data and achieve both good transcription performance on the large MAPS piano dataset and excellent generalization qualities.</description>
-    </item>
-    <item>
-      <title>Early MFCC And HPCP Fusion for Robust Cover Song Identification</title>
-      <link>https://arxiv.org/abs/1707.04680</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1707.04680</guid>
-      <pubDate>Sat, 15 Jul 2017 00:00:00 -0000</pubDate>
-      <description>While most schemes for automatic cover song identification have focused on note-based features such as HPCP and chord profiles, a few recent papers surprisingly showed that local self-similarities of MFCC-based features also have classification power for this task. Since MFCC and HPCP capture complementary information, we design an unsupervised algorithm that combines normalized, beat-synchronous blocks of these features using cross-similarity fusion before attempting to locally align a pair of songs. As an added bonus, our scheme naturally incorporates structural information in each song to fill in alignment gaps where both feature sets fail. We show a striking jump in performance over MFCC and HPCP alone, achieving a state of the art mean reciprocal rank of 0.87 on the Covers80 dataset. We also introduce a new medium-sized hand designed benchmark dataset called "Covers 1000," which consists of 395 cliques of cover songs for a total of 1000 songs, and we show that our algorithm achieves an MRR of 0.9 on this dataset for the first correctly identified song in a clique. We provide the precomputed HPCP and MFCC features, as well as beat intervals, for all songs in the Covers 1000 dataset for use in further research.</description>
     </item>
   </channel>
 </rss>

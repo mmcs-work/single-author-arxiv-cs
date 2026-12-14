@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Territories of Competing Cascades above the Epidemic Threshold</title>
+      <link>http://arxiv.org/abs/2612.18328v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.18328v1</guid>
+      <pubDate>Fri, 11 Dec 2026 10:57:13 +0000</pubDate>
+      <description>Two parties seed rival messages that spread as competing independent cascades on a sparse stochastic block model. Above the epidemic threshold the resulting seeding game is, to first order, a lottery contest for the giant component in which a seed's weight is the Perron vector of the offspring matrix. We characterise seed territories beyond this first order. When every other eigenvalue lies inside the unit disc, territories are the lottery share plus an explicit periphery term. In general each eigenvalue outside the unit disc adds a log-periodic correction of predictable order, so the lottery approximation converges at rate $O(\varepsilon)$, $O(\varepsilon\log(1/\varepsilon))$ or $O(\varepsilon^{1-α})$ in the seed density, and a negative eigenvalue makes the correction alternate with the parity of the number of generations before saturation. When each community is viral on its own the contest is tilted toward slower-growing communities, and as cross links weaken it becomes a lottery Blotto game of separate contests. A representation of territories by random protection sets extends them analytically to complex and slightly negative densities; a normal-families argument then shows that, for small budgets and at every allocation, the exact game has the lottery's curvature, so the favourite sees strategic complements, the underdog strategic substitutes, and a pure equilibrium exists. At moderate budgets an exact decomposition splits each party's payoff into a growth-weighted share of total reach plus a zero-sum transfer; the share term explains why the larger party is the favourite and diversifies toward the planner's target, while the transfer, small in levels, carries much of the marginal incentive. Village networks from India illustrate the regime in which each caste bloc is viral on its own.</description>
+    </item>
+    <item>
       <title>Coarse Learning in Markov Decision Problems</title>
       <link>http://arxiv.org/abs/2612.17088v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.17088v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2010.11706</guid>
       <pubDate>Tue, 01 Mar 2022 00:00:00 -0000</pubDate>
       <description>We present an exponential-time algorithm approximating the minimal lookahead necessary to win an $ω$-regular delay game.</description>
-    </item>
-    <item>
-      <title>Stochastic Games with Synchronizing Objectives</title>
-      <link>https://arxiv.org/abs/2202.12767</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2202.12767</guid>
-      <pubDate>Fri, 25 Feb 2022 00:00:00 -0000</pubDate>
-      <description>We consider two-player stochastic games played on a finite graph for infinitely many rounds. Stochastic games generalize both Markov decision processes (MDP) by adding an adversary player, and two-player deterministic games by adding stochasticity. The outcome of the game is a sequence of distributions over the states of the game graph. We consider synchronizing objectives, which require the probability mass to accumulate in a set of target states, either always, once, infinitely often, or always after some point in the outcome sequence; and the winning modes of sure winning (if the accumulated probability is equal to 1) and almost-sure winning (if the accumulated probability is arbitrarily close to 1). We present algorithms to compute the set of winning distributions for each of these synchronizing modes, showing that the corresponding decision problem is PSPACE-complete for synchronizing once and infinitely often, and PTIME-complete for synchronizing always and always after some point. These bounds are remarkably in line with the special case of MDPs, while the algorithmic solution and proof technique are considerably more involved, even for deterministic games. This is because those games have a flavour of imperfect information, in particular they are not determined and randomized strategies need to be considered, even if there is no stochastic choice in the game graph. Moreover, in combination with stochasticity in the game graph, finite-memory strategies are not sufficient in general (for synchronizing infinitely often).</description>
     </item>
   </channel>
 </rss>

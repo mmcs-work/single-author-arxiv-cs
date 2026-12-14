@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Simple analyses of linear probing hashing with full and limited randomness</title>
+      <link>http://arxiv.org/abs/2612.18996v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.18996v1</guid>
+      <pubDate>Fri, 11 Dec 2026 18:48:42 +0000</pubDate>
+      <description>We provide simple analyses of linear probing hashing with full and with limited randomness. Our first result is a short proof of the exact linear probing formulas obtained by Knuth (1962) for the full randomness case. This is done by supplying a simple direct proof of a recurrence relation from which the results follow. Obtaining such a simple direct proof was explicitly mentioned by Knuth (1974) as an open problem. Next, we obtain a simple, {asymptotically tight} analysis of linear probing hashing when the hash function is chosen from a $5$-independent family of hash functions. This simplifies previous analyses given by Pagh, Pagh and Ružić (2009), and by Pătraşcu and Thorup (2015). Using a coupling argument, we then reduce the analysis of linear probing with almost-uniform hash functions to that with uniform hash functions of the same degree of independence on a smaller table. Finally, we extend our simple full-randomness analysis to an ordered variant of linear probing. The main purpose of this note is expository.</description>
+    </item>
+    <item>
+      <title>Classical Shellsort with Optimal Expected Comparisons</title>
+      <link>http://arxiv.org/abs/2612.17925v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17925v1</guid>
+      <pubDate>Fri, 11 Dec 2026 03:34:02 +0000</pubDate>
+      <description>We construct input-independent random gap tables for classical Shellsort that use $Θ(n\log n)$ expected key comparisons on every fixed permutation of $n$ distinct keys. Each table has $O(\log n)$ ordinary insertion-sort passes, and the count includes unsuccessful stopping comparisons. The proof establishes a conditional square-root drift for total absolute displacement: three preparation gaps impose order at every rank threshold, and a fourth gap is analyzed by combining a Fourier endpoint estimate with sampling at separated rational frequencies. Averaging gives a deterministic table with optimal mean cost on uniform permutations. Using a complete-mean estimator from companion work, we construct such a table in $\exp(n^{2/3+o(1)})$ bit operations and polynomial space; a direct exact selector is also provided. The same drift determines optimal orders under displacement and maximum-gap restrictions. When a cap $Q$ satisfies $Q\to\infty$ and $n/(Q\log n)\to\infty$, the optimal random-table worst-input expectation is asymptotic to $n^2/(2Q)$, whereas the optimal deterministic-table uniform-input mean is asymptotic to $n^2/(4Q)$. We also give finite-support samplers and tables combining the optimal mean with a subpolynomial-factor worst-case guarantee.</description>
+    </item>
+    <item>
+      <title>Bucket Size Two Suffices for Path ORAM with Reverse-Lexicographic Eviction</title>
+      <link>http://arxiv.org/abs/2612.17643v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17643v1</guid>
+      <pubDate>Thu, 10 Dec 2026 20:43:40 +0000</pubDate>
+      <description>This article proves an exponential stash bound for Path ORAM with reverse-lexicographic eviction and bucket capacity $Z=2$, or equivalently, Ring ORAM with $Z=2$ and one eviction per access. The proof follows the recent work of Chang and Au for Path ORAM stash analysis. The deterministic eviction order significantly simplifies the proof. Since standard Path ORAM requires bucket size $Z\ge4$, the variant with reverse-lexicographic eviction and $Z=2$ can save up to 25\% bandwidth, even before applying Ring ORAM's other optimizations.</description>
+    </item>
+    <item>
       <title>Exact Tverberg Partitions and Colorful Caratheodory in Polynomial Time</title>
       <link>http://arxiv.org/abs/2612.17339v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.17339v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2506.08261</guid>
       <pubDate>Sun, 09 Nov 2025 00:00:00 -0000</pubDate>
       <description>We formalize a new paradigm for optimality of algorithms, that generalizes worst-case optimality based only on input-size to problem-dependent parameters including implicit ones. We re-visit some existing sorting algorithms from this perspective, and also present a novel measure of sortedness that leads to an optimal algorithm based on partition sort. This paradigm of measuring efficiency of algorithms looks promising for further interesting applications beyond the existing ones.</description>
-    </item>
-    <item>
-      <title>JumpBackHash: Say Goodbye to the Modulo Operation to Distribute Keys Uniformly to Buckets</title>
-      <link>https://arxiv.org/abs/2403.18682</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2403.18682</guid>
-      <pubDate>Sun, 09 Nov 2025 00:00:00 -0000</pubDate>
-      <description>Introduction. Distributed data processing and storage systems require efficient methods to distribute keys across buckets. While simple and fast, the traditional modulo-based mapping is unstable when the number of buckets changes, leading to spikes in system resource utilization, such as network or database requests. Consistent hash algorithms minimize remappings but are either significantly slower, require floating-point arithmetic, or are based on a family of hash functions rarely available in standard libraries. This work introduces JumpBackHash, a consistent hash algorithm that overcomes those shortcomings. Methodology. JumpBackHash applies the concept of active indices borrowed from consistent weighted sampling, which inherently leads to consistency. It generates the active indices in reverse order, which avoids floating-point operations, enables the minimization of consumed random values and the use of a standard pseudorandom generator, and finally leads to a very efficient algorithm. Results. Theoretical analysis shows that JumpBackHash has an expected constant runtime. The expected value and the variance of the number of consumed random values perfectly agree with the experiments. Empirical tests also confirm the consistency. Conclusion. JumpBackHash offers a fast and efficient solution for uniformly distributing keys across buckets in distributed systems. Its simplicity, performance, and the availability of a production-ready Java implementation as part of the Hash4j open source library make it a viable replacement for the modulo-based approach for improving assignment and system stability.</description>
-    </item>
-    <item>
-      <title>Formalizing the notions of non-interactive and interactive algorithms</title>
-      <link>https://arxiv.org/abs/2405.19037</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2405.19037</guid>
-      <pubDate>Fri, 07 Nov 2025 00:00:00 -0000</pubDate>
-      <description>An earlier paper gives an account of a quest for a satisfactory formalization of the classical informal notion of an algorithm. That notion only covers algorithms that are deterministic and non-interactive. In this paper, an attempt is made to generalize the results of that quest first to a notion of an algorithm that covers both deterministic and non-deterministic algorithms that are non-interactive and then further to a notion of an algorithm that covers both deterministic and non-deterministic algorithms that are interactive. The notions of an non-interactive proto-algorithm and an interactive proto-algorithm are introduced. Non-interactive algorithms and interactive algorithms are expected to be equivalence classes of non-interactive proto-algorithms and interactive proto-algorithms, respectively, under an appropriate equivalence relation. On both non-interactive proto-algorithms and interactive proto-algorithms, three equivalence relations are defined. Two of them are deemed to be bounds for an appropriate equivalence relation and the third is likely an appropriate one.</description>
-    </item>
-    <item>
-      <title>Deterministic Dynamic Edge Colouring</title>
-      <link>https://arxiv.org/abs/2402.13139</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2402.13139</guid>
-      <pubDate>Fri, 07 Nov 2025 00:00:00 -0000</pubDate>
-      <description>Given a dynamic graph $G$ with $n$ vertices and $m$ edges subject to insertion an deletions of edges, we show how to maintain a $(1+\varepsilon)Δ$-edge-colouring of $G$ without the use of randomisation. More specifically, we show a deterministic dynamic algorithm with an amortised update time of $2^{\tilde{O}_{\log \varepsilon^{-1}}(\sqrt{\log n})}$ using $(1+\varepsilon)Δ$ colours. If $\varepsilon^{-1} \in 2^{O(\log^{0.49} n)}$, then our update time is sub-polynomial in $n$. While there exists randomised algorithms maintaining colourings with the same number of colours [Christiansen STOC'23, Duan, He, Zhang SODA'19, Bhattacarya, Costa, Panski, Solomon SODA'24] in polylogarithmic and even constant update time, this is the first deterministic algorithm to go below the greedy threshold of $2Δ-1$ colours for all input graphs. On the way to our main result, we show how to dynamically maintain a shallow hierarchy of degree-splitters with both recourse and update time in $n^{o(1)}$. We believe that this algorithm might be of independent interest.</description>
     </item>
   </channel>
 </rss>

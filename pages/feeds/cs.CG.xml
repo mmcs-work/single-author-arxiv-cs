@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Deterministic volume bounds for explicit polytopes by Gaussian least squares</title>
+      <link>http://arxiv.org/abs/2612.17619v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17619v1</guid>
+      <pubDate>Thu, 10 Dec 2026 20:13:40 +0000</pubDate>
+      <description>We give a deterministic algorithm that encloses the volume of a rational polytope between two positive rationals $V_-$ and $V_+$. The input consists of $m$ inequalities in dimension $d$ and concentric inner and outer balls. At degree $k$ the algorithm guarantees $\left(\frac{V_+}{V_-}\right)^{1/d} \le C \left(1+\sqrt{\frac{\log(1+m/d)}{k}}\right)$. The bit complexity is polynomial in the input length and the number of monomials through degree $3k$. Choosing $k$ of order $\log(1+m/d)$ bounds the interval ratio by a constant to the power $d$. For $m=O(d\log d)$ this takes $d^{O(\log\log d)}$ times a polynomial in the input length. The algorithm fits a polynomial map to a Gaussian vector by least squares. After Gaussian averaging, we bound the mean square of the $d$ largest normalized row magnitudes. This controls the total excess over the constraints and replaces $\log m$ by $\log(1+m/d)$ in the degree bound. For determinant estimates we prove a matching lower bound under the same explicit coefficient budget. It holds even when a common monotone, positively homogeneous rule combines records from different coordinate systems.</description>
+    </item>
+    <item>
       <title>Envelopes of Nonlinear Geometry</title>
       <link>http://arxiv.org/abs/2612.14059v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.14059v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1203.4600</guid>
       <pubDate>Wed, 08 Jul 2015 00:00:00 -0000</pubDate>
       <description>We show that $m$ points and $n$ two-dimensional algebraic surfaces in $\mathbb{R}^4$ can have at most $O(m^{\frac{k}{2k-1}}n^{\frac{2k-2}{2k-1}}+m+n)$ incidences, provided that the algebraic surfaces behave like pseudoflats with $k$ degrees of freedom, and that $m\leq n^{\frac{2k+2}{3k}}$. As a special case, we obtain a Szemerédi-Trotter type theorem for 2--planes in $\mathbb{R}^4$, provided $m\leq n$ and the planes intersect transversely. As a further special case, we obtain a Szemerédi-Trotter type theorem for complex lines in $\mathbb{C}^2$ with no restrictions on $m$ and $n$ (this theorem was originally proved by Tóth using a different method). As a third special case, we obtain a Szemerédi-Trotter type theorem for complex unit circles in $\mathbb{C}^2$. We obtain our results by combining several tools, including a two-level analogue of the discrete polynomial partitioning theorem and the crossing lemma.</description>
-    </item>
-    <item>
-      <title>Planar lower envelope of monotone polygonal chains</title>
-      <link>https://arxiv.org/abs/1412.6619</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1412.6619</guid>
-      <pubDate>Sat, 04 Jul 2015 00:00:00 -0000</pubDate>
-      <description>A simple linear search algorithm running in $O(n+mk)$ time is proposed for constructing the lower envelope of $k$ vertices from $m$ monotone polygonal chains in 2D with $n$ vertices in total. This can be applied to output-sensitive construction of lower envelopes for arbitrary line segments in optimal $O(n\log k)$ time, where $k$ is the output size. Compared to existing output-sensitive algorithms for lower envelopes, this is simpler to implement, does not require complex data structures, and is a constant factor faster.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>The centered $\ell_1$ min-max spectrum of a graph</title>
+      <link>http://arxiv.org/abs/2612.18389v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.18389v1</guid>
+      <pubDate>Fri, 11 Dec 2026 11:53:01 +0000</pubDate>
+      <description>Andrade and Dahl introduced the $\ell_1$-Fiedler value $b(G)$ of a graph $G$, an $\ell_1$ analogue of the algebraic connectivity: the least total length of the edges when the vertices are placed on a line at heights that sum to zero and whose absolute values sum to one. We fill the gap between $b(G)$ and the corresponding maximum $B(G)$ with a min-max principle based on the $\mathbf{Z}_2$-index, which gives the centered $\ell_1$ spectrum $b(G)=b_2\le\dots\le b_n=B(G)$. We prove that each min-max is attained and that every value is an average of two cut ratios. Like $b(G)$, the values $b_3$ and $b_4$ are NP-hard to compute, $b_3$ even on connected graphs, whereas $B(G)$ is easy. We compute the spectrum of complete graphs, stars and all graphs on at most four vertices. We also show that, for every graph, the centered $\ell_1$ spectrum interlaces with the min-max values of the unnormalized $1$-Laplacian.</description>
+    </item>
+    <item>
       <title>Two-Element Extension Dichotomy for Conway-Guy Tails and a Machine-Checked Classification for n = 11</title>
       <link>http://arxiv.org/abs/2612.17291v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.17291v1</guid>
@@ -31,6 +38,13 @@
       <guid isPermaLink="true">http://arxiv.org/abs/2612.16099v1</guid>
       <pubDate>Thu, 10 Dec 2026 04:34:37 +0000</pubDate>
       <description>A local identifying code dominates a graph and distinguishes the endpoints of each edge by their intersections with the code in their closed neighborhoods. In the binary eight-cube, Duong constructed a 40-word code and proved that 40 is optimal among antipodal codes. We prove that every local identifying code has at least 40 words. Exactly two optimal codes occur up to coordinate permutations and translations. One is total dominating and has 645,120 labelled copies. The other has sixteen isolated codewords and is precisely the orbit that Duong enumerated for his construction, with 26,880 labelled copies. The proof separates a code into its two parity halves and bounds the cost of completing a half to a cover. This reduction permits an exhaustive search that excludes size 39 and classifies the solutions at size 40. The accompanying archive reproduces the searches and checks the SAT contradictions by reverse unit propagation.</description>
+    </item>
+    <item>
+      <title>From Projective Planes to Symmetric Designs: Regular K-Geodetic Graphs via Clique-Expansion of Flag Graphs</title>
+      <link>http://arxiv.org/abs/2612.17499v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17499v1</guid>
+      <pubDate>Thu, 10 Dec 2026 00:30:07 +0000</pubDate>
+      <description>We construct a new family of regular K-geodetic graphs by translating a projective-plane flag-graph construction into the combinatorial framework of symmetric designs. Starting from the incidence-based flag graph of a finite symmetric design with index one, equivalently, a finite projective plane, we apply a clique-expansion operation that replaces each point vertex with a complete graph on K vertices while preserving its incidences with the flags. We prove that the resulting graph is connected and regular of diameter four, and we establish closed-form expressions for its degree, order, and size. Our main contribution is an exact geodesic-lifting theorem showing that the shortest-path multiplicity introduced by the expansion is determined by the number of internal point vertices along the corresponding geodesic in the base flag graph. Because every such geodesic contains at most one internal point vertex, the expanded graph has maximum geodesic multiplicity exactly K, producing regular geodetic, bigeodetic, and trigeodetic graphs for K = 1, 2, 3.</description>
     </item>
     <item>
       <title>Planar support recognition is $\mathrm{NP}$-complete for linear $3$-uniform hypergraphs</title>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2211.04922</guid>
       <pubDate>Mon, 30 Oct 2023 00:00:00 -0000</pubDate>
       <description>Given a set system $(E, \mathcal{P})$ with $ρ\in [0, 1]^E$ and $π\in [0,1]^{ \mathcal{P}}$, our goal is to find a probability distribution for a random set $S \subseteq E$ such that $\operatorname{Pr}[e \in S] = ρ_e$ for all $e \in E$ and $\operatorname{Pr}[P \cap S \neq \emptyset] \geq π_P$ for all $P \in \mathcal{P}$. We extend the results of Dahan, Amin, and Jaillet (MOR 2022) who studied this problem motivated by a security game in a directed acyclic graph (DAG). We focus on the setting where $π$ is of the affine form $π_P = 1 - \sum_{e \in P} μ_e$ for $μ\in [0, 1]^E$. A necessary condition for the existence of the desired distribution is that $\sum_{e \in P} ρ_e \geq π_P$ for all $P \in \mathcal{P}$. We show that this condition is sufficient if and only if $\mathcal{P}$ has the weak max-flow/min-cut property. We further provide an efficient combinatorial algorithm for computing the corresponding distribution in the special case where $(E, \mathcal{P})$ is an abstract network. As a consequence, equilibria for the security game by Dahan et al. can be efficiently computed in a wide variety of settings (including arbitrary digraphs). As a subroutine of our algorithm, we provide a combinatorial algorithm for computing shortest paths in abstract networks, partially answering an open question by McCormick (SODA 1996). We further show that a conservation law proposed by Dahan et al. for the requirement vector $π$ in DAGs can be reduced to the setting of affine requirements described above.</description>
-    </item>
-    <item>
-      <title>Linear MIM-width of the Square of Trees</title>
-      <link>https://arxiv.org/abs/2310.15754</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2310.15754</guid>
-      <pubDate>Tue, 24 Oct 2023 00:00:00 -0000</pubDate>
-      <description>Graph parameters measure the amount of structure (or lack thereof) in a graph that makes it amenable to being decomposed in a way that facilitates dynamic programming. Graph decompositions and their associated parameters are important both in practice (as a tool for designing robust algorithms for NP-hard problems) and in theory (relating large classes of problems to the graphs on which they are solvable in polynomial time). Linear MIM-width is a variant of the graph parameter MIM-width, introduced by Vatshelle. MIM-width is a parameter that is constant for many classes of graphs. Most graph classes which have been shown to have constant MIM-width also have constant linear MIM-width. However, computing the (linear) MIM-width of graphs, or showing that it is hard, has proven to be a huge challenge. To date, the only graph class with unbounded linear MIM-width, whose linear MIM-width can be computed in polynomial time, is the trees. In this follow-up, we show that for any tree $T$ with linear MIM-width $k$, the linear MIM-width of its square $T^2$ always lies between $k$ and $2k$, and that these bounds are tight for all $k$.</description>
-    </item>
-    <item>
-      <title>Intersection of Longest Cycle and Largest Bond in 3-Connected Graphs</title>
-      <link>https://arxiv.org/abs/2305.15110</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2305.15110</guid>
-      <pubDate>Tue, 24 Oct 2023 00:00:00 -0000</pubDate>
-      <description>A bond in a graph is a minimal nonempty edge-cut. A connected graph $G$ is dual Hamiltonian if the vertex set can be partitioned into two subsets $X$ and $Y$ such that the subgraphs induced by $X$ and $Y$ are both trees. There is much interest in studying the longest cycles and largest bonds in graphs. H. Wu conjectured that any longest cycle must meet any largest bond in a simple 3-connected graph. In this paper, the author proves that the above conjecture is true for certain classes of 3-connected graphs: Let $G$ be a simple 3-connected graph with $n$ vertices and $m$ edges. Suppose $c(G)$ is the size of a longest cycle, and $c^*(G)$ is the size of a largest bond. Then each longest cycle meets each largest bond if either $c(G) \geq n - 3$ or $c^*(G) \geq m - n - 1$. Sanford determined in her Ph.D. thesis the cycle spectrum of the well-known generalized Petersen graph $P(n, 2)$ ($n$ is odd) and $P(n, 3)$ ($n$ is even). Flynn proved in her honors thesis that any generalized Petersen graph $P(n, k)$ is dual Hamiltonian. The author studies the bond spectrum (called the co-spectrum) of the generalized Petersen graphs and extends Flynn's result by proving that in any generalized Petersen graph $P(n, k)$, $1 \leq k &lt; \frac{n}{2}$, the co-spectrum of $P(n, k)$ is $\{3, 4, 5, ..., n+2\}$.</description>
     </item>
   </channel>
 </rss>

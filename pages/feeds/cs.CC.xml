@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Computing Dirichlet's primes: from Dirichlet's GRH to $N^{o(1)}$</title>
+      <link>http://arxiv.org/abs/2612.17764v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17764v1</guid>
+      <pubDate>Thu, 10 Dec 2026 23:06:39 +0000</pubDate>
+      <description>Given an integer $N \geqslant 2$ of binary bit-length $M := \lfloor \log_2 N \rfloor + 1$ and an integer $1 \leqslant k &lt; N$ coprime to $N$, we study deterministic multitape Turing machine (MTM) algorithms for computing Dirichlet's least prime $p(N, k) \equiv k \pmod N$; as a classical baseline under the Generalized Riemann Hypothesis for Dirichlet $L$-functions (Dirichlet GRH), we analyze a linear-space sequential Miller--Bach scan taking at most $O(N M^6)$ bit operations (hence at most $N^{1 + o(1)}$) in working space $O(M)$ bits. Invoking linear-edge Boolean tensor contraction at linear bit-precision as a black-box oracle, we compute $p(N, k)$ deterministically in \begin{equation*} \text{time } 2^{O(M / \sqrt{\log M})} = N^{o(1)} \text{ bit operations}, \qquad \text{space } \text{poly}(M) \text{ bits,} \end{equation*} extending by the same linear-edge arithmetic and quadrature framework to exact affine prime-pattern counting for any fixed number of affine forms in subexponential bit time and polynomial working space. All main results are formally verified in Lean 4 on Mathlib's multi-stack model under the stated interfaces.</description>
+    </item>
+    <item>
+      <title>The Limits of Quantum Information Reuse: Tight Direct Sums for Hidden Matching</title>
+      <link>http://arxiv.org/abs/2612.17560v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.17560v1</guid>
+      <pubDate>Thu, 10 Dec 2026 19:04:47 +0000</pubDate>
+      <description>Quantum messages can be exponentially shorter than classical ones, as in Hidden Matching. Alice holds $N$ bits, and Bob holds a matching: a split of the $N$ positions into pairs. Alice sends one message without seeing the matching, and Bob must name one pair and say whether its bits are equal. About $\log N$ qubits suffice, while classical messages without shared entanglement need about $\sqrt{N}$ bits. But a quantum message is used up when it is read. What if Bob must answer $k$ matchings from one message? Earlier work showed that the cost grows at least like $\sqrt{k}$ and asked whether it grows like $k\log N$. We answer yes, as long as $k$ stays somewhat below $\sqrt{N}$: any fixed average accuracy above one half costs order $k\log N$ qubits, even with shared entanglement. One message cannot do the work of many. Reuse helps only near random guessing, where the cost falls with the square of Bob's advantage, and this is optimal up to logarithmic factors.</description>
+    </item>
+    <item>
       <title>Blue-Red Hackenbush is PSPACE-complete</title>
       <link>http://arxiv.org/abs/2612.16682v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.16682v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2405.07107</guid>
       <pubDate>Sat, 11 May 2024 00:00:00 -0000</pubDate>
       <description>Given a Bayesian network structure (directed acyclic graph), the celebrated d-separation algorithm efficiently determines whether the network structure implies a given conditional independence relation. We show that this changes drastically when we consider two Bayesian network structures instead. It is undecidable to determine whether two given network structures imply a given conditional independency, that is, whether every collection of random variables satisfying both network structures must also satisfy the conditional independency. Although the approximate combination of two Bayesian networks is a well-studied topic, our result shows that it is fundamentally impossible to accurately combine the knowledge of two Bayesian network structures, in the sense that no algorithm can tell what conditional independencies are implied by the two network structures. We can also explicitly construct two Bayesian network structures, such that whether they imply a certain conditional independency is unprovable in the ZFC set theory, assuming ZFC is consistent.</description>
-    </item>
-    <item>
-      <title>Twisted conjugacy in dihedral Artin groups II: Baumslag Solitar groups $\mathrm{BS}(n,n)$</title>
-      <link>https://arxiv.org/abs/2404.04705</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2404.04705</guid>
-      <pubDate>Fri, 10 May 2024 00:00:00 -0000</pubDate>
-      <description>In this second paper we solve the twisted conjugacy problem for even dihedral Artin groups, that is, groups with presentation $G(m) = \langle a,b \mid {}_{m}(a,b) = {}_{m}(b,a) \rangle$, where $m \geq 2$ is even, and $_{m}(a,b)$ is the word $abab\dots$ of length $m$. Similar to odd dihedral Artin groups, we prove orbit decidability for all subgroups $A \leq \mathrm{Aut}(G(m))$, which then implies that the conjugacy problem is solvable in extensions of even dihedral Artin groups.</description>
-    </item>
-    <item>
-      <title>Regular Expressions with Backreferences and Lookaheads Capture NLOG</title>
-      <link>https://arxiv.org/abs/2404.17492</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2404.17492</guid>
-      <pubDate>Fri, 26 Apr 2024 00:00:00 -0000</pubDate>
-      <description>Backreferences and lookaheads are vital features to make classical regular expressions (REGEX) practical. Although these features have been widely used, understanding of the unrestricted combination of them has been limited. Practically, most likely no implementation fully supports them. Theoretically, while some studies have addressed these features separately, few have dared to combine them. In those few studies, it has been made clear that the amalgamation of these features renders REGEX significantly expressive. However, no acceptable expressivity bound for REWBLk$\unicode{x2014}$REGEX with backreferences and lookaheads$\unicode{x2014}$has been established. We elucidate this by establishing that REWBLk coincides with NLOG, the class of languages accepted by log-space nondeterministic Turing machines (NTMs). In translating REWBLk to log-space NTMs, negative lookaheads are the most challenging part since it essentially requires complementing log-space NTMs in nondeterministic log-space. To address this problem, we revisit Immerman$\unicode{x2013}$Szelepcsényi theorem. In addition, we employ log-space nested-oracles NTMs to naturally handle nested lookaheads of REWBLk. Utilizing such oracle machines, we also present the new result that the membership problem of REWBLk is PSPACE-complete.</description>
     </item>
   </channel>
 </rss>

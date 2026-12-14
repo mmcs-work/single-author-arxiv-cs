@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Removing the Last Trusted Server: Self-Hosted VPNs with Live Post-Quantum Rekeying Through NATs</title>
+      <link>http://arxiv.org/abs/2612.18453v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.18453v1</guid>
+      <pubDate>Fri, 11 Dec 2026 12:51:53 +0000</pubDate>
+      <description>VPNs are among the most widely used privacy tools, yet they move trust rather than remove it: a commercial provider sees its customers' destinations and identity, and mesh VPNs depend on a coordination server that registers every device, distributes its keys and learns its addresses and online times. Providers now add post-quantum key exchange against "harvest now, decrypt later", but the trust model stays. We present PQP2P, a personal VPN between a user's own devices that needs no account, provider or coordination server. Two devices pair once through a 558-byte encrypted file on any untrusted web space, or a pasted code; the pairing transcript yields the first pre-shared key. The devices then traverse NATs on one UDP port, fall back to the user's own relay only when no direct path exists, and run unmodified WireGuard whose pre-shared key is replaced every two minutes by a hybrid ML-KEM-768/X25519 exchange in the tunnel's own socket, so the post-quantum exchange follows hole-punched and relayed paths alike. The tunnel starts only after the first exchange and fails closed when the key stops refreshing. A commit-reveal safety number bounds a man-in-the-middle's success to $10^{-6}$, opt-in remembered devices reconnect without codes, and the user's own server can be the exit, with IPv6 and (except on macOS) DNS leak protection. We evaluate PQP2P in a NAT laboratory, on six platforms and on real devices and networks, measure its costs (0.5 ms of CPU and 2.6 kB per rekeying), and report a NAT failure mode in which the order of the first probes decides whether a direct path exists.</description>
+    </item>
+    <item>
       <title>Backpressure transport in dynamic networks: a stability criterion and exact Ising-phase thresholds</title>
       <link>http://arxiv.org/abs/2612.15263v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.15263v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1804.08138</guid>
       <pubDate>Sun, 22 Apr 2018 00:00:00 -0000</pubDate>
       <description>Who are the most significant players in the history of men tennis? Is the official ATP ranking system fair in evaluating players scores? Which players deserved the most contemplation looking at their match records? Which players have never faced yet and are likely to play against in the future? Those are just some of the questions developed in this paper supported by data updated at April 2018. In order to give an answer to the aforementioned questions, complex network science techniques have been applied to some representations of the network of men singles tennis matches. Additionally, a new predictive algorithm is proposed in order to forecast the winner of a match.</description>
-    </item>
-    <item>
-      <title>An Empirical Survey on the Early Adoption of DNS Certification Authority Authorization</title>
-      <link>https://arxiv.org/abs/1804.07604</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1804.07604</guid>
-      <pubDate>Fri, 20 Apr 2018 00:00:00 -0000</pubDate>
-      <description>A new certification authority authorization (CAA) resource record for the domain name system (DNS) was standardized in 2013. Motivated by the later 2017 decision to enforce mandatory CAA checking for most certificate authorities, this paper surveys the early adoption of CAA by using an empirical sample collected from the Alexa's top-million domains. According to the results, (i) the adoption of CAA is still at a modest level; only a little below two percent of the popular domains sampled have adopted CAA. Among the domains that have adopted CAA, (ii) authorizations dealing with wildcard certificates are rare compared to conventional certificates. Interestingly, (iii) the results only partially reflect the market structure of the global certificate business. With these timely results, the paper contributes to the ongoing large-scale empirical research on the use of encryption technologies.</description>
     </item>
   </channel>
 </rss>
