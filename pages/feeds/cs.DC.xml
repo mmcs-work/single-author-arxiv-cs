@@ -5,6 +5,34 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>What It Costs to Remember: The Energy of Cached Context in LLM Agents</title>
+      <link>http://arxiv.org/abs/2612.20495v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20495v1</guid>
+      <pubDate>Sun, 13 Dec 2026 07:05:59 +0000</pubDate>
+      <description>An AI coding agent works in steps: each step sends the model the agent's whole history so far and asks for the next action. That history is long and mostly unchanged from one step to the next, so serving systems keep it in a cache instead of reading it again. Published estimates of agents' energy use assume that reusing cached history costs 10% of reading it fresh, a ratio taken from API prices. The direct energy measurements that we found stop at histories of 8k tokens, while a typical agent step carries about 126k, so to our knowledge the assumption has not been tested at the lengths agents use. We measured the energy of cached history on 2x NVIDIA H100 GPUs serving the Qwen3-30B-A3B model with vLLM, using calls shaped like real agent steps and cached histories of 16k to 240k tokens. In our setup, reading the cached history cost only 0-3% of reading it fresh. Writing the reply cost more as the history grew, however, because each new token is computed against the whole history. Counting both, each 1,000 tokens of cached history added a nearly constant 6 J to every call. As a share of a fresh read, this cost fell as the history grew, and it matched the 10% assumption only near 128k tokens, close to the history of a typical agent step. Sharing the GPUs among several sessions and storing the cache in 8-bit floating point (FP8) each lowered the cost. We conclude that footprint models should charge cached history per token, mostly to output, rather than as a fixed share of input.</description>
+    </item>
+    <item>
+      <title>ByzPy: A Scalable Multi-Backend Actor System for Byzantine-Robust Learning</title>
+      <link>http://arxiv.org/abs/2612.20311v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20311v1</guid>
+      <pubDate>Sat, 12 Dec 2026 23:45:04 +0000</pubDate>
+      <description>Byzantine machine learning studies how to train accurate models when some workers may behave arbitrarily due to corrupted data, faults, or adversarial control. Despite substantial progress in algorithmic defenses, existing frameworks offer limited support for scalable and heterogeneous execution of Byzantine-resilient algorithms across realistic distributed training environments. We present ByzPy, a multi-backend actor system that unifies robust aggregation, adversarial attacks, and distributed training under a composable programming model. ByzPy introduces decentralized per-node scheduling, a heterogeneous actor pool, and unified communication channels to support parameter-server and peer-to-peer training across CPUs, GPUs, and remote machines. It further enables efficient intra-operator parallelism through chunking and shared-memory tensor exchange. Experiments demonstrate that ByzPy closely reproduces the existing ByzFL framework's operator outputs and end-to-end training behavior across execution backends, while accelerating compute-intensive robust aggregation by up to 17.6x. ByzPy also supports distributed training and executes large-model workloads that exceed the memory capacity of ByzFL's monolithic implementation.</description>
+    </item>
+    <item>
+      <title>Arc-Sensitive Gossiping in Directed Radio Networks</title>
+      <link>http://arxiv.org/abs/2612.20158v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20158v1</guid>
+      <pubDate>Sat, 12 Dec 2026 18:04:50 +0000</pubDate>
+      <description>We study deterministic gossiping in strongly connected directed radio networks with known size, unknown topology, no collision detection, unrestricted packets, and polynomially bounded identifiers. On a network of $n$ stations and $m$ arcs, gossiping takes $O(n^{4/3}(\log n)^{4/3}(\log\log n)^{2/3})$ rounds. A referee collects qualifying inventories through simultaneous witness broadcasts and publishes their records, reducing contention in subsequent ordered passes. We also give an arc-sensitive protocol with round bound $\Ot(\min\{n^{4/3},n^{4/5}m^{2/5}\})$ that does not require $m$. It orders high-indegree stations on a quotient and schedules low-indegree relays according to their physical contention. A pair of slots isolates a quotient predecessor and a relay at the next physical receiver. The exponent improves on the previous bound when $m=Θ(n^γ)$ for fixed $1&lt;γ&lt;4/3$. A separate accounting by arc surplus gives $\Ot(n+(n(m-n))^{3/5})$ rounds, nearly linear when $m-n=O(n^{2/3})$.</description>
+    </item>
+    <item>
+      <title>Combining multiple and maximal firing strategies to speed-up simulation of place-transition nets in computing and AI</title>
+      <link>http://arxiv.org/abs/2612.19757v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.19757v1</guid>
+      <pubDate>Sat, 12 Dec 2026 08:29:30 +0000</pubDate>
+      <description>Place-transition nets (PTNs) have become widespread as a graphical language for concurrent programming, especially for embedded applications, and also as models of machine-learning processes in AI, which creates a demand for fast simulation methods on MCPUs, GPUs, microcontrollers, and FPGAs. We introduce the concept of PTN invariance with respect to their execution and establish invariance for a series of models in computing and AI. We specify the optimal simulation task and propose quasi-optimal solutions to it. For the combined multiple (Sleptsov) and maximal (Salwicki) firing strategy (Sleptsov-Salwicki), we propose an incremental algorithm of linear time complexity, which yields a considerable speed-up of computations (up to several thousand times), as confirmed by benchmarks. The influence of parallel processing, with OpenMP on MCPUs and with CUDA on GPUs, has been investigated, revealing an additional speed-up of 5-10 times.</description>
+    </item>
+    <item>
       <title>Boosting FP64 Linear Algebra on Apple Silicon with GPU Neural Accelerators via the Ozaki-II Scheme</title>
       <link>http://arxiv.org/abs/2612.18788v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.18788v1</guid>
@@ -6975,34 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/math/0003117</guid>
       <pubDate>Thu, 25 Jan 2024 00:00:00 -0000</pubDate>
       <description>In a probabilistic cellular automaton in which all local transitions have positive probability, the problem of keeping a bit of information indefinitely is nontrivial, even in an infinite automaton. Still, there is a solution in 2 dimensions, and this solution can be used to construct a simple 3-dimensional discrete-time universal fault-tolerant cellular automaton. This technique does not help much to solve the following problems: remembering a bit of information in 1 dimension; computing in dimensions lower than 3; computing in any dimension with non-synchronized transitions. Our more complex technique organizes the cells in blocks that perform a reliable simulation of a second (generalized) cellular automaton. The cells of the latter automaton are also organized in blocks, simulating even more reliably a third automaton, etc. Since all this (a possibly infinite hierarchy) is organized in ``software'', it must be under repair all the time from damage caused by errors. A large part of the problem is essentially self-stabilization recovering from a mess of arbitrary size and content. The present paper constructs an asynchronous one-dimensional fault-tolerant cellular automaton, with the further feature of ``self-organization''. The latter means that the initial configuration does not have to encode an infinite hierarchy -- this will be built up over time. This is a corrected and strengthened version of the journal paper of 2001.</description>
-    </item>
-    <item>
-      <title>On Principled Local Optimization Methods for Federated Learning</title>
-      <link>https://arxiv.org/abs/2401.13216</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.13216</guid>
-      <pubDate>Wed, 24 Jan 2024 00:00:00 -0000</pubDate>
-      <description>Federated Learning (FL), a distributed learning paradigm that scales on-device learning collaboratively, has emerged as a promising approach for decentralized AI applications. Local optimization methods such as Federated Averaging (FedAvg) are the most prominent methods for FL applications. Despite their simplicity and popularity, the theoretical understanding of local optimization methods is far from clear. This dissertation aims to advance the theoretical foundation of local methods in the following three directions. First, we establish sharp bounds for FedAvg, the most popular algorithm in Federated Learning. We demonstrate how FedAvg may suffer from a notion we call iterate bias, and how an additional third-order smoothness assumption may mitigate this effect and lead to better convergence rates. We explain this phenomenon from a Stochastic Differential Equation (SDE) perspective. Second, we propose Federated Accelerated Stochastic Gradient Descent (FedAc), the first principled acceleration of FedAvg, which provably improves the convergence rate and communication efficiency. Our technique uses on a potential-based perturbed iterate analysis, a novel stability analysis of generalized accelerated SGD, and a strategic tradeoff between acceleration and stability. Third, we study the Federated Composite Optimization problem, which extends the classic smooth setting by incorporating a shared non-smooth regularizer. We show that direct extensions of FedAvg may suffer from the "curse of primal averaging," resulting in slow convergence. As a solution, we propose a new primal-dual algorithm, Federated Dual Averaging, which overcomes the curse of primal averaging by employing a novel inter-client dual averaging procedure.</description>
-    </item>
-    <item>
-      <title>The Local Information Cost of Distributed Graph Spanners</title>
-      <link>https://arxiv.org/abs/2003.09895</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2003.09895</guid>
-      <pubDate>Sun, 21 Jan 2024 00:00:00 -0000</pubDate>
-      <description>We introduce the \emph{local information cost} (LIC), which quantifies the amount of information that nodes in a network need to learn when solving a graph problem. We show that the local information cost presents a natural lower bound on the communication complexity of distributed algorithms. For the synchronous CONGEST KT1 model, where each node has initial knowledge of its neighbors' IDs, we prove that $Ω(\frac{\text{LIC}_γ(P)}{\logτ\log n})$ bits are required for solving a graph problem $P$ with a $τ$-round algorithm that errs with probability at most $γ$. Our result is the first lower bound that yields a general trade-off between communication and time for graph problems in the CONGEST KT1 model. We demonstrate how to apply the local information cost by deriving a lower bound on the communication complexity of computing a spanner with multiplicative stretch $2t-1$ that consists of at most $O(n^{1+\frac{1}{t} + ε})$ edges, where $ε= O( {1}/{t^2} )$. More concretely, we show that any $O(\text{poly}(n))$-time spanner algorithm must send at least $\tildeΩ(\tfrac{1}{t^2} n^{1+{1}/{2t}})$ bits. Previously, only a trivial lower bound of $\tilde Ω(n)$ bits was known for this problem. (See PDF for the full abstract.)</description>
-    </item>
-    <item>
-      <title>Techniques for Authenticating Quantile Digests</title>
-      <link>https://arxiv.org/abs/2401.10118</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.10118</guid>
-      <pubDate>Fri, 19 Jan 2024 00:00:00 -0000</pubDate>
-      <description>We investigate two possible techniques to authenticate the q-digest data structure, along with a worst-case study of the computational complexity both in time and space of the proposed solutions, and considerations on the feasibility of the presented approaches in real-world scenarios. We conclude the discussion by presenting some considerations on the information complexity of the queries in the two proposed approaches, and by presenting some interesting ideas that could be the subject of future studies on the topic.</description>
-    </item>
-    <item>
-      <title>Shortest paths search method based on the projective description of unweighted mixed graphs</title>
-      <link>https://arxiv.org/abs/2307.15879</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2307.15879</guid>
-      <pubDate>Fri, 19 Jan 2024 00:00:00 -0000</pubDate>
-      <description>The method is based on the preliminary transformation of the traditionally used matrices or adjacency lists in the graph theory into refined projections free from redundant information, and their subsequent use in constructing shortest paths. Unlike adjacency matrices and lists based on enumerating binary adjacency relations, the refined projection is based on enumerating more complex relations: simple paths from a given graph vertex that are shortest. The preliminary acquisition of such projections reduces the algorithmic complexity of applications using them and improves their volumetric and real-time characteristics to linear ones for a pair of vertices. The class of graphs considered is extended to mixed graphs.</description>
     </item>
   </channel>
 </rss>

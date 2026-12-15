@@ -5,6 +5,125 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Resolution Lower Bounds versus the Weak Pigeonhole Principle</title>
+      <link>http://arxiv.org/abs/2612.22676v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.22676v1</guid>
+      <pubDate>Mon, 14 Dec 2026 16:51:33 +0000</pubDate>
+      <description>We prove that the weak pigeonhole principle $\mathrm{PHP}^{n^2}_n$ is both necessary and sufficient to derive "tight" Resolution lower bounds when working over polynomial-size constant-depth Frege systems. This addresses a problem of Pudlák, who asked whether these systems can prove Resolution lower bounds in polynomial size---a question closely related to automating propositional proof search. We first present a new proof complexity reduction showing that $\mathrm{PHP}^{n^2}_n$ is necessary: any constant-depth Frege proof of a "tight" Resolution lower bound implies a proof of the weak pigeonhole principle with a polynomial overhead in size. Previous reductions relating weak pigeonhole principles and Resolution lower bounds (de Rezende et al., STOC 2021; Li et al., STOC 2026) only preserved width measures and did not scale polynomially with proof size. Our reduction also works within $\mathsf{Res}(k)$ when using the onto version of the pigeonhole principle. Conversely, we show that $\mathrm{PHP}^{n^2}_n$ is sufficient over polynomial-size constant-depth Frege by formalizing tight Resolution lower bounds invoking the principle only once. Previous formalizations in this regime appealed to known quasipolynomial-size proofs of the weak pigeonhole principle but also incurred other quasipolynomial blow-ups elsewhere in the proofs.</description>
+    </item>
+    <item>
+      <title>A Holant$^*$ Dichotomy for Real Symmetric Signatures on Every Fixed Finite Domain</title>
+      <link>http://arxiv.org/abs/2612.22598v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.22598v1</guid>
+      <pubDate>Mon, 14 Dec 2026 16:19:15 +0000</pubDate>
+      <description>We prove a dichotomy for $\text{Holant}(\mathcal{F})$ on every fixed finite domain, where $\mathcal{F}$ is any family of real-valued symmetric signatures of arbitrary arities. Our tractability criterion has three parts. Each signature of arity at least three must admit a unitary tensor decomposition. Along every path of binary signatures, the interaction matrix between the summands at its endpoints must have rank one on each nontrivial component of its support graph. The support relations of all these matrices must jointly satisfy the balance condition for counting constraint satisfaction problems with nonnegative rational unary weights. For exact evaluation we fix a finitely generated subfield of $\mathbb{R}$ with a prescribed representation. If all three conditions hold, a single polynomial-time algorithm evaluates every instance over this field, even for infinite $\mathcal{F}$. Otherwise a finite subfamily together with finitely many real algebraic unaries already yields $\# P$-hardness. For finite families, the criterion is decidable. For a single ternary signature, the tractable cases are precisely orthogonal sums of cubes on lines and harmonic cubics on planes. The dichotomy holds even on planar multigraphs and settles the four-color conjecture of Liu, Fan and Cai~(2025).</description>
+    </item>
+    <item>
+      <title>$Δ_2^{\text{P}}$-completeness of some robust disjoint selection problems</title>
+      <link>http://arxiv.org/abs/2612.22579v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.22579v1</guid>
+      <pubDate>Mon, 14 Dec 2026 16:06:03 +0000</pubDate>
+      <description>The complexity class $Δ_2^{\text{P}}$ (also noted $\text{P}^{\text{NP}}$ or $\text{P}^{\text{SAT}}$) corresponds to problems which are decidable in polynomial time by a Turing machine that has access to an NP oracle. We propose a class of combinatorial problems, robust disjoint selection problems, in which one must provide an unknown number of disjoint solutions, with the objective to minimize regret with respect to the exact number of solutions needed. We show how some specific problems of this class are $Δ_2^{\text{P}}$-complete.</description>
+    </item>
+    <item>
+      <title>Exponential Lower Bounds for $AC^0[p]$-Frege on Tseitin Formulas</title>
+      <link>http://arxiv.org/abs/2612.22450v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.22450v1</guid>
+      <pubDate>Mon, 14 Dec 2026 15:14:41 +0000</pubDate>
+      <description>For every prime $p$, we give an explicit family of unsatisfiable CNFs of width at most three for which depth-$d$ $AC^0[p]$-Frege refutations require size $\exp(Ω_{p,d}(N^{1/(200d)}))$ for each fixed $d\ge 1$, where $N$ is the number of variables. The formulas express flow constraints modulo a prime $q\in\{2,3\}$ distinct from $p$ on graphs of maximum degree three. The same family works at every depth. We represent variables by linear operators in characteristic $p$. Short products obey the Boolean identities on a subspace of at least half the ambient dimension. A subspace of minimum relative growth controls the ranks of the approximation errors at all disjunctions in a proof. To construct the operators, we recover vertex potentials from edge labels using a Hermitian matrix. We choose a line by maximizing a quadratic form against adversarial coordinate deletions. This choice is stable under arbitrary changes to a small set of rows and columns. A Lean 4 formalization proves the size bound for the unit-charge family.</description>
+    </item>
+    <item>
+      <title>Positivity Is Undecidable for Polynomial Maps</title>
+      <link>http://arxiv.org/abs/2612.22225v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.22225v1</guid>
+      <pubDate>Mon, 14 Dec 2026 13:19:18 +0000</pubDate>
+      <description>We show that the Positivity problem is undecidable for polynomial maps, or equivalently for polynomial recursive sequences, even over the integers. The proof is a reduction from the halting problem of two-counter machines: from a machine and a configuration we construct a polynomial map and an initial point such that the machine halts if and only if one coordinate of the orbit ever exceeds another. As a consequence, the halting problem is undecidable for loops that iterate a polynomial map under a linear guard. The proof rests on an elementary observation: on the lengths of positive integers, that is on their logarithms, multiplication acts as addition, and addition acts as maximum up to a bounded error. A polynomial map with non-negative coefficients therefore acts on lengths as a max-plus map, up to this error, and a max-plus map can run a counter machine. The error is kept under control over infinitely many steps by measuring lengths in a unit that is itself a coordinate of the map and is squared at every step. The proof is formalized in Lean 4.</description>
+    </item>
+    <item>
+      <title>The Round Complexity of Exact Sampling with Interval Weights</title>
+      <link>http://arxiv.org/abs/2612.22215v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.22215v1</guid>
+      <pubDate>Mon, 14 Dec 2026 13:15:23 +0000</pubDate>
+      <description>An algorithm knows positive intervals $[L_i, U_i]$ for $n$ weights $w_1,\dots,w_n$. It must return $m$ independent samples from $w/w(N)$ and acquire every returned item, paying $C(S)$ for distinct items queried. Exactness constrains only the output law on each $w$, leaving cross-input coupling and cross-outcome compensation free. We show how this distributional freedom governs query and round complexity under at most $r$ batches. With unlimited rounds, cached rejection sampling simultaneously minimizes every group touch probability over all exact samplers. Expanding $C(S) = \sum_{\varnothing \ne B \subseteq N} c_B \mathbf{1}\{S \cap B \ne \varnothing\}$, an implementable joint-law perturbation proves that $c_B \ge 0$ on all nonempty proper $B$ characterizes pointwise optimality. For nonnegative group charges with endpoint ratio $R = \mathrm{OPT}_m(L)/\mathrm{OPT}_m(U) \le D$, the minimax $r$-batch overhead is $Θ(D^{1/r}/\max\{1,\min(r,(\log D)/r)\})$. A randomly shifted schedule achieves this rate, while predetermined read counts force $Θ(D^{1/r})$---a $Θ(\sqrt{\log D})$ gap at $r \asymp \sqrt{\log D}$. The lower bound holds at unit costs against all exact samplers. Under $1 \le C(S) \le D$, reduction to $r$-bid winning-price bidding yields the exact root $c \ge 1$ of $D\,\mathbb{E}[c^{-T}] = 1$. For two batches at unit cost, we characterize the joint rate in $n$, $m$, and range $ρ$. Enforcing a conditionally exact restart costs an extra $Θ(\sqrt{\log n})$ factor at $ρ= n$ and $1+\log n \le m \le \sqrt{n}$, removed by a Poisson-pilot correction. We also prove the trade-off $Θ(\max\{\sqrt{D}, D/γ\})$ for predicted weights. On quantized indices up to ten million items, experiments separate ranking recall from sampling cost and confirm 7--12% read savings from midpoint prediction over geometric prefixes at six bits.</description>
+    </item>
+    <item>
+      <title>A Lean-Verified Proof That CPT+WSC+Rank Is a Proper Subset of PTIME</title>
+      <link>http://arxiv.org/abs/2612.21673v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.21673v1</guid>
+      <pubDate>Mon, 14 Dec 2026 07:37:58 +0000</pubDate>
+      <description>Can a logic capture polynomial time on unordered structures? We show that choiceless polynomial time with counting still falls short when extended by both witnessed symmetric choice and rank over finite fields. The two operators may be nested, the field may be chosen during evaluation, and witnesses must act on the whole input. The main separation is verified in Lean 4 for an explicit bounded evaluator with full-input witnesses and field rank. The logic misses a query in logarithmic space and uniform TC$^0$, and it cannot define isomorphism of connected bridgeless bipartite cubic graphs. We construct a family of subcubic graphs on which every fixed program eventually gives one invariant color to $2^{n/(\log n)^C}$ inequivalent partial numberings whose entries are all fixed by the automorphism group. We obtain quantitative bounds by routing a charge through successive permutations and averaging with modular weights. Even with rank and arbitrary finite iteration clocks, distinguishing our charged inputs requires states of hereditary size $2^{Ω(n^η)}$ for some $η&gt;0$. For cyclic solvability, a bounded number of extra bits of 2-adic precision can be simulated, whereas suitable growing gaps separate logics with the same leading logarithmic budget. Lean also verifies the permutation average and its joint cancellation law. The quantitative applications are proved in the text.</description>
+    </item>
+    <item>
+      <title>Finite affine systems for flag vectors of polytopes</title>
+      <link>http://arxiv.org/abs/2612.21555v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.21555v1</guid>
+      <pubDate>Mon, 14 Dec 2026 06:12:29 +0000</pubDate>
+      <description>For every fixed dimension D at least 177, we prove that it is undecidable whether a given finite system of affine integer equations in the flag numbers is satisfied by a convex D-polytope. In contrast, feasibility of arbitrary finite systems of affine equations and inequalities is decidable for simplicial polytopes, and likewise for simple polytopes. The proof of undecidability combines Kalai's convolution of flag linear forms, toric g-nonnegativity, the g-theorem, and a universal quadratic Diophantine system due to Mishchenko and Treier to reduce from Hilbert's tenth problem.</description>
+    </item>
+    <item>
+      <title>Hardness of deciding flag f-vectors of balanced polytopes</title>
+      <link>http://arxiv.org/abs/2612.21494v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.21494v1</guid>
+      <pubDate>Mon, 14 Dec 2026 04:59:46 +0000</pubDate>
+      <description>For every fixed integer d at least 4, we give a polynomial-time reduction from DIVISOR to recognition of the flag f-vectors of balanced simplicial d-polytopes, where the entries are given in binary. The same complexity lower bound holds for recognizing the cd-indices of regular CW (d-1)-spheres and of rank-(d+1) Gorenstein* posets. A polylogarithmic bound on gaps between consecutive primes would imply NP-hardness of all three recognition problems under deterministic reductions.</description>
+    </item>
+    <item>
+      <title>Precision Complexity of Algebraic Computation: From Border Rank to Quantization and Dropout</title>
+      <link>http://arxiv.org/abs/2612.21447v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.21447v1</guid>
+      <pubDate>Mon, 14 Dec 2026 04:04:10 +0000</pubDate>
+      <description>How many bits must each product carry when the formula can change with the requested accuracy? For fixed-size programs with exact affine operations, we define the precision region of a nonaffine target in the coefficient closure of the nominal outputs. Its radial function determines optimal worst-case accuracy under independent product perturbations to within a bounded number of bits. For real bilinear maps the same law governs independent component dropout and deterministic quantization. Given an affine decoder of quantized products on independent uniform input balls, we recover a formula on the original unit directions, even when they coalesce. Mean error $e$ for arbitrary interval codes gives residual $O(e)$ and term norms $O(2^{b_i}e)$. For midpoint codes a fixed positive success probability suffices. At finite precision, a lower bound from nested approximations is exact for scalar bilinear forms by singular value decomposition. For real $2\times2$ matrix multiplication in the box model, saving one of eight products costs exactly one extra bit of common integer precision at relative tolerance $2^{-L}$ for every positive integer $L$. A change of basis in Strassen's algorithm attains this bound. Two tensors with the same rank and border rank have different precision regions and different optimal loss exponents under dropout and weight decay.</description>
+    </item>
+    <item>
+      <title>Tractability of planar counting problems is undecidable on small domains</title>
+      <link>http://arxiv.org/abs/2612.20631v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20631v1</guid>
+      <pubDate>Sun, 13 Dec 2026 10:38:12 +0000</pubDate>
+      <description>A complexity dichotomy ordinarily comes with a decidable criterion that tells its two sides apart. We show that for planar counting problems no such criterion can exist, even on small domains: unless FP = #P, their tractability is undecidable. We construct computable families of finite sets of constraint tensors, indexed by the words of a finitely presented group with undecidable word problem; the sets of a family differ in a single tensor, which carries the word. When the word is nontrivial, one polynomial-time algorithm, the same for the whole family, solves the counting problem. When the word is trivial, that algorithm fails and the problem is #P-hard. What cannot be decided is whether the algorithm is correct. The settings are bipartite planar Holant on two values and planar Holant on three, both with entries in $\{0,1\}$, and planar #CSP on five, with entries that are zero or sixth roots of unity; the arity of the tensors is unbounded, and tensors may be rotated but not reflected. Unconditionally, it is undecidable whether a set of tensors has finitely many gadget values up to scalars at each arity; it is $Π^0_1$-complete to decide whether two sets of tensors agree on every planar instance, and whether every planar instance containing a given tensor has value zero; and no computable function bounds the size of the smallest such instance of nonzero value. The proof reads a planar network of rank-one tensors as a van Kampen diagram, so that whether a tensor can be used at all is a word problem; a quasimorphism controls the networks with many copies of it. The three domain sizes are the least on which such a reading reaches a group that is not virtually abelian. For planar #CSP on at most four values no such construction is possible: every nonzero tensor has a closed planar network of its own copies with nonzero value. The results are machine-checked in Lean 4.</description>
+    </item>
+    <item>
+      <title>A kernel lower bound for claw-free edge completion</title>
+      <link>http://arxiv.org/abs/2612.20429v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20429v1</guid>
+      <pubDate>Sun, 13 Dec 2026 05:04:25 +0000</pubDate>
+      <description>In the claw-free edge completion problem, we ask whether one can add at most $k$ edges to a given graph so that the resulting graph contains no induced $K_{1,3}$. Cao, Rai, Sandeep and Ye conjectured that this problem admits a polynomial kernel when parameterized by $k$. We prove that, unless $\mathrm{NP}\subseteq\mathrm{coNP}/\mathrm{poly}$, it admits no polynomial compression and hence no polynomial kernel. The lower bound holds even for two connected claw-free graphs joined by a specified bridge, with all induced claws centered at the same vertex. Our OR-cross-composition from Max-Cut relies on a property of induced path squares in claw-free graphs. If a vertex outside the path has a neighbor at least ten steps from each end along the path, its neighbors on the path form an interval of four to six vertices. For two adjacent vertices with this property, the corresponding endpoints of the intervals differ in index by at most three. We use this bound to encode the choice of one of $t$ inputs in a binary tree with a budget polynomial in the maximum input length and $\log t$.</description>
+    </item>
+    <item>
+      <title>Three-Dimensional Polyhedral Separation on the Unit Sphere Is NP-Complete</title>
+      <link>http://arxiv.org/abs/2612.20401v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20401v1</guid>
+      <pubDate>Sun, 13 Dec 2026 03:57:30 +0000</pubDate>
+      <description>Three-dimensional polyhedral separation asks whether at most k closed halfspaces can contain one class of points while keeping every point of the other class out of the interior of their intersection. We prove that the problem remains NP-complete when all input points have rational coordinates and lie on the unit sphere. The reduction encodes vertex cover by tangencies in a disk packing. Pairs of guard points rule out unintended covers by disks and halfplanes, and inverse stereographic projection transfers the construction to the sphere.</description>
+    </item>
+    <item>
+      <title>Near-Optimal Affine Extractors over Polynomial-Sized Fields</title>
+      <link>http://arxiv.org/abs/2612.20055v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20055v1</guid>
+      <pubDate>Sat, 12 Dec 2026 15:39:57 +0000</pubDate>
+      <description>An affine source of dimension \(k\) is uniform over a \(k\)-dimensional affine subspace of \(\Fq^n\). We present an explicit extractor for affine sources of dimension \(k\) that outputs \((1-δ)k\) field elements with error \(q^{-Ω(k)}\), for any $δ&gt;0$. Our construction works over any finite field of size \(q\ge n^C\), where \(C\) depends only on \(δ\), with no restriction on the characteristic. Thus, we obtain negligible error for every \(k=ω(1)\) over polynomial-sized fields. For \(k=n^{o(1)}\), all previously known explicit constructions achieving negligible error required \(q\) to be superpolynomial in \(n\). Our extractor construction is quite simple, and the key ingredient in its analysis is an exponential sum estimate of Adolphson and Sperber (\emph{Bull. Amer. Math. Soc.}, 1987) and its generalization by Denef and Loeser (\emph{Invent. Math.}, 1991).</description>
+    </item>
+    <item>
+      <title>The uncomputability of quantum capacity</title>
+      <link>http://arxiv.org/abs/2612.19998v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.19998v1</guid>
+      <pubDate>Sat, 12 Dec 2026 14:30:46 +0000</pubDate>
+      <description>We prove that the unassisted quantum capacity of a finite-dimensional memoryless channel is uncomputable as a function of its Choi matrix. Even an additive error of one qubit per use is impossible to guarantee uniformly on positive definite Choi matrices with rational real and imaginary parts. The dimensions are part of the input. We reduce the halting problem to tests of fixed points of words in finite permutations, and then encode such tests in the entropy difference of two classical-input quantum channels. Near-optimality forces a common permutation for each generator. We recover the permutations by varying the density of sampled outputs, using the fourth-order term in the binary entropy to rule out repeated matches. Finally, we realize the entropy difference as coherent information up to a known additive shift and a uniformly small error at every blocklength. The upper bound holds for arbitrary entangled inputs.</description>
+    </item>
+    <item>
+      <title>Unpredictability in Fine-Grained Complexity: The Linear and Quasilinear Witness Hypotheses</title>
+      <link>http://arxiv.org/abs/2612.19657v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.19657v1</guid>
+      <pubDate>Sat, 12 Dec 2026 05:14:33 +0000</pubDate>
+      <description>The Exponential Time Hypothesis (ETH) was recently refuted: 3SAT on $n$ variables can be solved in time $2^{o(n)}$. The new algorithms count satisfying assignments but do not seem to help find one in polynomial time with probability $2^{-o(n)}$. We propose to base fine-grained lower bounds on this success probability, or equivalently on how much witnesses can be compressed. The Linear Witness Hypothesis (LWH), proposed concurrently by Kamath, Kumar, and Manurangsi, states that for some $c&gt;0$, no polynomial-time algorithm finds a satisfying assignment of every satisfiable 3-CNF formula on $n$ variables with probability $2^{-cn}$. We show that LWH survives sparsification with an arbitrarily small loss in $c$, which the usual argument cannot give for running-time hypotheses consistent with the new algorithms. Hence ETH lower bounds proved by sparsification and a linear-size witness-preserving reduction, such as those for Independent Set and Hamiltonian Path, become lower bounds on the success probability under LWH. Gap reductions are more delicate, but we show that the dot-product proofs of Bitansky et al. can be decoded, so under LWH no polynomial-time algorithm approximates the Nearest Codeword Problem on codes of length $N$ within some constant factor with success probability $2^{-o(N)}$. The Quasilinear Witness Hypothesis (QLWH) is the analogous statement for Hamiltonian Path on $n$ vertices, with $2^{-cn\log n}$ in place of $2^{-cn}$. We show that QLWH is equivalent to the corresponding hypothesis for a task that looks much easier: given a directed graph on $n$ vertices, output $n$ ordered pairs of vertices, $n/\log_2 n$ of which are distinct arcs of one Hamiltonian path. Under QLWH, a polynomial-time reduction that sparsifies Hamiltonian Path, or maps it to 3SAT with $o(n\log n)$ variables, can preserve a witness only with probability $2^{-Ω(n\log n)}$.</description>
+    </item>
+    <item>
+      <title>Exponential Parallel Repetition for All Multiplayer Games: An Exposition</title>
+      <link>http://arxiv.org/abs/2612.19512v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.19512v1</guid>
+      <pubDate>Sat, 12 Dec 2026 00:34:50 +0000</pubDate>
+      <description>We give an exposition of a theorem of Gemini (2026), which says that for every finite $k$-player game $G$ ($k \geq 2$) with value $\text{val}(G)&lt;1$, the value of its $n$-fold parallel repetition decays exponentially fast in $n$: $$\text{val}(G^n) \leq \exp(-cn)$$ for all $n\geq 1$, where $c = c(G) \gt 0$ is a constant depending on the base game $G$. The proof presented here proceeds in two steps. First, a Cauchy-Schwarz-based player-cloning transformation is used to reduce parallel repetition to a problem about the constant-sized base game $G$; a similar transformation was used in the recent work of Braverman and Minzer (2026) to prove exponential decay for multiplayer XOR games. Second, a Ramsey-theoretic argument, using the Hales-Jewett theorem and adapted from a construction of Nešetřil and Rödl (1979, 1981), resolves this problem. AI Usage: Google Gemini was used to better understand the proof and to help with the writing of this manuscript.</description>
+    </item>
+    <item>
       <title>Computing Dirichlet's primes: from Dirichlet's GRH to $N^{o(1)}$</title>
       <link>http://arxiv.org/abs/2612.17764v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.17764v1</guid>
@@ -6884,125 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2406.01174</guid>
       <pubDate>Mon, 03 Jun 2024 00:00:00 -0000</pubDate>
       <description>Suffix trees are key and efficient data structure for solving string problems. A suffix tree is a compressed trie containing all the suffixes of a given text of length $n$ with a linear construction cost. In this work, we introduce an algorithm to build a linear index that allows finding a pattern of any length under any internal node in a suffix tree in O(logn) time.</description>
-    </item>
-    <item>
-      <title>Free Fermion Distributions Are Hard to Learn</title>
-      <link>https://arxiv.org/abs/2306.04731</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2306.04731</guid>
-      <pubDate>Mon, 03 Jun 2024 00:00:00 -0000</pubDate>
-      <description>Free fermions are some of the best studied quantum systems. However, little is known about the complexity of learning free-fermion distributions. In this work we establish the hardness of this task in the particle number non-preserving case. In particular, we give an information theoretical hardness result for the general task of learning from expectation values and, in the more general case when the algorithm is given access to samples, we give a computational hardness result based on the LPN assumption for learning the probability density function.</description>
-    </item>
-    <item>
-      <title>Optimal Communication Complexity of Chained Index</title>
-      <link>https://arxiv.org/abs/2404.07026</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2404.07026</guid>
-      <pubDate>Thu, 30 May 2024 00:00:00 -0000</pubDate>
-      <description>We study the CHAIN communication problem introduced by Cormode et al. [ICALP 2019]. It is a generalization of the well-studied INDEX problem. For $k\geq 1$, in CHAIN$_{n,k}$, there are $k$ instances of INDEX, all with the same answer. They are shared between $k+1$ players as follows. Player 1 has the first string $X^1 \in \{0,1\}^n$, player 2 has the first index $σ^1 \in [n]$ and the second string $X^2 \in \{0,1\}^n$, player 3 has the second index $σ^2 \in [n]$ along with the third string $X^3 \in \{0,1\}^n$, and so on. Player $k+1$ has the last index $σ^k \in [n]$. The communication is one way from each player to the next, starting from player 1 to player 2, then from player 2 to player 3 and so on. Player $k+1$, after receiving the message from player $k$, has to output a single bit which is the answer to all $k$ instances of INDEX. It was proved that the CHAIN$_{n,k}$ problem requires $Ω(n/k^2)$ communication by Cormode et al., and they used it to prove streaming lower bounds for approximation of maximum independent sets. Subsequently, it was used by Feldman et al. [STOC 2020] to prove lower bounds for streaming submodular maximization. However, these works do not get optimal bounds on the communication complexity of CHAIN$_{n,k}$, and in fact, it was conjectured by Cormode et al. that $Ω(n)$ bits are necessary, for any $k$. As our main result, we prove the optimal lower bound of $Ω(n)$ for CHAIN$_{n,k}$. This settles the open conjecture of Cormode et al. in the affirmative. The key technique is to use information theoretic tools to analyze protocols over the Jensen-Shannon divergence measure, as opposed to total variation distance. As a corollary, we get an improved lower bound for approximation of maximum independent set in vertex arrival streams through a reduction from CHAIN directly.</description>
-    </item>
-    <item>
-      <title>Program Synthesis is $Σ_3^0$-Complete</title>
-      <link>https://arxiv.org/abs/2405.16997</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2405.16997</guid>
-      <pubDate>Mon, 27 May 2024 00:00:00 -0000</pubDate>
-      <description>This paper considers program synthesis in the context of computational hardness, asking the question: How hard is it to determine whether a given synthesis problem has a solution or not? To answer this question, this paper studies program synthesis for a basic imperative, Turing-complete language IMP, for which this paper proves that program synthesis is $Σ_3^0$-\emph{complete} in the arithmetical hierarchy. The proof of this fact relies on a fully constructive encoding of program synthesis (which is typically formulated as a second-order query) as a first-order formula in the standard model of arithmetic (i.e., Peano arithmetic). Constructing such a formula then allows us to reduce the decision problem for COF (the set of functions which diverge only on a finite set of inputs), which is well-known to be a $Σ_3^0$-complete problem, into the constructed first-order representation of synthesis. In addition to this main result, we also consider the hardness of variants of synthesis problems, such as those introduced in previous work to make program synthesis more tractable (e.g., synthesis over finite examples). To the best of our knowledge, this paper is the first to give a first-order characterization of program synthesis in general, and precisely define the computability of synthesis problems and their variants.</description>
-    </item>
-    <item>
-      <title>Unconventional complexity classes in unconventional computing (extended abstract)</title>
-      <link>https://arxiv.org/abs/2405.16896</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2405.16896</guid>
-      <pubDate>Mon, 27 May 2024 00:00:00 -0000</pubDate>
-      <description>Many unconventional computing models, including some that appear to be quite different from traditional ones such as Turing machines, happen to characterise either the complexity class P or PSPACE when working in deterministic polynomial time (and in the maximally parallel way, where this applies). We discuss variants of cellular automata and membrane systems that escape this dichotomy and characterise intermediate complexity classes, usually defined in terms of Turing machines with oracles, as well as some possible reasons why this happens.</description>
-    </item>
-    <item>
-      <title>TSP Escapes the $O(2^n n^2)$ Curse</title>
-      <link>https://arxiv.org/abs/2405.03018</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2405.03018</guid>
-      <pubDate>Mon, 27 May 2024 00:00:00 -0000</pubDate>
-      <description>The dynamic programming solution to the traveling salesman problem due to Bellman, and independently Held and Karp, runs in time $O(2^n n^2)$, with no improvement in the last sixty years. We break this barrier for the first time by designing an algorithm that runs in deterministic time $2^n n^2 / 2^{Ω(\sqrt{\log n})}$. We achieve this by strategically remodeling the dynamic programming recursion as a min-plus matrix product, for which faster-than-naïve algorithms exist.</description>
-    </item>
-    <item>
-      <title>Even quantum advice is unlikely to solve PP</title>
-      <link>https://arxiv.org/abs/2403.09994</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2403.09994</guid>
-      <pubDate>Sun, 26 May 2024 00:00:00 -0000</pubDate>
-      <description>We give a corrected proof that if PP $\subseteq$ BQP/qpoly, then the Counting Hierarchy collapses, as originally claimed by [Aaronson 2006 arXiv:cs/0504048]. This recovers the related unconditional claim that PP does not have circuits of any fixed size $n^k$ even with quantum advice. We do so by proving that YQP*, an oblivious version of (QMA $\cap$ coQMA), is contained in APP, and so is PP-low.</description>
-    </item>
-    <item>
-      <title>Game Derandomization</title>
-      <link>https://arxiv.org/abs/2405.16353</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2405.16353</guid>
-      <pubDate>Sat, 25 May 2024 00:00:00 -0000</pubDate>
-      <description>Using Kolmogorov Game Derandomization, upper bounds of the Kolmogorov complexity of deterministic winning players against deterministic environments can be proved. This paper gives improved upper bounds of the Kolmogorov complexity of such players. This paper also generalizes this result to probabilistic games. This applies to computable, lower computable, and uncomputable environments. We characterize the classic even-odds game and then generalize these results to time bounded players and also to all zero-sum repeated games. We characterize partial game derandomization. But first, we start with an illustrative example of game derandomization, taking place on the island of Crete.</description>
-    </item>
-    <item>
-      <title>Proximity to Losslessly Compressible Parameters</title>
-      <link>https://arxiv.org/abs/2306.02834</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2306.02834</guid>
-      <pubDate>Thu, 23 May 2024 00:00:00 -0000</pubDate>
-      <description>To better understand complexity in neural networks, we theoretically investigate the idealised phenomenon of lossless network compressibility, whereby an identical function can be implemented with fewer hidden units. In the setting of single-hidden-layer hyperbolic tangent networks, we define the rank of a parameter as the minimum number of hidden units required to implement the same function. We give efficient formal algorithms for optimal lossless compression and computing the rank of a parameter. Losslessly compressible parameters are atypical, but their existence has implications for nearby parameters. We define the proximate rank of a parameter as the rank of the most compressible parameter within a small L-infinity neighbourhood. We give an efficient greedy algorithm for bounding the proximate rank of a parameter, and show that the problem of tightly bounding the proximate rank is NP-complete. These results lay a foundation for future theoretical and empirical work on losslessly compressible parameters and their neighbours.</description>
-    </item>
-    <item>
-      <title>Real Stability and Log Concavity are coNP-Hard</title>
-      <link>https://arxiv.org/abs/2405.00162</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2405.00162</guid>
-      <pubDate>Wed, 22 May 2024 00:00:00 -0000</pubDate>
-      <description>Real-stable, Lorentzian, and log-concave polynomials are well-studied classes of polynomials, and have been powerful tools in resolving several conjectures. We show that the problems of deciding whether a polynomial of fixed degree is real stable or log concave are coNP-hard. On the other hand, while all homogeneous real-stable polynomials are Lorentzian and all Lorentzian polynomials are log concave on the positive orthant, the problem of deciding whether a polynomial of fixed degree is Lorentzian can be solved in polynomial time.</description>
-    </item>
-    <item>
-      <title>A Subexponential Reduction from Product Partition to Subset Sum</title>
-      <link>https://arxiv.org/abs/2405.12555</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2405.12555</guid>
-      <pubDate>Tue, 21 May 2024 00:00:00 -0000</pubDate>
-      <description>In this paper we study the Product Partition Problem (PPP), i.e. we are given a set of $n$ natural numbers represented on $m$ bits each and we are asked if a subset exists such that the product of the numbers in the subset equals the product of the numbers not in the subset. Our approach is to obtain the integer factorization of each number. This is the subexponential step. We then form a matrix with the exponents of the primes and show that the PPP has a solution iff some Subset Sum Problems have a common solution. Finally, using the fact that the exponents are not large we combine all the Subset Sum Problems in a single Subset Sum Problem (SSP) and show that its size is polynomial in $m,n$. We show that the PPP has a solution iff the final SSP has one.</description>
-    </item>
-    <item>
-      <title>A Smoothed FPTAS for Equilibria in Congestion Games</title>
-      <link>https://arxiv.org/abs/2306.10600</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2306.10600</guid>
-      <pubDate>Sun, 19 May 2024 00:00:00 -0000</pubDate>
-      <description>We present a fully polynomial-time approximation scheme (FPTAS) for computing equilibria in congestion games, under smoothed running-time analysis. More precisely, we prove that if the resource costs of a congestion game are randomly perturbed by independent noises, whose density is at most $ϕ$, then any sequence of $(1+\varepsilon)$-improving dynamics will reach an $(1+\varepsilon)$-approximate pure Nash equilibrium (PNE) after an expected number of steps which is strongly polynomial in $\frac{1}{\varepsilon}$, $ϕ$, and the size of the game's description. Our results establish a sharp contrast to the traditional worst-case analysis setting, where it is known that better-response dynamics take exponentially long to converge to $α$-approximate PNE, for any constant factor $α\geq 1$. As a matter of fact, computing $α$-approximate PNE in congestion games is PLS-hard. We demonstrate how our analysis can be applied to various different models of congestion games including general, step-function, and polynomial cost, as well as fair cost-sharing games (where the resource costs are decreasing). It is important to note that our bounds do not depend explicitly on the cardinality of the players' strategy sets, and thus the smoothed FPTAS is readily applicable to network congestion games as well.</description>
-    </item>
-    <item>
-      <title>P=NP</title>
-      <link>https://arxiv.org/abs/2405.08051</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2405.08051</guid>
-      <pubDate>Sat, 18 May 2024 00:00:00 -0000</pubDate>
-      <description>This paper investigates an extremely classic NP-complete problem: How to determine if a graph G, where each vertex has a degree of at most 4, can be 3-colorable(The research in this paper focuses on graphs G that satisfy the condition where the degree of each vertex does not exceed 4. To conserve space, it is assumed throughout the paper that graph G meets this condition by default.). The author has meticulously observed the relationship between the coloring problem and semidefinite programming, and has creatively constructed the corresponding semidefinite programming problem R(G) for a given graph G. The construction method of R(G) refers to Theorem 1.1 in the paper. I have obtained and proven the conclusion: A graph G is 3-colorable if and only if the objective function of its corresponding optimization problem R(G) is bounded, and when the objective function is bounded, its minimum value is 0.</description>
-    </item>
-    <item>
-      <title>Recurrence solution of monomer-polymer models on two-dimensional rectangular lattices</title>
-      <link>https://arxiv.org/abs/2405.09457</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2405.09457</guid>
-      <pubDate>Wed, 15 May 2024 00:00:00 -0000</pubDate>
-      <description>The problem of counting polymer coverings on the rectangular lattices is investigated. In this model, a linear rigid polymer covers $k$ adjacent lattice sites such that no two polymers occupy a common site. Those unoccupied lattice sites are considered as monomers. We prove that for a given number of polymers ($k$-mers), the number of arrangements for the polymers on two-dimensional rectangular lattices satisfies simple recurrence relations. These recurrence relations are quite general and apply for arbitrary polymer length ($k$) and the width of the lattices ($n$). The well-studied monomer-dimer problem is a special case of the monomer-polymer model when $k=2$. It is known the enumeration of monomer-dimer configurations in planar lattices is #P-complete. The recurrence relations shown here have the potential for hints for the solution of long-standing problems in this class of computational complexity.</description>
-    </item>
-    <item>
-      <title>On the Existence of Anomalies, The Reals Case</title>
-      <link>https://arxiv.org/abs/2303.05614</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2303.05614</guid>
-      <pubDate>Mon, 13 May 2024 00:00:00 -0000</pubDate>
-      <description>The Independence Postulate (IP) is a finitary Church-Turing Thesis, saying mathematical sequences are independent from physical ones. Modelling observations as infinite sequences of real numbers, IP implies the existence of anomalies.</description>
-    </item>
-    <item>
-      <title>Quantum Algorithms in a Superposition of Spacetimes</title>
-      <link>https://arxiv.org/abs/2403.02937</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2403.02937</guid>
-      <pubDate>Sun, 12 May 2024 00:00:00 -0000</pubDate>
-      <description>Quantum computers are expected to revolutionize our ability to process information. The advancement from classical to quantum computing is a product of our advancement from classical to quantum physics -- the more our understanding of the universe grows, so does our ability to use it for computation. A natural question that arises is, what will physics allow in the future? Can more advanced theories of physics increase our computational power, beyond quantum computing? An active field of research in physics studies theoretical phenomena outside the scope of explainable quantum mechanics, that form when attempting to combine Quantum Mechanics (QM) with General Relativity (GR) into a unified theory of Quantum Gravity (QG). QG is known to present the possibility of a quantum superposition of causal structure and event orderings. In the literature of quantum information theory, this translates to a superposition of unitary evolution orders. In this work we show a first example of a natural computational model based on QG, that provides an exponential speedup over standard quantum computation (under standard hardness assumptions). We define a model and complexity measure for a quantum computer that has the ability to generate a superposition of unitary evolution orders, and show that such computer is able to solve in polynomial time two of the fundamental problems in computer science: The Graph Isomorphism Problem ($\mathsf{GI}$) and the Gap Closest Vector Problem ($\mathsf{GapCVP}$), with gap $O\left( n \sqrt{n} \right)$. These problems are believed by experts to be hard to solve for a regular quantum computer. Interestingly, our model does not seem overpowered, and we found no obvious way to solve entire complexity classes that are considered hard in computer science, like the classes $\mathbf{NP}$ and $\mathbf{SZK}$.</description>
-    </item>
-    <item>
-      <title>On the Complexity of Distance-$d$ Independent Set Reconfiguration</title>
-      <link>https://arxiv.org/abs/2208.07199</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2208.07199</guid>
-      <pubDate>Sun, 12 May 2024 00:00:00 -0000</pubDate>
-      <description>For a fixed positive integer $d \geq 2$, a distance-$d$ independent set (D$d$IS) of a graph is a vertex subset whose distance between any two members is at least $d$. Imagine that there is a token placed on each member of a D$d$IS. Two D$d$ISs are adjacent under Token Sliding ($\mathsf{TS}$) if one can be obtained from the other by moving a token from one vertex to one of its unoccupied adjacent vertices. Under Token Jumping ($\mathsf{TJ}$), the target vertex needs not to be adjacent to the original one. The Distance-$d$ Independent Set Reconfiguration (D$d$ISR) problem under $\mathsf{TS}/\mathsf{TJ}$ asks if there is a corresponding sequence of adjacent D$d$ISs that transforms one given D$d$IS into another. The problem for $d = 2$, also known as the Independent Set Reconfiguration problem, has been well-studied in the literature and its computational complexity on several graph classes has been known. In this paper, we study the computational complexity of D$d$ISR on different graphs under $\mathsf{TS}$ and $\mathsf{TJ}$ for any fixed $d \geq 3$. On chordal graphs, we show that D$d$ISR under $\mathsf{TJ}$ is in $\mathtt{P}$ when $d$ is even and $\mathtt{PSPACE}$-complete when $d$ is odd. On split graphs, there is an interesting complexity dichotomy: D$d$ISR is $\mathtt{PSPACE}$-complete for $d = 2$ but in $\mathtt{P}$ for $d=3$ under $\mathsf{TS}$, while under $\mathsf{TJ}$ it is in $\mathtt{P}$ for $d = 2$ but $\mathtt{PSPACE}$-complete for $d = 3$. Additionally, certain well-known hardness results for $d = 2$ on perfect graphs and planar graphs of maximum degree three and bounded bandwidth can be extended for $d \geq 3$.</description>
-    </item>
-    <item>
-      <title>A Pair of Bayesian Network Structures has Undecidable Conditional Independencies</title>
-      <link>https://arxiv.org/abs/2405.07107</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2405.07107</guid>
-      <pubDate>Sat, 11 May 2024 00:00:00 -0000</pubDate>
-      <description>Given a Bayesian network structure (directed acyclic graph), the celebrated d-separation algorithm efficiently determines whether the network structure implies a given conditional independence relation. We show that this changes drastically when we consider two Bayesian network structures instead. It is undecidable to determine whether two given network structures imply a given conditional independency, that is, whether every collection of random variables satisfying both network structures must also satisfy the conditional independency. Although the approximate combination of two Bayesian networks is a well-studied topic, our result shows that it is fundamentally impossible to accurately combine the knowledge of two Bayesian network structures, in the sense that no algorithm can tell what conditional independencies are implied by the two network structures. We can also explicitly construct two Bayesian network structures, such that whether they imply a certain conditional independency is unprovable in the ZFC set theory, assuming ZFC is consistent.</description>
     </item>
   </channel>
 </rss>

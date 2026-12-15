@@ -5,6 +5,41 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Cited, but Not Heard: Counterfactual Self-Explanations for Interpretable Spoken Language Assessment</title>
+      <link>http://arxiv.org/abs/2612.20992v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20992v1</guid>
+      <pubDate>Sun, 13 Dec 2026 17:34:41 +0000</pubDate>
+      <description>Rationale-generating scorers promise spoken language assessment (SLA) that explains itself, and their rationales are judged by agreement with a teacher or with the evidence they cite. We show that correct citation can coexist with explanations that miss what the score responds to. Rebuilding a rationale-distillation pipeline on an omni-modal 7B scorer for a high-stakes picture-description test, with evidence in the input so that citations can be checked, we find that the rationales cite their evidence with 97-99% accuracy, yet executed interventions reveal a split: swapping the feature table rewrites the Delivery rationale but not the score, whereas removing pauses from the audio raises the score but leaves the rationale untouched. Motivated by this citation-intervention gap, we target behavioral fidelity and propose intervention-supervised counterfactual self-explanation (ISCE), which trains the scorer to state how its own score would react to rubric-referenced, placebo-controlled audio edits, using labels measured on the scorer itself while preserving its scores. On three unseen test forms, the statements predict the scorer's own reaction (AUROC 0.68-0.77 for pause removal, 0.76-0.84 for truncation), update after editing, generalize to an untrained truncation dose, preserve scoring, and, on Form D, exceed a classifier trained on the evidence features; on the Speak &amp; Improve corpus the gap reproduces under the length edit, the length and intonation statements stay verified under edit combinations never seen in training, and the length statement is also verified on a second backbone. Free-form rationales from the same scorer, read on the same scale, are near chance. To our knowledge, this is the first SLA model trained to state, and verified on, its own reaction to executed audio interventions.</description>
+    </item>
+    <item>
+      <title>Where Pashto ASR errors come from: read versus unscripted speech, variety, orthography and script</title>
+      <link>http://arxiv.org/abs/2612.20675v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20675v1</guid>
+      <pubDate>Sun, 13 Dec 2026 11:35:07 +0000</pubDate>
+      <description>Published Pashto speech recognition results come from read speech or broadcast news, and a single word error rate (WER) mixes several error sources. We evaluate eleven systems (four multilingual models, seven Pashto fine-tunes) on FLEURS read speech and on 9.3 hours of unscripted Pashto from 31 speakers of three varieties in the Omnilingual ASR Corpus, unseen in training by all but OmniASR. Headline results exclude 46 clips whose transcripts the author's audit found not to record the speech; the main rankings hold with them kept. We separate errors by source, with speaker-level intervals and Holm-corrected tests. Read-speech rankings do not hold. SeamlessM4T is 8.7 to 9.0 points behind the best fine-tuned systems on FLEURS but 5.5 to 6.2 points ahead of them on unscripted speech, and a third-party Whisper fine-tune shows the same reversal. OmniASR, trained on this corpus, does not beat them on held-out speakers. For the strongest systems, 18 to 33% of substitutions differ from the reference only in one of Pashto's five yeh letters. A blind, author-led native-speaker audit of 300 such substitutions finds 62% are real errors on grammatical endings and 34% lie in the references, whose spelling is non-standard far more often in Southern (39%) than Central (5%) transcripts. Variety explains at most 26% of per-speaker WER variance. Whisper large-v3 scores near-perfect script fidelity yet writes almost no Pashto-specific letters, so a script check alone passes non-Pashto output. One runaway output adds 3.2 points to a system's WER. We release all hypotheses, annotations and code.</description>
+    </item>
+    <item>
+      <title>Corpus Laundering and the Limits of Post-Infringement Copyright Control</title>
+      <link>http://arxiv.org/abs/2612.20587v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20587v1</guid>
+      <pubDate>Sun, 13 Dec 2026 09:39:38 +0000</pubDate>
+      <description>A developer unlawfully copies a catalogue of songs, produces different melodies from it, deletes the originals and supplies the new melodies to another developer for model training. What can the rights holder prohibit at that point? We call this transfer through a replacement corpus corpus laundering. We argue that, under Articles 10 and 11 of the EU Enforcement Directive, a court can suppress such a corpus only if it contains protected material, served principally to make infringing goods, or supports continuing or threatened infringement; unlawful derivation alone is not enough. A learning capability, considered apart from those grounds, is not itself the protected work. We introduce external indexing as a third route, alongside rearrangement and generation: a reconstruction of Yesterday selects passages from independently existing songs. Experiments preserve a specified Markov model exactly, approximate longer-context predictions in a Bach example and transfer a delayed musical relation through samples from a source-trained neural generator. The Beatles replacement still permits reconstruction of source passages; a replacement free of protected source expression is a limiting case, not an experimental finding. We trace this limit to the structure of copyright: it attaches to individual works, whereas the training value transferred is a property of the corpus. Recognising a corpus as a legal object would require defining its boundaries, holder, protected interest and reserved uses. We set out these conditions and their costs.</description>
+    </item>
+    <item>
+      <title>Irodori-TTS v5 Technical Report</title>
+      <link>http://arxiv.org/abs/2612.20156v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20156v1</guid>
+      <pubDate>Sat, 12 Dec 2026 18:00:27 +0000</pubDate>
+      <description>We present Irodori-TTS v5, an open Japanese text-to-speech model. It is a diffusion transformer trained with flow matching that generates the continuous latents of an audio variational autoencoder (VAE). A single model supports zero-shot voice cloning from up to 120 seconds of reference audio, voice design from a free-form description of the speaker, style control from a description of the delivery, local control through tags written inside the text, and continuation of an existing recording. It is trained on about 123,000 hours of speech whose captions and tags were written by a fine-tuned audio language model. On the Joyo Kanji Yomi Benchmark: Parakeet Edition, Irodori-TTS v5 reaches a reading accuracy of 95.1% without reference audio, the highest among the open models we compare with. We also release a MeanFlow-distilled model that generates in four steps without classifier-free guidance and stays close to the 40-step model in reading accuracy and speaker similarity. Code and weights are available at https://github.com/Aratako/Irodori-TTS and https://huggingface.co/Aratako/Irodori-TTS-v5-Small.</description>
+    </item>
+    <item>
+      <title>Modeling the Dynamic Response of a Local Auditory-Nerve Population to Cochlear-Implant Pulse Trains: From a Heterogeneous Stochastic Model to Differentiable Personalized Encoding</title>
+      <link>http://arxiv.org/abs/2612.20044v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20044v1</guid>
+      <pubDate>Sat, 12 Dec 2026 15:28:04 +0000</pubDate>
+      <description>Cochlear implants stimulate the auditory nerve with biphasic pulse trains, and the response to the same coding strategy varies strongly with pulse rate and level because of refractoriness, facilitation, accommodation, spike-rate adaptation, and fiber-to-fiber differences. We model the local population of auditory-nerve fibers under a single electrode: each fiber is a stochastic exponential integrate-and-fire neuron with a four-component dynamic threshold, and 1000 heterogeneous fibers produce spike trains, the population rate, and the electrically evoked compound action potential (ECAP). Calibrated only on cat single-fiber statistics (six targets matched within 4%), the model reproduces without refitting a single-fiber dynamic range of about 1 dB versus 9.9 dB for the population, loss of phase locking at high rates, and subthreshold masking, and agrees with human ECAP pulse-train data (adaptation-index errors at most 0.09; maximum alternation depths 0.21/0.22/0.29 versus 0.19/0.22/0.24 in humans). Ablation shows that ECAP alternation arises mainly from fiber-to-fiber threshold heterogeneity rather than refractoriness, and a validity map shows that neither homogeneous nor static models can replace the heterogeneous model at clinical rates of 900-3500 pps. Under identical protocols, the model outperforms the S-BLIF, van Gendt, and Bruce models by 5:4, 7:2, and 7:3 on items that neither model of a pair was calibrated on, with the smallest errors on human ECAP adaptation and alternation depth. Finally, we derive a deterministic, differentiable reduced model (median held-out error 7.2%, about 1/400 of the cost) and use it to close the loop from virtual patients through ECAP-based identification to personalized encoder training. Scored on the mechanistic model, the personalized encoder lowers the error relative to a normal-hearing target from 0.70 for continuous interleaved sampling to 0.22.</description>
+    </item>
+    <item>
       <title>Algorithm-Architecture-Front-End Co-Design for Streaming Keyword Spotting and Barge-In on Non-Cacheable-Memory IoT Microcontrollers</title>
       <link>http://arxiv.org/abs/2612.18764v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.18764v1</guid>
@@ -6968,41 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1709.07541</guid>
       <pubDate>Thu, 21 Sep 2017 00:00:00 -0000</pubDate>
       <description>A fast implementation of fundamental frequency estimation is presented in this work. The algorithm is based on a frequency-domain approach. It was mainly develop for tonal sounds and used in Canary bird song analysis. The method was implemented but not restricted for this kind of data. It could be easily adapted for other proposes. Python libraries were used to develop a code with a simple algorithm to obtain fundamental frequency. A simple open source code is provided in the local university repository.</description>
-    </item>
-    <item>
-      <title>Clustering of Musical Pieces through Complex Networks: an Assessment over Guitar Solos</title>
-      <link>https://arxiv.org/abs/1709.05193</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1709.05193</guid>
-      <pubDate>Thu, 14 Sep 2017 00:00:00 -0000</pubDate>
-      <description>Musical pieces can be modeled as complex networks. This fosters innovative ways to categorize music, paving the way towards novel applications in multimedia domains, such as music didactics, multimedia entertainment and digital music generation. Clustering these networks through their main metrics allows grouping similar musical tracks. To show the viability of the approach, we provide results on a dataset of guitar solos.</description>
-    </item>
-    <item>
-      <title>On the Complex Network Structure of Musical Pieces: Analysis of Some Use Cases from Different Music Genres</title>
-      <link>https://arxiv.org/abs/1709.09708</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1709.09708</guid>
-      <pubDate>Wed, 13 Sep 2017 00:00:00 -0000</pubDate>
-      <description>This paper focuses on the modeling of musical melodies as networks. Notes of a melody can be treated as nodes of a network. Connections are created whenever notes are played in sequence. We analyze some main tracks coming from different music genres, with melodies played using different musical instruments. We find out that the considered networks are, in general, scale free networks and exhibit the small world property. We measure the main metrics and assess whether these networks can be considered as formed by sub-communities. Outcomes confirm that peculiar features of the tracks can be extracted from this analysis methodology. This approach can have an impact in several multimedia applications such as music didactics, multimedia entertainment, and digital music generation.</description>
-    </item>
-    <item>
-      <title>A Generalised Directional Laplacian Distribution: Estimation, Mixture Models and Audio Source Separation</title>
-      <link>https://arxiv.org/abs/1708.04816</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1708.04816</guid>
-      <pubDate>Wed, 16 Aug 2017 00:00:00 -0000</pubDate>
-      <description>Directional or Circular statistics are pertaining to the analysis and interpretation of directions or rotations. In this work, a novel probability distribution is proposed to model multidimensional sparse directional data. The Generalised Directional Laplacian Distribution (DLD) is a hybrid between the Laplacian distribution and the von Mises-Fisher distribution. The distribution's parameters are estimated using Maximum-Likelihood Estimation over a set of training data points. Mixtures of Directional Laplacian Distributions (MDLD) are also introduced in order to model multiple concentrations of sparse directional data. The author explores the application of the derived DLD mixture model to cluster sound sources that exist in an underdetermined instantaneous sound mixture. The proposed model can solve the general K x L (K&lt;L) underdetermined instantaneous source separation problem, offering a fast and stable solution.</description>
-    </item>
-    <item>
-      <title>Automatic Raga Recognition in Hindustani Classical Music</title>
-      <link>https://arxiv.org/abs/1708.02322</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1708.02322</guid>
-      <pubDate>Mon, 07 Aug 2017 00:00:00 -0000</pubDate>
-      <description>Raga is the central melodic concept in Hindustani Classical Music. It has a complex structure, often characterized by pathos. In this paper, we describe a technique for Automatic Raga Recognition, based on pitch distributions. We are able to successfully classify ragas with a commendable accuracy on our test dataset.</description>
-    </item>
-    <item>
-      <title>Context-Independent Polyphonic Piano Onset Transcription with an Infinite Training Dataset</title>
-      <link>https://arxiv.org/abs/1707.08438</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1707.08438</guid>
-      <pubDate>Wed, 26 Jul 2017 00:00:00 -0000</pubDate>
-      <description>Many of the recent approaches to polyphonic piano note onset transcription require training a machine learning model on a large piano database. However, such approaches are limited by dataset availability; additional training data is difficult to produce, and proposed systems often perform poorly on novel recording conditions. We propose a method to quickly synthesize arbitrary quantities of training data, avoiding the need for curating large datasets. Various aspects of piano note dynamics - including nonlinearity of note signatures with velocity, different articulations, temporal clustering of onsets, and nonlinear note partial interference - are modeled to match the characteristics of real pianos. Our method also avoids the disentanglement problem, a recently noted issue affecting machine-learning based approaches. We train a feed-forward neural network with two hidden layers on our generated training data and achieve both good transcription performance on the large MAPS piano dataset and excellent generalization qualities.</description>
     </item>
   </channel>
 </rss>

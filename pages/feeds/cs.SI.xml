@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Harnessing VLM for Enhanced Face Clustering on Connection Discovery</title>
+      <link>http://arxiv.org/abs/2612.20409v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20409v1</guid>
+      <pubDate>Sun, 13 Dec 2026 04:18:07 +0000</pubDate>
+      <description>Face clustering remains a fundamental yet challenging task in computer vision, often suffering from errors such as false merges due to variations in pose, lighting, occlusion, and expression. Without properly clustered faces, applications, such as connection discovery from social event images, are not possible. This paper explores the novel application of Vision Large Language Models (VLMs), such as models from the series of Gemma and Qwen, to enhance face clustering performance through detecting ill-formed face clusters. A dataset is built from real usecases of face clusters from event images, including ill-formed clusters after clustering and pro-processes are applied, to simulate real applications. Based on the datasets, a detailed analysis is conducted to uncover the reasoning capabilities, in terms of the accuracy and runtime in detecting ill-formed faces clusters from properly formed ones. Qwen3VL:30b demonstrates the best performance in most tasks with a reasonable runtime, comparing to Qwen3VL smaller models and Gemma 4 models. In Qwen3VL series, a larger models would have a shorter run time than small models, due to the length in the reasoning. The reasoning is also analyzed, showing that different models focus on different parts, such as faces, eyes and lips, based on the tasks. This work paves the way for more reliable face clustering systems in practical applications.</description>
+    </item>
+    <item>
       <title>Territories of Competing Cascades above the Epidemic Threshold</title>
       <link>http://arxiv.org/abs/2612.18328v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.18328v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1811.05900</guid>
       <pubDate>Wed, 28 Oct 2020 00:00:00 -0000</pubDate>
       <description>State-sponsored "bad actors" increasingly weaponize social media platforms to launch cyberattacks and disinformation campaigns during elections. Social media companies, due to their rapid growth and scale, struggle to prevent the weaponization of their platforms. This study conducts an automated spear phishing and disinformation campaign on Twitter ahead of the 2018 United States Midterm Elections. A fake news bot account - the @DCNewsReport - was created and programmed to automatically send customized tweets with a "breaking news" link to 138 Twitter users, before being restricted by Twitter. Overall, one in five users clicked the link, which could have potentially led to the downloading of ransomware or the theft of private information. However, the link in this experiment was non-malicious and redirected users to a Google Forms survey. In predicting users' likelihood to click the link on Twitter, no statistically significant differences were observed between right-wing and left-wing partisans, or between Web users and mobile users. The findings signal that politically expressive Americans on Twitter, regardless of their party preferences or the devices they use to access the platform, are at risk of being spear phishing on social media.</description>
-    </item>
-    <item>
-      <title>Correlated Feature Selection for Tweet Spam Classification</title>
-      <link>https://arxiv.org/abs/1911.05495</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1911.05495</guid>
-      <pubDate>Sun, 25 Oct 2020 00:00:00 -0000</pubDate>
-      <description>The identification of spam messages on social networks is a very challenging task. Social media sites like Twitter \&amp; Facebook attracts a lot of users and companies to advertise and attract users of personal gains. These advertisements most of the time leads to spamming, which in return leads to poor user experience. The purpose of this paper is to undertake the analysis of spamming on Twitter. To classify spams efficiently, it is necessary to first understand the features of the spam tweets as well as identify attributes of the spammer. We extract both tweet based features and user-based features for our analysis and observe the correlation between these features. This step is necessary as we can reduce the training time if we combine the highly correlated features. Our proposed approach uses a classification model based on artificial neural networks to classify the tweets as spam or non-spam giving the highest accuracy of 97.57\% when compared with four other standard classifiers namely, SVM, K Nearest Neighbours, Naive Bayes, and Random Forest.</description>
     </item>
   </channel>
 </rss>

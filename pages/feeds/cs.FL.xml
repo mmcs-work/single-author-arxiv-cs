@@ -5,6 +5,48 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Positivity Is Undecidable for Polynomial Maps</title>
+      <link>http://arxiv.org/abs/2612.22225v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.22225v1</guid>
+      <pubDate>Mon, 14 Dec 2026 13:19:18 +0000</pubDate>
+      <description>We show that the Positivity problem is undecidable for polynomial maps, or equivalently for polynomial recursive sequences, even over the integers. The proof is a reduction from the halting problem of two-counter machines: from a machine and a configuration we construct a polynomial map and an initial point such that the machine halts if and only if one coordinate of the orbit ever exceeds another. As a consequence, the halting problem is undecidable for loops that iterate a polynomial map under a linear guard. The proof rests on an elementary observation: on the lengths of positive integers, that is on their logarithms, multiplication acts as addition, and addition acts as maximum up to a bounded error. A polynomial map with non-negative coefficients therefore acts on lengths as a max-plus map, up to this error, and a max-plus map can run a counter machine. The error is kept under control over infinitely many steps by measuring lengths in a unit that is itself a coordinate of the map and is squared at every step. The proof is formalized in Lean 4.</description>
+    </item>
+    <item>
+      <title>Two Directions of FSM Stepping: Deriving KMP, Boyer-Moore, Character-Class, and $\varepsilon$-Free Regular-Expression Matchers via Path-Sensitive Binding-Time Analysis</title>
+      <link>http://arxiv.org/abs/2612.21405v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.21405v1</guid>
+      <pubDate>Mon, 14 Dec 2026 03:14:50 +0000</pubDate>
+      <description>Multiple derivations of settled theorems matter because a structural proof supplies a transferable lens across neighboring problems. Starting from a naive all-matches runner sliding a length-$N$ single-window finite-state machine across a buffer $B$, we parameterize stepping direction (forward $\rightarrow$ vs. retrograde $\leftarrow$) and specialize restarts via path-sensitive information propagation over the powerset lattice $\mathcal{K} = (\mathcal{P}(Σ), \subseteq)$. Over literal strings, forward specialization derives Weak KMP ($π$) and Strong KMP ($\mathrm{next}$), while retrograde specialization derives Boyer-Moore, Horspool, and Galil prefix-memory skipping along a $2 \times 2$ axis of direction (boundary vs. interior overlap) and cross-shift memory (remember vs. forget). Generalizing to non-empty character classes $R = C_0 \cdots C_{N-1}$ yields an exact 4-way Myhill-Nerode characterization: $\mathscr{L}(Σ^* \cdot R)$ admits an oblivious $\le (N+1)$-state DFA (hence $N+1$ states) iff $R$ is forward-BTA-clean, iff partial-overlap Case 3 never occurs; non-clean patterns require $\ge N+2$ states (reaching $2^N$ on $\{\mathtt{a}\}Σ^{N-1}$ and strictly growing chains), whereas forgetful retrograde Class-BM uses $O(N + |Σ|)$ shift tables on arbitrary class patterns. For $\varepsilon$-free regular expressions ($\ell_{\min}(R) \ge 1$), we connect forward Brzozowski derivatives to BNDM factor skips and Class-BM filtering over both a syntactic envelope ($\mathrm{firstAt}$) and a provably sharp derivative envelope ($\mathrm{exactAt}$). Core theorems and executable runners are mechanized in 6,342 lines of self-contained --safe --without-K Agda 2.9.0.</description>
+    </item>
+    <item>
+      <title>Shuffles of Data Words and Reachability of Data VASS</title>
+      <link>http://arxiv.org/abs/2612.20758v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20758v1</guid>
+      <pubDate>Sun, 13 Dec 2026 13:25:30 +0000</pubDate>
+      <description>A shuffle of data words interleaves words over an infinite alphabet, whose letters carry atoms that can only be compared for equality. We study the iterated shuffle of matched pairs, in which every letter that adds an atom to a place is matched with a later letter that removes it, and we relate it to register automata. An accepted word of this shuffle language is exactly a run of a data VASS between two empty configurations. We prove that it is undecidable whether the shuffle language intersects the language of a deterministic three-register automaton that does not guess. Consequently, reachability in data VASS over equality atoms is undecidable, which resolves a long-standing open problem.</description>
+    </item>
+    <item>
+      <title>An "almost de Bruijn" infinite binary word</title>
+      <link>http://arxiv.org/abs/2612.20054v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20054v1</guid>
+      <pubDate>Sat, 12 Dec 2026 15:39:21 +0000</pubDate>
+      <description>This paper constructs a computable infinite binary word \(\bf v\) containing every finite binary word as a factor. Its appearance function satisfies $A_{\mathbf{v}}(n)=2^n+O(2^n(\log n)/n)$ as $n\to\infty$. Thus $\bf v$ comes within a factor $1+o(1)$ of the shortest possible prefix length at every order. The construction uses iterated binary differences to partition the blocks into cycles and long overlaps to join the cycles. We give an explicit example and a formal verification in Lean~4.</description>
+    </item>
+    <item>
+      <title>Navigating the Tropics with a Certificate: Sustainable-Rate Shields for Max-Plus Reinforcement Learning</title>
+      <link>http://arxiv.org/abs/2612.19992v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.19992v1</guid>
+      <pubDate>Sat, 12 Dec 2026 14:22:23 +0000</pubDate>
+      <description>Max-plus reinforcement learning trains schedulers for repetitive discrete event systems on an exact switched max-plus linear simulator, and on repetitive job shops with due dates it beats a one-round model-predictive controller (MPC) without search at decision time. Nothing in training, however, stops a policy from repeatedly choosing schedules longer than the demand period, so that the backlog grows without bound. We show that the max-plus structure also provides a certificate against this failure. Using Karp's maximum cycle mean and a Kleene star, we compute for each instance a set S of modes and a vector v such that any switching within S keeps every completion date below the envelope nT_c+v+W, with T_c equal to the demand period whenever possible. An envelope shield checks each proposed schedule with one simulated round, resamples from the policy if needed and otherwise falls back to the best mode of S. For any controller, the envelope then holds at every round as long as realized durations do not exceed the certified ones. On 3x3 to 10x5 shops, a certificate at the demand period exists for 62% of the 3x3 instances and for all larger ones. How often a method leaves the envelope predicts how much the shield lowers its cost (Spearman rho=-0.92). Dispatching rules leave it in 33-61% of rounds and become 39-82% cheaper once shielded. The learned policy leaves it in at most 2.1% of rounds, so certification changes its cost by only -4.6% to +0.5%. The certified policy is 8-56% cheaper than the certified MPC and decides in 0.2-0.5 ms instead of 15-20 ms. With random durations, widening the envelope by one period removes the violations of the policy and the MPC but cancels most of the repair of the rules, which suggests testing against a tight envelope while certifying a wide one.</description>
+    </item>
+    <item>
+      <title>XML-Streamability is Undecidable</title>
+      <link>http://arxiv.org/abs/2612.19827v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.19827v1</guid>
+      <pubDate>Sat, 12 Dec 2026 10:16:56 +0000</pubDate>
+      <description>We study languages T of finite, ordered, unranked trees through their XML encodings: each tree is written as the word of its opening and closing tags in depth-first order, and xml(T) collects the encodings of trees in T. We call T XML-streamable if some finite word automaton accepts, among the encodings of all trees, exactly those in xml(T). We show that XML-streamability is undecidable for regular tree languages, even for those given by DTDs (Document Type Definitions). This answers a question of Segoufin and Sirangelo (ICDT 2007).</description>
+    </item>
+    <item>
       <title>Satisfiability of Depth-One HyperLTL</title>
       <link>http://arxiv.org/abs/2612.18053v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.18053v1</guid>
@@ -6961,48 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1209.2035</guid>
       <pubDate>Sat, 19 Nov 2016 00:00:00 -0000</pubDate>
       <description>We study the family of rational sets of words, called completely reducible and which are such that the syntactic representation of their characteristic series is completely reducible. This family contains, by a result of Reutenauer, the submonoids generated by bifix codes and, by a result of Berstel and Reutenauer, the cyclic sets. We study the closure properties of this family. We prove a result on linear representations of monoids which gives a generalization of the result concerning the complete reducibility of the submonoid generated by a bifix code to sets called birecurrent. We also give a new proof of the result concerning cyclic sets.</description>
-    </item>
-    <item>
-      <title>Generalized LR parsing and the shuffle operator</title>
-      <link>https://arxiv.org/abs/1611.05831</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1611.05831</guid>
-      <pubDate>Thu, 17 Nov 2016 00:00:00 -0000</pubDate>
-      <description>We adapt Tomita's Generalized LR algorithm to languages generated by context-free grammars enriched with a shuffle operator. The change involves extensions to the underlying handle-finding finite automaton, construction of parser tables, and the necessary optimizations in constructing a deterministic parser. Our system is motivated by an application from artificial intelligence plan recognition. We argue for the correctness of the system, and discuss future extensions of this work.</description>
-    </item>
-    <item>
-      <title>Synchronization of Bernoulli sequences on shared letters</title>
-      <link>https://arxiv.org/abs/1506.06537</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1506.06537</guid>
-      <pubDate>Wed, 16 Nov 2016 00:00:00 -0000</pubDate>
-      <description>The topic of this paper is the distributed and incremental generation of long executions of concurrent systems, uniformly or more generally with weights associated to elementary actions. Synchronizing sequences of letters on alphabets sharing letters are known to produce a trace in the concurrency theoretic sense, i.e., a labeled partially ordered set. We study the probabilistic aspects by considering the synchronization of Bernoulli sequences of letters, under the light of Bernoulli and uniform measures recently introduced for trace monoids. We introduce two algorithms that produce random traces, using only local random primitives. We thoroughly study some specific examples, the path model and the ring model, both of arbitrary size. For these models, we show how to generate any Bernoulli distributed random traces, which includes the case of uniform generation.</description>
-    </item>
-    <item>
-      <title>Some conjectures on codes</title>
-      <link>https://arxiv.org/abs/1611.04580</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1611.04580</guid>
-      <pubDate>Mon, 14 Nov 2016 00:00:00 -0000</pubDate>
-      <description>Variable-length codes are the bases of the free submonoids of a free monoid. There are some important longstanding open questions about the structure of finite maximal codes. In this paper we discuss this conjectures and their relations with factorizations of cyclic groups.</description>
-    </item>
-    <item>
-      <title>Büchi automata recognizing sets of reals definable in first-order logic with addition and order</title>
-      <link>https://arxiv.org/abs/1610.06027</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1610.06027</guid>
-      <pubDate>Fri, 11 Nov 2016 00:00:00 -0000</pubDate>
-      <description>This work considers weak deterministic Büchi automata reading encodings of non-negative reals in a fixed base. A Real Number Automaton is an automaton which recognizes all encoding of elements of a set of reals. It is explained how to decide in linear time whether a set of reals recognized by a given minimal weak deterministic RNA is ${FO}[\mathbb R;+,&lt;,1]$-definable. Furthermore, it is explained how to compute in quasi-quadratic (respectively, quasi-linear) time an existential (respectively, existential-universal) ${FO}[\mathbb R;+,&lt;,1]$-formula which defines the set of reals recognized by the automaton. It is also shown that techniques given by Muchnik and by Honkala for automata over vector of natural numbers also works on vector of real numbers. It implies that some problems such as deciding whether a set of tuples of reals $R\subseteq\mathbb R^{d}$ is a subsemigroup of $(\mathbb R^{d},+)$ or is ${FO}[\mathbb R;+,&lt;,1]$-definable is decidable.</description>
-    </item>
-    <item>
-      <title>Marciani Normal Form of context-free grammars</title>
-      <link>https://arxiv.org/abs/1611.01866</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1611.01866</guid>
-      <pubDate>Mon, 07 Nov 2016 00:00:00 -0000</pubDate>
-      <description>In this paper, we prove the semidecidability of the problem of saying whether or not a context-free grammar generates a regular language. We introduce the notion of context-free grammar in Marciani Normal Form. We prove that a context-free grammar in Marciani Normal Form always generates a regular language.</description>
-    </item>
-    <item>
-      <title>Generating the Functions with Regular Graphs under Composition</title>
-      <link>https://arxiv.org/abs/1610.07535</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1610.07535</guid>
-      <pubDate>Mon, 24 Oct 2016 00:00:00 -0000</pubDate>
-      <description>While automata theory often concerns itself with regular predicates, relations corresponding to acceptance by a finite state automaton, in this article we study the regular functions, such relations which are also functions in the set-theoretic sense. Here we present a small (but necessarily infinite) collection of (multi-ary) functions which generate the regular functions under composition. To this end, this paper presents an interpretation of the powerset determinization construction in terms of compositions of input-to-run maps. Furthermore, known results using the Krohn-Rhodes theorem to further decompose our generating set are spelled out in detail, alongside some coding tricks for dealing with variable length words. This will include two clear proofs of the Krohn-Rhodes Theorem in modern notation.</description>
     </item>
   </channel>
 </rss>

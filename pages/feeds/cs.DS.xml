@@ -5,6 +5,132 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Improved Approximation Ratio for the (1,2)-TSP via an Asymptotically Tight Analysis of $k$-Opt</title>
+      <link>http://arxiv.org/abs/2612.22863v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.22863v1</guid>
+      <pubDate>Mon, 14 Dec 2026 18:31:32 +0000</pubDate>
+      <description>The (1,2)-TSP is a special case of the TSP in which each edge has cost either 1 or 2. The best previously known approximation ratio for this problem is $\frac{8}{7}$. In this paper, we show that the approximation ratio of the $k$-Opt algorithm for the (1,2)-TSP is at most $\frac{11}{10}+O\left(\frac{1}{\log(k)}\right)$. This asymptotic bound matches the lower bound of $\frac{11}{10}$ for every fixed $k$. In particular, for every fixed $ε&gt;0$, the $k$-Opt algorithm with sufficiently large constant $k$ yields a polynomial-time $\left(\frac{11}{10}+ε\right)$-approximation algorithm.</description>
+    </item>
+    <item>
+      <title>The Integrality Gap for Path TSP is 3/2</title>
+      <link>http://arxiv.org/abs/2612.22861v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.22861v1</guid>
+      <pubDate>Mon, 14 Dec 2026 18:31:04 +0000</pubDate>
+      <description>We prove that the integrality gap of the standard Held--Karp linear programming relaxation for metric $s$-$t$ Path TSP is $3/2$. This matches the well-known lower bound and improves the previous upper bound of $1.5273$ by Zhong (2020). The proof is constructive: a deterministic polynomial-time algorithm rounds any feasible solution $x$ of the relaxation into a path from $s$ to $t$ that visits every vertex exactly once and costs at most $\frac{3}{2} c^\top x$, where $c$ is the vector of edge costs. For TSP, Wolsey's analysis of Christofides' algorithm bounds the cost of a minimum spanning tree by $c^\top x$ and the cost of correcting its parity by $\frac{1}{2} c^\top x$. For Path TSP, the parity bound can fail only on cuts of $x$-value below $2$, so we raise $x$ on such cuts; the bound then holds with the raised vector in place of $x$. We sample a spanning tree from $x$ and follow the scheme of Sebő and van Zuylen (2019): keep part of the tree as a forest and drop the other tree edges, correct the parity of the forest, and reconnect it. Since the parity correction already provides part of the connectivity, reconnecting the forest can cost less than the dropped tree edges, and this saving can pay for the extra cost of raising $x$. We change how the forest and the parity correction are constructed and analyzed, so that the saving we guarantee exactly offsets this extra cost. A key ingredient behind this connectivity is a strengthened cycle decomposition.</description>
+    </item>
+    <item>
+      <title>Integer Programming in Deterministic Singly Exponential Time</title>
+      <link>http://arxiv.org/abs/2612.22721v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.22721v1</guid>
+      <pubDate>Mon, 14 Dec 2026 17:16:47 +0000</pubDate>
+      <description>We give a deterministic algorithm that solves mixed-integer linear programs in $2^{O(n)}\operatorname{poly}(L)$ bit operations, where $n$ is the number of integer variables and $L$ is the input length in bits. The dependence on $n$ is optimal up to a constant factor in the exponent unless $\mathrm{FPT}=\mathrm{W[P]}$. Our algorithm searches for an integer point by branching on the values of linear combinations of the integer variables. The key idea is to use polynomial interpolation both to choose these linear combinations and to bound the total size of the search tree by $2^{O(n)}$.</description>
+    </item>
+    <item>
+      <title>Online Stochastic Matching: Balanced Flows and Improved Integral-Rate Bounds</title>
+      <link>http://arxiv.org/abs/2612.22276v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.22276v1</guid>
+      <pubDate>Mon, 14 Dec 2026 13:46:37 +0000</pubDate>
+      <description>We study unweighted online stochastic matching with known Poisson arrival rates, building on the equivalent exponential-scheduling model of Dütting, Feldman, and Molina. We identify two sufficient conditions, shortfall and full capacity, and develop a whole-system analysis showing that the former yields the optimal general-rate competitiveness $ρ=1-e^{1-e}\approx0.820626$, while the two together yield an improved competitiveness of at least $ρ+0.000867$ for integral rates. We introduce completion-only balanced flow (CBF), which satisfies both conditions and computes at most $m+1$ routings for $m$ offline vertices, each in polynomial time in the real-arithmetic model. We also introduce virtual posterior augmentation (VPA), which achieves the same competitiveness guarantees for general and integral rates while establishing instancewise dominance over posterior allocation (PA) in expected matching size. In contrast, PA has worst-case competitiveness exactly $ρ$ even for unit rates. We further construct unit-rate instances strengthening the classical upper bound from $1-e^{-2}$ to $1-e^{-2}-e^{-421}$. Finally, we give a new coupling proof of the offline Poisson-exponential identity through optional stopping.</description>
+    </item>
+    <item>
+      <title>The Round Complexity of Exact Sampling with Interval Weights</title>
+      <link>http://arxiv.org/abs/2612.22215v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.22215v1</guid>
+      <pubDate>Mon, 14 Dec 2026 13:15:23 +0000</pubDate>
+      <description>An algorithm knows positive intervals $[L_i, U_i]$ for $n$ weights $w_1,\dots,w_n$. It must return $m$ independent samples from $w/w(N)$ and acquire every returned item, paying $C(S)$ for distinct items queried. Exactness constrains only the output law on each $w$, leaving cross-input coupling and cross-outcome compensation free. We show how this distributional freedom governs query and round complexity under at most $r$ batches. With unlimited rounds, cached rejection sampling simultaneously minimizes every group touch probability over all exact samplers. Expanding $C(S) = \sum_{\varnothing \ne B \subseteq N} c_B \mathbf{1}\{S \cap B \ne \varnothing\}$, an implementable joint-law perturbation proves that $c_B \ge 0$ on all nonempty proper $B$ characterizes pointwise optimality. For nonnegative group charges with endpoint ratio $R = \mathrm{OPT}_m(L)/\mathrm{OPT}_m(U) \le D$, the minimax $r$-batch overhead is $Θ(D^{1/r}/\max\{1,\min(r,(\log D)/r)\})$. A randomly shifted schedule achieves this rate, while predetermined read counts force $Θ(D^{1/r})$---a $Θ(\sqrt{\log D})$ gap at $r \asymp \sqrt{\log D}$. The lower bound holds at unit costs against all exact samplers. Under $1 \le C(S) \le D$, reduction to $r$-bid winning-price bidding yields the exact root $c \ge 1$ of $D\,\mathbb{E}[c^{-T}] = 1$. For two batches at unit cost, we characterize the joint rate in $n$, $m$, and range $ρ$. Enforcing a conditionally exact restart costs an extra $Θ(\sqrt{\log n})$ factor at $ρ= n$ and $1+\log n \le m \le \sqrt{n}$, removed by a Poisson-pilot correction. We also prove the trade-off $Θ(\max\{\sqrt{D}, D/γ\})$ for predicted weights. On quantized indices up to ten million items, experiments separate ranking recall from sampling cost and confirm 7--12% read savings from midpoint prediction over geometric prefixes at six bits.</description>
+    </item>
+    <item>
+      <title>Maximum Flow and Minimum-Cost Flow in Near-Linear Time</title>
+      <link>http://arxiv.org/abs/2612.21496v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.21496v1</guid>
+      <pubDate>Mon, 14 Dec 2026 05:00:28 +0000</pubDate>
+      <description>We give randomized algorithms for exact maximum flow and minimum-cost flow in directed graphs with n vertices and m arcs. Both run in O((m+n) log^O(1)(n+W)) expected time for integral capacities, costs and demands of magnitude at most W. We use the cuts of a static congestion approximator as coordinates for convex optimization over vertex potentials. Our variant of linear coupling uses a second objective to control the variance of future gradient estimates.</description>
+    </item>
+    <item>
+      <title>Two Directions of FSM Stepping: Deriving KMP, Boyer-Moore, Character-Class, and $\varepsilon$-Free Regular-Expression Matchers via Path-Sensitive Binding-Time Analysis</title>
+      <link>http://arxiv.org/abs/2612.21405v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.21405v1</guid>
+      <pubDate>Mon, 14 Dec 2026 03:14:50 +0000</pubDate>
+      <description>Multiple derivations of settled theorems matter because a structural proof supplies a transferable lens across neighboring problems. Starting from a naive all-matches runner sliding a length-$N$ single-window finite-state machine across a buffer $B$, we parameterize stepping direction (forward $\rightarrow$ vs. retrograde $\leftarrow$) and specialize restarts via path-sensitive information propagation over the powerset lattice $\mathcal{K} = (\mathcal{P}(Σ), \subseteq)$. Over literal strings, forward specialization derives Weak KMP ($π$) and Strong KMP ($\mathrm{next}$), while retrograde specialization derives Boyer-Moore, Horspool, and Galil prefix-memory skipping along a $2 \times 2$ axis of direction (boundary vs. interior overlap) and cross-shift memory (remember vs. forget). Generalizing to non-empty character classes $R = C_0 \cdots C_{N-1}$ yields an exact 4-way Myhill-Nerode characterization: $\mathscr{L}(Σ^* \cdot R)$ admits an oblivious $\le (N+1)$-state DFA (hence $N+1$ states) iff $R$ is forward-BTA-clean, iff partial-overlap Case 3 never occurs; non-clean patterns require $\ge N+2$ states (reaching $2^N$ on $\{\mathtt{a}\}Σ^{N-1}$ and strictly growing chains), whereas forgetful retrograde Class-BM uses $O(N + |Σ|)$ shift tables on arbitrary class patterns. For $\varepsilon$-free regular expressions ($\ell_{\min}(R) \ge 1$), we connect forward Brzozowski derivatives to BNDM factor skips and Class-BM filtering over both a syntactic envelope ($\mathrm{firstAt}$) and a provably sharp derivative envelope ($\mathrm{exactAt}$). Core theorems and executable runners are mechanized in 6,342 lines of self-contained --safe --without-K Agda 2.9.0.</description>
+    </item>
+    <item>
+      <title>Faster Min Max Matrix Multiplication</title>
+      <link>http://arxiv.org/abs/2612.21213v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.21213v1</guid>
+      <pubDate>Sun, 13 Dec 2026 22:32:45 +0000</pubDate>
+      <description>We compute the square min-max product with witnesses in deterministic time $O(n^{(ω+3)/2-\varepsilon})$ for some $\varepsilon&gt;0$, where $ω$ is the exponent of ordinary matrix multiplication. The previous state of the art was Duan and Pettie's exponent $(ω+3)/2$. For $n^a \times n^b$ by $n^b \times n^c$ matrices we improve the exponent $(a+b+c+ω(a,b,c))/2$ by a positive constant for every fixed $a,b,c&gt;0$. Our main tool is a deterministic data structure for querying entries of an ordinary matrix product. Let $A$ and $B$ be Boolean matrices of sizes $n \times \sqrt{n}$ and $\sqrt{n} \times n$. For every fixed $ξ&gt;0$ there is a $σ&gt;0$ such that after $O(n^{2-σ})$ preprocessing time, each adaptive query $(i,j)$ returns the exact integer $(AB)_{ij}$ in $O(n^ξ)$ time. Splitting the middle dimension into blocks extends this guarantee to width $n^{1/2+τ}$ for some $τ&gt;0$ depending on $ξ$.</description>
+    </item>
+    <item>
+      <title>Transferring polynomial kernels between vertex deletion problems</title>
+      <link>http://arxiv.org/abs/2612.21168v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.21168v1</guid>
+      <pubDate>Sun, 13 Dec 2026 21:22:20 +0000</pubDate>
+      <description>For each graph class $\mathcal{G}$, an instance of $\mathcal{G}$ Vertex Deletion consists of a graph $G$ and a nonnegative integer $k$. The question is whether $G$ has a set of at most $k$ vertices whose deletion leaves a graph in $\mathcal{G}$. Let $\mathcal{G}$ be hereditary, and let $\mathcal{G}'$ be a nontrivial subclass obtained by forbidding a fixed finite family of graphs as induced subgraphs. Under additional assumptions, we give two methods for obtaining a polynomial kernel for $\mathcal{G}'$ Vertex Deletion from one for $\mathcal{G}$ Vertex Deletion. The first method treats the original kernel as a black box. The second adapts the reduction rules of the original kernel. Applying the second method to the Chordal Vertex Deletion kernel of Agrawal et al. gives a kernel with $O(k^{24} \log^{12} k)$ vertices for Strictly Chordal Vertex Deletion and a kernel with $O(k^{35} \log^{8} k)$ vertices for 4-Leaf Power Vertex Deletion.</description>
+    </item>
+    <item>
+      <title>Metric Repair and Testing via Metric Nearness</title>
+      <link>http://arxiv.org/abs/2612.20704v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20704v1</guid>
+      <pubDate>Sun, 13 Dec 2026 12:30:21 +0000</pubDate>
+      <description>Given a nonnegative dissimilarity for each pair of $n$ points, Metric Violation Distance (MVD) asks for the fewest pairs to change to satisfy all triangle inequalities. We give the first constant-factor approximation for unrestricted MVD, improving the previous $O(\log n)$ bound. The $\ell_1$ metric nearness program minimizes total absolute change. Every exact optimum gives a $6.174$-approximation. When only increases are allowed, the corresponding program gives a $3.326$-approximation to the minimum number of increases. Both bounds hold for the union of the edit sets of all optima of the respective program. Even a unique unrestricted $\ell_1$ optimum can change nearly four times as many pairs as necessary. We bound the total edge load of an optimal dual packing of unbalanced cycles. If a partial matrix has $h$ missing pairs and no fully specified triangle is violated, increasing at most $5.174h$ specified distances suffices for a pseudometric completion. Thus every input $\varepsilon$-far from the pseudometrics contains $Ω(\varepsilon n^2)$ edge-disjoint violated triangles. For arbitrary nonnegative distances, our one-sided nonadaptive tester matches the two-sided nonadaptive lower bound of Tan and Teske for both metrics and pseudometrics, for all sufficiently large $n$ and $0&lt;\varepsilon\le1/80$. At $\varepsilon=n^{-1/2}$, this improves the general query upper bound from $O(n^{4/3})$ to $O(n)$.</description>
+    </item>
+    <item>
+      <title>Exact Minimum Fractional-Cover Separator is FPT</title>
+      <link>http://arxiv.org/abs/2612.20689v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20689v1</guid>
+      <pubDate>Sun, 13 Dec 2026 11:56:42 +0000</pubDate>
+      <description>Let $Q$ be a join query, and suppose that each input relation has at most $M$ tuples. In evaluating $Q$ using a tree decomposition, each child passes its parent a table of distinct tuples on the variables $S$ common to both bags. For a fixed query, the worst-case size of this table is $Θ(M^{ρ_H^*(S)})$, where $ρ_H^*(S)$ is the fractional edge-cover cost of $S$ in the query hypergraph $H$. We study the problem of finding a separator of minimum fractional edge-cover cost subject to a bound $k$ on its cardinality. The problem is NP-hard even for binary relations. Given two vertices of a hypergraph of incidence-list size $N$, we find a separator between them of minimum fractional edge-cover cost, together with an optimal fractional cover, or determine that no such separator exists, in $2^{O(k^2\log(k+2))}N^2\log^2 N$ bit operations. For unspecified terminals the bound increases by a factor of $N$. Both algorithms are deterministic and allow arbitrary rank and degree. To our knowledge, these are the first algorithms for the two variants that run in $k^{O(k^2)}N^{O(1)}$ time. We use our separator algorithm to speed up Razgon's algorithm for approximating fractional hypertree width. For a fixed bound on this width, Razgon's running time depends doubly exponentially on the maximum number of variables in an atom. We reduce this dependence to a single exponential with a nearly quadratic exponent. We also improve the width bound by one.</description>
+    </item>
+    <item>
+      <title>A kernel lower bound for claw-free edge completion</title>
+      <link>http://arxiv.org/abs/2612.20429v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20429v1</guid>
+      <pubDate>Sun, 13 Dec 2026 05:04:25 +0000</pubDate>
+      <description>In the claw-free edge completion problem, we ask whether one can add at most $k$ edges to a given graph so that the resulting graph contains no induced $K_{1,3}$. Cao, Rai, Sandeep and Ye conjectured that this problem admits a polynomial kernel when parameterized by $k$. We prove that, unless $\mathrm{NP}\subseteq\mathrm{coNP}/\mathrm{poly}$, it admits no polynomial compression and hence no polynomial kernel. The lower bound holds even for two connected claw-free graphs joined by a specified bridge, with all induced claws centered at the same vertex. Our OR-cross-composition from Max-Cut relies on a property of induced path squares in claw-free graphs. If a vertex outside the path has a neighbor at least ten steps from each end along the path, its neighbors on the path form an interval of four to six vertices. For two adjacent vertices with this property, the corresponding endpoints of the intervals differ in index by at most three. We use this bound to encode the choice of one of $t$ inputs in a binary tree with a budget polynomial in the maximum input length and $\log t$.</description>
+    </item>
+    <item>
+      <title>QPSVT: Quantum Pairwise Singular Value Transformation</title>
+      <link>http://arxiv.org/abs/2612.20026v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20026v1</guid>
+      <pubDate>Sat, 12 Dec 2026 15:12:18 +0000</pubDate>
+      <description>Many ways of comparing two quantum states $ρ$ and $σ$ depend only on the generalized eigenvalues of the pair: the max-relative entropy, the Hilbert projective metric and the maximal $f$-divergences, including the geometric Rényi divergences. Existing quantum algorithms for these measures invert $σ$, so they need full-rank, well-conditioned states. We prove three main results. First, these measures reduce exactly to the generalized singular values of stacked factors of $ρ$ and $σ$, giving estimators that invert neither state and allow singular $σ$ and different supports; the geometric Rényi estimator uses $\tilde O(κ_{\rm eff}(Λ+Λ')/ε)$ queries, and with square-root factors or copies its cost is dimension-independent. Second, this cost is optimal in $κ_{\rm eff}$ and $ε$ for small purifying registers, and with copies $Ω(1/(λ_+ε^2))$ are necessary, so some price for conditioning is unavoidable; conversely, on $n$-qubit instances where our copy-based estimator needs $O(1)$ copies, any strategy that measures the two states separately needs $Ω(2^{n/2})$. Third, for any matrix pair $(A,B)$, with $B$ possibly singular or rectangular, a degree-$d$ polynomial of the generalized singular values costs $\tildeΘ(κ_M d)$ queries and estimating them to precision $η$ costs $\tildeΘ(κ_M/η)$, where $κ_M$ is the condition number of $M=[A;B]$. The upper bounds use a quantum pairwise singular value transformation (QPSVT): generalized singular values are cotangents of principal angles, so QSVT on a pair of projectors transforms them. The lower bounds and all results for states are new. Exact simulations check every reduction and bound; in three diagnostic tasks QPSVT matched a dedicated baseline once and lost twice, and we claim no practical quantum advantage.</description>
+    </item>
+    <item>
+      <title>Induced-Universal Graphs for Bounded-Degree Planar Graphs</title>
+      <link>http://arxiv.org/abs/2612.19906v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.19906v1</guid>
+      <pubDate>Sat, 12 Dec 2026 12:16:58 +0000</pubDate>
+      <description>We construct an explicit induced-universal graph on $n \cdot Δ^{O(1)}$ vertices for all $n$-vertex planar graphs of maximum degree at most $Δ$. Equivalently, these graphs admit adjacency labels of $\log n + O(\log Δ)$ bits with $O(\log Δ)$-time decoding, which is optimal up to an additive constant for every fixed $Δ$. This eliminates the super-constant overhead of the $(1 + o(1))\log n$ bound of Dujmović et al. (JACM 2021) and the $\log n + O(\log\log n)$ bound of Rotbart (2026) for all bounded-degree planar graphs, and improves on both whenever $Δ= (\log n)^{o(1)}$. The proof combines Capalbo's sparse universal graph with the fact that planar graphs have asymptotic dimension 2, and extends to $k$-planar graphs of bounded degree.</description>
+    </item>
+    <item>
+      <title>Approximation Algorithms for Scheduling Task Graphs on CPU/GPU Platforms: Sharper Bounds for Sequential Tasks and First Bounds for Moldable Tasks</title>
+      <link>http://arxiv.org/abs/2612.19823v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.19823v1</guid>
+      <pubDate>Sat, 12 Dec 2026 10:13:23 +0000</pubDate>
+      <description>We study makespan minimization for task graphs on hybrid platforms with $m$ identical CPUs and $k$ identical GPUs, where the processing time of a task depends arbitrarily on the type of processor that runs it. For sequential tasks, the best known approximation ratio is $5$ (Fagnon, Lucarelli and Rapine, Euro-Par 2024), and a conditional lower bound is $3$. We round the standard linear program with a rule that controls the load and the processing time of every task, weighting the two types differently. List scheduling then achieves the ratio $ρ(R)$, with $R=\max\{m,k\}/\min\{m,k\}$, such that $ρ(1)=3$, $ρ(16)\approx4.35$, $ρ(R)&lt;5$ for every $R$, and $ρ(R)$ is strictly below the best previous bound for every $R&gt;1$. When CPU tasks are moldable and GPU tasks sequential, a model without known approximation algorithms under precedence constraints, a configuration linear program, a bi-criteria rounding and list scheduling with an allotment cap give a ratio of at most $6.866$, which tends to $\varphi^4\approx6.854$. Extending a list scheduling lemma of Jansen and Ohnesorge to several types improves both ratios for few processors, e.g., to $3-1/m$ when $m=k$. For many cores, no analysis that combines list scheduling with a certificate for every task proves a ratio below $\varphi^4$ for all numbers of GPUs. Experiments on random graphs and tile Cholesky and LU factorizations show that per-task rounding can overload one type of processor, and that splitting groups of identical tasks in the proportions of the linear program, while also trying per-task rounding, makes rounding competitive with the dynamic scheduler HeteroPrio.</description>
+    </item>
+    <item>
+      <title>Learning intersections of two halfspaces</title>
+      <link>http://arxiv.org/abs/2612.19653v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.19653v1</guid>
+      <pubDate>Sat, 12 Dec 2026 05:04:15 +0000</pubDate>
+      <description>We give a randomised improper PAC learner for the intersection of two closed affine halfspaces under an arbitrary distribution on points with rational coordinates. Let $d$ denote the dimension after homogenisation. For fixed accuracy, confidence and coordinate bit length, the algorithm takes $2^{O(A+d/A)}$ bit operations and uses $2^{O(A)}$ labelled examples, where $\log(2d)\le A\le\sqrt d$. The storage requirement and the time to classify a new point are both $2^{O(A)}$. Thus one may learn in time $2^{O(\sqrt d)}$, or in time $2^{O(d/\log(2d))}$ with polynomial sample size, storage and query time. The algorithm uses Gaussian directions to select successive spherical caps after a change of coordinates determined by the positive examples. By considering the two defining inequalities in turn, we obtain separate bounds on the proportion of the sample retained and the probability of finding suitable caps.</description>
+    </item>
+    <item>
+      <title>Replaying an online algorithm: a 0.5255-approximate bipartite matching under vertex updates in linear total time</title>
+      <link>http://arxiv.org/abs/2612.19472v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.19472v1</guid>
+      <pubDate>Fri, 11 Dec 2026 23:03:11 +0000</pubDate>
+      <description>We give a deterministic algorithm that maintains a matching of size at least $0.5255\,μ(G)$ in a bipartite graph $G$ under vertex insertions and deletions, where $μ(G)$ is the maximum matching size; more generally, the ratio can be any constant below $0.5261\ldots$, the competitive ratio of Wang and Wong's online algorithm. The amortised time is $O(1)$ per inserted edge and per update, after $O(\log n)$ preprocessing, and the guarantee holds against an adaptive adversary. For bipartite graphs this answers a question of Le, Milenković, Solomon and Vassilevska Williams. The idea is to replay a discrete-step variant of Wang and Wong's \emph{online} matching algorithm on the vertices in order of decreasing degree: an update at a vertex of degree $d$ then disturbs only a suffix of the run that the update can pay for. Apart from Hopcroft--Karp and Kőnig's theorem, the paper is self-contained.</description>
+    </item>
+    <item>
+      <title>Counting distinct trees displayed by a tree-child network is #P-complete</title>
+      <link>http://arxiv.org/abs/2612.19452v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.19452v1</guid>
+      <pubDate>Fri, 11 Dec 2026 22:26:26 +0000</pubDate>
+      <description>We prove that counting the distinct rooted binary phylogenetic trees displayed by a binary tree-child network is $\mathord{\#}\mathrm{P}$-complete under polynomial-time Turing reductions. Hardness holds even for networks with no underlying triangles, with $n$ leaves and $n-1$ reticulations, each having a leaf as its child. Every tree displayed by the constructed networks is a caterpillar. In this family, choosing one incoming arc at each reticulation amounts to choosing one occurrence of each letter in a double-occurrence word. The distinct displayed trees are exactly the distinct permutations obtained in this way. We encode a graph in such a word and recover its number of independent sets from a single tree count by a modular calculation.</description>
+    </item>
+    <item>
       <title>Simple analyses of linear probing hashing with full and limited randomness</title>
       <link>http://arxiv.org/abs/2612.18996v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.18996v1</guid>
@@ -6877,132 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2511.21637</guid>
       <pubDate>Wed, 26 Nov 2025 00:00:00 -0000</pubDate>
       <description>This paper unifies two foundational constructs from economics and algorithmic game theory, the Arctic Auction and the linear Fisher market, to address the efficient allocation of differentiated goods in complex markets. Our main contributions are showing that an equilibrium for the Arctic Auction is captured by a Rational Convex Program, and deriving the first combinatorial polynomial-time algorithm for computing Arctic Auction equilibria.</description>
-    </item>
-    <item>
-      <title>$δ$-core subsampling, strong collapses and TDA</title>
-      <link>https://arxiv.org/abs/2511.20954</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.20954</guid>
-      <pubDate>Wed, 26 Nov 2025 00:00:00 -0000</pubDate>
-      <description>We introduce a subsampling method for topological data analysis based on strong collapses of simplicial complexes. Given a point cloud and a scale parameter $δ$, we construct a subsampling that preserves both global and local topological features while significantly reducing computational complexity of persistent homology calculations. We illustrate the effectiveness of our approach through experiments on synthetic and real datasets, showing improved persistence approximations compared to other subsampling techniques.</description>
-    </item>
-    <item>
-      <title>Distributed Computing From First Principles</title>
-      <link>https://arxiv.org/abs/2506.12959</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2506.12959</guid>
-      <pubDate>Tue, 25 Nov 2025 00:00:00 -0000</pubDate>
-      <description>This book on Distributed Computing aims to benefit a diverse audience, ranging from aspiring engineers, and seasoned researchers, to a wide range of professionals. Driven by my passion for making the core concepts of distributed computing accessible, this work is a significant undertaking designed to empower individuals from all backgrounds to gain valuable insight. Have you ever wondered how a typical distributed system works under the hood? Are you looking for a pedagogical guide with complete implementations? In this work, we have implemented several foundational algorithms in Distributed Computing. Whether your expertise lies in the theoretical foundations or the practical applications of the principles of Distributed Systems, this book is for you.</description>
-    </item>
-    <item>
-      <title>Correcting the Foundational Analysis of Karp--Vazirani--Vazirani (STOC 1990): A Rigorous Revision of the $1-1/e$ Upper Bound</title>
-      <link>https://arxiv.org/abs/2503.09530</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2503.09530</guid>
-      <pubDate>Sun, 23 Nov 2025 00:00:00 -0000</pubDate>
-      <description>We revisit the classical analysis of Karp, Vazirani, and Vazirani (KVV, STOC~1990), which established the well-known upper bound of $1 - 1/e$ as the limiting proportion of vertices that can be matched by any online procedure in a canonical bipartite structure. Although foundational, the original analysis contains several inaccuracies, including a fundamental technical gap in the treatment of the underlying discrete process. We give a transparent and fully rigorous reconstruction of the KVV argument by reformulating the evolution of available neighbors as a discrete-time death process and deriving a sharp upper bound via a simple factor-revealing linear program that captures the correct recurrence structure. This yields a precise bound $\lceil n(1 - 1/e) + 2 - 1/e \rceil$ on the expected number of matched vertices, refining the classical claim $n(1 - 1/e) + o(n)$. Our goal is not to optimize this upper bound, but to provide a mathematically sound and conceptually clean correction of the classical KVV analysis, while remaining faithful to its original combinatorial framework.</description>
-    </item>
-    <item>
-      <title>Reserve Matching with Thresholds</title>
-      <link>https://arxiv.org/abs/2309.13766</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.13766</guid>
-      <pubDate>Sun, 23 Nov 2025 00:00:00 -0000</pubDate>
-      <description>We develop a general framework for reserve systems that allocate scarce resources such as vaccines to unit-demand agents under prioritization and eligibility constraints, along with a computationally efficient mechanism. Reserve systems allocate scarce resources --such as vaccines, medical units, school seats, or government positions-- to essential groups by creating categories with prioritized beneficiaries. Prior work typically assumed a common baseline priority ordering and featured either hard or soft reserves. The threshold reserve model we introduce supports independent priority orderings, mixtures of hard and soft reserves, and overlapping categories, thereby capturing both beneficiary designations and eligibility constraints while offering policymakers greater flexibility. Our Iterative Max-in-Max Assignment Mechanism (IMMAM) satisfies all desirable properties in this domain: it respects priorities within categories, maximizes resource utilization, and then lexicographically maximizes beneficiary assignments. IMMAM is path independent and therefore well-behaved in settings with multiple institutions making simultaneous allocation decisions. We leverage path independence to obtain comparative statics and to significantly improve the mechanism's computational efficiency. We outline applications of our framework in the context of vaccine allocation.</description>
-    </item>
-    <item>
-      <title>Depth-13 Sorting Networks for 28 Channels</title>
-      <link>https://arxiv.org/abs/2511.04107</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.04107</guid>
-      <pubDate>Sat, 22 Nov 2025 00:00:00 -0000</pubDate>
-      <description>We establish new depth upper bounds for sorting networks on 27 and 28 channels, improving the previous best bound of 14 to 13. Our 28-channel network is constructed with reflectional symmetry by combining high-quality prefixes of 16- and 12-channel networks, extending them greedily one comparator at a time, and using a SAT solver to complete the remaining layers.</description>
-    </item>
-    <item>
-      <title>Efficient Algorithms and Implementations for Extracting Maximum-Size $(k,\ell)$-Sparse Subgraphs</title>
-      <link>https://arxiv.org/abs/2511.16877</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.16877</guid>
-      <pubDate>Fri, 21 Nov 2025 00:00:00 -0000</pubDate>
-      <description>A multigraph $G = (V, E)$ is $(k, \ell)$-sparse if every subset $X \subseteq V$ induces at most $\max\{k|X| - \ell, 0\}$ edges. Finding a maximum-size $(k, \ell)$-sparse subgraph is a classical problem in rigidity theory and combinatorial optimization, with known polynomial-time algorithms. This paper presents a highly efficient and flexible implementation of an augmenting path method, enhanced with a range of powerful practical heuristics that significantly reduce running time while preserving optimality. These heuristics $\unicode{x2013}$ including edge-ordering, node-ordering, two-phase strategies, and pseudoforest-based initialization $\unicode{x2013}$ steer the algorithm toward accepting more edges early in the execution and avoiding costly augmentations. A comprehensive experimental evaluation on both synthetic and real-world graphs demonstrates that our implementation outperforms existing tools by several orders of magnitude. We also propose an asymptotically faster algorithm for extracting an inclusion-wise maximal $(k,2k)$-sparse subgraph with the sparsity condition required only for node sets of size at least three, which is particularly relevant to 3D rigidity when $k = 3$. We provide a carefully engineered implementation, which is publicly available online and is proposed for inclusion in the LEMON graph library.</description>
-    </item>
-    <item>
-      <title>Subexponential and Parameterized Mixing Times of Glauber Dynamics on Independent Sets</title>
-      <link>https://arxiv.org/abs/2504.18427</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2504.18427</guid>
-      <pubDate>Fri, 21 Nov 2025 00:00:00 -0000</pubDate>
-      <description>Given a graph $G$, the hard-core model defines a probability distribution over its independent sets, assigning to each set of size $k$ a probability of $\frac{λ^k}{Z}$, where $λ&gt;0$ is a parameter known as the \emph{fugacity} and $Z$ is a normalization constant. The Glauber dynamics is a simple Markov chain that converges to this distribution and enables efficient sampling. Its \emph{mixing time}, the number of steps needed to approach the stationary distribution, has been widely studied across various graph classes, with most previous work emphasizing the dichotomy between polynomial and exponential mixing times, with a particular focus on sparse classes of graphs. Inspired by the modern fine-grained approach to computational complexity, we investigate subexponential mixing times of the Glauber dynamics on geometric intersection graphs, such as disk graphs. We further study parameterized mixing times with respect to two structural parameters that can remain small even in dense graphs: the tree-independence number and the path-independence number. Building on a result of Dyer, Greenhill, and Müller, we show that Glauber dynamics mixes in polynomial time on graphs of bounded path-independence number, and in quasi-polynomial time when the tree-independence number is bounded. Moreover, we prove that both bounds are tight via a conductance argument, thereby resolving a question raised in their work. This work provides a simple and efficient algorithm for sampling from the hard-core model. Unlike classical approaches that rely explicitly on geometric representations or on constructing decompositions such as tree decompositions or separator trees, our analysis only requires their existence to establish mixing time bounds-these structures are not used directly by the algorithm itself.</description>
-    </item>
-    <item>
-      <title>Representative set statements for delta-matroids and the Mader delta-matroid</title>
-      <link>https://arxiv.org/abs/2306.03605</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2306.03605</guid>
-      <pubDate>Thu, 20 Nov 2025 00:00:00 -0000</pubDate>
-      <description>We present representative sets-style statements for linear delta-matroids, which are set systems that generalize matroids, with important connections to matching theory and graph embeddings. Furthermore, our proof uses a new approach of sieving polynomial families, which generalizes the linear algebra approach of the representative sets lemma to a setting of bounded-degree polynomials. The representative sets statements for linear delta-matroids then follow by analyzing the Pfaffian of the skew-symmetric matrix representing the delta-matroid. Applying the same framework to the determinant instead of the Pfaffian recovers the representative sets lemma for linear matroids. Altogether, this significantly extends the toolbox available for kernelization. As an application, we show an exact sparsification result for Mader networks: Let $G=(V,E)$ be a graph and $\mathcal{T}$ a partition of a set of terminals $T \subseteq V(G)$, $|T|=k$. A $\mathcal{T}$-path in $G$ is a path with endpoints in distinct parts of $\mathcal{T}$ and internal vertices disjoint from $T$. In polynomial time, we can derive a graph $G'=(V',E')$ with $T \subseteq V(G')$, such that for every subset $S \subseteq T$ there is a packing of $\mathcal{T}$-paths with endpoints $S$ in $G$ if and only if there is one in $G'$, and $|V(G')|=O(k^3)$. This generalizes the (undirected version of the) cut-covering lemma, which corresponds to the case that $\mathcal{T}$ contains only two blocks. To prove the Mader network sparsification result, we furthermore define the class of Mader delta-matroids, and show that they have linear representations. This should be of independent interest.</description>
-    </item>
-    <item>
-      <title>Sequential testing problem: A follow-up review</title>
-      <link>https://arxiv.org/abs/2511.15742</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.15742</guid>
-      <pubDate>Tue, 18 Nov 2025 00:00:00 -0000</pubDate>
-      <description>This review aims to provide a comprehensive update on the progress made on the Sequential Testing problem (STP) in the last 20 years after the review, [1] was published. Many studies have provided new theoretical results, extensions of the problem, and new applications. In this review, we pinpoint the main results and discuss the relations between the problems studied. We also provide possible research directions for the problem.</description>
-    </item>
-    <item>
-      <title>CORGI: Efficient Pattern Matching With Quadratic Guarantees</title>
-      <link>https://arxiv.org/abs/2511.13942</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.13942</guid>
-      <pubDate>Mon, 17 Nov 2025 00:00:00 -0000</pubDate>
-      <description>Rule-based systems must solve complex matching problems within tight time constraints to be effective in real-time applications, such as planning and reactive control for AI agents, as well as low-latency relational database querying. Pattern-matching systems can encounter issues where exponential time and space are required to find matches for rules with many underconstrained variables, or which produce combinatorial intermediate partial matches (but are otherwise well-constrained). When online AI systems automatically generate rules from example-driven induction or code synthesis, they can easily produce worst-case matching patterns that slow or halt program execution by exceeding available memory. In our own work with cognitive systems that learn from example, we've found that aggressive forms of anti-unification-based generalization can easily produce these circumstances. To make these systems practical without hand-engineering constraints or succumbing to unpredictable failure modes, we introduce a new matching algorithm called CORGI (Collection-Oriented Relational Graph Iteration). Unlike RETE-based approaches, CORGI offers quadratic time and space guarantees for finding single satisficing matches, and the ability to iteratively stream subsequent matches without committing entire conflict sets to memory. CORGI differs from RETE in that it does not have a traditional $β$-memory for collecting partial matches. Instead, CORGI takes a two-step approach: a graph of grounded relations is built/maintained in a forward pass, and an iterator generates matches as needed by working backward through the graph. This approach eliminates the high-latency delays and memory overflows that can result from populating full conflict sets. In a performance evaluation, we demonstrate that CORGI significantly outperforms RETE implementations from SOAR and OPS5 on a simple combinatorial matching task.</description>
-    </item>
-    <item>
-      <title>Maximal Palindromes in MPC: Simple and Optimal</title>
-      <link>https://arxiv.org/abs/2511.13014</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.13014</guid>
-      <pubDate>Mon, 17 Nov 2025 00:00:00 -0000</pubDate>
-      <description>In the classical longest palindromic substring (LPS) problem, we are given a string $S$ of length $n$, and the task is to output a longest palindromic substring in $S$. Gilbert, Hajiaghayi, Saleh, and Seddighin [SPAA 2023] showed how to solve the LPS problem in the Massively Parallel Computation (MPC) model in $\mathcal{O}(1)$ rounds using $\mathcal{\widetilde{O}}(n)$ total memory, with $\mathcal{\widetilde{O}}(n^{1-ε})$ memory per machine, for any $ε\in (0,0.5]$. We present a simple and optimal algorithm to solve the LPS problem in the MPC model in $\mathcal{O}(1)$ rounds. The total time and memory are $\mathcal{O}(n)$, with $\mathcal{O}(n^{1-ε})$ memory per machine, for any $ε\in (0,0.5]$. A key attribute of our algorithm is its ability to compute all maximal palindromes in the same complexities. Furthermore, our new insights allow us to bypass the constraint $ε\in (0,0.5]$ in the Adaptive MPC model. Our algorithms and the one proposed by Gilbert et al. for the LPS problem are randomized and succeed with high probability.</description>
-    </item>
-    <item>
-      <title>Reweighted Spectral Partitioning Works: A Simple Algorithm for Vertex Separators in Special Graph Classes</title>
-      <link>https://arxiv.org/abs/2506.01228</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2506.01228</guid>
-      <pubDate>Mon, 17 Nov 2025 00:00:00 -0000</pubDate>
-      <description>We establish that a simple polynomial-time algorithm that we call reweighted spectral partitioning obtains small 2/3-balanced vertex-separators for a number of graph classes, including $O(\sqrt{n})$-sized separators for planar graphs, $O(\min\{(\log g)^2,\logΔ\}\cdot\sqrt{gn})$-sized separators for genus-$g$ graphs of maximum degree $Δ$, and $O(\min\{\log h,\sqrt{\logΔ}\}(h\log h\log\log h)\sqrt{n})$-sized separators for $K_h$-minor-free graphs of maximum degree $Δ$. To accomplish this, we first obtain a refined form of a Cheeger-style inequality relating the vertex expansion of a graph and the solution to a semidefinite program defined over the graph. Then, to obtain the guarantees for specific graph classes, we derive direct bounds on the value of the semidefinite program. We also obtain several other results of independent interest, including an improved separator theorem for the intersection graphs of $d$-dimensional balls with bounded ply, a new bound on the Fiedler value of genus-$g$ graphs, and a new "spectral" proof of the planar separator theorem.</description>
-    </item>
-    <item>
-      <title>An improved approximation algorithm for k-Median</title>
-      <link>https://arxiv.org/abs/2511.12230</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.12230</guid>
-      <pubDate>Sat, 15 Nov 2025 00:00:00 -0000</pubDate>
-      <description>We give a polynomial-time approximation algorithm for the (not necessarily metric) $k$-Median problem. The algorithm is an $α$-size-approximation algorithm for $α&lt; 1 + 2 \ln(n/k)$. That is, it guarantees a solution having size at most $α\times k$, and cost at most the cost of any size-$k$ solution. This is the first polynomial-time approximation algorithm to match the well-known bounds of $H_Δ$ and $1 + \ln(n/k)$ for unweighted Set Cover (a special case) within a constant factor. It matches these bounds within a factor of 2. The algorithm runs in time $O(k m \log(n/k) \log m)$, where $n$ is the number of customers and $m$ is the instance size.</description>
-    </item>
-    <item>
-      <title>No Cords Attached: Coordination-Free Concurrent Lock-Free Queues</title>
-      <link>https://arxiv.org/abs/2511.09410</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.09410</guid>
-      <pubDate>Wed, 12 Nov 2025 00:00:00 -0000</pubDate>
-      <description>The queue is conceptually one of the simplest data structures-a basic FIFO container. However, ensuring correctness in the presence of concurrency makes existing lock-free implementations significantly more complex than their original form. Coordination mechanisms introduced to prevent hazards such as ABA, use-after-free, and unsafe reclamation often dominate the design, overshadowing the queue itself. Many schemes compromise strict FIFO ordering, unbounded capacity, or lock-free progress to mask coordination overheads. Yet the true source of complexity lies in the pursuit of infinite protection against reclamation hazards--theoretically sound but impractical and costly. This pursuit not only drives unnecessary complexity but also creates a protection paradox where excessive protection reduces system resilience rather than improving it. While such costs may be tolerable in conventional workloads, the AI era has shifted the paradigm: training and inference pipelines involve hundreds to thousands of concurrent threads per node, and at this scale, protection and coordination overheads dominate, often far heavier than the basic queue operations themselves. This paper introduces Cyclic Memory Protection (CMP), a coordination-free queue that preserves strict FIFO semantics, unbounded capacity, and lock-free progress while restoring simplicity. CMP reclaims the strict FIFO that other approaches sacrificed through bounded protection windows that provide practical reclamation guarantees. We prove strict FIFO and safety via linearizability and bounded reclamation analysis, and show experimentally that CMP outperforms state-of-the-art lock-free queues by up to 1.72-4x under high contention while maintaining scalability to hundreds of threads. Our work demonstrates that highly concurrent queues can return to their fundamental simplicity without weakening queue semantics.</description>
-    </item>
-    <item>
-      <title>A Spanning-Tree-Based Algorithm for Planar Graph Dismantling</title>
-      <link>https://arxiv.org/abs/2511.09132</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.09132</guid>
-      <pubDate>Wed, 12 Nov 2025 00:00:00 -0000</pubDate>
-      <description>In spatially embedded networks such as transportation and power grids, understanding how edge removals affect connectivity is crucial for robustness analysis. This paper studies a planar graph dismantling problem under an edge-budget constraint. We propose a spanning-tree-skeleton dual-path framework that first samples multiple uniform spanning trees to capture network backbones and then adaptively selects between two complementary paths according to the budget. The small-budget path estimates a dismantlable subgraph fraction using a logarithmic density feature, while the large-budget path predicts the optimal partition count through a slope-based model. Experiments on random planar graphs demonstrate near-linear runtime scaling, consistent reductions in the largest connected component ratio, and clear budget-fragmentation trends. The method provides an interpretable and efficient approach for planar-network robustness analysis.</description>
-    </item>
-    <item>
-      <title>Revisiting Chazelle's Implementation of the Bottom-Left Heuristic: A Corrected and Rigorous Analysis</title>
-      <link>https://arxiv.org/abs/2511.07008</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.07008</guid>
-      <pubDate>Mon, 10 Nov 2025 00:00:00 -0000</pubDate>
-      <description>The Strip Packing Problem is a classical optimization problem in which a given set of rectangles must be packed, without overlap, into a strip of fixed width and infinite height, while minimizing the total height of the packing. A straightforward and widely studied approach to this problem is the Bottom-Left Heuristic. It consists of iteratively placing each rectangle in the given order at the lowest feasible position in the strip and, in case of ties, at the leftmost of those. Due to its simplicity and good empirical performance, this heuristic is widely used in practical applications. The most efficient implementation of this heuristic was proposed by Chazelle in 1983, requiring $O(n^2)$ time and $O(n)$ space to place $n$ rectangles. However, although Chazelle's original description was largely correct, it omitted several formal details. Furthermore, our analysis revealed a critical flaw in the original runtime analysis, which, in certain cases, results in $Ω(n^3)$ running time. Motivated by this finding, this paper provides a rigorous and corrected presentation of the implementation, addressing the imprecise arguments and resolving the identified flaw. The resulting analysis establishes a formally verified version of Chazelle's implementation and confirms its quadratic time complexity.</description>
-    </item>
-    <item>
-      <title>Approximating the Average-Case Graph Search Problem with Non-Uniform Costs</title>
-      <link>https://arxiv.org/abs/2511.06564</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.06564</guid>
-      <pubDate>Sun, 09 Nov 2025 00:00:00 -0000</pubDate>
-      <description>Consider the following generalization of the classic binary search problem: A searcher is required to find a hidden target vertex $x$ in a graph $G$. To do so, they iteratively perform queries to an oracle, each about a chosen vertex $v$. After each such call, the oracle responds whether the target was found and if not, the searcher receives as a reply the connected component in $G-v$ which contains $x$. Additionally, each vertex $v$ may have a different query cost $c(v)$ and a different weight $w(v)$. The goal is to find the optimal querying strategy which minimizes the weighted average-case cost required to find $x$. The problem is NP-hard even for uniform weights and query costs. Inspired by the progress on the edge query variant of the problem [SODA '17], we establish a connection between searching and vertex separation. By doing so, we provide an $O(\sqrt{\log n})$-approximation algorithm for general graphs and a $(4+ε)$-approximation algorithm for the case when the input is a tree.</description>
-    </item>
-    <item>
-      <title>Towards universally optimal sorting algorithms</title>
-      <link>https://arxiv.org/abs/2506.08261</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2506.08261</guid>
-      <pubDate>Sun, 09 Nov 2025 00:00:00 -0000</pubDate>
-      <description>We formalize a new paradigm for optimality of algorithms, that generalizes worst-case optimality based only on input-size to problem-dependent parameters including implicit ones. We re-visit some existing sorting algorithms from this perspective, and also present a novel measure of sortedness that leads to an optimal algorithm based on partition sort. This paradigm of measuring efficiency of algorithms looks promising for further interesting applications beyond the existing ones.</description>
     </item>
   </channel>
 </rss>

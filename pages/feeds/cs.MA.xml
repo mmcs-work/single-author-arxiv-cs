@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Strategic Imitation of Public Votes in a Hidden-Role Game</title>
+      <link>http://arxiv.org/abs/2612.20800v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20800v1</guid>
+      <pubDate>Sun, 13 Dec 2026 14:16:52 +0000</pubDate>
+      <description>In the hidden-role game Mafia, an innocent player may vote against a false accuser. A mafia member can cast the same vote to discredit a genuine police officer. Does it help to check whether the voter also publicly nominated the accuser? We varied nominations and ballots independently in a 16-player simulation with scripted agents. In 8,192 paired openings where the mafia chose its night victim by speaking order, checking both actions raised the town's win rate by 2.45 percentage points over checking ballots alone when the mafia imitated only the ballot. When the mafia imitated only the nomination, checking both gained 2.42 points over checking nominations alone. Both advantages persisted in 8,192 fresh openings with uniform night targeting. Under joint imitation, all three rules produced identical winners within each sample. Most additional losses occurred when a second challenge left both rival claimants under suspicion and civilians reverted to their baseline rule. The value of consistency depends on which actions an opponent can coordinate and which claimants survive to face another vote.</description>
+    </item>
+    <item>
+      <title>Xatu: Robust One-Turn Search and Two-Scale Adaptation for Best-of-Three Pokémon VGC</title>
+      <link>http://arxiv.org/abs/2612.20094v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20094v1</guid>
+      <pubDate>Sat, 12 Dec 2026 16:18:29 +0000</pubDate>
+      <description>Many competitive settings pit the same two players against each other repeatedly, both within a short match series and across rematches on an online ladder. We study how far a lightweight agent can go in Pokémon VGC, a simultaneous-move, stochastic, imperfect-information doubles game played in best-of-three (Bo3) sets, where existing strong agents train for hundreds of GPU-hours and treat every game independently. Our agent, Xatu, pairs a small policy cloned from human Bo3 games (1.4 GPU-hours on a single consumer GPU) with two lightweight laptop-CPU mechanisms: (1) a robust one-turn matrix-game search that anchors choices to the cloned prior while guarding against the opponent's worst plausible reply--carrying a formal safe-exploitation guarantee--and (2) two-scale adaptation that tracks opponent behavior and hidden parameters across both games of a set and repeated matches. In controlled multi-team evaluations, Xatu outperforms classical game-theoretic baselines (Pure Nash equilibrium and Restricted Nash Response) as well as ablations without cover or adaptation, and a domain-independent noisy matrix-game benchmark reproduces the same ranking outside Pokémon. On the public ranked ladder, our pre-registered 225-set runs on fresh accounts reached the top 1% of ranked accounts, with our final configuration winning 75.6% of its sets. Against six invited tournament experts up to a World Championships top-8 finisher, our frozen agent won 12 of 18 mirror sets and every three-set series.</description>
+    </item>
+    <item>
+      <title>Multi-agent Quadruped Cooperation: How Contact Choice and Team Size Affect Delivery</title>
+      <link>http://arxiv.org/abs/2612.19599v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.19599v1</guid>
+      <pubDate>Sat, 12 Dec 2026 03:21:23 +0000</pubDate>
+      <description>When a single robot struggles to push an object, an additional robot can help complete the task. While an additional robot can help, the way it is trained and the size of the team heavily influence the task performance. We explore this coordination through a quadruped manipulation task using ANYmal in simulation across twelve object shapes with position and heading targets. We test multi-agent learning methods and planning to evaluate the benefit of various coordination attempts. We find that at 20 kg, one quadruped delivered 89% of objects and a jointly trained pair delivered 90%, while when we increased to 60 kg, the pair delivered 53% versus 25% alone. We also found that object shapes greatly affect manipulation tasks, where assigning contacts explicitly raised success on a 60 kg arch from 17.5% with traditional MAPPO methods to 72.5%. Our multi-robot contact planner setup found its best completion percentage after extending the deadline from 80 to 140 seconds, which raised delivery from 62.3% to 71.8% for the original planner and from 62.4% to 74.8% when the planner penalized repeated failed contacts. We then tested recruitment by completing tasks with and without a helper. Across our evaluations, we found that recruiting a third robot increased delivery by 8.8 percentage points, while recruiting a fourth reduced it by 7.2 points. After the fourth robot joined, the first three supplied 20 N less force toward the goal, and the newcomer contributed only 12 N.</description>
+    </item>
+    <item>
       <title>GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests</title>
       <link>http://arxiv.org/abs/2612.14080v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.14080v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1910.14081</guid>
       <pubDate>Sun, 19 Jul 2020 00:00:00 -0000</pubDate>
       <description>Despite significant progress on stability analysis of conventional multiagent networked systems with weakly coupled state-network dynamics, most of the existing results have shortcomings in addressing multiagent systems with highly coupled state-network dynamics. Motivated by numerous applications of such dynamics, in our previous work [1], we initiated a new direction for stability analysis of such systems that uses a sequential optimization framework. Building upon that, in this paper, we extend our results by providing another angle on multiagent network dynamics from a duality perspective, which allows us to view the network structure as dual variables of a constrained nonlinear program. Leveraging that idea, we show that the evolution of the coupled state-network multiagent dynamics can be viewed as iterates of a primal-dual algorithm for a static constrained optimization/saddle-point problem. This view bridges the Lyapunov stability of state-dependent network dynamics and frequently used optimization techniques such as block coordinated descent, mirror descent, the Newton method, and the subgradient method. As a result, we develop a systematic framework for analyzing the Lyapunov stability of state-dependent network dynamics using techniques from nonlinear optimization. Finally, we support our theoretical results through numerical simulations from social science.</description>
-    </item>
-    <item>
-      <title>Towards Fast, Flexible and Sensor-Free Control of Standalone PVDG Systems</title>
-      <link>https://arxiv.org/abs/2007.05266</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2007.05266</guid>
-      <pubDate>Fri, 10 Jul 2020 00:00:00 -0000</pubDate>
-      <description>In this thesis, the problem of fast, effective and low cost control of a Standalone Photovoltaic Distributed Generation (SPVDG) system is considered . On-site generation from these systems is more efficient when the power is transmitted via DC due to elimination of transmission losses and needless energy conversions. The inherent low-inertia of these systems added with fluctuation of output power and uncertain load consumption, calls for advanced control techniques to ensure fast and stable operation during various intermittencies. These techniques are expensive since they demand installation of many sophisticated sensors. The computation power provided by the fast growing IC technology can be utilized to estimate different parameters in a system and reduce the need for expensive sensing equipment. This work provides solutions to problems encountered in the development of faster, more stable and sensor-free voltage control and maximum power point tracking(MPPT) for SPVDG systems with PV and battery.</description>
-    </item>
-    <item>
-      <title>Geometric Bounds for Convergence Rates of Averaging Algorithms</title>
-      <link>https://arxiv.org/abs/2007.04837</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2007.04837</guid>
-      <pubDate>Thu, 09 Jul 2020 00:00:00 -0000</pubDate>
-      <description>We develop a generic method for bounding the convergence rate of an averaging algorithm running in a multi-agent system with a time-varying network, where the associated stochastic matrices have a time-independent Perron vector. This method provides bounds on convergence rates that unify and refine most of the previously known bounds. They depend on geometric parameters of the dynamic communication graph such as the normalized diameter or the bottleneck measure. As corollaries of these geometric bounds, we show that the convergence rate of the Metropolis algorithm in a system of $n$ agents is less than $1-1/4n^2$ with any communication graph that may vary in time, but is permanently connected and bidirectional. We prove a similar upper bound for the EqualNeighbor algorithm under the additional assumptions that the number of neighbors of each agent is constant and that the communication graph is not too irregular. Moreover our bounds offer improved convergence rates for several averaging algorithms and specific families of communication graphs. Finally we extend our methodology to a time-varying Perron vector and show how convergence times may dramatically degrade with even limited variations of Perron vectors.</description>
-    </item>
-    <item>
-      <title>Resolving Head-On Conflicts for Multi-Agent Path Finding with Conflict-Based Search</title>
-      <link>https://arxiv.org/abs/2007.03575</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2007.03575</guid>
-      <pubDate>Tue, 07 Jul 2020 00:00:00 -0000</pubDate>
-      <description>Conflict-Based Search (CBS) is a popular framework for solving the Multi-Agent Path Finding problem. Some of the conflicts incur a foreseeable conflict in one or both of the children nodes when splitting on them. This paper introduces a new technique, namely the head-on technique that finds out such conflicts, so they can be processed more efficiently by resolving the conflict with the potential conflict all together in one split. The proposed technique applies to all CBS-based solvers. Experimental results show that the head-on technique improves the state-of-the-art MAPF solver CBSH.</description>
     </item>
   </channel>
 </rss>

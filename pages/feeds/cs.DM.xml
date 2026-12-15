@@ -5,11 +5,53 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Equal Unions with Prescribed Group Sizes</title>
+      <link>http://arxiv.org/abs/2612.20513v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20513v1</guid>
+      <pubDate>Sun, 13 Dec 2026 07:46:11 +0000</pubDate>
+      <description>Fix $m\ge2$ positive integers with sum $k$ and minimum $u$. How small can the ground set of $n$ labelled sets be if no $m$ pairwise disjoint groups of these sizes have the same union? For $n\ge2k$ the answer is $Θ(u\log(n/k))$. Thus merging all but a smallest group into one changes the answer by at most an absolute factor. We determine the order for all $n\ge k$ and the exact value $\lceil(n-k+1)/(m-1)\rceil$ when $n-k&lt;(m-1)(u+1)$. For the lower bound we search for a hidden set of labels. Each positive answer deletes the queried label and reveals the new union. To replay the search we record the survivors, the labels whose deletion changed the union, and the positions of the other positive answers. We obtain rate $Θ(1/r)$ for disjointly $r$-superimposed codes and for $r$-locally thin families of either parity. On a channel supporting $d$ simultaneous transmissions, the minimum length of a fixed schedule clearing up to $k$ of $n$ stations is $Θ((k/d)(1+\log(n/k)))$ for $1\le d&lt;k\le n$.</description>
+    </item>
+    <item>
+      <title>Strong coloring numbers and shallow minors</title>
+      <link>http://arxiv.org/abs/2612.20039v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20039v1</guid>
+      <pubDate>Sat, 12 Dec 2026 15:19:16 +0000</pubDate>
+      <description>Let $G$ be a graph and let $L$ be a linear order of its vertices. We say that a vertex $v$ strongly $r$-reaches a vertex $w$ if $v=w$ or if $w$ precedes $v$ in $L$ and there is a path of length at most $r$ from $v$ to $w$ such that all internal vertices of the path come after $v$ in $L$. We prove that for every graph $G$ there exists a single order $L$ such that for every integer $r\ge1$ each vertex strongly $r$-reaches at most $c(r\nabla_{r-1}(G))^6$ vertices, where $c$ is an absolute constant and $\nabla_s(G)$ denotes the maximum density of a depth-$s$ minor of $G$. Furthermore, such an order can be computed in polynomial time. As a consequence, a class $C$ of graphs has polynomial expansion if and only if its strong coloring numbers are bounded by a polynomial in the radius, which answers a question of Joret and Wood. Our second contribution concerns sparse neighborhood covers. We prove that every graph $G$ admits an $r$-neighborhood cover of radius at most $3r-1$ and multiplicity at most $2r\,\mathrm{scol}_{4r-2}(G)$ for every integer $r\ge1$. Together with our first result this gives covers of linear radius and polynomial multiplicity on every class of polynomial expansion. As a side result, we characterize bounded and polynomial expansion in terms of neighborhood separators and projections. Answering a question of Dvořák, Ossona de Mendez and Wu, we construct a class of graphs of unbounded average degree for which the Hall ratios of all depth-$s$ minors are bounded by a function of $s$.</description>
+    </item>
+    <item>
+      <title>Two probabilistic characterizations of polynomial expansion and strong coloring numbers in classes excluding a topological minor</title>
+      <link>http://arxiv.org/abs/2612.20028v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20028v1</guid>
+      <pubDate>Sat, 12 Dec 2026 15:13:07 +0000</pubDate>
+      <description>For a graph $G$, let $\nabla_r(G)$ denote the largest edge-to-vertex ratio of a depth-$r$ minor of $G$. A graph class $C$ has polynomial expansion if there is a polynomial $P$ such that $\nabla_r(G)\le P(r)$ for every $G\in C$ and every integer $r\ge0$. In a vertex order of $G$, a vertex $v$ strongly $r$-reaches a vertex $w$ if $w=v$ or if $w$ precedes $v$ and a path of length at most $r$ joins $v$ to $w$ with all internal vertices after $v$. The strong $r$-coloring number $\mathrm{scol}_r(G)$ is the minimum, over all vertex orders, of the largest number of vertices strongly $r$-reachable from any one vertex. Joret and Wood asked whether polynomial expansion is equivalent to a polynomial bound on $\mathrm{scol}_r(G)$ in terms of $r$ that holds uniformly over all $G\in C$. The question remains open in general, but we prove a fractional version of the characterization and answer the question positively for classes that exclude a fixed topological minor. We introduce the fractional strong $r$-coloring number $\mathrm{fscol}_r(G)$, the least bound $B$ for which there is a probability distribution on the vertex orders of $G$ under which each vertex strongly $r$-reaches at most $B$ vertices in expectation. We prove that $C$ has polynomial expansion if and only if there is a polynomial $F$ such that $\mathrm{fscol}_r(G)\le F(r)$ for every $G\in C$ and every integer $r\ge1$. We also characterize polynomial expansion by random vertex deletion. Finally, we answer the question of Joret and Wood positively for classes of polynomial expansion with bounded maximum degree and, more generally, for those that exclude a fixed topological minor.</description>
+    </item>
+    <item>
+      <title>Co-degree conditions for fault-tolerant mutual-visibility problems in graphs of diameter two</title>
+      <link>http://arxiv.org/abs/2612.20000v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20000v1</guid>
+      <pubDate>Sat, 12 Dec 2026 14:31:23 +0000</pubDate>
+      <description>For an integer $k\ge 0$, a vertex set $X$ has $k$-fault-tolerant mutual-visibility if each non-adjacent pair in $X$ is joined by at least $k+1$ internally disjoint shortest paths whose internal vertices lie outside $X$. We introduce the total, outer and dual variants of this notion, which impose the same path condition on different collections of non-adjacent pairs, according to which endpoints lie in $X$. In each case the corresponding parameter is the maximum size of a feasible set $X$, when one exists. In graphs of diameter two, the path condition reduces to requiring at least $k+1$ common neighbours outside $X$ for each relevant pair. We use this criterion to characterize the feasible sets for all four forms of mutual-visibility on Johnson graphs $J(n,2)$, $n\ge5$. For $k=0,1,2,3$, the basic mutual-visibility number equals the extremal number for $K_4$, $K_4-e$, $\{C_3,C_4\}$ and $P_4$, respectively. For $k\ge4$ it equals $n-1$, and no total or dual set exists. For Kneser graphs $K(n,\ell)$ of diameter two, we determine the first $k$ at which the basic parameter equals the clique number and express the total parameter in terms of covering designs. When $\ell\ge2$ and $n\ge\ell(2\ell+k)$, the maximum size of a feasible set is $\binom{n}{\ell}-2\ell-k$ for each of the four forms of mutual-visibility. For $\ell=2$ and $k\ge1$, the four parameters already coincide for $n\ge2k+6$, and we determine their common value throughout this range. We also characterise the feasible sets for each form in complete multipartite graphs.</description>
+    </item>
+    <item>
+      <title>Counting distinct trees displayed by a tree-child network is #P-complete</title>
+      <link>http://arxiv.org/abs/2612.19452v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.19452v1</guid>
+      <pubDate>Fri, 11 Dec 2026 22:26:26 +0000</pubDate>
+      <description>We prove that counting the distinct rooted binary phylogenetic trees displayed by a binary tree-child network is $\mathord{\#}\mathrm{P}$-complete under polynomial-time Turing reductions. Hardness holds even for networks with no underlying triangles, with $n$ leaves and $n-1$ reticulations, each having a leaf as its child. Every tree displayed by the constructed networks is a caterpillar. In this family, choosing one incoming arc at each reticulation amounts to choosing one occurrence of each letter in a double-occurrence word. The distinct displayed trees are exactly the distinct permutations obtained in this way. We encode a graph in such a word and recover its number of independent sets from a single tree count by a modular calculation.</description>
+    </item>
+    <item>
       <title>The centered $\ell_1$ min-max spectrum of a graph</title>
       <link>http://arxiv.org/abs/2612.18389v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.18389v1</guid>
       <pubDate>Fri, 11 Dec 2026 11:53:01 +0000</pubDate>
       <description>Andrade and Dahl introduced the $\ell_1$-Fiedler value $b(G)$ of a graph $G$, an $\ell_1$ analogue of the algebraic connectivity: the least total length of the edges when the vertices are placed on a line at heights that sum to zero and whose absolute values sum to one. We fill the gap between $b(G)$ and the corresponding maximum $B(G)$ with a min-max principle based on the $\mathbf{Z}_2$-index, which gives the centered $\ell_1$ spectrum $b(G)=b_2\le\dots\le b_n=B(G)$. We prove that each min-max is attained and that every value is an average of two cut ratios. Like $b(G)$, the values $b_3$ and $b_4$ are NP-hard to compute, $b_3$ even on connected graphs, whereas $B(G)$ is easy. We compute the spectrum of complete graphs, stars and all graphs on at most four vertices. We also show that, for every graph, the centered $\ell_1$ spectrum interlaces with the min-max values of the unnormalized $1$-Laplacian.</description>
+    </item>
+    <item>
+      <title>A Quadratic Lower Bound on the Queue Number of Two-Dimensional Posets</title>
+      <link>http://arxiv.org/abs/2612.19211v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.19211v1</guid>
+      <pubDate>Fri, 11 Dec 2026 06:38:42 +0000</pubDate>
+      <description>Let $F(w)$ be the maximum queue number of a finite poset of order dimension at most two and width at most $w$. We construct posets showing that $\liminf_{w\to\infty}F(w)/w^2\ge 1/4$. Together with Pupyrev's upper bound $F(w)\le w(w+1)/2$, this gives $F(w)=Θ(w^2)$ and answers his question about a subquadratic bound.</description>
     </item>
     <item>
       <title>Two-Element Extension Dichotomy for Conway-Guy Tails and a Machine-Checked Classification for n = 11</title>
@@ -6961,48 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2311.00466</guid>
       <pubDate>Wed, 08 Nov 2023 00:00:00 -0000</pubDate>
       <description>In this article, we study the parameterized complexity of the Set Cover problem restricted to semi-ladder-free hypergraphs, a class defined by Fabianski et al. [Proceedings of STACS 2019]. We observe that two algorithms introduced by Langerman and Morin [Discrete &amp; Computational Geometry 2005] in the context of geometric covering problems can be adapted to this setting, yielding simple FPT and kernelization algorithms for Set Cover in semi-ladder-free hypergraphs. We complement our algorithmic results with a compression lower bound for the problem, which proves the tightness of our kernelization under standard complexity-theoretic assumptions.</description>
-    </item>
-    <item>
-      <title>Arboricity and Acyclic Chromatic Number</title>
-      <link>https://arxiv.org/abs/2311.03049</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2311.03049</guid>
-      <pubDate>Mon, 06 Nov 2023 00:00:00 -0000</pubDate>
-      <description>A theorem of Hakimi, Mitchem and Schmeichel from 1996 states that the edge arboricity arb(G) of a graph is bounded above by the acyclic chromatic number acy(G). We can improve this HMS inequality by 1, if acy(G) is even. We review also results about acyclic chromatic numbers in the context of a Grünbaum conjecture from 1973.</description>
-    </item>
-    <item>
-      <title>Orthonormal representations, vector chromatic number, and extension complexity</title>
-      <link>https://arxiv.org/abs/2310.17482</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2310.17482</guid>
-      <pubDate>Sun, 05 Nov 2023 00:00:00 -0000</pubDate>
-      <description>We construct a bipartite generalization of Alon and Szegedy's nearly orthogonal vectors, thereby obtaining strong bounds for several extremal problems involving the Lovász theta function, vector chromatic number, minimum semidefinite rank, nonnegative rank, and extension complexity of polytopes. In particular, we derive a couple of general lower bounds for the vector chromatic number which may be of independent interest.</description>
-    </item>
-    <item>
-      <title>Necessary and sufficient conditions for Boolean satisfiability</title>
-      <link>https://arxiv.org/abs/1910.10708</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1910.10708</guid>
-      <pubDate>Sun, 05 Nov 2023 00:00:00 -0000</pubDate>
-      <description>This is the second in a series of articles aimed at exploring the relationship between the complexity classes of P and NP. The research in this article aims to find conditions of an algorithmic nature that are necessary and sufficient to transform any Boolean function in conjunctive normal form into a specific form that guarantees the satisfiability of this function. To find such conditions, we use the concept of a special covering of a set introduced in [13], and investigate the connection between this concept and the notion of satisfiability of Boolean functions. As shown, the problem of existence of a special covering for a set is equivalent to the Boolean satisfiability problem. Thus, an important result is the proof of the existence of necessary and sufficient conditions that make it possible to find out if there is a special covering for the set under the special decomposition. This result allows us to formulate the necessary and sufficient algorithmic conditions for Boolean satisfiability, considering the function in conjunctive normal form as a set of clauses. In parallel, as a result of the aforementioned algorithmic procedure, we obtain the values of the variables that ensure the satisfiability of this function. The terminology used related to graph theory, set theory, Boolean functions and complexity theory is consistent with the terminology in [1], [2], [3], [4]. The newly introduced terms are not found in use by other authors and do not contradict to other terms.</description>
-    </item>
-    <item>
-      <title>A Note on the LogRank Conjecture in Communication Complexity</title>
-      <link>https://arxiv.org/abs/2310.03355</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2310.03355</guid>
-      <pubDate>Fri, 03 Nov 2023 00:00:00 -0000</pubDate>
-      <description>The LogRank conjecture of Lovász and Saks from 1988 is the most famous open problem in the communication complexity theory. The statement is as follows: Suppose that two players intend to compute a Boolean function $f(x,y)$ when $x$ is known for the first and $y$ for the second player, and they may send and receive messages encoded with bits, then they can compute $f(x,y)$ with exchanging $(\log \rank (M_f))^c $ bits, where $M_f$ is a Boolean matrix, determined by function $f$. The problem is widely open and very popular, and it has resisted numerous attacks in the last 35 years. The best upper bound is still exponential in the bound of the conjecture. Unfortunately, we cannot prove the conjecture, but we present a communication protocol with $(\log \rank (M_f))^c $ bits, which computes a -- somewhat -- related quantity to $f(x,y)$. The relation is characterized by a representation of low-degree, multi-linear polynomials modulo composite numbers. This result of ours may help to settle this long-time open conjecture.</description>
-    </item>
-    <item>
-      <title>Edge-Coloring Algorithms for Bounded Degree Multigraphs</title>
-      <link>https://arxiv.org/abs/2307.06579</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2307.06579</guid>
-      <pubDate>Mon, 30 Oct 2023 00:00:00 -0000</pubDate>
-      <description>In this paper, we consider algorithms for edge-coloring multigraphs $G$ of bounded maximum degree, i.e., $Δ(G) = O(1)$. Shannon's theorem states that any multigraph of maximum degree $Δ$ can be properly edge-colored with $\lfloor3Δ/2\rfloor$ colors. Our main results include algorithms for computing such colorings. We design deterministic and randomized sequential algorithms with running time $O(n\log n)$ and $O(n)$, respectively. This is the first improvement since the $O(n^2)$ algorithm in Shannon's original paper, and our randomized algorithm is optimal up to constant factors. We also develop distributed algorithms in the $\mathsf{LOCAL}$ model of computation. Namely, we design deterministic and randomized $\mathsf{LOCAL}$ algorithms with running time $\tilde O(\log^5 n)$ and $O(\log^2n)$, respectively. The deterministic sequential algorithm is a simplified extension of earlier work of Gabow et al. in edge-coloring simple graphs. The other algorithms apply the entropy compression method in a similar way to recent work by the author and Bernshteyn, where the authors design algorithms for Vizing's theorem for simple graphs. We also extend those results to Vizing's theorem for multigraphs.</description>
-    </item>
-    <item>
-      <title>Decomposition of Probability Marginals for Security Games in Max-Flow/Min-Cut Systems</title>
-      <link>https://arxiv.org/abs/2211.04922</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2211.04922</guid>
-      <pubDate>Mon, 30 Oct 2023 00:00:00 -0000</pubDate>
-      <description>Given a set system $(E, \mathcal{P})$ with $ρ\in [0, 1]^E$ and $π\in [0,1]^{ \mathcal{P}}$, our goal is to find a probability distribution for a random set $S \subseteq E$ such that $\operatorname{Pr}[e \in S] = ρ_e$ for all $e \in E$ and $\operatorname{Pr}[P \cap S \neq \emptyset] \geq π_P$ for all $P \in \mathcal{P}$. We extend the results of Dahan, Amin, and Jaillet (MOR 2022) who studied this problem motivated by a security game in a directed acyclic graph (DAG). We focus on the setting where $π$ is of the affine form $π_P = 1 - \sum_{e \in P} μ_e$ for $μ\in [0, 1]^E$. A necessary condition for the existence of the desired distribution is that $\sum_{e \in P} ρ_e \geq π_P$ for all $P \in \mathcal{P}$. We show that this condition is sufficient if and only if $\mathcal{P}$ has the weak max-flow/min-cut property. We further provide an efficient combinatorial algorithm for computing the corresponding distribution in the special case where $(E, \mathcal{P})$ is an abstract network. As a consequence, equilibria for the security game by Dahan et al. can be efficiently computed in a wide variety of settings (including arbitrary digraphs). As a subroutine of our algorithm, we provide a combinatorial algorithm for computing shortest paths in abstract networks, partially answering an open question by McCormick (SODA 1996). We further show that a conservation law proposed by Dahan et al. for the requirement vector $π$ in DAGs can be reduced to the setting of affine requirements described above.</description>
     </item>
   </channel>
 </rss>

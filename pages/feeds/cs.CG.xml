@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Twelve pairwise adjacent faces: a chirotope reduction and a computer-assisted proof of non-existence</title>
+      <link>http://arxiv.org/abs/2612.22739v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.22739v1</guid>
+      <pubDate>Mon, 14 Dec 2026 17:26:04 +0000</pubDate>
+      <description>We give a computer-assisted proof that no closed embedded polyhedral surface in $\mathbb{R}^3$ consists of twelve simple planar polygonal disks whose supporting planes are pairwise distinct and whose pairwise intersections are single common edges. Such a surface would have genus 6 and realize one of 59 combinatorial maps. We show that any realization can be perturbed into general position. The signs of the $4\times 4$ determinants formed from the twelve face covectors and the covector of the plane at infinity then define a uniform rank-4 chirotope. We use these signs to encode necessary conditions on face boundaries, crossing parities and vertex geometry, obtaining one Boolean formula per map. We refuted all 59 formulas by splitting them into 1,385,631 leaf cases. For each leaf, the computation recorded the acceptance of an LRAT refutation by the formally verified checker cake_lpr. Two separately written programs confirmed full coverage from the journals. The proof traces were discarded after checking. The author recomputed 3,450 distinct leaves and obtained matching proof hashes in every case. We publish the software, journals and coverage certificate to allow recomputation and state the assumptions on which the conclusion rests.</description>
+    </item>
+    <item>
+      <title>Three-Dimensional Polyhedral Separation on the Unit Sphere Is NP-Complete</title>
+      <link>http://arxiv.org/abs/2612.20401v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20401v1</guid>
+      <pubDate>Sun, 13 Dec 2026 03:57:30 +0000</pubDate>
+      <description>Three-dimensional polyhedral separation asks whether at most k closed halfspaces can contain one class of points while keeping every point of the other class out of the interior of their intersection. We prove that the problem remains NP-complete when all input points have rational coordinates and lie on the unit sphere. The reduction encodes vertex cover by tangencies in a disk packing. Pairs of guard points rule out unintended covers by disks and halfplanes, and inverse stereographic projection transfers the construction to the sphere.</description>
+    </item>
+    <item>
       <title>Deterministic volume bounds for explicit polytopes by Gaussian least squares</title>
       <link>http://arxiv.org/abs/2612.17619v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.17619v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1507.03338</guid>
       <pubDate>Mon, 13 Jul 2015 00:00:00 -0000</pubDate>
       <description>We start with a review of the pervasiveness of the nearest neighbor search problem and techniques used to solve it along with some experimental results. In the second chapter, we show reductions between two different classes of geo- metric proximity problems: the nearest neighbor problems to solve the Euclidean minimum spanning tree problem and the farthest neighbor problems to solve the k-centers problem. In the third chapter, we unify spatial partitioning trees un- der one framework the meta-tree. Finally, we propose a dual tree algorithm for Bichromatic Closest Pair and measure the complexity of batch nearest neighbor search.</description>
-    </item>
-    <item>
-      <title>Compressed Manifold Modes: Fast Calculation and Natural Ordering</title>
-      <link>https://arxiv.org/abs/1507.00644</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1507.00644</guid>
-      <pubDate>Mon, 13 Jul 2015 00:00:00 -0000</pubDate>
-      <description>Compressed manifold modes are locally supported analogues of eigenfunctions of the Laplace-Beltrami operator of a manifold. In this paper we describe an algorithm for the calculation of modes for discrete manifolds that, in experiments, requires on average 47% fewer iterations and 44% less time than the previous algorithm. We show how to naturally order the modes in an analogous way to eigenfunctions, that is we define a compressed eigenvalue. Furthermore, in contrast to the previous algorithm we permit unlumped mass matrices for the operator and we show, unlike the case of eigenfunctions, that modes can, in general, be oriented.</description>
-    </item>
-    <item>
-      <title>A Szemeredi-Trotter type theorem in $\mathbb{R}^4$</title>
-      <link>https://arxiv.org/abs/1203.4600</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1203.4600</guid>
-      <pubDate>Wed, 08 Jul 2015 00:00:00 -0000</pubDate>
-      <description>We show that $m$ points and $n$ two-dimensional algebraic surfaces in $\mathbb{R}^4$ can have at most $O(m^{\frac{k}{2k-1}}n^{\frac{2k-2}{2k-1}}+m+n)$ incidences, provided that the algebraic surfaces behave like pseudoflats with $k$ degrees of freedom, and that $m\leq n^{\frac{2k+2}{3k}}$. As a special case, we obtain a Szemerédi-Trotter type theorem for 2--planes in $\mathbb{R}^4$, provided $m\leq n$ and the planes intersect transversely. As a further special case, we obtain a Szemerédi-Trotter type theorem for complex lines in $\mathbb{C}^2$ with no restrictions on $m$ and $n$ (this theorem was originally proved by Tóth using a different method). As a third special case, we obtain a Szemerédi-Trotter type theorem for complex unit circles in $\mathbb{C}^2$. We obtain our results by combining several tools, including a two-level analogue of the discrete polynomial partitioning theorem and the crossing lemma.</description>
     </item>
   </channel>
 </rss>

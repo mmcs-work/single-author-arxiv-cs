@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Exact Minimum Fractional-Cover Separator is FPT</title>
+      <link>http://arxiv.org/abs/2612.20689v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20689v1</guid>
+      <pubDate>Sun, 13 Dec 2026 11:56:42 +0000</pubDate>
+      <description>Let $Q$ be a join query, and suppose that each input relation has at most $M$ tuples. In evaluating $Q$ using a tree decomposition, each child passes its parent a table of distinct tuples on the variables $S$ common to both bags. For a fixed query, the worst-case size of this table is $Θ(M^{ρ_H^*(S)})$, where $ρ_H^*(S)$ is the fractional edge-cover cost of $S$ in the query hypergraph $H$. We study the problem of finding a separator of minimum fractional edge-cover cost subject to a bound $k$ on its cardinality. The problem is NP-hard even for binary relations. Given two vertices of a hypergraph of incidence-list size $N$, we find a separator between them of minimum fractional edge-cover cost, together with an optimal fractional cover, or determine that no such separator exists, in $2^{O(k^2\log(k+2))}N^2\log^2 N$ bit operations. For unspecified terminals the bound increases by a factor of $N$. Both algorithms are deterministic and allow arbitrary rank and degree. To our knowledge, these are the first algorithms for the two variants that run in $k^{O(k^2)}N^{O(1)}$ time. We use our separator algorithm to speed up Razgon's algorithm for approximating fractional hypertree width. For a fixed bound on this width, Razgon's running time depends doubly exponentially on the maximum number of variables in an atom. We reduce this dependence to a single exponential with a nearly quadratic exponent. We also improve the width bound by one.</description>
+    </item>
+    <item>
+      <title>XML-Streamability is Undecidable</title>
+      <link>http://arxiv.org/abs/2612.19827v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.19827v1</guid>
+      <pubDate>Sat, 12 Dec 2026 10:16:56 +0000</pubDate>
+      <description>We study languages T of finite, ordered, unranked trees through their XML encodings: each tree is written as the word of its opening and closing tags in depth-first order, and xml(T) collects the encodings of trees in T. We call T XML-streamable if some finite word automaton accepts, among the encodings of all trees, exactly those in xml(T). We show that XML-streamability is undecidable for regular tree languages, even for those given by DTDs (Document Type Definitions). This answers a question of Segoufin and Sirangelo (ICDT 2007).</description>
+    </item>
+    <item>
       <title>Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling</title>
       <link>http://arxiv.org/abs/2612.16509v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.16509v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1301.7669</guid>
       <pubDate>Thu, 31 Jan 2013 00:00:00 -0000</pubDate>
       <description>Since the database update view was standardised in the Prolog ISO standard, the so called logical update view is available in all actively maintained Prolog systems. While this update view provided a well defined update semantics and allows for efficient handling of dynamic code, it does not help in maintaining consistency of the dynamic database. With the introduction of multiple threads and deployment of Prolog in continuously running server applications, consistency of the dynamic database becomes important. In this article, we propose an extension to the generation-based implementation of the logical update view that supports transactions. Generation-based transactions have been implemented according to this description in the SWI-Prolog RDF store. The aim of this paper is to motivate transactions, outline an implementation and generate discussion on the desirable semantics and interface prior to implementation.</description>
-    </item>
-    <item>
-      <title>Confluently Persistent Sets and Maps</title>
-      <link>https://arxiv.org/abs/1301.3388</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1301.3388</guid>
-      <pubDate>Mon, 14 Jan 2013 00:00:00 -0000</pubDate>
-      <description>Ordered sets and maps play important roles as index structures in relational data models. When a shared index in a multi-user system is modified concurrently, the current state of the index will diverge into multiple versions containing the local modifications performed in each work flow. The confluent persistence problem arises when versions should be melded in commit and refresh operations so that modifications performed by different users become merged. Confluently Persistent Sets and Maps are functional binary search trees that support efficient set operations both when operands are disjoint and when they are overlapping. Treap properties with hash values as priorities are maintained and with hash-consing of nodes a unique representation is provided. Non-destructive set merge algorithms that skip inspection of equal subtrees and a conflict detecting meld algorithm based on set merges are presented. The meld algorithm is used in commit and refresh operations. With m modifications in one flow and n items in total, the expected cost of the operations is O(m log(n/m)).</description>
-    </item>
-    <item>
-      <title>A Logic Programming Approach to Integration Network Inference</title>
-      <link>https://arxiv.org/abs/1301.1332</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1301.1332</guid>
-      <pubDate>Tue, 08 Jan 2013 00:00:00 -0000</pubDate>
-      <description>The discovery, representation and reconstruction of (technical) integration networks from Network Mining (NM) raw data is a difficult problem for enterprises. This is due to large and complex IT landscapes within and across enterprise boundaries, heterogeneous technology stacks, and fragmented data. To remain competitive, visibility into the enterprise and partner IT networks on different, interrelated abstraction levels is desirable. We present an approach to represent and reconstruct the integration networks from NM raw data using logic programming based on first-order logic. The raw data expressed as integration network model is represented as facts, on which rules are applied to reconstruct the network. We have built a system that is used to apply this approach to real-world enterprise landscapes and we report on our experience with this system.</description>
     </item>
   </channel>
 </rss>

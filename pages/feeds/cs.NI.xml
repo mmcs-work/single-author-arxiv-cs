@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Radiation-Aware Green Satellite Edge Computing via Perturbed Lyapunov Control and Analytical Checkpointing</title>
+      <link>http://arxiv.org/abs/2612.21017v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.21017v1</guid>
+      <pubDate>Sun, 13 Dec 2026 17:58:32 +0000</pubDate>
+      <description>Low-Earth-orbit (LEO) satellites use commercial off-the-shelf (COTS) processors for onboard remote sensing and Internet of Things (IoT) tasks. Standard power controllers lower voltage and clock frequency through dynamic voltage and frequency scaling (DVFS) to save energy. Inside trapped-proton belts such as the South Atlantic Anomaly (SAA) and polar horns, lower supply voltage reduces noise margins and causes an exponential rise in transient single-event upsets (SEUs), so repeated restarts increase both delay and total energy. We address this conflict with a radiation-aware Lyapunov controller (RA-GLyapunov) that joins orbital radiation maps, voltage-dependent SEU rates, and renewal checkpointing with Ka-band inter-satellite link (ISL) offloading under eclipse battery limits and a soft-error reliability bound. A perturbed quadratic Lyapunov function avoids idle stalling and splits each slot into onboard compute and peer dispatch subproblems. We derive exact principal Lambert-$W$ optima for checkpoint interval and weighted ISL power, and prove $O(1/\sqrt{T})$ mean-rate stability, zero SLA violation, and a $V$-independent $[O(1/V), O(V)]$ bound. Five-seed and five-orbit tests on a 16-satellite plane show that RA-GLyapunov lowers total and wasted energy, avoids battery outages, and meets reliability and deadline targets where baselines fail.</description>
+    </item>
+    <item>
+      <title>Energy-Efficient LEO Satellite-RIS Communications via Joint DoA Tracking and Eclipse-Aware Control</title>
+      <link>http://arxiv.org/abs/2612.20997v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20997v1</guid>
+      <pubDate>Sun, 13 Dec 2026 17:42:43 +0000</pubDate>
+      <description>Low-Earth-orbit (LEO) satellites can use reconfigurable intelligent surfaces (RISs) to reach shadowed ground terminals without excessive transmit power. However, fast orbital motion causes rapid direction-of-arrival (DoA) drift at the RIS. Frequent phase updates keep the reflected beam aligned, but pilot time and PIN-diode switching drain a solar-powered rooftop RIS. Slow updates save RIS energy, yet beam misalignment forces higher satellite transmit power and strains onboard batteries during Earth eclipse. This paper investigates joint DoA tracking, active subarray control, and eclipse-aware power allocation for a Ka-band LEO-RIS downlink. We combine three-dimensional orbital slew kinematics, planar array beamwidth scaling with static near-field focusing, measured PIN-diode power, and coupled satellite-RIS battery budgets. We derive a marginal-rate stopping law for the optimal update period, quantify an aperture-drift ceiling where activating fewer RIS elements raises energy efficiency near zenith, and design a real-time fractional Lyapunov drift-plus-penalty controller with exact one-dimensional global updates and strong queue stability. Multi-pass evaluations across sunlit, eclipse, and cloudy conditions show higher energy efficiency than full-panel and fixed-tracking baselines while keeping outage at zero across both batteries.</description>
+    </item>
+    <item>
+      <title>Camera-Assisted Multimodal ISAC for UAV Tracking: Gains, Costs, and Calibration Tradeoffs</title>
+      <link>http://arxiv.org/abs/2612.20021v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20021v1</guid>
+      <pubDate>Sat, 12 Dec 2026 15:04:00 +0000</pubDate>
+      <description>Camera measurements can complement radio-frequency (RF) sensing in integrated sensing and communication for unmanned aerial vehicle tracking. Their value depends on more than geometric accuracy: ignoring recurring misalignment can overstate the information in repeated images, while processing delay and reporting rules determine which estimates reach an application. This paper addresses calibration-aware camera/RF tracking with delayed measurements. We develop a fusion framework and analyze its local error-covariance properties. A shared-scene Isaac Sim--Sionna pipeline connects image detections and finite-waveform RF reception to delivered tracks, accounting for RF acquisition and processing costs. Matched comparisons separate the effects of detection screening, per-image uncertainty and calibration-induced correlations across images. Camera assistance improves observed track coverage with fewer RF acquisitions, while adding processing cost. A simpler per-image uncertainty model retains most observed protection against misalignment.</description>
+    </item>
+    <item>
       <title>Removing the Last Trusted Server: Self-Hosted VPNs with Live Post-Quantum Rekeying Through NATs</title>
       <link>http://arxiv.org/abs/2612.18453v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.18453v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1804.10856</guid>
       <pubDate>Sun, 29 Apr 2018 00:00:00 -0000</pubDate>
       <description>Meta distributions (MDs) are refined performance metrics in wireless networks modeled using point processes. While there is no known method to directly calculate MDs, the moments of the underlying conditional distributions (given the point process) can often be expressed in exact analytical form. The problem of finding the MD given the moments has several solutions, but the standard approaches are inefficient and sensitive to the choices of a number of parameters. Here we propose and explore the use of a method based on binomial mixtures, which has several key advantages over other methods, since it is based on a simple linear transform of the moments.</description>
-    </item>
-    <item>
-      <title>Virtual Reality Wireless Mobile Walkthrough Framework</title>
-      <link>https://arxiv.org/abs/1805.01763</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1805.01763</guid>
-      <pubDate>Sat, 28 Apr 2018 00:00:00 -0000</pubDate>
-      <description>The last years have witnessed a dramatic growth in the number as well as the variety of graphics intensive mobile applications, which allow users to interact and navigate through large scenes such as ancient places, museums and even virtual cities. These applications support many clients and impose a heavy requirement on network resources and computational resources. One key issue in the design of cost efficient mobile walkthrough applications is the data transmission between servers and mobile client devices. In this paper, we propose an effective progressive mesh transmission framework that stores and divide scene objects into different resolutions. This way, each mobile progressively receives and process the only object's details that match with its display resolution, and hence improving the user's perception and overall system's response time. A fine grained cache mechanism is used to keep the most frequently requested objects' details in the device memory and consequently reduce the network traffics. Lastly, practical experiments are carried out to illustrate the effectiveness of the proposed framework under various setting of the virtual scene and mobile devices configuration/types.</description>
-    </item>
-    <item>
-      <title>Cache-aware data structures for packet forwarding tables on general purpose CPUs</title>
-      <link>https://arxiv.org/abs/1804.09254</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1804.09254</guid>
-      <pubDate>Tue, 24 Apr 2018 00:00:00 -0000</pubDate>
-      <description>Longest prefix matching has long been the bottleneck of the Bloom filter-based solutions for packet forwarding implemented in software. We propose a search algorithm to match a destination IP address against a compact representation of the FIB table in CPU cache on general purpose hardware with an average performance target of O(log n) for an n-bit address.</description>
-    </item>
-    <item>
-      <title>Complex Network Analysis of Men Single ATP Tennis Matches</title>
-      <link>https://arxiv.org/abs/1804.08138</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1804.08138</guid>
-      <pubDate>Sun, 22 Apr 2018 00:00:00 -0000</pubDate>
-      <description>Who are the most significant players in the history of men tennis? Is the official ATP ranking system fair in evaluating players scores? Which players deserved the most contemplation looking at their match records? Which players have never faced yet and are likely to play against in the future? Those are just some of the questions developed in this paper supported by data updated at April 2018. In order to give an answer to the aforementioned questions, complex network science techniques have been applied to some representations of the network of men singles tennis matches. Additionally, a new predictive algorithm is proposed in order to forecast the winner of a match.</description>
     </item>
   </channel>
 </rss>

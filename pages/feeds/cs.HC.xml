@@ -5,6 +5,48 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>What Do Daily AI Users Want? Wider Use and Human Control in Anthropic's Global Interviews</title>
+      <link>http://arxiv.org/abs/2612.22732v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.22732v1</guid>
+      <pubDate>Mon, 14 Dec 2026 17:22:48 +0000</pubDate>
+      <description>What would people who already use artificial intelligence (AI) every day like to see it do next? In December 2026, Anthropic released 187,098 interviews from a study of Claude users in 180 countries. Of the 93,372 interviews in English, 4,153 indicated how often participants used AI. In 3,884 of these interviews, Anthropic also classified the changes participants wanted AI to help bring about. Daily users discussed expanding the use of AI almost twice as often as occasional users did (25.4% compared with 13.2%). Occasional users were considerably more likely to describe a supporting role for AI (33.7% compared with 19.8%). Frequent users fell between the two groups in both respects. What did these same participants want to preserve? Anthropic classified answers to this question for 283 daily users who discussed expanding the use of AI. One in five (59) cited human control as a reason to preserve an existing practice. The difference in emphasis between daily and occasional users was apparent even in their first replies, although it was smaller. The interviews were voluntary and the automated classifications lack independent human validation. For a public agency, the distinction matters. An applicant might welcome an AI assistant to help her appeal a denial of benefits and object just as strongly to having AI decide the appeal.</description>
+    </item>
+    <item>
+      <title>Importance is not influence: separating what matters from what is favourable in explainable AI</title>
+      <link>http://arxiv.org/abs/2612.21883v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.21883v1</guid>
+      <pubDate>Mon, 14 Dec 2026 10:06:24 +0000</pubDate>
+      <description>Explainable AI (XAI) methods are increasingly required for ensuring that AI systems are considered trustworthy. Yet the dominant XAI paradigm -additive feature attribution (AFA) - conflates two distinct notions: how much a feature matters in a given context, and whether its current value is favourable or unfavourable. SHAP, the leading AFA method, assigns near-zero attributions to critically important features whenever their values are close to the implicit reference against which SHAP measures them. This happens frequently, as shown on credit-scoring and house-price benchmarks. Contextual Importance and Utility (CIU), a framework grounded in Multi-Attribute Utility Theory, keeps importance and utility apart as bounded, interpretable quantities. SHAP values are influence values, from which neither can be recovered. From a single definition, CIU addresses five central explanation questions identified in human-centred XAI research: why, why not, what if, how to and why A rather than B.</description>
+    </item>
+    <item>
+      <title>Let Me Check: Reviewing and Revising LLM Constraints After Context Compaction</title>
+      <link>http://arxiv.org/abs/2612.21553v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.21553v1</guid>
+      <pubDate>Mon, 14 Dec 2026 06:09:08 +0000</pubDate>
+      <description>Context compaction can disrupt constraints that users expect to persist across a task. Users need a way to review and revise the instructions retained for subsequent answers. We present an interface that exposes retained constraints as editable entries, links them to users' original messages, and offers optional answer previews to inform revision. A within-participant study with 12 participants compared ordinary chat, constraint review and editing, and review and editing with previews during paper-sharing tasks, using the same retention backend. Mean self-reported constraint-maintenance ratings were higher and workload ratings lower with review and editing; the preview condition showed further favorable descriptive differences alongside longer post-compaction task times. Together, ratings and revision cases support making retained constraints accessible and connecting their revision to concrete answers.</description>
+    </item>
+    <item>
+      <title>Whatever We Are: Queering Human-AI Relationships</title>
+      <link>http://arxiv.org/abs/2612.20786v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20786v1</guid>
+      <pubDate>Sun, 13 Dec 2026 14:02:43 +0000</pubDate>
+      <description>What are we? A person using conversational AI may never have to answer this question: the product can assign the AI a role before the two have even spoken. Drawing on relationship anarchy and queer theories of orientation and futurity, I examine how software gives effect to expectations about what people and AI are to one another and what their relationships ought to become. These expectations can arise from past conversations as well as from the purposes for which a system is designed. Through the lens of queer joy, I consider what people already find to do with AI without necessarily having a particular relationship or its future in mind. This paper questions whether designing the technologies through which people relate needs to entail designing their relationships, and considers what this means for the evaluation of conversational AI and the purposes of HCI research.</description>
+    </item>
+    <item>
+      <title>Arc-Length Neural Swipe and Tap Decoding Across Alphabetic and Brahmic Keyboards</title>
+      <link>http://arxiv.org/abs/2612.20442v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20442v1</guid>
+      <pubDate>Sun, 13 Dec 2026 05:19:43 +0000</pubDate>
+      <description>Neural swipe decoders trained on time-resampled touch streams perform well when touch callbacks arrive evenly, yet mobile event delivery can stall during host-app UI work, bunching samples together. Scaling a single keyboard binary across dozens of scripts also strains compact 1-byte tries once Indic abugidas exceed 64 non-ASCII symbols. We describe a zero-copy mmap C++ keyboard engine supporting tap and swipe input across 91 alphabetic and abugida languages (96 language packs, 180 layouts) within 320 KiB of dirty heap. Building on FUTO Swipe's 2D cosine-basis CTC spatial head, we discard touch timestamps and parameterize trajectories by equispaced arc-length differential geometry in a 1.49 MiB FP16 convolutional encoder. In matched-capacity comparisons, temporal resampling retains a 1.25 percentage-point advantage on low-jitter traces with language context, but an injected 80 ms UI stall lowers its Top-1 accuracy by 1.73 percentage points (3.23 percentage points context-free), whereas arc-length features remain unchanged and reach 93.03% Top-1 across 46,204 public English test swipes. Separately, reclaiming 90 UTF-8-disjoint byte codes under a 96-symbol per-pack ceiling preserves 1-byte trie transitions across all packs. On retargeted swipe trajectories for a 48-key Hindi Devanagari layout, the shared encoder achieves 96.01% in-vocabulary Top-3 recall without language-specific retraining.</description>
+    </item>
+    <item>
+      <title>Where Does AI Fit? Integrating Generative AI into Academic Work</title>
+      <link>http://arxiv.org/abs/2612.20210v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.20210v1</guid>
+      <pubDate>Sat, 12 Dec 2026 19:54:52 +0000</pubDate>
+      <description>Generative AI (GAI) is becoming embedded in academic work, supporting information seeking, writing, coding, and teaching. Recent studies document growing GAI use in research, but less is known about how people fit these tools into existing academic practices and decide when to rely on them. This study draws on semi-structured interviews with 17 faculty members, graduate students, academic staff, and librarians across disciplines. Participants used GAI alongside scholarly databases, search engines, reference-management tools, and other people. They checked sources and assessed task fit, although time constraints and gaps in expertise limited verification. They restricted AI involvement when it offered limited value, required substantial correction, or conflicted with their judgement, writing voice, or responsibility for the work. The findings show how participants position AI within existing information practices, assess its outputs, and set boundaries around its use. The paper concludes with design implications for academic AI tools.</description>
+    </item>
+    <item>
       <title>MDO: A File Format for Teaching LLMs to Define a Design Space</title>
       <link>http://arxiv.org/abs/2612.18582v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.18582v1</guid>
@@ -6961,48 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2504.14873</guid>
       <pubDate>Mon, 21 Apr 2025 00:00:00 -0000</pubDate>
       <description>In this position paper, the author presents a process artifact that aims to serve as an archival and educational tool that revitalizes World War II oral histories in Japan. First, the author introduces the historical background and how the work is informed by the positionality of the author. Then, the author presents features of the artifact using references to interview footage of the author's grandmother and grandaunt sharing their firsthand accounts of the 1945 Tokyo Air Raids. The affordances and barriers of this application of augmented reality is discussed and a included is a list of questions to be posed at the workshop.</description>
-    </item>
-    <item>
-      <title>Explainability for Embedding AI: Aspirations and Actuality</title>
-      <link>https://arxiv.org/abs/2504.14631</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2504.14631</guid>
-      <pubDate>Sun, 20 Apr 2025 00:00:00 -0000</pubDate>
-      <description>With artificial intelligence (AI) embedded in many everyday software systems, effectively and reliably developing and maintaining AI systems becomes an essential skill for software developers. However, the complexity inherent to AI poses new challenges. Explainable AI (XAI) may allow developers to understand better the systems they build, which, in turn, can help with tasks like debugging. In this paper, we report insights from a series of surveys with software developers that highlight that there is indeed an increased need for explanatory tools to support developers in creating AI systems. However, the feedback also indicates that existing XAI systems still fall short of this aspiration. Thus, we see an unmet need to provide developers with adequate support mechanisms to cope with this complexity so they can embed AI into high-quality software in the future.</description>
-    </item>
-    <item>
-      <title>Beyond Misinformation: A Conceptual Framework for Studying AI Hallucinations in (Science) Communication</title>
-      <link>https://arxiv.org/abs/2504.13777</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2504.13777</guid>
-      <pubDate>Fri, 18 Apr 2025 00:00:00 -0000</pubDate>
-      <description>This paper proposes a conceptual framework for understanding AI hallucinations as a distinct form of misinformation. While misinformation scholarship has traditionally focused on human intent, generative AI systems now produce false yet plausible outputs absent of such intent. I argue that these AI hallucinations should not be treated merely as technical failures but as communication phenomena with social consequences. Drawing on a supply-and-demand model and the concept of distributed agency, the framework outlines how hallucinations differ from human-generated misinformation in production, perception, and institutional response. I conclude by outlining a research agenda for communication scholars to investigate the emergence, dissemination, and audience reception of hallucinated content, with attention to macro (institutional), meso (group), and micro (individual) levels. This work urges communication researchers to rethink the boundaries of misinformation theory in light of probabilistic, non-human actors increasingly embedded in knowledge production.</description>
-    </item>
-    <item>
-      <title>Large Language Models Will Change The Way Children Think About Technology And Impact Every Interaction Paradigm</title>
-      <link>https://arxiv.org/abs/2504.13667</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2504.13667</guid>
-      <pubDate>Fri, 18 Apr 2025 00:00:00 -0000</pubDate>
-      <description>This paper presents a hopeful perspective on the potentially dramatic impacts of Large Language Models on how we children learn and how they will expect to interact with technology. We review the effects of LLMs on education so far, and make the case that these effects are minor compared to the upcoming changes that are occurring. We present a small scenario and self-ethnographic study demonstrating the effects of these changes, and define five significant considerations that interactive systems designers will have to accommodate in the future.</description>
-    </item>
-    <item>
-      <title>Dynamic Difficulty Adjustment With Brain Waves as a Tool for Optimizing Engagement</title>
-      <link>https://arxiv.org/abs/2504.13965</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2504.13965</guid>
-      <pubDate>Thu, 17 Apr 2025 00:00:00 -0000</pubDate>
-      <description>This study explores the use of electroencephalography (EEG)-based brain wave monitoring to enable dynamic difficulty adjustment (DDA) in a virtual reality (VR) gaming environment. Using the Task Engagement Index (TEI) derived from frontal EEG electrodes, we adapt game challenge levels in real time to maintain optimal player engagement. In a within-subject design with six participants, we found that the DDA condition significantly increased engagement duration by 19.79% compared to a non-DDA control condition. These results suggest that combining EEG, DDA, and VR technologies can enhance user experience and has potential applications in adaptive learning, rehabilitation, and personalized interfaces.</description>
-    </item>
-    <item>
-      <title>CPG-EVAL: A Multi-Tiered Benchmark for Evaluating the Chinese Pedagogical Grammar Competence of Large Language Models</title>
-      <link>https://arxiv.org/abs/2504.13261</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2504.13261</guid>
-      <pubDate>Thu, 17 Apr 2025 00:00:00 -0000</pubDate>
-      <description>Purpose: The rapid emergence of large language models (LLMs) such as ChatGPT has significantly impacted foreign language education, yet their pedagogical grammar competence remains under-assessed. This paper introduces CPG-EVAL, the first dedicated benchmark specifically designed to evaluate LLMs' knowledge of pedagogical grammar within the context of foreign language instruction. Methodology: The benchmark comprises five tasks designed to assess grammar recognition, fine-grained grammatical distinction, categorical discrimination, and resistance to linguistic interference. Findings: Smaller-scale models can succeed in single language instance tasks, but struggle with multiple instance tasks and interference from confusing instances. Larger-scale models show better resistance to interference but still have significant room for accuracy improvement. The evaluation indicates the need for better instructional alignment and more rigorous benchmarks, to effectively guide the deployment of LLMs in educational contexts. Value: This study offers the first specialized, theory-driven, multi-tiered benchmark framework for systematically evaluating LLMs' pedagogical grammar competence in Chinese language teaching contexts. CPG-EVAL not only provides empirical insights for educators, policymakers, and model developers to better gauge AI's current abilities in educational settings, but also lays the groundwork for future research on improving model alignment, enhancing educational suitability, and ensuring informed decision-making concerning LLM integration in foreign language instruction.</description>
-    </item>
-    <item>
-      <title>A Phenomenological Approach to Analyzing User Queries in IT Systems Using Heidegger's Fundamental Ontology</title>
-      <link>https://arxiv.org/abs/2504.12977</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2504.12977</guid>
-      <pubDate>Thu, 17 Apr 2025 00:00:00 -0000</pubDate>
-      <description>This paper presents a novel research analytical IT system grounded in Martin Heidegger's Fundamental Ontology, distinguishing between beings (das Seiende) and Being (das Sein). The system employs two modally distinct, descriptively complete languages: a categorical language of beings for processing user inputs and an existential language of Being for internal analysis. These languages are bridged via a phenomenological reduction module, enabling the system to analyze user queries (including questions, answers, and dialogues among IT specialists), identify recursive and self-referential structures, and provide actionable insights in categorical terms. Unlike contemporary systems limited to categorical analysis, this approach leverages Heidegger's phenomenological existential analysis to uncover deeper ontological patterns in query processing, aiding in resolving logical traps in complex interactions, such as metaphor usage in IT contexts. The path to full realization involves formalizing the language of Being by a research team based on Heidegger's Fundamental Ontology; given the existing completeness of the language of beings, this reduces the system's computability to completeness, paving the way for a universal query analysis tool. The paper presents the system's architecture, operational principles, technical implementation, use cases--including a case based on real IT specialist dialogues--comparative evaluation with existing tools, and its advantages and limitations.</description>
     </item>
   </channel>
 </rss>

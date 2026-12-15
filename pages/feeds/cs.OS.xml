@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Compact Models for One-Second Forecasts of Linux Writeback Dynamics</title>
+      <link>http://arxiv.org/abs/2612.21299v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.21299v1</guid>
+      <pubDate>Mon, 14 Dec 2026 01:31:23 +0000</pubDate>
+      <description>Buffered writes couple application demand, dirty page-cache accumulation, background writeback, and writer throttling. We ask whether this closed-loop state can be forecast early enough to support a future proactive policy. On one ext4 Local SSD system, we collect 24 separately recorded steady, step, and burst trajectories at 200 ms resolution and evaluate offline dirty-memory forecasts one second ahead from a 25-sample history. As a systems baseline, we implement a causal Linux kernel-inspired EWMA mass-balance proxy using global dirty state and smoothed dirtying and writeout rates; it approximates part of Linux writeback's rate-based reasoning. Across twelve predictors, this proxy obtains a mean NRMSE of 0.5690 and MAE of 185.79 MiB. A 2,069-parameter GRU and a compact selective SSM reduce mean NRMSE to 0.3613 and 0.3738, respectively, while the SSM attains the lowest mean MAE of 124.98 MiB. All eleven CPU-compatible models complete the measured forecast path within 1.744 ms p95, below 0.18% of the one-second horizon. These results establish predictability and compute baselines for Linux writeback control.</description>
+    </item>
+    <item>
       <title>Understanding the Effectiveness and Limitations of Resource-Aware Routing in LLM Serving</title>
       <link>http://arxiv.org/abs/2612.13943v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.13943v1</guid>
