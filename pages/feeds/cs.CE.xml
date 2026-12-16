@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>HexaMSH: a Gmsh-based tool for semi-automatic structured hexahedral meshing of CAD models</title>
+      <link>http://arxiv.org/abs/2612.24051v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24051v1</guid>
+      <pubDate>Tue, 15 Dec 2026 09:06:21 +0000</pubDate>
+      <description>Fully automatic generation of all-hexahedral meshes for arbitrary CAD models remains an open problem, yet structured (or quasi-structured) hexahedral meshes are still required in many finite element analyses, for instance for nearly incompressible materials, material orientation carried by the element frame, large models where the number of degrees of freedom must be kept low, or standardized meshes suitable for repeatable post-processing. Industrial practice therefore relies on manual multiblock strategies. We present HexaMSH, an open-source Python tool built on the Gmsh API and its graphical interface, that helps an engineer turn an arbitrary geometry (CAD model) into a conforming structured hexahedral mesh. HexaMSH combines CAD defeaturing operations that act on the boundary surfaces only, a set of projection, splitting and merging operations that partition the geometry into six-faced blocks, the automatic transfinite meshing of these blocks by Gmsh, and a replay script that records every operation and can be re-executed on any geometry with the same topology. HexaMSH requires about as much human time as comparable commercial tools, but it is open, scriptable and designed for collaboration.</description>
+    </item>
+    <item>
       <title>Buckley--Leverett Displacement as a Universal Bound on Saturation Distributions in Heterogeneous Reservoirs</title>
       <link>http://arxiv.org/abs/2612.22453v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.22453v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1001.5421</guid>
       <pubDate>Fri, 29 Jan 2010 00:00:00 -0000</pubDate>
       <description>In this note, we extend an evolutionary stochastic portfolio optimization framework to include probabilistic constraints. Both the stochastic programming-based modeling environment as well as the evolutionary optimization environment are ideally suited for an integration of various types of probabilistic constraints. We show an approach on how to integrate these constraints. Numerical results using recent financial data substantiate the applicability of the presented approach.</description>
-    </item>
-    <item>
-      <title>Application of Graph Coloring to Biological Networks</title>
-      <link>https://arxiv.org/abs/0912.3461</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/0912.3461</guid>
-      <pubDate>Thu, 17 Dec 2009 00:00:00 -0000</pubDate>
-      <description>We explore the application of graph coloring to biological networks, specifically protein-protein interaction (PPI) networks. First, we find that given similar conditions (i.e. number of nodes, number of links, degree distribution and clustering), fewer colors are needed to color disassortative (high degree nodes tend to connect to low degree nodes and vice versa) than assortative networks. Fewer colors create fewer independent sets which in turn imply higher concurrency potential for a network. Since PPI networks tend to be disassortative, we suggest that in addition to functional specificity and stability proposed previously by Maslov and Sneppen (Science 296, 2002), the disassortative nature of PPI networks may promote the ability of cells to perform multiple, crucial and functionally diverse tasks concurrently. Second, since graph coloring is closely related to the presence of cliques in a graph, the significance of node coloring information to the problem of identifying protein complexes, i.e. dense subgraphs in a PPI network, is investigated. We find that for PPI networks where 1% to 11% of nodes participate in at least one identified protein complex, such as H. sapien (DIP20070219, DIP20081014 and HPRD070609), DSATUR (a well-known complete graph coloring algorithm) node coloring information can improve the quality (homogeneity and separation) of initial candidate complexes. This finding may help to improve existing protein complex detection methods, and/or suggest new methods.</description>
     </item>
   </channel>
 </rss>

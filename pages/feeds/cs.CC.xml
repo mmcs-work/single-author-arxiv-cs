@@ -5,6 +5,41 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Number of Distinct Trees Displayed by a Tree-Child Network</title>
+      <link>http://arxiv.org/abs/2612.25105v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.25105v1</guid>
+      <pubDate>Tue, 15 Dec 2026 18:48:08 +0000</pubDate>
+      <description>Let $N$ be a tree-child network and let $S$ be a minimal tree-child sequence that reduces $N$. We show that the tree-child networks on the same leaf set displayed by $N$ are exactly the networks constructed from the subsequences of $S$ that keep every first coordinate. The displayed trees are those obtained by keeping exactly one occurrence of each first coordinate. Using this characterization, we prove that counting the distinct trees displayed by a binary tree-child network is $\#P$-complete, even when every displayed tree is a caterpillar. This settles an open problem of Semple and Wicke and shows that the base-tree counting problem posed by Francis and Steel is $\#P$-hard.</description>
+    </item>
+    <item>
+      <title>Mandatory Pairs and Minimum Query Sets for Quantiles of Nearest-Neighbor Distances</title>
+      <link>http://arxiv.org/abs/2612.24566v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24566v1</guid>
+      <pubDate>Tue, 15 Dec 2026 14:34:20 +0000</pubDate>
+      <description>Each point of two indexed families has a finite list of candidate sites. A query reveals one cross-distance. We seek a smallest batch determining a quantile of the pooled nearest-neighbor distances or the larger of the directional quantiles. A pair is mandatory if every sufficient batch contains it. A rank obstruction excludes mandatory pairs in affine general position with at least $d+2$ points per side. On the line we give a polynomial-time test even with coincident sites. For every fixed rational $0&lt;α\le1$, deciding necessity is NP-complete in every fixed dimension at least two. Yet even on the line with no mandatory pair, distinguishing a minimum batch size of one from at least $1+αN/2$ for $N$ points per side is NP-hard. The same gap holds for optimal deterministic query depth. Both reductions use distinct sites and binary uncertainty on one side, and cover nearest ranks and Type 7 interpolation, including the Hausdorff distance. In this binary model the two costs coincide and are computable in polynomial time at $α=0$. At the pooled median a linear batch can coexist with logarithmic depth.</description>
+    </item>
+    <item>
+      <title>The Complexity of ReLU Network Surjectivity</title>
+      <link>http://arxiv.org/abs/2612.24241v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24241v1</guid>
+      <pubDate>Tue, 15 Dec 2026 11:09:00 +0000</pubDate>
+      <description>A ReLU network is surjective if it attains every real vector in its output space. We prove that deciding surjectivity for a ReLU network with rational weights and biases, one hidden layer, an affine output layer, and equal, variable input and output dimension is $Π_2^{\mathsf P}$-complete. This confirms, for growing output dimension, the suggestion of Froese, Grillo, and Skutella (COLT 2025, full version) that surjectivity with multiple outputs is $Π_2^{\mathsf P}$-complete, whereas they proved $\mathsf{NP}$-completeness for one output.</description>
+    </item>
+    <item>
+      <title>A Classification Framework for Complex-Valued Holant Problems on Arbitrary Finite Fields</title>
+      <link>http://arxiv.org/abs/2612.24187v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24187v1</guid>
+      <pubDate>Tue, 15 Dec 2026 10:36:55 +0000</pubDate>
+      <description>We give a classification framework for Holant problems with edge states in an arbitrary finite field and algebraic complex vertex weights. We first classify binary gadgets according to whether their invertible maps have finite projective image and whether any singular map lies outside the closure of the invertible maps with scalars. We refine each binary class by the arity and factorization of the first gadget that fails to split into singletons and pairs. The resulting sixteen classes form a computable partition. A trace quotient then recovers the smallest model preserving connected branching evaluations and separates its active summands. Within these classes we use the available operations to derive polynomial-time algorithms and counting hardness results. For ordinary Holant we give dichotomies for irreducible actions with infinite projective image in prime dimension and for languages admitting field Clifford operations in a common basis. With all unary weights available, we give dichotomies for arbitrary ordered signatures on three states, for conjugation-closed languages in every dimension, and for a single symmetric signature in every dimension. We state the remaining classification problems separately for the two input models.</description>
+    </item>
+    <item>
+      <title>Machine-checked lower bounds for regular determinantal representations of the permanents of size 5, 6 and 7</title>
+      <link>http://arxiv.org/abs/2612.23453v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.23453v1</guid>
+      <pubDate>Mon, 14 Dec 2026 23:36:06 +0000</pubDate>
+      <description>Let $\mathbb{F}$ be an infinite field of characteristic different from $2$. We prove that each regular determinantal representation of the $n \times n$ permanent over $\mathbb{F}$ has size at least $20$ for $n = 5$, at least $23$ for $n = 6$, and at least $26$ for $n = 7$. The proofs are formalized in Lean 4 with the Mathlib library. They use no axioms other than the three standard axioms of Lean. Four kernel implementations accept the proofs. Over $\mathbb{C}$, each determinantal representation of the permanent is regular. This fact is known but is not part of the formalization. Together with this fact, the results give $\mathrm{dc}_{\mathbb{C}}(\mathrm{perm}_5) \ge 20$, $\mathrm{dc}_{\mathbb{C}}(\mathrm{perm}_6) \ge 23$ and $\mathrm{dc}_{\mathbb{C}}(\mathrm{perm}_7) \ge 26$.</description>
+    </item>
+    <item>
       <title>Resolution Lower Bounds versus the Weak Pigeonhole Principle</title>
       <link>http://arxiv.org/abs/2612.22676v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.22676v1</guid>
@@ -6968,41 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2406.07095</guid>
       <pubDate>Tue, 11 Jun 2024 00:00:00 -0000</pubDate>
       <description>We investigate the data complexity of the satisfiability problem for the very expressive description logic ZOIQ (a.k.a. ALCHb Self reg OIQ) over quasi-forests and establish its NP-completeness. This completes the data complexity landscape for decidable fragments of ZOIQ, and reproves known results on decidable fragments of OWL2 (SR family). Using the same technique, we establish coNEXPTIME-completeness (w.r.t. the combined complexity) of the entailment problem of rooted queries in ZIQ.</description>
-    </item>
-    <item>
-      <title>Recognition of Seifert fibered spaces with boundary is in NP</title>
-      <link>https://arxiv.org/abs/2306.04612</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2306.04612</guid>
-      <pubDate>Tue, 11 Jun 2024 00:00:00 -0000</pubDate>
-      <description>We show that the decision problem of recognising whether a triangulated 3-manifold admits a Seifert fibered structure with non-empty boundary is in NP. We also show that the problem of producing Seifert data for a triangulation of such a manifold is in the complexity class FNP. We do this by proving that in any triangulation of a Seifert fibered space with boundary there is both a fundamental horizontal surface of small degree and a complete collection of normal vertical annuli whose total weight is bounded by an exponential in the square of the triangulation size.</description>
-    </item>
-    <item>
-      <title>Completeness classes in algebraic complexity theory</title>
-      <link>https://arxiv.org/abs/2406.06217</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2406.06217</guid>
-      <pubDate>Mon, 10 Jun 2024 00:00:00 -0000</pubDate>
-      <description>The purpose of this overview is to explain the enormous impact of Les Valiant's eponymous short conference contribution from 1979 on the development of algebraic complexity.</description>
-    </item>
-    <item>
-      <title>A combinatorial view of Holant problems on higher domains</title>
-      <link>https://arxiv.org/abs/2403.14150</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2403.14150</guid>
-      <pubDate>Sat, 08 Jun 2024 00:00:00 -0000</pubDate>
-      <description>On the Boolean domain, there is a class of symmetric signatures called ``Fibonacci gates'' for which a beautiful P-time combinatorial algorithm has been designed for the corresponding $\operatorname{Holant}$ problems. In this work, I give a combinatorial view for $\operatorname{Holant}(\mathcal{F})$ problems on a domain of size 3 where $\mathcal{F}$ is a set of arity 3 functions with inputs taking values on the domain of size 3 and the functions share some common properties. The combinatorial view can also be extended to the domain of size 4. Specifically, I extend the definition of "Fibonacci gates" to the domain of size 3 and the domain of size 4. Moreover, I give the corresponding combinatorial algorithms.</description>
-    </item>
-    <item>
-      <title>On the Computation of 2-Dimensional Recurrence Equations</title>
-      <link>https://arxiv.org/abs/2406.02082</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2406.02082</guid>
-      <pubDate>Tue, 04 Jun 2024 00:00:00 -0000</pubDate>
-      <description>The paper demonstrates how a 2-dimensional recurrence problem can be reduced to a mono-dimensional recurrence problem where the Kogge and Stone algorithm is applicable, with the computation time - excluding the reduction step - becoming proportional to $log_2(2n-1)$.</description>
-    </item>
-    <item>
-      <title>Linear Index for Logarithmic Search-Time for any String under any Internal Node in Suffix Trees</title>
-      <link>https://arxiv.org/abs/2406.01174</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2406.01174</guid>
-      <pubDate>Mon, 03 Jun 2024 00:00:00 -0000</pubDate>
-      <description>Suffix trees are key and efficient data structure for solving string problems. A suffix tree is a compressed trie containing all the suffixes of a given text of length $n$ with a linear construction cost. In this work, we introduce an algorithm to build a linear index that allows finding a pattern of any length under any internal node in a suffix tree in O(logn) time.</description>
     </item>
   </channel>
 </rss>

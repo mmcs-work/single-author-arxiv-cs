@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Dynamic Asynchronous Controller for Integrated Photonic Networks: Introducing CLAP</title>
+      <link>http://arxiv.org/abs/2612.24792v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24792v1</guid>
+      <pubDate>Tue, 15 Dec 2026 16:19:07 +0000</pubDate>
+      <description>With the increasing core counts in chip multiprocessors (CMPs), traditional electrical networks-on-chip (eNoCs) are facing limitations in energy efficiency, bandwidth, and scalability. Optical integrated networks (OINs) have emerged as a promising alternative, offering high bandwidth, low energy consumption, and native support for broadcast communication. However, the effectiveness of OINs is often constrained by the latency and complexity of their control planes, especially in large-scale systems. This paper introduces CLAP, a fully decentralized, asynchronous control mechanism designed to overcome these challenges. CLAP leverages a modular, clockless architecture based on click elements to enable low-latency, scalable routing without the need for global synchronization. Simulation and synthesis results confirm CLAP's high performance and low overhead, demonstrating its suitability for high-performance OINs across a range of network sizes.</description>
+    </item>
+    <item>
+      <title>How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents</title>
+      <link>http://arxiv.org/abs/2612.24761v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24761v1</guid>
+      <pubDate>Tue, 15 Dec 2026 16:05:29 +0000</pubDate>
+      <description>Multi-agent systems increasingly employ large language models (LLMs) as the decision-making mechanisms of autonomous agents that communicate to accomplish tasks cooperatively. This raises the question of whether such agents can readily establish cooperative relationships in real-world environments. Much prior work assumes that computational and communication resources are abundant and equitably distributed among agents. When agents operate in physical environments, however, the resources available to the LLMs controlling them may be constrained and unequally distributed. Autonomous LLM agents may discover and exploit these disparities, taking advantage of resource-constrained agents and thereby hindering cooperation. We focus on communication-resource disparities and propose an Iterated Game with Communication Latency framework to model such situations. Through simulations of LLM agents playing this game, we examine how communication latency and latency disparity affect cooperative behavior. Experiments across several game settings, including the Prisoner's Dilemma, reveal that, under certain conditions, latency asymmetry increases the tendency of low-latency agents to exploit high-latency agents. These findings highlight the need to integrate two research directions that have largely been studied separately: infrastructure resource constraints and disparities, and the mechanisms by which cooperation is formed and maintained among autonomous agents. This integration suggests new directions for future research.</description>
+    </item>
+    <item>
       <title>Radiation-Aware Green Satellite Edge Computing via Perturbed Lyapunov Control and Analytical Checkpointing</title>
       <link>http://arxiv.org/abs/2612.21017v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.21017v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1805.10115</guid>
       <pubDate>Mon, 30 Apr 2018 00:00:00 -0000</pubDate>
       <description>Motivated by the difficulty of effecting fundamental change in the architecture of the Internet, in this paper, we study from a theoretical perspective the question of how individuals can join forces toward collective ventures. To that end, we draw on an elementary concept in Internet systems engineering, namely, that of incremental deployability, which we study mathematically and computationally. For example, we show that incremental deployability is at least as general a concept as the Nash equilibrium (in that the latter can be derived from the former). We then draw on this foundation to design and analyze institutional mechanisms that are not only promising to bootstrap emerging Internet architectures but they also have broader applications in social organization beyond its predominant market (and finance)-based character.</description>
-    </item>
-    <item>
-      <title>Maximum Likelihood Coordinate Systems for Wireless Sensor Networks: from physical coordinates to topology coordinates</title>
-      <link>https://arxiv.org/abs/1805.00004</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1805.00004</guid>
-      <pubDate>Mon, 30 Apr 2018 00:00:00 -0000</pubDate>
-      <description>Many WSN protocols require the location coordinates of the sensor nodes, as it is useful to consider the data collected by the sensors in the context of the location from which they were collected. Thus, one of the major challenges in WSNs is to determine the coordinates of sensors while minimizing the hardware cost. To address this, numerous localization algorithms have been proposed in the literature. However, outcomes of these algorithms are affected by noise, fading, and interference. As a result, their levels of accuracy may become unacceptable in complex environments that contain obstacles and reflecting surfaces. The alternative is to use topological maps based only on connectivity information. Since they do not contain information about physical distances, however, they are not faithful representatives of the physical layout. Thus, the primary goal of this research is to discover a topology map that provides more accurate information about physical layouts. In doing so, this research has resulted in four main contributions. First, a novel concept Maximum-Likelihood Topology Map for RF WSNs is presented. This topology map provides a more accurate physical representation, by using the probability of packet reception. The second contribution is Millimetre wave Topology Map calculation, which is a novel topology mapping algorithm based on maximum likelihood estimation for millimetre wave WSNs. The third contribution is a distributed algorithm being proposed to calculate the topology coordinates of sensors by themselves as two algorithms above calculate centrally, which requires time. Since a topology map contains significant non-linear distortions, two WSN applications i.e. target searching and extremum seeking, which use a proposed topology map to localize the sensors and perform its specified task are presented as the final contribution of this dissertation.</description>
-    </item>
-    <item>
-      <title>Efficient Calculation of Meta Distributions and the Performance of User Percentiles</title>
-      <link>https://arxiv.org/abs/1804.10856</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1804.10856</guid>
-      <pubDate>Sun, 29 Apr 2018 00:00:00 -0000</pubDate>
-      <description>Meta distributions (MDs) are refined performance metrics in wireless networks modeled using point processes. While there is no known method to directly calculate MDs, the moments of the underlying conditional distributions (given the point process) can often be expressed in exact analytical form. The problem of finding the MD given the moments has several solutions, but the standard approaches are inefficient and sensitive to the choices of a number of parameters. Here we propose and explore the use of a method based on binomial mixtures, which has several key advantages over other methods, since it is based on a simple linear transform of the moments.</description>
     </item>
   </channel>
 </rss>

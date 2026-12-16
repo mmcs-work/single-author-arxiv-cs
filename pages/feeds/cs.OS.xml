@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Creators, Turtles and Puppeteers: Three Axes of Runtime Reflection for Simpler, Safer Computing</title>
+      <link>http://arxiv.org/abs/2612.24412v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24412v1</guid>
+      <pubDate>Tue, 15 Dec 2026 12:54:00 +0000</pubDate>
+      <description>Orthogonal persistence, migration of running processes across machines and processor architectures, live reoptimization, dynamic software upgrades and security based on fine-grained capabilities---these features have each been separately achieved before through heroic engineering. I argue that a reflective architecture can automatically provide all these features together to every program, thereby significantly simplifying software development. To describe this architecture, I distinguish three well-defined axes of reflection often conflated under the prefix "meta": evaluation stages (ante/post: what prepares a computation), implementation layers (hypo/hyper: what implements it), and control planes (back/front: who controls it). I introduce a general concept of migration, wherein a back-computation changes its front-computation's hypo-computation while preserving observable behavior. Not only can back-computations and migration provide the features listed above, but they can also enable a much safer division of authority between components than libraries do, improve performance and flexibility compared to service-oriented architecture, and empower users to adapt and control their own computations in ways unforeseen by the original programmers. I outline formal concepts of observability and faithful implementation on which the system's soundness rests, and explain why AI-generated code checked with formal methods makes such systems newly affordable, and newly necessary. Finally, I propose Bagatelle, a deliberately minimal prototype, to answer the question: can a computation be interrupted at an arbitrary point under one implementation and resumed under a very different one, with mechanically checked guarantees? Join me in building it to find out.</description>
+    </item>
+    <item>
       <title>Compact Models for One-Second Forecasts of Linux Writeback Dynamics</title>
       <link>http://arxiv.org/abs/2612.21299v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.21299v1</guid>

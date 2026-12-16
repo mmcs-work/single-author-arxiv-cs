@@ -5,6 +5,41 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Undecidability of bag query containment and unconditional linear information inequalities</title>
+      <link>http://arxiv.org/abs/2612.24918v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24918v1</guid>
+      <pubDate>Tue, 15 Dec 2026 17:20:29 +0000</pubDate>
+      <description>We prove that containment of Boolean conjunctive queries is co-r.e.-complete under both bag and bag-set semantics, answering a question of Chaudhuri and Vardi from 1993. The same reduction works for connected, $α$-acyclic queries over a fixed finite schema. The central step proves co-r.e.-completeness of validity for a single unconditional linear information inequality, even with a fixed number of random variables. A finite list of entropy terms describes a two-stack machine. Along a run, a conditional-entropy potential doubles at each step up to a linearly growing error. Discounting these errors proves validity for nonhalting computations. Halting gives a finite binary linear counterexample. We obtain undecidability for linear rank inequalities over every field, for comparing the homomorphism densities of two connected simple graphs and for improving a supplied index code. We also give four fixed graphs whose density profile has nonsemialgebraic tropicalization. The central entropy and query reductions have public Lean 4 proofs.</description>
+    </item>
+    <item>
+      <title>Finite model property for path-shortening modal reduction principles</title>
+      <link>http://arxiv.org/abs/2612.24713v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24713v1</guid>
+      <pubDate>Tue, 15 Dec 2026 15:44:41 +0000</pubDate>
+      <description>Every normal modal logic obtained by adding to $K$ any set of axioms of the form $\Box^m p\to\Box^n p$, with $0&lt;m&lt;n$, has the finite model property. Each is axiomatized by a finite subset of the given axioms and, by the finite model property, is decidable. Together with earlier results of Gabbay and Knudstorp, this settles Segerberg's single-axiom question and gives decidability of $K\oplus(\Box^m p\to\Box^n p)$ for all $m,n\ge 0$. We also consider axioms requiring each path of length $a+kg$ to admit a shortcut with the same endpoints and length in $\{a,a+g,\ldots,a+(k-1)g\}$, where $a,g,k\ge 1$. If the step sizes in a family of such axioms have a common positive multiple, its logic is finitely axiomatizable, has the finite model property and is decidable. This includes positive-length $m$-transitivity. Both applications follow from a finite model criterion for path conditions. After saturation, Kruskal's tree theorem yields only finitely many distinct sets of trees rejected by contexts. These sets generate the distributive lattice from which we construct the finite frame. Under the author's direction, AI agents found the proof and formalised the frame theorems in Lean 4.</description>
+    </item>
+    <item>
+      <title>The Greatest Unsaturated Hintikka Set for Extensional Type Theory</title>
+      <link>http://arxiv.org/abs/2612.24449v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24449v1</guid>
+      <pubDate>Tue, 15 Dec 2026 13:19:42 +0000</pubDate>
+      <description>In extensional type theory with equality as the sole logical primitive, Steen's unsaturated acceptable Hintikka sets have a greatest member $H^+$ over each signature with a closed individual term. The same maximum is obtained from four conditions. A sentence lies outside $H^+$ precisely when it leads to $\bot$ by a finite sequence of $βη$-conversions, Boolean projections and functional instantiations at one fixed argument per type. Thus a single sentence witnesses failure of unsaturated extension. Membership in $H^+$ is decidable for effective signatures. Up to isomorphism, $H^+$ has a unique extensional Henkin model. It is standard and has one individual. In the presentations of Brown and of Benzmüller, Brown and Kohlhase the unsaturated Hintikka sets have no greatest member.</description>
+    </item>
+    <item>
+      <title>A Note on Antitone Connections</title>
+      <link>http://arxiv.org/abs/2612.24206v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24206v1</guid>
+      <pubDate>Tue, 15 Dec 2026 10:46:31 +0000</pubDate>
+      <description>This report presents an arrangement of our unpublished drafts on the additive fragment of Sambin basic logic extended with quantifiers. We include a sound and complete semantics based on Galois connections, which we use to prove two main properties of this logic: a cut elimination theorem and a quantifier elimination theorem. The proof technique we are proposing here takes substantial advantage of the symmetry that Galois connections allow us to establish between the truth value and the falsity value of a formula.</description>
+    </item>
+    <item>
+      <title>Machine-checked lower bounds for regular determinantal representations of the permanents of size 5, 6 and 7</title>
+      <link>http://arxiv.org/abs/2612.23453v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.23453v1</guid>
+      <pubDate>Mon, 14 Dec 2026 23:36:06 +0000</pubDate>
+      <description>Let $\mathbb{F}$ be an infinite field of characteristic different from $2$. We prove that each regular determinantal representation of the $n \times n$ permanent over $\mathbb{F}$ has size at least $20$ for $n = 5$, at least $23$ for $n = 6$, and at least $26$ for $n = 7$. The proofs are formalized in Lean 4 with the Mathlib library. They use no axioms other than the three standard axioms of Lean. Four kernel implementations accept the proofs. Over $\mathbb{C}$, each determinantal representation of the permanent is regular. This fact is known but is not part of the formalization. Together with this fact, the results give $\mathrm{dc}_{\mathbb{C}}(\mathrm{perm}_5) \ge 20$, $\mathrm{dc}_{\mathbb{C}}(\mathrm{perm}_6) \ge 23$ and $\mathrm{dc}_{\mathbb{C}}(\mathrm{perm}_7) \ge 26$.</description>
+    </item>
+    <item>
       <title>Deciding the Existence of Multiphase-Linear Ranking Functions for Affine Loops</title>
       <link>http://arxiv.org/abs/2612.22710v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.22710v1</guid>
@@ -6968,41 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2209.12825</guid>
       <pubDate>Sun, 20 Jul 2025 00:00:00 -0000</pubDate>
       <description>Abductive forgetting is removing variables from a logical formula while maintaining its abductive explanations. It is carried in two alternative ways depending on its intended application. Both differ from the usual forgetting, which maintains consequences rather than explanations. Differently from that, abductive forgetting from a propositional formula may not be expressed by any propositional formula. A necessary and sufficient condition tells when it is. Checking it is $Π^p_3$-complete. A way to guarantee expressibility of abductive forgetting is to switch from propositional to default logic. Another is to introduce new variables.</description>
-    </item>
-    <item>
-      <title>Intuitionistic monotone modal logic via translation</title>
-      <link>https://arxiv.org/abs/2507.13746</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2507.13746</guid>
-      <pubDate>Fri, 18 Jul 2025 00:00:00 -0000</pubDate>
-      <description>We introduce a monotone modal analogue of the intuitionistic (normal) modal logic IK using a translation into a suitable (intuitionistic) first-order logic. We axiomatise the logic and give a semantics by means of intuitionistic neighbourhood models, which contain neighbourhoods whose value can change when moving along the intuitionistic accessibility relation. We compare the resulting logic with other intuitionistic monotone modal logics and show how it can be embedded into a multimodal version of IK.</description>
-    </item>
-    <item>
-      <title>Towards Regulated Deep Learning</title>
-      <link>https://arxiv.org/abs/1912.13122</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1912.13122</guid>
-      <pubDate>Fri, 18 Jul 2025 00:00:00 -0000</pubDate>
-      <description>Regulation of Multi-Agent Systems (MAS) and Declarative Electronic Institutions (DEIs) was a multidisciplinary research topic of the past decade involving (Physical and Software) Agents and Law since the beginning, but recently evolved towards News-claimed Robot Lawyer since 2016. One of these first proposals of restricting the behaviour of Software Agents was Electronic Institutions. However, with the recent reformulation of Artificial Neural Networks (ANNs) as Deep Learning (DL), Security, Privacy,Ethical and Legal issues regarding the use of DL has raised concerns in the Artificial Intelligence (AI) Community. Now that the Regulation of MAS is almost correctly addressed, we propose the Regulation of Artificial Neural Networks as Agent-based Training of a special type of regulated Artificial Neural Network that we call Institutional Neural Network (INN).The main purpose of this paper is to bring attention to Artificial Teaching (AT) and to give a tentative answer showing a proof-of-concept implementation of Regulated Deep Learning (RDL). This paper introduces the former concept and provide $I^*$, a language previously used to model declaratively and extend Electronic Institutions, as a means to regulate the execution of Artificial Neural Networks and their interactions with Artificial Teachers (ATs)</description>
-    </item>
-    <item>
-      <title>Solving SAT By Computing A Stable Set Of Points In Clusters</title>
-      <link>https://arxiv.org/abs/2507.13282</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2507.13282</guid>
-      <pubDate>Thu, 17 Jul 2025 00:00:00 -0000</pubDate>
-      <description>Earlier we introduced the notion of a stable set of points (SSP). We proved that a CNF formula is unsatisfiable iff there is a set of points (i.e. complete assignments) that is stable with respect to this formula. Experiments showed that SSPs for CNF formulas of practical interest are very large. So computing an SSP for a CNF formula point by point is, in general, infeasible. In this report, we show how an SSP can be computed in clusters, each cluster being a large set of points that are processed simultaneously. The appeal of computing SSPs is twofold. First, it allows one to better take into account formula structure and hence, arguably, design more efficient SAT algorithms. Second, SAT solving by SSPs facilitates parallel computing.</description>
-    </item>
-    <item>
-      <title>Monotone weak distributive laws over the lifted powerset monad in categories of algebras</title>
-      <link>https://arxiv.org/abs/2507.13058</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2507.13058</guid>
-      <pubDate>Thu, 17 Jul 2025 00:00:00 -0000</pubDate>
-      <description>Noticing the similarity between the monotone weak distributive laws combining two layers of nondeterminism in sets and in compact Hausdorff spaces, we study whether the latter law can be obtained automatically as a weak lifting of the former. This holds partially, but does not generalize to other categories of algebras: we then characterize when exactly monotone weak distributive laws over powerset monads in categories of algebras exist, exhibiting a law combining probabilities and non-determinism in compact Hausdorff spaces and showing on the other hand that such laws do not exist in a lot of other cases.</description>
-    </item>
-    <item>
-      <title>Proof-theoretic Semantics for First-order Logic</title>
-      <link>https://arxiv.org/abs/2410.11751</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2410.11751</guid>
-      <pubDate>Thu, 17 Jul 2025 00:00:00 -0000</pubDate>
-      <description>Sandqvist gave a proof-theoretic semantics (P-tS) for classical logic (CL) that explicates the meaning of the connectives without assuming bivalance. Later, he gave a semantics for intuitionistic propositional logic (IPL). While soundness in both cases is proved through standard techniques, the proof completeness for CL is complex and somewhat obscure, but clear and simple for IPL. Makinson gave a simplified proof of completeness for classical propositional logic (CPL) by directly relating the the P-tS to the logic's extant truth-functional semantics. In this paper, we give an elementary, constructive, and native -- in the sense that it does not presuppose the model-theoretic interpretation of classical logic -- proof of completeness the P-tS of CL using the techniques applies for IPL. Simultaneously, we give a proof of soundness and completeness for first-order intuitionistic logic (IL).</description>
     </item>
   </channel>
 </rss>

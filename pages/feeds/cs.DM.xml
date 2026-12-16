@@ -5,11 +5,53 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Disproving the Vertex-Weighted Graph Burning Conjecture and Tighter General Upper Bounds</title>
+      <link>http://arxiv.org/abs/2612.24508v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24508v1</guid>
+      <pubDate>Tue, 15 Dec 2026 13:57:56 +0000</pubDate>
+      <description>In vertex-weighted graph burning, recently introduced by Abdoli Masinan, Ataiy, Mehrabiun, and Rahmani (arXiv:2612.02839), each vertex $v$ of an $n$-vertex connected graph $G$ has a positive integer transmission delay $w(v)$ with maximum delay $w_{\max}$. At most one inactive source is activated per round, and a vertex activated in round $t$ transmits to its neighbors in round $t + w(v)$. For the vertex-weighted burning number $b_w(G)$, Abdoli Masinan et al. proved $b_w(G) &lt; 2\sqrt{n w_{\max}}$, showed $b_w(G) \le (1+o(1))\sqrt{n w_{\max}}$ when $w_{\max} = o(n)$, and conjectured (Conjecture 3.3) that $b_w(G) \le \lceil\sqrt{n w_{\max}}\rceil$. We disprove this conjecture for every $w_{\max} \ge 5$, starting at $n = 20, w_{\max} = 5$ where $b_w(G) = 11 &gt; 10 = \lceil\sqrt{100}\rceil$. Exhaustive verification over all unlabeled trees with $n \le 20$ shows that $n = 20$ is the exact minimum counterexample order, with precisely two non-isomorphic tree counterexamples. Extending to $q$-legged trees ($q \ge 2$), we prove: (i) $\limsup_{n, w_{\max} \to \infty} b_w(G)/\sqrt{n w_{\max}} \ge 4/\sqrt{15} \approx 1.0328$, showing that $w_{\max} = o(n)$ in the $(1+o(1))\sqrt{n w_{\max}}$ bound is essential; and (ii) even when $w_{\max} = Θ(n^α) = o(n)$ for any $α\in (1/3, 1)$, $b_w(G) - \lceil\sqrt{n w_{\max}}\rceil$ can be arbitrarily large. On the positive side, we prove the elementary bound $b_w(G) \le \lceil(\sqrt{8 n w_{\max} + w_{\max}^2} - w_{\max})/2\rceil \le \lceil\sqrt{2 n w_{\max}}\rceil$. Balancing this with a spanning-tree subdivision rounding lemma yields $b_w(G) \le \frac{\sqrt{66} + 2\sqrt{3}}{9}\sqrt{n w_{\max}} + 1 \approx 1.2876\sqrt{n w_{\max}} + 1$ for all $n, w_{\max} \ge 1$, and an unconditional asymptotic upper bound of $\frac{\sqrt{7}+1}{3} \approx 1.2153$.</description>
+    </item>
+    <item>
+      <title>Near-optimal extended formulations for regular matroids</title>
+      <link>http://arxiv.org/abs/2612.23855v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.23855v1</guid>
+      <pubDate>Tue, 15 Dec 2026 06:40:06 +0000</pubDate>
+      <description>Aprile and Fiorini (2022) gave the first polynomial-size extended formulation of the independence polytope of regular matroids, of size $O(n^6)$. In this paper, we improve on this by obtaining an extended formulation of size $O(r\cdot n)$ for a regular matroid on $n$ elements and rank $r$. This matches the best known bounds for graphic matroids by Wong and Martin, and is tight up to polylogarithmic factors in the worst case, by recent results of Pelleriti and Pokutta. Our proof combines ideas of Aprile and Fiorini with a new gadget for the 3-sum of matroids, which leads to a cleaner construction.</description>
+    </item>
+    <item>
+      <title>The number of labeled partial orders and topologies on 22 points</title>
+      <link>http://arxiv.org/abs/2612.23733v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.23733v1</guid>
+      <pubDate>Tue, 15 Dec 2026 04:56:48 +0000</pubDate>
+      <description>The number of labeled partial orders, or equivalently labeled $T_0$ topologies, on a set of twenty-two points is P(22) = 71555924581522336649448907874459537213444374743303. The Stirling transform gives T(22) = 74185407413107857526886872764874547923913665447071 labeled topologies in all. We count the partially ordered sets (posets) on twenty-two points according to their number of minimal points, those with no point strictly below them. One or two minimal points require only P(21), recently determined by Li. Seven or more require sums over posets on at most fifteen points, known from our computation for nineteen points. The cases of three, four, five and six minimal points remain. They correspond to choosing a poset on twenty-one points together with two, three, four or five of its points, no two of which are comparable. As in Li's computation, we fix two incomparable points and sort the other nineteen into seven classes according to how they compare with each of the two. A table with one entry for each choice of class sizes then gives the totals for two, three and four incomparable points. For five points we show that the number of such sets in any poset is a sum of terms attached to single points and to incomparable pairs. The same table therefore also gives the case of six minimal points, which would otherwise need a new sum over posets on sixteen points. The table has 14,524 distinct entries. We computed 14,256 of them directly, most of them in more than one way. The other 268 come from identities that express them through smaller tables or through other entries. We check P(22) against congruences obtained from counts on fewer points and from posets fixed by specified permutations. Evaluating three new sums over posets on sixteen, seventeen and eighteen points with the same program, we also recover P(21) from the Erné-Stege formula.</description>
+    </item>
+    <item>
+      <title>Counting Regions in a Divided Triangle and Detecting Primes in OEIS A332953</title>
+      <link>http://arxiv.org/abs/2612.23468v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.23468v1</guid>
+      <pubDate>Mon, 14 Dec 2026 23:55:41 +0000</pubDate>
+      <description>Divide two sides of a triangle into $n$ equal parts each and draw all segments between the marked points, including the vertices. Let $R(n)$ count the resulting regions. We express $R(n)$ exactly as a finite sum of divisibility tests by counting consecutive pairs of segments at each crossing. For $n\ge 5$ we prove that $R(n)-R(n-1)$ attains its upper bound $(n-1)^3+2n-1$ if and only if $n$ is prime. It follows that $R(n)$ is not eventually quasipolynomial and that its ordinary generating function has the unit circle as a natural boundary.</description>
+    </item>
+    <item>
+      <title>Local locating-domination on the triangular grid and its finite quotients</title>
+      <link>http://arxiv.org/abs/2612.23312v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.23312v1</guid>
+      <pubDate>Mon, 14 Dec 2026 20:55:50 +0000</pubDate>
+      <description>A locally locating-dominating code covers every vertex and distinguishes adjacent vertices outside the code by their sets of covering codewords. We determine the minimum density on the triangular grid to be $21/95$, closing the interval $[2/11,2/9]$ of Herva, Laihonen and Lehtilä. An integer inequality on a window of 70 sites gives the lower bound for arbitrary configurations. Its equality patterns force exactly two periodic minimizers up to lattice isometry, with primitive cells of sizes 95 and 190. We use this local rigidity to determine the order of the excess over $21N/95$ on every $N$-vertex toroidal quotient, including skew quotients. On an $m$-by-$n$ torus the excess is zero exactly when both lengths are divisible by 95. Otherwise it is of order $n\mathbf{1}_{95\nmid m}+m\mathbf{1}_{95\nmid n}$, uniformly in the aspect ratio.</description>
+    </item>
+    <item>
       <title>Equal Unions with Prescribed Group Sizes</title>
       <link>http://arxiv.org/abs/2612.20513v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.20513v1</guid>
       <pubDate>Sun, 13 Dec 2026 07:46:11 +0000</pubDate>
       <description>Fix $m\ge2$ positive integers with sum $k$ and minimum $u$. How small can the ground set of $n$ labelled sets be if no $m$ pairwise disjoint groups of these sizes have the same union? For $n\ge2k$ the answer is $Θ(u\log(n/k))$. Thus merging all but a smallest group into one changes the answer by at most an absolute factor. We determine the order for all $n\ge k$ and the exact value $\lceil(n-k+1)/(m-1)\rceil$ when $n-k&lt;(m-1)(u+1)$. For the lower bound we search for a hidden set of labels. Each positive answer deletes the queried label and reveals the new union. To replay the search we record the survivors, the labels whose deletion changed the union, and the positions of the other positive answers. We obtain rate $Θ(1/r)$ for disjointly $r$-superimposed codes and for $r$-locally thin families of either parity. On a channel supporting $d$ simultaneous transmissions, the minimum length of a fixed schedule clearing up to $k$ of $n$ stations is $Θ((k/d)(1+\log(n/k)))$ for $1\le d&lt;k\le n$.</description>
+    </item>
+    <item>
+      <title>The polyomino inclusion problem is undecidable</title>
+      <link>http://arxiv.org/abs/2612.24925v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24925v1</guid>
+      <pubDate>Sat, 12 Dec 2026 16:37:02 +0000</pubDate>
+      <description>Given a finite family $F$ of polyominoes, are there finitely or infinitely many polyominoes that contain no member of $F$? This question was posed by Yann David in 1997. We show that it is undecidable; more precisely, the set of families with infinitely many avoiders is $Π^0_1$-complete. This holds whether polyominoes are considered up to translation, up to rotation, or up to rotation and reflection, and even for families consisting of snake polyominoes of a single size. The proof is a computable reduction from the infinite snake tiling problem for Wang tiles, building on D. Moews's observation that the question reduces to snakes. As consequences, a conjecture of David, that infinitely many avoiders always yield an avoiding snake whose move sequence is eventually periodic, is false, and the size of the largest avoider (when there are finitely many) is not bounded by any computable function of the family. On the positive side, we show that periodic avoiding snakes have zero net turning, that uniformly ballistic avoiding snakes force periodic ones, and that the problem is decidable for a natural class of "directed" families. We also report complete computer-assisted classifications for all families of small polyominoes.</description>
     </item>
     <item>
       <title>Strong coloring numbers and shallow minors</title>
@@ -6961,48 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2101.10814</guid>
       <pubDate>Thu, 16 Nov 2023 00:00:00 -0000</pubDate>
       <description>The spread of an infection, a contagion, meme, emotion, message and various other spreadable objects have been discussed in several works. Burning and firefighting have been discussed in particular on static graphs. Graph burning simulates the notion of the spread of "fire" throughout a graph (plus, one unburned node burned at each time-step); graph firefighting simulates the defending of nodes by placing firefighters on the nodes which have not been already burned while the fire is being spread (started by only a single fire source). This article studies a combination of firefighting and burning on a graph class which is a variation (generalization) of temporal graphs. Nodes can be infected from "outside" a network. We present a notion of both upgrading (of unburned nodes, similar to firefighting) and repairing (of infected nodes). The nodes which are burned, firefighted, or repaired are chosen probabilistically. So a variable amount of nodes are allowed to be infected, upgraded and repaired in each time step. In the model presented in this article, both burning and firefighting proceed concurrently, we introduce such a system to enable the community to study the notion of spread of an infection and the notion of upgrade/repair against each other. The graph class that we study (on which, these processes are simulated) is a variation of temporal graph class in which at each time-step, probabilistically, a communication takes place (iff an edge exists in that time step). In addition, a node can be "worn out" and thus can be removed from the network, and a new healthy node can be added to the network as well. This class of graphs enables systems with high complexity to be able to be simulated and studied.</description>
-    </item>
-    <item>
-      <title>A Formalization of Finite Group Theory: Part II</title>
-      <link>https://arxiv.org/abs/2311.08866</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2311.08866</guid>
-      <pubDate>Wed, 15 Nov 2023 00:00:00 -0000</pubDate>
-      <description>This is the second installment of an exposition of an ACL2 formalization of finite group theory. The first, which was presented at the 2022 ACL2 workshop, covered groups and subgroups, cosets, normal subgroups, and quotient groups, culminating in a proof of Cauchy's Theorem: If the order of a group G is divisible by a prime p, then G has an element of order p. This sequel addresses homomorphisms, direct products, and the Fundamental Theorem of Finite Abelian Groups: Every finite abelian group is isomorphic to the direct product of a list of cyclic p-groups, the orders of which are unique up to permutation. This theorem is a suitable application of ACL2 because of its extensive reliance on recursion and induction as well as the constructive nature of the factorization. The proof of uniqueness is especially challenging, requiring the formalization of vague intuition that is commonly taken as self-evident.</description>
-    </item>
-    <item>
-      <title>A Formalization of Finite Group Theory: Part III</title>
-      <link>https://arxiv.org/abs/2311.08854</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2311.08854</guid>
-      <pubDate>Wed, 15 Nov 2023 00:00:00 -0000</pubDate>
-      <description>This is the third and final installment of an exposition of an ACL2 formalization of finite group theory. Part I covers groups and subgroups, cosets, normal subgroups, and quotient groups. Part II extends the theory in the developmnent of group homomorphisms and direct products, which are applied in a proof of the Fundamental Theorem of Finite Abelian Groups. The central topics of the present paper are the symmetric groups and the Sylow theorems, which pertain to subgroups of prime power order. Since these theorems are based on the conjugation of subgroups, an example of a group action on a set, their presentation is preceded by a comprehensive treatment of group actions. Our final result is mainly an application of the Sylow theorems: after showing that the alternating group of order 60 is simple (i.e., has no proper normal subgroup), we prove that no group of non-prime order less than 60 is simple. The combined content of the groups directory is a close approximation to that of an advanced undergraduate course taught by the author in 1976.</description>
-    </item>
-    <item>
-      <title>Spatio-Causal Patterns of Sample Growth</title>
-      <link>https://arxiv.org/abs/2202.13961</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2202.13961</guid>
-      <pubDate>Tue, 14 Nov 2023 00:00:00 -0000</pubDate>
-      <description>Different statistical samples (e.g., from different locations) offer populations and learning systems observations with distinct statistical properties. Samples under (1) 'Unconfounded' growth preserve systems' ability to determine the independent effects of their individual variables on any outcome-of-interest (and lead, therefore, to fair and interpretable black-box predictions). Samples under (2) 'Externally-Valid' growth preserve their ability to make predictions that generalize across out-of-sample variation. The first promotes predictions that generalize over populations, the second over their shared uncontrolled factors. We illustrate these theoretic patterns in the full American census from 1840 to 1940, and samples ranging from the street-level all the way to the national. This reveals sample requirements for generalizability over space and time, and new connections among the Shapley value, counterfactual statistics, and hyperbolic geometry.</description>
-    </item>
-    <item>
-      <title>Decomposing Probability Marginals Beyond Affine Requirements</title>
-      <link>https://arxiv.org/abs/2311.03346</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2311.03346</guid>
-      <pubDate>Thu, 09 Nov 2023 00:00:00 -0000</pubDate>
-      <description>Consider the triplet $(E, \mathcal{P}, π)$, where $E$ is a finite ground set, $\mathcal{P} \subseteq 2^E$ is a collection of subsets of $E$ and $π: \mathcal{P} \rightarrow [0,1]$ is a requirement function. Given a vector of marginals $ρ\in [0, 1]^E$, our goal is to find a distribution for a random subset $S \subseteq E$ such that $\operatorname{Pr}[e \in S] = ρ_e$ for all $e \in E$ and $\operatorname{Pr}[P \cap S \neq \emptyset] \geq π_P$ for all $P \in \mathcal{P}$, or to determine that no such distribution exists. Generalizing results of Dahan, Amin, and Jaillet, we devise a generic decomposition algorithm that solves the above problem when provided with a suitable sequence of admissible support candidates (ASCs). We show how to construct such ASCs for numerous settings, including supermodular requirements, Hoffman-Schwartz-type lattice polyhedra, and abstract networks where $π$ fulfils a conservation law. The resulting algorithm can be carried out efficiently when $\mathcal{P}$ and $π$ can be accessed via appropriate oracles. For any system allowing the construction of ASCs, our results imply a simple polyhedral description of the set of marginal vectors for which the decomposition problem is feasible. Finally, we characterize balanced hypergraphs as the systems $(E, \mathcal{P})$ that allow the perfect decomposition of any marginal vector $ρ\in [0,1]^E$, i.e., where we can always find a distribution reaching the highest attainable probability $\operatorname{Pr}[P \cap S \neq \emptyset] = \min \{ \sum_{e \in P} ρ_e, 1\}$ for all $P \in \mathcal{P}$.</description>
-    </item>
-    <item>
-      <title>Quasi-Transitive Mixed Graphs and Undirected Squares of Oriented Graphs</title>
-      <link>https://arxiv.org/abs/2311.04429</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2311.04429</guid>
-      <pubDate>Wed, 08 Nov 2023 00:00:00 -0000</pubDate>
-      <description>We consider the problem of classifying those graphs that arise as an undirected square of an oriented graph by generalising the notion of quasi-transitive directed graphs to mixed graphs. We fully classify those graphs of maximum degree three and those graphs of girth at least four that arise an undirected square of an oriented graph. In contrast to the recognition problem for graphs that admit a quasi-transitive orientation, we find it is NP-complete to decide if a graph admits a partial orientation as a quasi-transitive mixed graph. We prove the problem is Polynomial when restricted to inputs of maximum degree three, but remains NP-complete when restricted to inputs with maximum degree at least five. Our proof further implies that for fixed $k \geq 3$, it is NP-complete to decide if a graph arises as an undirected square of an orientation of a graph with $Δ= k$.</description>
-    </item>
-    <item>
-      <title>Parameterized covering in semi-ladder-free hypergraphs</title>
-      <link>https://arxiv.org/abs/2311.00466</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2311.00466</guid>
-      <pubDate>Wed, 08 Nov 2023 00:00:00 -0000</pubDate>
-      <description>In this article, we study the parameterized complexity of the Set Cover problem restricted to semi-ladder-free hypergraphs, a class defined by Fabianski et al. [Proceedings of STACS 2019]. We observe that two algorithms introduced by Langerman and Morin [Discrete &amp; Computational Geometry 2005] in the context of geometric covering problems can be adapted to this setting, yielding simple FPT and kernelization algorithms for Set Cover in semi-ladder-free hypergraphs. We complement our algorithmic results with a compression lower bound for the problem, which proves the tightness of our kernelization under standard complexity-theoretic assumptions.</description>
     </item>
   </channel>
 </rss>

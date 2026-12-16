@@ -5,6 +5,41 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Undecidability of bag query containment and unconditional linear information inequalities</title>
+      <link>http://arxiv.org/abs/2612.24918v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24918v1</guid>
+      <pubDate>Tue, 15 Dec 2026 17:20:29 +0000</pubDate>
+      <description>We prove that containment of Boolean conjunctive queries is co-r.e.-complete under both bag and bag-set semantics, answering a question of Chaudhuri and Vardi from 1993. The same reduction works for connected, $α$-acyclic queries over a fixed finite schema. The central step proves co-r.e.-completeness of validity for a single unconditional linear information inequality, even with a fixed number of random variables. A finite list of entropy terms describes a two-stack machine. Along a run, a conditional-entropy potential doubles at each step up to a linearly growing error. Discounting these errors proves validity for nonhalting computations. Halting gives a finite binary linear counterexample. We obtain undecidability for linear rank inequalities over every field, for comparing the homomorphism densities of two connected simple graphs and for improving a supplied index code. We also give four fixed graphs whose density profile has nonsemialgebraic tropicalization. The central entropy and query reductions have public Lean 4 proofs.</description>
+    </item>
+    <item>
+      <title>SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies</title>
+      <link>http://arxiv.org/abs/2612.24627v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24627v1</guid>
+      <pubDate>Tue, 15 Dec 2026 15:02:43 +0000</pubDate>
+      <description>Research in artificial intelligence now moves faster than static surveys can capture. As tens of thousands of preprints appear each year, the bottleneck is no longer writing prose for a known topic. Instead, two upstream problems must be solved. It must first be decided when and where a new survey is warranted. It must then be tracked how a domain evolves without erasing its history. Existing automated tools operate within a single static review. A fixed topic is assumed in advance, and flat outlines are rebuilt from scratch on each run. As a result, emerging areas are missed during early citation lag, and taxonomy continuity is lost across updates. To address both problems, SCILINEAGE is introduced as a structural framework operating above individual reviews. At the macro level, emerging domains are discovered and named from open scholarly structure without predefined categories. This discovery combines bibliographic coupling, researcher migration, survey coverage, and public ecosystem activity. Once a new area is detected, a living domain genealogy is maintained at the micro level. Epistemic triples are extracted from full manuscripts, leaves are refined by gated local splitting, and shared principles are linked across branches by retroactive lifting. Synchronized survey views are then compiled incrementally with verbatim verification. Across historical backtests, contemporary streams, and recent benchmarks, nascent domains are detected months ahead of survey waves. Meanwhile, taxonomic stability and verifiable attribution are preserved where static or full regeneration pipelines fail.</description>
+    </item>
+    <item>
+      <title>When Successful Reads Fall Behind: Evaluating Budgeted Feed Ingestion</title>
+      <link>http://arxiv.org/abs/2612.24178v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24178v1</guid>
+      <pubDate>Tue, 15 Dec 2026 10:30:43 +0000</pubDate>
+      <description>A feed reader can complete every scheduled read and still accumulate a backlog. We study how to evaluate ingestion under a shared request budget when sources reject reads, limit page size, or expire records. We separate attempted requests, successful reads, and records delivered by a deadline. We reproduce 150 paired simulations, evaluate four policies and four ablations on additional synthetic traces, and run 3,000 SQLite replays with explicit cursors and retention windows. On burst traces with one rate-limited feed, an equal schedule with a waiting rule retrieves 98.90% of relevant records both with unrestricted reads and with eight rows per read. Yet the fraction delivered within 60 seconds falls from 99.83% to 53.68%. At four rows per read, shortening retention to 60 seconds improves the adaptive policy's on-time fraction by 37.19 percentage points while reducing coverage by 18.84 points. Expiration frees capacity for recent arrivals but discards older records. These results show why an ingestion benchmark should account for outstanding and expired records alongside successful reads and delay percentiles.</description>
+    </item>
+    <item>
+      <title>Bag Containment with Hierarchical Queries</title>
+      <link>http://arxiv.org/abs/2612.23348v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.23348v1</guid>
+      <pubDate>Mon, 14 Dec 2026 21:37:57 +0000</pubDate>
+      <description>The decidability of conjunctive query containment under bag semantics is a longstanding open problem in database theory. We study the special cases of the problem in which one of the queries is required to be hierarchical. We prove that bag containment is NP-complete when the contained query is hierarchical, with no restriction on the containing conjunctive query. Abo Khamis, Kolaitis, Ngo, and Suciu (2021) showed that the bag containment problem when the containing query is acyclic is computably equivalent to the max-information inequality problem (Max-IIP). We strengthen this result by showing the surprising polynomial-time equivalence of the following four problems: bag containment with the containing query hierarchical, bag containment with the containing query acyclic, the Max-IIP problem, and the information inequality problem (IIP). The equivalence of Max-IIP and IIP answers an open problem of Abo Khamis et al.</description>
+    </item>
+    <item>
+      <title>Entity Resolution in Ontology-Based Data Access</title>
+      <link>http://arxiv.org/abs/2612.23301v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.23301v1</guid>
+      <pubDate>Mon, 14 Dec 2026 20:43:26 +0000</pubDate>
+      <description>In Ontology-Based Data Access (OBDA), queries over an ontology are rewritten, through mappings, into queries over the sources. The mappings also build the entities of the ontology from source values, and distinct values yield distinct entities. Hence, entity resolution (ER), the task of recognizing records that describe the same real-world individual, is limited to exact matching. In this paper, we go beyond exact matching by introducing matching mappings, which state that two entities built from the sources denote the same real-world individual, possibly based on similarity. Matched entities, however, often have conflicting values, violating functionality assertions under the classical semantics. We therefore adopt the semantics of Fagin et al. for ontologies of tgds and egds, where merged entities form equivalence classes and conflicting values are collected into sets, so that inconsistency never arises. We first show that conjunctive query answering is no longer first-order rewritable as soon as matching mappings are present, even with an empty ontology. Our main result asserts that, for linear tgds that do not interact with merges, if merges propagate acyclically, then query answering is rewritable in first-order logic with symmetric transitive closure. Thus, it is in L in data complexity, and entities can be resolved at query time in recursive SQL, without materializing the merged data. In contrast, cyclic propagation of merges can make query answering PTime-complete, even with two role functionalities. Finally, we compare matching mappings with matching rules in the ontology. In the acyclic case, pairwise rules, which depend only on the sources, can be compiled into matching mappings, whereas collective rules, which depend on other merges, in general cannot. Conversely, matching mappings can express policies that no ontology can, such as matching only records of different sources.</description>
+    </item>
+    <item>
       <title>Exact Minimum Fractional-Cover Separator is FPT</title>
       <link>http://arxiv.org/abs/2612.20689v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.20689v1</guid>
@@ -6968,41 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1209.6396</guid>
       <pubDate>Tue, 19 Feb 2013 00:00:00 -0000</pubDate>
       <description>When dealing with modern big data sets, a very common theme is reducing the set through a random process. These generally work by making "many simple estimates" of the full data set, and then judging them as a whole. Perhaps magically, these "many simple estimates" can provide a very accurate and small representation of the large data set. The key tool in showing how many of these simple estimates are needed for a fixed accuracy trade-off is the Chernoff-Hoeffding inequality[Che52,Hoe63]. This document provides a simple form of this bound, and two examples of its use.</description>
-    </item>
-    <item>
-      <title>Discovery of Maximal Frequent Item Sets using Subset Creation</title>
-      <link>https://arxiv.org/abs/1302.1638</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1302.1638</guid>
-      <pubDate>Thu, 07 Feb 2013 00:00:00 -0000</pubDate>
-      <description>Data mining is the practice to search large amount of data to discover data patterns. Data mining uses mathematical algorithms to group the data and evaluate the future events. Association rule is a research area in the field of knowledge discovery. Many data mining researchers had improved upon the quality of association rule for business development by incorporating influential factors like utility, number of items sold and for the mining of association data patterns. In this paper, we propose an efficient algorithm to find maximal frequent itemset first. Most of the association rule algorithms used to find minimal frequent item first, then with the help of minimal frequent itemsets derive the maximal frequent itemsets, these methods consume more time to find maximal frequent itemsets. To overcome this problem, we propose a new approach to find maximal frequent itemset directly using the concepts of subsets. The proposed method is found to be efficient in finding maximal frequent itemsets.</description>
-    </item>
-    <item>
-      <title>Validasi data dengan menggunakan objek lookup pada borland delphi 7.0</title>
-      <link>https://arxiv.org/abs/1302.0971</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1302.0971</guid>
-      <pubDate>Tue, 05 Feb 2013 00:00:00 -0000</pubDate>
-      <description>Developing an application with some tables must concern the validation of input (specially in Table Child). In order to maximize the accuracy and data input validation. Its called lookup (took data from other dataset). There are two ways to look up data from Table Parent: 1) Using Objects (DBLookupComboBox and DBookupListBox), or 2) Arranging the properties of data types fields (shown by using DBGrid). In this article is using Borland Delphi software (Inprise product). The method is offered using 5 (five) practise steps: 1) Relational Database Scheme, 2) Form Design, 3) Object DatabasesRelationships Scheme, 4) Properties and Field Type Arrangement, and 5) Procedures. The result of this paper are: 1) The relationship that using lookup objects are valid, and 2) Delphi Lookup Objects can be used for 1-1, 1-N, and M-N relationship.</description>
-    </item>
-    <item>
-      <title>Functorial Data Migration</title>
-      <link>https://arxiv.org/abs/1009.1166</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1009.1166</guid>
-      <pubDate>Sun, 03 Feb 2013 00:00:00 -0000</pubDate>
-      <description>In this paper we present a simple database definition language: that of categories and functors. A database schema is a small category and an instance is a set-valued functor on it. We show that morphisms of schemas induce three "data migration functors", which translate instances from one schema to the other in canonical ways. These functors parameterize projections, unions, and joins over all tables simultaneously and can be used in place of conjunctive and disjunctive queries. We also show how to connect a database and a functional programming language by introducing a functorial connection between the schema and the category of types for that language. We begin the paper with a multitude of examples to motivate the definitions, and near the end we provide a dictionary whereby one can translate database concepts into category-theoretic concepts and vice-versa.</description>
-    </item>
-    <item>
-      <title>Perancangan basisdata sistem informasi penggajian</title>
-      <link>https://arxiv.org/abs/1302.0337</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1302.0337</guid>
-      <pubDate>Sat, 02 Feb 2013 00:00:00 -0000</pubDate>
-      <description>The purpose of this research is to design database scheme of information system at XYZ University. By using database design methods (conceptual scheme, logical scheme, &amp; physical scheme) the writer designs payroll information system. The physical scheme is compatible with Borland Delphi Database Engine Scheme to support the implementation of the I.S. After 3 (three) steps we get 7 (seven) tables, dan 6 (six) forms. By using this shemce, the system can produce several reports quickly, accurately, efficiently, and effectively.</description>
-    </item>
-    <item>
-      <title>Extending the logical update view with transaction support</title>
-      <link>https://arxiv.org/abs/1301.7669</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1301.7669</guid>
-      <pubDate>Thu, 31 Jan 2013 00:00:00 -0000</pubDate>
-      <description>Since the database update view was standardised in the Prolog ISO standard, the so called logical update view is available in all actively maintained Prolog systems. While this update view provided a well defined update semantics and allows for efficient handling of dynamic code, it does not help in maintaining consistency of the dynamic database. With the introduction of multiple threads and deployment of Prolog in continuously running server applications, consistency of the dynamic database becomes important. In this article, we propose an extension to the generation-based implementation of the logical update view that supports transactions. Generation-based transactions have been implemented according to this description in the SWI-Prolog RDF store. The aim of this paper is to motivate transactions, outline an implementation and generate discussion on the desirable semantics and interface prior to implementation.</description>
     </item>
   </channel>
 </rss>

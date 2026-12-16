@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>A Faster Algorithm and a Lower Bound for Multiplying a Real Matrix by Its Transpose</title>
+      <link>http://arxiv.org/abs/2612.24224v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24224v1</guid>
+      <pubDate>Tue, 15 Dec 2026 11:00:28 +0000</pubDate>
+      <description>We study the cost of computing $AA^T$ for a real matrix $A$ relative to the cost of a general matrix product when both are computed by Strassen-type recursion. The best published algorithms achieve the ratios $8/13 \approx 0.615$ and, with an additional kind of recursive call, $22/37 \approx 0.595$. We give a scheme on $4 \times 4$ block matrices, Gram-18, with $18$ general products and $14$ recursive products of the form $XX^T$, which achieves the ratio $18/35 \approx 0.514$. We also prove a lower bound: every real scheme on $4 \times 4$ blocks needs at least $17$ general products, and every real scheme on $b \times b$ blocks needs at least $b(b-1)$. The bounds do not hold over the complex numbers. We analyse the rounding error of the scheme, derive a variant that loses two to three of the $24$ bits of single precision relative to the conventional algorithm, and measure an implementation on a multicore CPU. For $n \ge 16000$ on eight threads it computes $AA^T$ in $0.80$ of the time of the symmetric rank-$k$ update of an optimised BLAS and in $0.88$ of the time of the best published scheme.</description>
+    </item>
+    <item>
       <title>A two-stage algorithm for enumerating complex Golay pairs</title>
       <link>http://arxiv.org/abs/2612.18455v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.18455v1</guid>

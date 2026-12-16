@@ -5,6 +5,90 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Optimal 2-Competitive Online Exploration of Unicyclic Graphs</title>
+      <link>http://arxiv.org/abs/2612.24968v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24968v1</guid>
+      <pubDate>Tue, 15 Dec 2026 17:45:15 +0000</pubDate>
+      <description>This paper studies the online graph exploration problem, in which an explorer must visit all vertices of an initially unknown graph while aiming to minimize the total traversal cost. The explorer starts and finishes at a designated start vertex, and edges become visible to the explorer when it visits one of its endpoints. For unicyclic graphs, i.e., graphs that contain exactly one cycle, we prove the 2-competitiveness of an exploration algorithm. This improves upon the previously best-known upper bound of 2.5 and closes the gap to the known lower bound of 2.</description>
+    </item>
+    <item>
+      <title>Mandatory Pairs and Minimum Query Sets for Quantiles of Nearest-Neighbor Distances</title>
+      <link>http://arxiv.org/abs/2612.24566v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24566v1</guid>
+      <pubDate>Tue, 15 Dec 2026 14:34:20 +0000</pubDate>
+      <description>Each point of two indexed families has a finite list of candidate sites. A query reveals one cross-distance. We seek a smallest batch determining a quantile of the pooled nearest-neighbor distances or the larger of the directional quantiles. A pair is mandatory if every sufficient batch contains it. A rank obstruction excludes mandatory pairs in affine general position with at least $d+2$ points per side. On the line we give a polynomial-time test even with coincident sites. For every fixed rational $0&lt;α\le1$, deciding necessity is NP-complete in every fixed dimension at least two. Yet even on the line with no mandatory pair, distinguishing a minimum batch size of one from at least $1+αN/2$ for $N$ points per side is NP-hard. The same gap holds for optimal deterministic query depth. Both reductions use distinct sites and binary uncertainty on one side, and cover nearest ranks and Type 7 interpolation, including the Hausdorff distance. In this binary model the two costs coincide and are computable in polynomial time at $α=0$. At the pooled median a linear batch can coexist with logarithmic depth.</description>
+    </item>
+    <item>
+      <title>Disproving the Vertex-Weighted Graph Burning Conjecture and Tighter General Upper Bounds</title>
+      <link>http://arxiv.org/abs/2612.24508v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24508v1</guid>
+      <pubDate>Tue, 15 Dec 2026 13:57:56 +0000</pubDate>
+      <description>In vertex-weighted graph burning, recently introduced by Abdoli Masinan, Ataiy, Mehrabiun, and Rahmani (arXiv:2612.02839), each vertex $v$ of an $n$-vertex connected graph $G$ has a positive integer transmission delay $w(v)$ with maximum delay $w_{\max}$. At most one inactive source is activated per round, and a vertex activated in round $t$ transmits to its neighbors in round $t + w(v)$. For the vertex-weighted burning number $b_w(G)$, Abdoli Masinan et al. proved $b_w(G) &lt; 2\sqrt{n w_{\max}}$, showed $b_w(G) \le (1+o(1))\sqrt{n w_{\max}}$ when $w_{\max} = o(n)$, and conjectured (Conjecture 3.3) that $b_w(G) \le \lceil\sqrt{n w_{\max}}\rceil$. We disprove this conjecture for every $w_{\max} \ge 5$, starting at $n = 20, w_{\max} = 5$ where $b_w(G) = 11 &gt; 10 = \lceil\sqrt{100}\rceil$. Exhaustive verification over all unlabeled trees with $n \le 20$ shows that $n = 20$ is the exact minimum counterexample order, with precisely two non-isomorphic tree counterexamples. Extending to $q$-legged trees ($q \ge 2$), we prove: (i) $\limsup_{n, w_{\max} \to \infty} b_w(G)/\sqrt{n w_{\max}} \ge 4/\sqrt{15} \approx 1.0328$, showing that $w_{\max} = o(n)$ in the $(1+o(1))\sqrt{n w_{\max}}$ bound is essential; and (ii) even when $w_{\max} = Θ(n^α) = o(n)$ for any $α\in (1/3, 1)$, $b_w(G) - \lceil\sqrt{n w_{\max}}\rceil$ can be arbitrarily large. On the positive side, we prove the elementary bound $b_w(G) \le \lceil(\sqrt{8 n w_{\max} + w_{\max}^2} - w_{\max})/2\rceil \le \lceil\sqrt{2 n w_{\max}}\rceil$. Balancing this with a spanning-tree subdivision rounding lemma yields $b_w(G) \le \frac{\sqrt{66} + 2\sqrt{3}}{9}\sqrt{n w_{\max}} + 1 \approx 1.2876\sqrt{n w_{\max}} + 1$ for all $n, w_{\max} \ge 1$, and an unconditional asymptotic upper bound of $\frac{\sqrt{7}+1}{3} \approx 1.2153$.</description>
+    </item>
+    <item>
+      <title>A Faster Algorithm and a Lower Bound for Multiplying a Real Matrix by Its Transpose</title>
+      <link>http://arxiv.org/abs/2612.24224v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24224v1</guid>
+      <pubDate>Tue, 15 Dec 2026 11:00:28 +0000</pubDate>
+      <description>We study the cost of computing $AA^T$ for a real matrix $A$ relative to the cost of a general matrix product when both are computed by Strassen-type recursion. The best published algorithms achieve the ratios $8/13 \approx 0.615$ and, with an additional kind of recursive call, $22/37 \approx 0.595$. We give a scheme on $4 \times 4$ block matrices, Gram-18, with $18$ general products and $14$ recursive products of the form $XX^T$, which achieves the ratio $18/35 \approx 0.514$. We also prove a lower bound: every real scheme on $4 \times 4$ blocks needs at least $17$ general products, and every real scheme on $b \times b$ blocks needs at least $b(b-1)$. The bounds do not hold over the complex numbers. We analyse the rounding error of the scheme, derive a variant that loses two to three of the $24$ bits of single precision relative to the conventional algorithm, and measure an implementation on a multicore CPU. For $n \ge 16000$ on eight threads it computes $AA^T$ in $0.80$ of the time of the symmetric rank-$k$ update of an optimised BLAS and in $0.88$ of the time of the best published scheme.</description>
+    </item>
+    <item>
+      <title>Equitable Partitions under Combinatorial Constraints</title>
+      <link>http://arxiv.org/abs/2612.24049v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24049v1</guid>
+      <pubDate>Tue, 15 Dec 2026 09:04:37 +0000</pubDate>
+      <description>We study the problem of partitioning a discrete ground set $E$ of $m$ elements into $n$ equal-sized subsets $E_1,\ldots,E_n$ that satisfy a combinatorial constraint (e.g., having high matroid rank) and are approximately equitable with respect to a set function $f$. Our guarantees apply to Lipschitz functions that need not be additive, nonnegative, or monotone. We develop a general sufficient condition for approximate equitability under combinatorial constraints. As an intermediate step, we consider partial partial dividing into $n$ pairwise disjoint, equal-sized subsets that satisfy the constraint and together cover almost all of $E$. For a size parameter $s$ slightly smaller than $m/n$, we consider the family $F_s$ of all size-$s$ subsets satisfying the constraint. We show that, if $F_s$ is sufficiently large, it contains $n$ pairwise disjoint sets whose values under any given Lipschitz function $f$ differ by at most a multiplicative factor of $(1+η)$ and an additive term of $λ$. We apply this result to derive novel equitability guarantees under cardinality, matroid rank, graph independence, fair clustering, and knapsack constraints. Under suitable conditions, we further show that the partial partition can be extended to a complete partition while preserving the constraint, with the additive error increasing to at most a polylogarithmic multiple of $λ$. In particular, for any $n$-block matroid of rank $r$, we establish a partition of $E$ into approximately equitable subsets $E_1,\ldots,E_n$, each having rank at least $r/2$.</description>
+    </item>
+    <item>
+      <title>Approximation schemes for bi-criteria scheduling on identical parallel machines with additive assignment costs</title>
+      <link>http://arxiv.org/abs/2612.24013v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24013v1</guid>
+      <pubDate>Tue, 15 Dec 2026 08:40:24 +0000</pubDate>
+      <description>We consider nonpreemptive scheduling on identical parallel machines with additive assignment costs. Assigning a job to a machine incurs a per-job charge on that machine and a job-dependent cost. Jobs with the same processing time may have different job-dependent costs. The cost of a machine is the sum of the assignment costs of its jobs. The objective is to minimize the maximum machine cost among all schedules with minimum total completion time. We show that a job assignment admits a schedule with minimum total completion time if and only if, for each distinct processing time $v$, any two machines differ by at most one in the number of jobs with processing times at least $v$. Based on this characterization, we develop a polynomial-time approximation scheme (PTAS) for arbitrary processing times and an efficient PTAS (EPTAS) for a fixed number of distinct processing times.</description>
+    </item>
+    <item>
+      <title>Online Inverse Linear Optimization: Optimal-Order Regret with Horizon-Independent Work</title>
+      <link>http://arxiv.org/abs/2612.23967v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.23967v1</guid>
+      <pubDate>Tue, 15 Dec 2026 08:02:44 +0000</pubDate>
+      <description>We study online inverse linear optimization, in which a learner repeatedly recommends an action from a menu and then observes the choice of an expert who maximizes an unknown linear utility over the same menu. When the utility and the actions lie in the unit ball of $\mathbb{R}^d$, the optimal regret is of order $\sqrt d$, independent of the number of rounds. Known learners with this regret, however, spend work per round that grows with the number of rounds. We give a deterministic, proper and anytime learner with regret below $6.518\sqrt d$ on every prefix that makes one linear-optimization call and $O(d^3\log^2(2d))$ further arithmetic operations per round, $O(d^2\log(2d))$ on average, and stores $O(d^2\log(2d))$ numbers. The learner keeps a revocable metric update only for replies whose variance exceeds a fixed cutoff and folds all other replies into a permanent matrix; a single potential controls both. Without modification, it has regret below $6.518\sqrt d+14Δ_T$ when the expert's choices fall short of optimal by $Δ_T$ in total. We complement these results with an asymptotic deterministic lower bound of $3.87\sqrt d$, a rounded learner for the bit model, and a Lean 4 formalization of the regret bounds.</description>
+    </item>
+    <item>
+      <title>Still a Gold Mine: Algorithm-Engineering Case Studies and Open Questions in Computational Statistics</title>
+      <link>http://arxiv.org/abs/2612.23956v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.23956v1</guid>
+      <pubDate>Tue, 15 Dec 2026 07:55:09 +0000</pubDate>
+      <description>Fifty years ago, Michael Ian Shamos described statistics as a "gold mine" for applied computational complexity. This perspective argues that AI-assisted mathematical reasoning and agentic research-software engineering have changed how researchers can explore it: they make it practical to connect statistical bottlenecks with established algorithmic ideas, identify promising problems, and test candidate formulations through prototypes at a breadth and pace that would otherwise be difficult to achieve. We present six illustrative proof-of-concept studies, all identified and developed with AI assistance, spanning generalized medians, streaming $Q_n$ estimation, non-negative best-subset regression, Friedman rank-sum distributions, Ising-lattice dynamic programming, and U-statistic variance estimation. The studies apply established algorithmic techniques rather than propose a unified new algorithmic framework. On the tested instances, complete combinatorial methods can be practical, while floating-point arithmetic, finite-tolerance solvers, and exponential state spaces set important limits. A provisional exploratory keyword-based screen of the contemporary literature suggests further problems that may benefit from algorithm-engineering approaches. Eight research targets are presented for further investigation, not as confirmed gaps in the state of the art. The research workflow builds on the AI-assisted research-software and evidence-gating practices described in our prior work. This paper is a perspective and research agenda, not a systematic review or a controlled evaluation of AI's effects. It reports the verification scope and benchmark provenance of each case and identifies questions for further work.</description>
+    </item>
+    <item>
+      <title>A Complete Characterization of Polynomial Testability for Induced $H$-Freeness</title>
+      <link>http://arxiv.org/abs/2612.23899v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.23899v1</guid>
+      <pubDate>Tue, 15 Dec 2026 07:15:54 +0000</pubDate>
+      <description>Let $H$ be a graph on at least two vertices. We show that induced $H$-freeness can be tested with $\operatorname{poly}(1/\varepsilon)$ queries in the dense graph model if and only if both $H$ and its complement are bipartite. This characterization holds for one-sided and two-sided error alike. Polynomial testability was previously open only for the four-cycle $C_4$ and its complement $2K_2$. We give one-sided testers with polynomial query complexity for both.</description>
+    </item>
+    <item>
+      <title>Sorting $X+Y$ in sublogarithmic time per output on the real RAM</title>
+      <link>http://arxiv.org/abs/2612.23732v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.23732v1</guid>
+      <pubDate>Tue, 15 Dec 2026 04:56:35 +0000</pubDate>
+      <description>Fredman showed that $O(n^2)$ comparisons suffice to sort the $n^2$ sums $x_i+y_j$. We give a uniform deterministic algorithm that sorts these sums in $O(n^2\log n/\sqrt{\log\log n})$ worst-case time on a real RAM with exact field operations and comparisons. We reduce sorting to predecessor searches in short lists. When we mispredict the rank of $x_i+y_j$, we use the error to guide later searches involving either $x_i$ or $y_j$, even in other lists. We prove a packing bound for pairs of sums across all distance scales and use it to show that correcting the predictions costs $O(n^2)$ time in total.</description>
+    </item>
+    <item>
+      <title>The Sharp Order-Selection Prophet Inequality</title>
+      <link>http://arxiv.org/abs/2612.23684v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.23684v1</guid>
+      <pubDate>Tue, 15 Dec 2026 04:02:41 +0000</pubDate>
+      <description>In the order-selection prophet inequality, a gambler knows the distributions of $n$ independent nonnegative random variables $X_1,\ldots,X_n$, chooses an inspection order in advance, and may irrevocably accept at most one observed value. We prove that the optimal worst-case competitive ratio against $\mathbb E[\max_i X_i]$ is the classical i.i.d. prophet constant $Γ^\star\approx 0.74544033$. For every finite $n$ we guarantee $Γ^\star+1/(800n)$. More generally, for any offline single-item selection rule $τ^{\mathrm{off}}\in[n]\cup\{\infty\}$, there is an online strategy $(π,τ^{\mathrm{on}})$ satisfying $\mathbb P(π(τ^{\mathrm{on}})=i\mid X_i=x)=(Γ^\star+1/(800n))\,\mathbb P(τ^{\mathrm{off}}=i\mid X_i=x)$ for every $i\in[n]$. Building on the arrival-time framework, we use item weights to construct a randomized inspection order and acceptance thresholds jointly across the instance. Each item's load is its total sampling probability across threshold positions. Raising an item's weight shifts its thresholds earlier, lowering its load while weakly raising all others. We greedily raise weights of items with load above one. A supporting tangent yields a rational priority rule and a weighted load inequality, proving termination in $O(n^3\log n)$ updates. For explicit rational distributions, conditional expectations give a deterministic polynomial-time algorithm. For general distributions, $3200n^2+1$ nonadaptive cumulative-distribution and tail-expectation queries per item suffice. The general and i.i.d. worst-case ratios satisfy $Γ^\star+1/(800n)\le R_n\le R_n^{\mathrm{iid}}&lt;Γ^\star+3/n$, so both converge from above at rate $Θ(1/n)$. They differ already at $n=2$: $R_2=4/5$ whereas $R_2^{\mathrm{iid}}=(2+\sqrt{2})/4$.</description>
+    </item>
+    <item>
+      <title>Tight and Improved Approximations for Parity-Constrained Weighted k-Center and k-Supplier</title>
+      <link>http://arxiv.org/abs/2612.23644v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.23644v1</guid>
+      <pubDate>Tue, 15 Dec 2026 03:15:30 +0000</pubDate>
+      <description>In the parity-constrained weighted k-center problem, every vertex of a metric space has a nonnegative weight and a parity requirement (odd, even, or none); we must open centers of total weight at most a budget k and assign every vertex to an open center so that each open center receives a number of vertices of the required parity, minimizing the maximum assignment distance. The best known ratio is 7, due to Li (Discrete Optimization, 2026), improving the 10-approximation of Xia, Han, and Mei; the unweighted problem, introduced by Kim, Shin, and An, has a 6-approximation. We give a 3-approximation for the weighted problem. This is best possible unless P = NP, even when every vertex is even-constrained, and matches the best possible ratio for weighted k-center without parity constraints. We also give a 5-approximation for the parity-constrained weighted k-supplier problem, improving the ratio 9 known for both the weighted (Li) and the unweighted (Xia, Han, and Mei) versions. Our algorithms keep Li's parity-aware choice of centers and change how parity violations are repaired: representatives are chosen greedily, and parity is fixed by moving single vertices over short distances along a tree that spans the representatives.</description>
+    </item>
+    <item>
       <title>Improved Approximation Ratio for the (1,2)-TSP via an Asymptotically Tight Analysis of $k$-Opt</title>
       <link>http://arxiv.org/abs/2612.22863v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.22863v1</guid>
@@ -6919,90 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2512.04876</guid>
       <pubDate>Thu, 04 Dec 2025 00:00:00 -0000</pubDate>
       <description>Join patterns are an underexplored approach for the programming of concurrent and distributed systems. When applied to the actor model, join patterns offer the novel capability of matching combinations of messages in the mailbox of an actor. Previous work by Philipp Haller et al. in the paper "Fair Join Pattern Matching for Actors" (ECOOP 2024) explored join patterns with conditional guards in an actor-based setting with a specification of fair and deterministic matching semantics. Nevertheless, the question of time efficiency in fair join pattern matching has remained underexplored. The stateful tree-based matching algorithm of Haller et al. performs worse than an implementation that adapts the Rete algorithm to the regular version of a join pattern matching benchmark, while outperforming on a variant with heavy conditional guards, which take longer to evaluate. Nevertheless, conforming Rete to the problem of join pattern matching requires heavy manual adaptation. In this thesis, we enhance and optimize the stateful tree-based matching algorithm of Haller et al. to achieve up to tenfold performance improvements on certain benchmarks, approaching the performance of Rete on regular benchmarks while maintaining the advantages of versatility and performance with heavy guards. We also enhance the benchmark suite, adding new features and enhancing its extensibility and user-friendliness. We extend the join pattern implementation with a less ambiguous syntax as well as dynamic pattern switching. Finally, we present a new complex model use case for join patterns, showing their applicability in a microservice web architecture.</description>
-    </item>
-    <item>
-      <title>Beyond Worst-Case Subset Sum: An Adaptive, Structure-Aware Solver with Sub-$2^{n/2}$ Enumeration</title>
-      <link>https://arxiv.org/abs/2503.20162</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2503.20162</guid>
-      <pubDate>Wed, 03 Dec 2025 00:00:00 -0000</pubDate>
-      <description>The Subset Sum problem, which asks whether a set of $n$ integers has a subset summing to a target $t$, is a fundamental NP-complete problem in cryptography and combinatorial optimization. The classical meet-in-the-middle (MIM) algorithm of Horowitz--Sahni runs in $\mathcal{O}^*(2^{n/2})$, which remains the best-known deterministic bound. Yet in practice, many instances exhibit abundant collisions in partial sums, so the true difficulty is often governed by $U = |Σ(S)|$, the number of unique subset sums. We present a structure-aware, adaptive solver that enumerates only the distinct subset sums, pruning duplicates on the fly and achieving deterministic runtime $\mathcal{O}(U \cdot n^2)$ and expected randomized runtime $\mathcal{O}(U \cdot n)$. Its core is a canonical unique-subset-sums enumerator combined with a double meet-in-the-middle strategy, supporting anytime and online modes. To ensure worst-case gains even on unstructured inputs, we introduce a Controlled Aliasing technique that provably reduces the enumeration space by a fixed constant factor. This yields a guaranteed global runtime of $\mathcal{O}^*(2^{n/2 - \varepsilon})$ for some $\varepsilon &gt; 0$, strictly improving upon classical bounds. Empirical results show that the solver adapts efficiently to structured inputs with low entropy (e.g., instances with small doubling constants, duplicates, or additive progressions) often approaching near-dynamic programming performance. We conclude by outlining how this adaptive framework can be extended to other NP-complete problems.</description>
-    </item>
-    <item>
-      <title>Deriving the Gradients of Some Popular Optimal Transport Algorithms</title>
-      <link>https://arxiv.org/abs/2504.08722</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2504.08722</guid>
-      <pubDate>Tue, 02 Dec 2025 00:00:00 -0000</pubDate>
-      <description>In this note, I review entropy-regularized Monge-Kantorovich problem in Optimal Transport, and derive the gradients of several popular algorithms popular in Computational Optimal Transport, including the Sinkhorn algorithms, Wasserstein Barycenter algorithms, and the Wasserstein Dictionary Learning algorithms.</description>
-    </item>
-    <item>
-      <title>On the Complexity of Signed Roman Domination</title>
-      <link>https://arxiv.org/abs/2512.02083</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.02083</guid>
-      <pubDate>Mon, 01 Dec 2025 00:00:00 -0000</pubDate>
-      <description>Given a graph $G = (V, E)$, a signed Roman dominating function is a function $f: V \rightarrow \{-1, 1, 2\}$ such that for every vertex $u \in V$: $\sum_{v \in N[u]} f(v) \geq 1$ and for every vertex $u \in V$ with $f(u) = -1$, there exists a vertex $v \in N(u)$ with $f(v) = 2$. The weight of a signed Roman dominating function $f$ is $\sum_{u \in V} f(u)$. The objective of \srd{} (SRD) problem is to compute a signed Roman dominating function with minimum weight. The problem is known to be NP-complete even when restricted to bipartite graphs and planar graphs. In this paper, we advance the complexity study by showing that the problem remains NP-complete on split graphs. In the realm of parameterized complexity, we prove that the problem is W[2]-hard parameterized by weight, even on bipartite graphs. We further show that the problem is W[1]-hard parameterized by feedback vertex set number (and hence also when parameterized by treewidth or clique-width). On the positive side, we present an FPT algorithm parameterized by neighbourhood diversity (and by vertex cover number). Finally, we complement this result by proving that the problem does not admit a polynomial kernel parameterized by vertex cover number unless coNP $\subseteq$ NP/poly.</description>
-    </item>
-    <item>
-      <title>Computing Treedepth Obstructions</title>
-      <link>https://arxiv.org/abs/2512.01658</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.01658</guid>
-      <pubDate>Mon, 01 Dec 2025 00:00:00 -0000</pubDate>
-      <description>The graph parameter treedepth is minor-monotone; hence, the class of graphs with treedepth at most $k$ is minor-closed. By the Graph Minor Theorem, such a class is characterized by a finite set of forbidden minors. A conjecture of Dvořák, Giannopoulou, and Thilikos states that every such forbidden minor has at most $2^k$ vertices. We present an algorithm that, given $n, k \in \mathbb{N}$, computes the set of forbidden minors, forbidden subgraphs, and forbidden induced subgraphs on at most $n$ vertices, for the class of graphs of treedepth at most $k$. Applying this algorithm to $k = 4$ and $n = 16$, we enumerate 1546 forbidden minors, 1718 forbidden subgraphs, and 12204 forbidden induced subgraphs. Assuming the above conjecture holds, these sets constitute the complete obstruction sets for graphs of treedepth at most 4.</description>
-    </item>
-    <item>
-      <title>The Information Theory of Similarity</title>
-      <link>https://arxiv.org/abs/2512.00378</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.00378</guid>
-      <pubDate>Sat, 29 Nov 2025 00:00:00 -0000</pubDate>
-      <description>We establish a precise mathematical equivalence between witness-based similarity systems (REWA) and Shannon's information theory. We prove that witness overlap is mutual information, that REWA bit complexity bounds arise from channel capacity limitations, and that ranking-preserving encodings obey rate-distortion constraints. This unification reveals that fifty years of similarity search research -- from Bloom filters to locality-sensitive hashing to neural retrieval -- implicitly developed information theory for relational data. We derive fundamental lower bounds showing that REWA's $O(Δ^{-2} \log N)$ complexity is optimal: no encoding scheme can preserve similarity rankings with fewer bits. The framework establishes that semantic similarity has physical units (bits of mutual information), search is communication (query transmission over a noisy channel), and retrieval systems face fundamental capacity limits analogous to Shannon's channel coding theorem.</description>
-    </item>
-    <item>
-      <title>Fast Matrix Multiplication via Ternary Meta Flip Graphs</title>
-      <link>https://arxiv.org/abs/2511.20317</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.20317</guid>
-      <pubDate>Sat, 29 Nov 2025 00:00:00 -0000</pubDate>
-      <description>Matrix multiplication optimization remains a fundamental challenge in computational mathematics. This work introduces a novel approach that discovers matrix multiplication schemes whose coefficients are restricted to the set $\{-1, 0, 1\}$ (denoted $Z_T$), minimizing naive additive complexity for efficient hardware implementation. The core of the method is a GPU-accelerated meta flip graph algorithm that maintains ternary safety through specialized arithmetic operations and sign symmetry breaking. Key results include new best ranks for the formats $4 \times 5 \times 12$, $5 \times 6 \times 10$, and $6 \times 7 \times 9$, the independent discovery of 32 schemes in $Z_T$ that match known optimal ranks (including 8 previously known only with rational coefficients), and 30 rank improvements in the binary field. The analysis of 164 known schemes shows that 92 admit a ternary-coefficient implementation, while 72 could not be found under this constraint, defining the current boundaries of the approach. All software, results, and discovered schemes are provided as open-source.</description>
-    </item>
-    <item>
-      <title>Approximating Directed Connectivity in Almost-Linear Time</title>
-      <link>https://arxiv.org/abs/2512.00176</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.00176</guid>
-      <pubDate>Fri, 28 Nov 2025 00:00:00 -0000</pubDate>
-      <description>We present randomized algorithms that compute $(1+ε)$-approximate minimum global edge and vertex cuts in weighted directed graphs in $O(\log^4(n) / ε)$ and $O(\log^5(n)/ε)$ single-commodity flows, respectively. With the almost-linear time flow algorithm of [CKL+22], this gives almost linear time approximation schemes for edge and vertex connectivity. By setting $ε$ appropriately, this also gives faster exact algorithms for small vertex connectivity. At the heart of these algorithms is a divide-and-conquer technique called "shrink-wrapping" for a certain well-conditioned rooted Steiner connectivity problem. Loosely speaking, for a root $r$ and a set of terminals, shrink-wrapping uses flow to certify the connectivity from a root $r$ to some of the terminals, and for the remaining uncertified terminals, generates an $r$-cut where the sink component both (a) contains the sink component of the minimum $(r,t)$-cut for each uncertified terminal $t$ and (b) has size proportional to the number of uncertified terminals. This yields a divide-and-conquer scheme over the terminals where we can divide the set of terminals and compute their respective minimum $r$-cuts in smaller, contracted subgraphs.</description>
-    </item>
-    <item>
-      <title>REWA: A General Theory of Witness-Based Similarity</title>
-      <link>https://arxiv.org/abs/2511.19998</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.19998</guid>
-      <pubDate>Fri, 28 Nov 2025 00:00:00 -0000</pubDate>
-      <description>We present a universal framework for similarity-preserving encodings that subsumes all discrete, continuous, algebraic, and learned similarity methods under a single theoretical umbrella. By formulating similarity as functional witness projection over monoids, we prove that \[ O\!\left(\frac{1}{Δ^{2}}\log N\right) \] encoding complexity with ranking preservation holds for arbitrary algebraic structures. This unification reveals that Bloom filters, Locality Sensitive Hashing (LSH), Count-Min sketches, Random Fourier Features, and Transformer attention kernels are instances of the same underlying mechanism. We provide complete proofs with explicit constants under 4-wise independent hashing, handle heavy-tailed witnesses via normalization and clipping, and prove \[ O(\log N) \] complexity for all major similarity methods from 1970-2024. We give explicit constructions for Boolean, Natural, Real, Tropical, and Product monoids, prove tight concentration bounds, and demonstrate compositional properties enabling multi-primitive similarity systems.</description>
-    </item>
-    <item>
-      <title>Asymptotically Optimal Representation of Palindromic Structure</title>
-      <link>https://arxiv.org/abs/2410.09984</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2410.09984</guid>
-      <pubDate>Fri, 28 Nov 2025 00:00:00 -0000</pubDate>
-      <description>We introduce an asymptotically optimal representation of the Manacher array of a string that supports constant-time access. The approach relies on the combinatorial properties of palindromes, yielding a compact yet efficient structure. This work fits within the broader study of compressed text indexing and highlights structural aspects of palindromic substrings that may inspire further algorithmic applications.</description>
-    </item>
-    <item>
-      <title>An O(1) Space Algorithm for N-Dimensional Tensor Rotation: A Generalization of the Reversal Method</title>
-      <link>https://arxiv.org/abs/2512.00111</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.00111</guid>
-      <pubDate>Thu, 27 Nov 2025 00:00:00 -0000</pubDate>
-      <description>The rotation of multi-dimensional arrays, or tensors, is a fundamental operation in computer science with applications ranging from data processing to scientific computing. While various methods exist, achieving this rotation in-place (i.e., with O(1) auxiliary space) presents a significant algorithmic challenge. The elegant three-reversal algorithm provides a well-known O(1) space solution for one-dimensional arrays. This paper introduces a generalization of this method to N dimensions, resulting in the "$2^n+1$ reversal algorithm". This algorithm achieves in-place tensor rotation with O(1) auxiliary space and a time complexity linear in the number of elements. We provide a formal definition for N-dimensional tensor reversal, present the algorithm with detailed pseudocode, and offer a rigorous proof of its correctness, demonstrating that the pattern observed in one dimension ($2^1+1=3$ reversals) and two dimensions ($2^2+1=5$ reversals) holds for any arbitrary number of dimensions.</description>
-    </item>
-    <item>
-      <title>Fast multiplication by two's complement addition of numbers represented as a set of polynomial radix 2 indexes, stored as an integer list for massively parallel computation</title>
-      <link>https://arxiv.org/abs/2311.09922</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2311.09922</guid>
-      <pubDate>Thu, 27 Nov 2025 00:00:00 -0000</pubDate>
-      <description>We demonstrate a multiplication method based on numbers represented as set of polynomial radix 2 indices stored as an integer list. The 'polynomial integer index multiplication' method is a set of algorithms implemented in python code. We demonstrate the method to be faster than both the Number Theoretic Transform (NTT) and Karatsuba for multiplication within a certain bit range. Also implemented in python code for comparison purposes with the polynomial radix 2 integer method. We demonstrate that it is possible to express any integer or real number as a list of integer indices, representing a finite series in base two. The finite series of integer index representation of a number can then be stored and distributed across multiple CPUs / GPUs. We show that operations of addition and multiplication can be applied as two's complement additions operating on the index integer representations and can be fully distributed across a given CPU / GPU architecture. We demonstrate fully distributed arithmetic operations such that the 'polynomial integer index multiplication' method overcomes the current limitation of parallel multiplication methods. Ie, the need to share common core memory and common disk for the calculation of results and intermediate results.</description>
-    </item>
-    <item>
-      <title>Arctic Auctions, Linear Fisher Markets, and Rational Convex Programs</title>
-      <link>https://arxiv.org/abs/2511.21637</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.21637</guid>
-      <pubDate>Wed, 26 Nov 2025 00:00:00 -0000</pubDate>
-      <description>This paper unifies two foundational constructs from economics and algorithmic game theory, the Arctic Auction and the linear Fisher market, to address the efficient allocation of differentiated goods in complex markets. Our main contributions are showing that an equilibrium for the Arctic Auction is captured by a Rational Convex Program, and deriving the first combinatorial polynomial-time algorithm for computing Arctic Auction equilibria.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Automated tuning of GPU kernel parameters via RunTime Compilation for the ALICE Online reconstruction</title>
+      <link>http://arxiv.org/abs/2612.24154v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24154v1</guid>
+      <pubDate>Tue, 15 Dec 2026 10:13:13 +0000</pubDate>
+      <description>The ALICE GPU TPC reconstruction is implemented by many GPU functions (kernels). Each kernel requires a block and a grid size to control GPU thread spawning, and may also need additional parameters like memory buffer sizes or pre-processing flags. Moreover, ALICE undertakes an aggressive GPU optimization by mapping grid and block sizes to launch bounds, optional compiler hints affecting hardware resource usage. By exploiting RunTime Compilation, this compile-time optimization is made available at runtime, unlocking a further level of performance tuning. Several kernels may run concurrently on the GPU, sharing resources and thus making these parameters interdependent. This makes manual tuning extremely time-consuming and complex. To effectively exploit this enhanced runtime optimization, an automated tool for tuning GPU kernels has been developed. The tuning is steered by Bayesian Optimization and, through the GPU profiler, it transparently extracts the kernels' performance metrics. In this way, precise evaluations are possible for an ensemble of concurrent kernels, without modifying the target application code. The tuner has been successfully employed to optimize ALICE TPC reconstruction software, achieving gains from 7\% to 17\% across different GPU models when reconstructing real Pb--Pb data, with a stable $\approx$7\% on the production EPN GPUs. Since GPU TPC reconstruction dominates processing time during data taking, this results in significant time and energy savings. In addition, ALICE can dynamically load optimal parameters for different beam types, interaction rates, and GPU models. Finally, the tuner will be exploited by ALICE to fairly compare different GPU models and vendors for future hardware purchases.</description>
+    </item>
+    <item>
       <title>What It Costs to Remember: The Energy of Cached Context in LLM Agents</title>
       <link>http://arxiv.org/abs/2612.20495v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.20495v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2401.03256</guid>
       <pubDate>Fri, 26 Jan 2024 00:00:00 -0000</pubDate>
       <description>PageRank is a popular centrality metric that assigns importance to the vertices of a graph based on its neighbors and their score. Efficient parallel algorithms for updating PageRank on dynamic graphs is crucial for various applications, especially as dataset sizes have reached substantial scales. This technical report presents our Dynamic Frontier approach. Given a batch update of edge deletion and insertions, it progressively identifies affected vertices that are likely to change their ranks with minimal overhead. On a server equipped with a 64-core AMD EPYC-7742 processor, our Dynamic Frontier PageRank outperforms Static, Naive-dynamic, and Dynamic Traversal PageRank by 7.8x, 2.9x, and 3.9x respectively - on uniformly random batch updates of size 10^-7 |E| to 10^-3 |E|. In addition, our approach improves performance at an average rate of 1.8x for every doubling of threads.</description>
-    </item>
-    <item>
-      <title>Reliable Cellular Automata with Self-Organization</title>
-      <link>https://arxiv.org/abs/math/0003117</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/math/0003117</guid>
-      <pubDate>Thu, 25 Jan 2024 00:00:00 -0000</pubDate>
-      <description>In a probabilistic cellular automaton in which all local transitions have positive probability, the problem of keeping a bit of information indefinitely is nontrivial, even in an infinite automaton. Still, there is a solution in 2 dimensions, and this solution can be used to construct a simple 3-dimensional discrete-time universal fault-tolerant cellular automaton. This technique does not help much to solve the following problems: remembering a bit of information in 1 dimension; computing in dimensions lower than 3; computing in any dimension with non-synchronized transitions. Our more complex technique organizes the cells in blocks that perform a reliable simulation of a second (generalized) cellular automaton. The cells of the latter automaton are also organized in blocks, simulating even more reliably a third automaton, etc. Since all this (a possibly infinite hierarchy) is organized in ``software'', it must be under repair all the time from damage caused by errors. A large part of the problem is essentially self-stabilization recovering from a mess of arbitrary size and content. The present paper constructs an asynchronous one-dimensional fault-tolerant cellular automaton, with the further feature of ``self-organization''. The latter means that the initial configuration does not have to encode an infinite hierarchy -- this will be built up over time. This is a corrected and strengthened version of the journal paper of 2001.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Mandatory Pairs and Minimum Query Sets for Quantiles of Nearest-Neighbor Distances</title>
+      <link>http://arxiv.org/abs/2612.24566v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24566v1</guid>
+      <pubDate>Tue, 15 Dec 2026 14:34:20 +0000</pubDate>
+      <description>Each point of two indexed families has a finite list of candidate sites. A query reveals one cross-distance. We seek a smallest batch determining a quantile of the pooled nearest-neighbor distances or the larger of the directional quantiles. A pair is mandatory if every sufficient batch contains it. A rank obstruction excludes mandatory pairs in affine general position with at least $d+2$ points per side. On the line we give a polynomial-time test even with coincident sites. For every fixed rational $0&lt;α\le1$, deciding necessity is NP-complete in every fixed dimension at least two. Yet even on the line with no mandatory pair, distinguishing a minimum batch size of one from at least $1+αN/2$ for $N$ points per side is NP-hard. The same gap holds for optimal deterministic query depth. Both reductions use distinct sites and binary uncertainty on one side, and cover nearest ranks and Type 7 interpolation, including the Hausdorff distance. In this binary model the two costs coincide and are computable in polynomial time at $α=0$. At the pooled median a linear batch can coexist with logarithmic depth.</description>
+    </item>
+    <item>
+      <title>The Complexity of ReLU Network Surjectivity</title>
+      <link>http://arxiv.org/abs/2612.24241v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.24241v1</guid>
+      <pubDate>Tue, 15 Dec 2026 11:09:00 +0000</pubDate>
+      <description>A ReLU network is surjective if it attains every real vector in its output space. We prove that deciding surjectivity for a ReLU network with rational weights and biases, one hidden layer, an affine output layer, and equal, variable input and output dimension is $Π_2^{\mathsf P}$-complete. This confirms, for growing output dimension, the suggestion of Froese, Grillo, and Skutella (COLT 2025, full version) that surjectivity with multiple outputs is $Π_2^{\mathsf P}$-complete, whereas they proved $\mathsf{NP}$-completeness for one output.</description>
+    </item>
+    <item>
       <title>Twelve pairwise adjacent faces: a chirotope reduction and a computer-assisted proof of non-existence</title>
       <link>http://arxiv.org/abs/2612.22739v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.22739v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1402.2812</guid>
       <pubDate>Fri, 17 Jul 2015 00:00:00 -0000</pubDate>
       <description>We present an algorithm for updating the Reeb graph under fully dynamic changes of the function values. The basic event is the interchange of two consecutive vertex values. The algorithm updates the Reeb graph in $O(l g{n})$ worst-case deterministic time for each such interchange, where $l$ is an upper bound on the size of the star of the involved vertices, and g(n) is a worst-case bound for the dynamic graph connectivity problem. Moreover, we argue that $O(l)$ is a lower bound for this operation in general.</description>
-    </item>
-    <item>
-      <title>A Combinatorial Bound for Beacon-based Routing in Orthogonal Polygons</title>
-      <link>https://arxiv.org/abs/1507.03509</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1507.03509</guid>
-      <pubDate>Mon, 13 Jul 2015 00:00:00 -0000</pubDate>
-      <description>Beacon attraction is a movement system whereby a robot (modeled as a point in 2D) moves in a free space so as to always locally minimize its Euclidean distance to an activated beacon (which is also a point). This results in the robot moving directly towards the beacon when it can, and otherwise sliding along the edge of an obstacle. When a robot can reach the activated beacon by this method, we say that the beacon attracts the robot. A beacon routing from $p$ to $q$ is a sequence $b_1, b_2,$ ..., $b_{k}$ of beacons such that activating the beacons in order will attract a robot from $p$ to $b_1$ to $b_2$ ... to $b_{k}$ to $q$, where $q$ is considered to be a beacon. A routing set of beacons is a set $B$ of beacons such that any two points $p, q$ in the free space have a beacon routing with the intermediate beacons $b_1, b_2,$ ..., $b_{k}$ all chosen from $B$. Here we address the question of "how large must such a $B$ be?" in orthogonal polygons, and show that the answer is "sometimes as large as $[(n-4)/3]$, but never larger."</description>
-    </item>
-    <item>
-      <title>Aren't we all nearest neighbors: Spatial trees, high dimensional reductions and batch nearest neighbor search</title>
-      <link>https://arxiv.org/abs/1507.03338</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1507.03338</guid>
-      <pubDate>Mon, 13 Jul 2015 00:00:00 -0000</pubDate>
-      <description>We start with a review of the pervasiveness of the nearest neighbor search problem and techniques used to solve it along with some experimental results. In the second chapter, we show reductions between two different classes of geo- metric proximity problems: the nearest neighbor problems to solve the Euclidean minimum spanning tree problem and the farthest neighbor problems to solve the k-centers problem. In the third chapter, we unify spatial partitioning trees un- der one framework the meta-tree. Finally, we propose a dual tree algorithm for Bichromatic Closest Pair and measure the complexity of batch nearest neighbor search.</description>
     </item>
   </channel>
 </rss>
