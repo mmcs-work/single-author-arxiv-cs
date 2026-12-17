@@ -5,11 +5,39 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Depth-Size Tradeoffs for the Walsh-Hadamard Transform</title>
+      <link>http://arxiv.org/abs/2612.27217v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.27217v1</guid>
+      <pubDate>Wed, 16 Dec 2026 18:58:41 +0000</pubDate>
+      <description>The Walsh-Hadamard transform of order $N=2^n$ is a Kronecker power, and the classical algorithm computes it with $d$ layers of $N^{1+1/d}$ wires each when $d$ divides $n$. We show that linear circuits of depth $d$ need far fewer wires: $d^{O(1)}N^{1+O(1/d^2)}$ suffice, with integer coefficients. Together with the recent lower bound $dN^{1+1/(2d^2)}$ of Obuchi, this determines the tradeoff between depth and size: the cost per layer and per coordinate is $2^{Θ(n/d^2)}$, up to a factor polynomial in $d$. The upper bound holds for Kronecker products of arbitrary square matrices over any commutative ring. It is optimal for an explicit zero-one matrix of every order over all fields at once, and, with the constant of the Walsh-Hadamard matrix, for generic matrices in every characteristic. In our circuits, different paths do different amounts of work in the same layer. Every batch of operations is triggered by the rising edge of a control bit; the control bits are borrowed from the data, computed recursively, and restored by an identity of Whitehead; and the tail of the binomial distribution pays for the long paths. Earlier constructions applied a circuit of depth two to groups of coordinates, which cannot give an exponent below $1+0.41/d$. In depth two we obtain the exponent $1.3779$, improving the recent $1.3933$ of Iizumi, by sharing middle gates among the monomials of his expansion through nested covers. At depth $O_\varepsilon(n^{1/2+\varepsilon})$ the size is $O_\varepsilon(N n^{1/2+\varepsilon})$ for every fixed $\varepsilon&gt;0$, where both exponents $1/2$ are optimal, and for $d\ge n^{1/2+\varepsilon}$ the trivial bound $dN$ is attained asymptotically. For a fixed number of factors of growing order, we determine the order of the excess exponent as well.</description>
+    </item>
+    <item>
+      <title>A Note on Total FPT-Inapproximability of $k$-Clique from the $k$-Clique Hypothesis</title>
+      <link>http://arxiv.org/abs/2612.26260v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.26260v1</guid>
+      <pubDate>Wed, 16 Dec 2026 09:57:18 +0000</pubDate>
+      <description>This note presents a short proof of total fixed-parameter tractable (FPT) inapproximability for CLIQUE assuming only the $k$-Clique Hypothesis, namely that no deterministic algorithm decides $k$-CLIQUE on $n$-vertex graphs in time $n^{o(k)}$. Specifically, for every unbounded computable integer function $g$ satisfying $1 \le g(K) \le K$, we show that no deterministic algorithm running in time $F(K) N^{O(1)}$ can distinguish $N$-vertex graphs of clique number $K$ from those of clique number less than $g(K)$. To establish this hardness, we construct a gap-producing reduction from MULTICOLORED $m$-CLIQUE in two steps. First, inspired by coded caching, we design a linear-form storage scheme across $K$ vertex groups so that any sufficiently large subset of groups jointly recovers the vertex choices for every pair of input color classes. Second, we enforce global consistency among these groups by encoding input vertices as low-degree rational polynomials and checking their evaluations along edges. Finally, composing any hypothetical FPT gap algorithm with our reduction yields, for every integer $b \ge 2$, an exact $k$-CLIQUE algorithm running in time $n^{O(k/b)}$; running these algorithms together with brute force in round-robin order and returning the first answer then produces a single uniform $n^{o(k)}$-time algorithm, thereby contradicting the $k$-Clique Hypothesis.</description>
+    </item>
+    <item>
+      <title>A Dichotomy for Complex-Valued Holant Problems on Every Finite Domain</title>
+      <link>http://arxiv.org/abs/2612.25884v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.25884v1</guid>
+      <pubDate>Wed, 16 Dec 2026 04:44:31 +0000</pubDate>
+      <description>We give a decidable classification of exact Holant evaluation for finite sets of ordered complex algebraic tensors on any finite state space. The criterion uses ordinary diagrams with four open positions. Join the first two positions in one loop and the last two in another. If one such diagram fails a test on its two loops, evaluation is \#P-hard already on covers of this one-vertex graph, specified by two permutations. If every diagram passes, arbitrary instances are polynomial-time evaluable. At fixed domain size the test and the construction of a witness on failure take polynomial time for dense tables given over one number field. We extend the criterion to symbolic output for fixed complex weights and to truncation of efficiently computable formal power series. On the closed orbit of a base graph, failure occurs precisely when a joint flattening rank can drop while two individual ranks stay fixed in a specified diagram cone. A decomposition of connected graph values recovers the failing diagrams and the nonzero spectrum of each connected transfer. A failing diagram can be chosen with a non-torsion eigenvalue ratio on the same two wires. The proof balances the tensors using dual changes of basis. A test for matched matrix factors gives both the hardness witness and the algebraic structure used by the algorithm. We use transport of matrices, generalized Pauli bases and classical elimination to compute in small residue fields. We compare the actions on a bounded cover and use induction on the sum of the active edge dimensions when reduction deletes a block. The algorithm returns the exact original contraction.</description>
+    </item>
+    <item>
       <title>Number of Distinct Trees Displayed by a Tree-Child Network</title>
       <link>http://arxiv.org/abs/2612.25105v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.25105v1</guid>
       <pubDate>Tue, 15 Dec 2026 18:48:08 +0000</pubDate>
       <description>Let $N$ be a tree-child network and let $S$ be a minimal tree-child sequence that reduces $N$. We show that the tree-child networks on the same leaf set displayed by $N$ are exactly the networks constructed from the subsequences of $S$ that keep every first coordinate. The displayed trees are those obtained by keeping exactly one occurrence of each first coordinate. Using this characterization, we prove that counting the distinct trees displayed by a binary tree-child network is $\#P$-complete, even when every displayed tree is a caterpillar. This settles an open problem of Semple and Wicke and shows that the base-tree counting problem posed by Francis and Steel is $\#P$-hard.</description>
+    </item>
+    <item>
+      <title>Quantum Query Complexity of Minimum Weight Cycles</title>
+      <link>http://arxiv.org/abs/2612.25279v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.25279v1</guid>
+      <pubDate>Tue, 15 Dec 2026 16:08:07 +0000</pubDate>
+      <description>We study the minimum weight cycle problem on undirected $n$-vertex graphs with integer edge weights in $\{1,\dots,M\}$, given by quantum queries to the adjacency matrix. Classical algorithms need $Θ(n^2)$ queries, already for unit weights, and the best lower bound is $Ω(n^{3/2})$, from the acyclicity bound of Childs and Kothari. Known tools give $\tilde O(n^{7/4})$ queries: learn the lightest edges, so that the Moore bound leaves at most three heavier edges on a lightest cycle, and search for them. We give a quantum algorithm that finds a minimum weight cycle with $n^{833/528}\,\mathrm{polylog}(nM)$ queries for every $M$, where $833/528\approx1.578$. Most of the gain comes from one idea, counting the heavier weight classes instead of learning them, which alone gives $n^{19/12}$. Minimum weight triangles cost $\tilde O(n^{9/7})$ queries by the learning graphs of Lee, Magniez and Santha, so the two problems are polynomially separated in this model, although they are equivalent for classical running time. For directed graphs, where the Moore bound fails, we extend the lower-bound method of Belovs and Rosmanis from triangles to cycles of a prescribed total weight.</description>
     </item>
     <item>
       <title>Mandatory Pairs and Minimum Query Sets for Quantiles of Nearest-Neighbor Distances</title>
@@ -31,6 +59,13 @@
       <guid isPermaLink="true">http://arxiv.org/abs/2612.24187v1</guid>
       <pubDate>Tue, 15 Dec 2026 10:36:55 +0000</pubDate>
       <description>We give a classification framework for Holant problems with edge states in an arbitrary finite field and algebraic complex vertex weights. We first classify binary gadgets according to whether their invertible maps have finite projective image and whether any singular map lies outside the closure of the invertible maps with scalars. We refine each binary class by the arity and factorization of the first gadget that fails to split into singletons and pairs. The resulting sixteen classes form a computable partition. A trace quotient then recovers the smallest model preserving connected branching evaluations and separates its active summands. Within these classes we use the available operations to derive polynomial-time algorithms and counting hardness results. For ordinary Holant we give dichotomies for irreducible actions with infinite projective image in prime dimension and for languages admitting field Clifford operations in a common basis. With all unary weights available, we give dichotomies for arbitrary ordered signatures on three states, for conjugation-closed languages in every dimension, and for a single symmetric signature in every dimension. We state the remaining classification problems separately for the two input models.</description>
+    </item>
+    <item>
+      <title>Quantum Query Complexity of Weighted Triangle Problems</title>
+      <link>http://arxiv.org/abs/2612.25266v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.25266v1</guid>
+      <pubDate>Tue, 15 Dec 2026 05:52:51 +0000</pubDate>
+      <description>We study triangle problems on $n$-vertex graphs whose edge weights are read by quantum queries to the adjacency matrix. For unweighted triangle detection the best algorithm uses $O(n^{5/4})$ quantum queries, while for weighted problems the learning graph of Lee, Magniez and Santha gives $O(n^{9/7})$. We show that deciding whether some triangle has weight at most $t$ costs $O(n^{5/4})$ quantum queries for every finite set of real weights and every $t$. Hence a minimum weight triangle with weights in $\{1,\dots,M\}$ can be found with $O(n^{5/4}\log M)$ queries and a negative triangle with $O(n^{5/4})$. The proof runs the analyses of Le Gall and of Carette, Laurière and Magniez with an apex keeping a pair only if it closes the pair more cheaply than every sampled vertex, and it proves the parts of the second analysis that it uses over every finite alphabet. The same construction handles every triangle predicate at a cost $w^{1/4}$ in the width $w$ of its slices: a triangle of weight exactly $s$ with weights in $\{1,\dots,M\}$, $M\le n^{1/3}$, can be found with $O(n^{5/4}M^{1/4})$ queries, while over large alphabets some exact sums need $n^{9/7-o(1)}$ queries, by a result of Belovs and Rosmanis. We also show that $1$-local reductions to unweighted detection need oracle graphs with about $nM^{2/3}$ vertices in total, and that under the Quantum APSP Conjecture negative triangle has a polynomial gap between quantum queries and quantum time.</description>
     </item>
     <item>
       <title>Machine-checked lower bounds for regular determinantal representations of the permanents of size 5, 6 and 7</title>
@@ -6968,41 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2407.02515</guid>
       <pubDate>Sun, 23 Jun 2024 00:00:00 -0000</pubDate>
       <description>In this work, a functional variant of the polynomial analogue of the classical Gandy's fixed point theorem is obtained. Sufficient conditions have been found to ensure that the complexity of the recursive function does not go beyond the polynomial. In 2021, we proved a polynomial analogue of the classical Gandy's fixed point theorem. This became an important impetus for the construction of p-complete programming languages. And such a language was first built by us in 2022. The main result of that work was: a solution of the problem P=L. Next are the followers of the works on building a new high-level language and the idea of building a general programming methodology. But there was one gap in our research: classes of recursive functions whose complexity was polynomial were not described. In this work we found sufficient conditions for such functions. In many ways, the main ideas of this work are similar to the ideas that we used in the proof of the polynomial analogue of Gandy's fixed point theorem. But there are also striking differences. Functions, as such, differ quite strongly from predicates precisely in the multitude of their values. If a predicate is either true or false, then a function can generally take on a variety of values. Moreover, even if there are not many values, but there is recursion and simple multiplication, then powers and factorials may arise during the calculations, which, of course, can violate the polynomial computational complexity of this function. Therefore, finding these restrictions on recursive functions that would be soft enough for the class of functions to be large, and at the same time tough enough not to go beyond polynomiality, has been a problem for us for the last 3 years, after the proof of the polynomial analogue Gandy's fixed point theorem in the case of predicate extensions.</description>
-    </item>
-    <item>
-      <title>Formula Size-Depth Tradeoffs for Iterated Sub-Permutation Matrix Multiplication</title>
-      <link>https://arxiv.org/abs/2406.16015</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2406.16015</guid>
-      <pubDate>Sun, 23 Jun 2024 00:00:00 -0000</pubDate>
-      <description>We study the formula complexity of Iterated Sub-Permutation Matrix Multiplication, the logspace-complete problem of computing the product of $k$ $n$-by-$n$ Boolean matrices with at most a single $1$ in each row and column. For all $d \le \log k$, this problem is solvable by $n^{O(dk^{1/d})}$ size monotone formulas of two distinct types: (unbounded fan-in) $AC^0$ formulas of depth $d+1$ and (semi-unbounded fan-in) $SAC^0$ formulas of $\bigwedge$-depth $d$ and $\bigwedge$-fan-in $k^{1/d}$. The results of this paper give matching $n^{Ω(dk^{1/d})}$ lower bounds for monotone $AC^0$ and $SAC^0$ formulas for all $k \le \log\log n$, as well as slightly weaker $n^{Ω(dk^{1/2d})}$ lower bounds for non-monotone $AC^0$ and $SAC^0$ formulas. These size-depth tradeoffs converge at $d = \log k$ to tight $n^{Ω(\log k)}$ lower bounds for both unbounded-depth monotone formulas [Ros15] and bounded-depth non-monotone formulas [Ros18]. Our non-monotone lower bounds extend to the more restricted Iterated Permutation Matrix Multiplication problem, improving the previous $n^{k^{1/\exp(O(d))}}$ tradeoff for this problem [BIP98].</description>
-    </item>
-    <item>
-      <title>An origami Universal Turing Machine design</title>
-      <link>https://arxiv.org/abs/2406.08490</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2406.08490</guid>
-      <pubDate>Sat, 22 Jun 2024 00:00:00 -0000</pubDate>
-      <description>It has been known since 1996 that deciding whether a collection of creases on a piece of paper can be fully folded flat without causing self-intersection or adding new creases is an NP-Hard problem (Bern and Hayes). In their proof, a binary state was implemented as a pleat, with the state corresponding to the pleat layering order; states then interact via pleat intersections. Building on some of the machinery of their result, we will present a method for constructing an origami NAND logic gate, leading to a theoretical origami Universal Turing Machine.</description>
-    </item>
-    <item>
-      <title>Tight Streaming Lower Bounds for Deterministic Approximate Counting</title>
-      <link>https://arxiv.org/abs/2406.12149</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2406.12149</guid>
-      <pubDate>Mon, 17 Jun 2024 00:00:00 -0000</pubDate>
-      <description>We study the streaming complexity of $k$-counter approximate counting. In the $k$-counter approximate counting problem, we are given an input string in $[k]^n$, and we are required to approximate the number of each $j$'s ($j\in[k]$) in the string. Typically we require an additive error $\leq\frac{n}{3(k-1)}$ for each $j\in[k]$ respectively, and we are mostly interested in the regime $n\gg k$. We prove a lower bound result that the deterministic and worst-case $k$-counter approximate counting problem requires $Ω(k\log(n/k))$ bits of space in the streaming model, while no non-trivial lower bounds were known before. In contrast, trivially counting the number of each $j\in[k]$ uses $O(k\log n)$ bits of space. Our main proof technique is analyzing a novel potential function. Our lower bound for $k$-counter approximate counting also implies the optimality of some other streaming algorithms. For example, we show that the celebrated Misra-Gries algorithm for heavy hitters [MG82] has achieved optimal space usage.</description>
-    </item>
-    <item>
-      <title>Fixed-parameter tractability of canonical polyadic decomposition over finite fields</title>
-      <link>https://arxiv.org/abs/2405.11699</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2405.11699</guid>
-      <pubDate>Sat, 15 Jun 2024 00:00:00 -0000</pubDate>
-      <description>We present a simple proof that finding a rank-$R$ canonical polyadic decomposition of a 3-dimensional tensor over a finite field $\mathbb{F}$ is fixed-parameter tractable with respect to $R$ and $\mathbb{F}$. We also show a nontrivial upper bound on the time complexity of this problem.</description>
-    </item>
-    <item>
-      <title>Data Complexity in Expressive Description Logics With Path Expressions</title>
-      <link>https://arxiv.org/abs/2406.07095</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2406.07095</guid>
-      <pubDate>Tue, 11 Jun 2024 00:00:00 -0000</pubDate>
-      <description>We investigate the data complexity of the satisfiability problem for the very expressive description logic ZOIQ (a.k.a. ALCHb Self reg OIQ) over quasi-forests and establish its NP-completeness. This completes the data complexity landscape for decidable fragments of ZOIQ, and reproves known results on decidable fragments of OWL2 (SR family). Using the same technique, we establish coNEXPTIME-completeness (w.r.t. the combined complexity) of the entailment problem of rooted queries in ZIQ.</description>
     </item>
   </channel>
 </rss>

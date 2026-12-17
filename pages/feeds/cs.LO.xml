@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Specifying and Verifying Properties of Numerical Schemes</title>
+      <link>http://arxiv.org/abs/2612.27144v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.27144v1</guid>
+      <pubDate>Wed, 16 Dec 2026 18:31:35 +0000</pubDate>
+      <description>We present a specification language for claims about numerical schemes. A claim template fixes the quantifiers, parameters and admissible inputs for a named property. Given an update formula, our checker uses exact rational arithmetic to verify or refute a claim and reports when it cannot decide. We consider a universal claim verified only if its domain is nonempty and the claim holds for every admissible input. Lean checks selected proofs. For the local-speed Rusanov flux on Burgers' equation, we prove that the largest Courant bound for componentwise monotonicity is 1/3. In a comparison with Z3 and cvc5, 428 of 486 generated cases agreed, one agreed only on a weaker statement and 57 were inconclusive. We evaluated the checker against 63 published claims under selected interpretations. The checker agreed with the sources in 56 cases and left four undecided. The three discrepancies concerned an unstated Courant bound, conflicting values of a strong stability preserving (SSP) coefficient and the choice of representation of a Runge-Kutta method.</description>
+    </item>
+    <item>
+      <title>Satisfiability in Two-Variable Logic with Transitivity and Transitive Closure</title>
+      <link>http://arxiv.org/abs/2612.26503v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.26503v1</guid>
+      <pubDate>Wed, 16 Dec 2026 12:48:01 +0000</pubDate>
+      <description>We prove that satisfiability in two-variable first-order logic with one transitive relation is decidable in 2-EXPSPACE. We reduce satisfiability to the existence of a labelled linear order. Two relations on labels specify which comparisons are required and which are permitted. We show how to choose comparable witnesses while preserving the availability of incomparable ones, and check the resulting conditions in temporal logic over the reals. If formulas can refer both to a relation and to its exact reflexive transitive closure, satisfiability is undecidable.</description>
+    </item>
+    <item>
+      <title>A Lean Proof of the Brocard-Ramanujan Conjecture</title>
+      <link>http://arxiv.org/abs/2612.26449v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.26449v1</guid>
+      <pubDate>Wed, 16 Dec 2026 12:12:19 +0000</pubDate>
+      <description>We give an unconditional, machine-checked proof in Lean 4 resolving the Brocard-Ramanujan problem (Erdős problem #398): for $n\in\mathbb{N}$, the integer $n!+1$ is a square if and only if $n\in\{4,5,7\}$. For any solution $n!+1=m^2$ with $n\ge 15$ and $m&gt;0$, the proof applies a recently formalized degree-six cyclic spectral height inequality twice, in opposite orientations, to the consecutive coprime factors $(m-1)/2$ and $(m+1)/2$ of $n!/4$. Summing both orientations removes any dependence on how prime powers distribute between the two factors and, without factoring $m$, forces $n&lt;10^6$ via elementary primorial and binomial bounds. A modular certificate checked inside the Lean kernel excludes every integer $n$ with $8\le n&lt;10^6$. The complete classification depends only on Lean's three standard axioms, with no additional hypotheses.</description>
+    </item>
+    <item>
       <title>Undecidability of bag query containment and unconditional linear information inequalities</title>
       <link>http://arxiv.org/abs/2612.24918v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.24918v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1909.03820</guid>
       <pubDate>Thu, 24 Jul 2025 00:00:00 -0000</pubDate>
       <description>We study Boolean classification problems over relational background structures in the logical framework introduced by Grohe and Turán (TOCS 2004). It is known (Grohe and Ritzert, LICS 2017) that classifiers definable in first-order logic over structures of polylogarithmic degree can be learned in sublinear time, where the degree of the structure and the running time are measured in terms of the size of the structure. We generalise the results to the first-order logic with counting FOCN, which was introduced by Kuske and Schweikardt (LICS 2017) as an expressive logic generalising various other counting logics. Specifically, we prove that classifiers definable in FOCN over classes of structures of polylogarithmic degree can be consistently learned in sublinear time. This can be seen as a first step towards extending the learning framework to include numerical aspects of machine learning. We extend the result to agnostic probably approximately correct (PAC) learning for classes of structures of degree at most $(\log \log n)^c$ for some constant $c$. Moreover, we show that bounding the degree is crucial to obtain sublinear-time learning algorithms. That is, we prove that, for structures of unbounded degree, learning is not possible in sublinear time, even for classifiers definable in plain first-order logic.</description>
-    </item>
-    <item>
-      <title>Applications of Quantified Constraint Solving over the Reals -- Bibliography</title>
-      <link>https://arxiv.org/abs/1205.5571</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1205.5571</guid>
-      <pubDate>Tue, 22 Jul 2025 00:00:00 -0000</pubDate>
-      <description>Quantified constraints over the reals appear in numerous contexts. Usually existential quantification occurs when some parameter can be chosen by the user of a system, and univeral quantification when the exact value of a parameter is either unknown, or when it occurs in infinitely many, similar versions. The following is a list of application areas and publications that contain applications for solving quantified constraints over the reals. The list is certainly not complete, but grows as the author encounters new items. Contributions are very welcome!</description>
-    </item>
-    <item>
-      <title>Universal Gluing and Contextual Choice: Categorical Logic and the Foundations of Analytic Approximation</title>
-      <link>https://arxiv.org/abs/2506.22693</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2506.22693</guid>
-      <pubDate>Sun, 20 Jul 2025 00:00:00 -0000</pubDate>
-      <description>We introduce a new categorical and constructive foundation for analytic approximation based on a Contextual Choice Principle (CCP), which enforces locality and compatibility in the construction of mathematical objects. Central to our approach is the Universal Embedding and Linear Approximation Theorem (UELAT), which establishes that functions in broad spaces -- including C(K), Sobolev spaces W^{k,p}(Omega), and distributions D'(Omega) -- can be explicitly approximated by finite-rank linear projections, each with a constructive, algorithmically verifiable certificate of accuracy. These constructions are governed categorically by a functorial adjunction between local logical probes and analytic models, making analytic existence both formally certifiable and programmatically extractable. As a key result, we prove a uniform certificate stability theorem, ensuring that approximation certificates persist under uniform convergence. The CCP avoids classical pathologies (e.g., non-measurable sets, Banach--Tarski paradoxes) by eliminating non-constructive choice and replacing it with a coherent, local-to-global semantic logic. Our framework strengthens the foundations of constructive analysis while contributing tools relevant to formal verification, type-theoretic proof systems, and computational mathematics.</description>
-    </item>
-    <item>
-      <title>Abductive forgetting</title>
-      <link>https://arxiv.org/abs/2209.12825</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2209.12825</guid>
-      <pubDate>Sun, 20 Jul 2025 00:00:00 -0000</pubDate>
-      <description>Abductive forgetting is removing variables from a logical formula while maintaining its abductive explanations. It is carried in two alternative ways depending on its intended application. Both differ from the usual forgetting, which maintains consequences rather than explanations. Differently from that, abductive forgetting from a propositional formula may not be expressed by any propositional formula. A necessary and sufficient condition tells when it is. Checking it is $Π^p_3$-complete. A way to guarantee expressibility of abductive forgetting is to switch from propositional to default logic. Another is to introduce new variables.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Online Fair Division with Unreliable Predictions</title>
+      <link>http://arxiv.org/abs/2612.26547v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.26547v1</guid>
+      <pubDate>Wed, 16 Dec 2026 13:20:39 +0000</pubDate>
+      <description>We study deterministic online fair division among $n \ge 2$ agents with nonnegative additive valuations, where $m$ indivisible goods arrive in arbitrary order and are assigned irrevocably as their values are revealed. The algorithm receives predictions of each agent's total value or her value for each good, with two-sided multiplicative error at most $E$ for some unknown $E \ge 1$. For proportionality up to one good (PROP1) with predicted totals and fixed $n$, we simultaneously achieve optimal smoothness $Θ(1/\ln\ln E)$ and robustness $Θ(1/\ln m)$ at any fixed consistency level $0 &lt; c &lt; 1$, but exact consistency rules out both rates. With item-value predictions, we design a $1/3$-consistent algorithm for the maximin share (MMS) that achieves optimal smoothness $Θ(1/E)$ for fixed $n$. For envy-freeness up to any good (EFX), the optimal smoothness is $Θ(1/E^2)$.</description>
+    </item>
+    <item>
+      <title>Dimension-Dependent Best-Iterate Convergence of Optimistic Multiplicative Weights</title>
+      <link>http://arxiv.org/abs/2612.26146v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.26146v1</guid>
+      <pubDate>Wed, 16 Dec 2026 08:40:01 +0000</pubDate>
+      <description>How does the number of actions affect the best iterate of Optimistic Multiplicative Weights Update (OMWU) in two-player zero-sum matrix games? From repeated uniform initialization with a small fixed step size, Lazarsfeld et al. (2026) proved an $O(\sqrt{\log T / T})$ uniform best-iterate duality-gap bound for $2 \times 2$ games with an interior Nash equilibrium and conjectured that an $\widetilde{O}(T^{-1/2})$ uniform rate persists in general fixed dimensions. We show that dimension and horizon separate sharply. For every fixed $(m,n)$ (total dimension $D=m+n$), the worst-case best-iterate duality gap decays polynomially in $T$ across all $A \in [-1,1]^{m \times n}$, including games with boundary or non-unique equilibria. Yet no single positive exponent holds across all dimensions, even with dimension-dependent prefactors and even on square games with a unique fully mixed Nash equilibrium. Already in $3 \times 3$ games, we prove an $Ω_η((T\log T)^{-1/3})$ lower bound for every fixed $η\le 1/320$, refuting the $\widetilde{O}(T^{-1/2})$ conjecture for any polylogarithmic factor. In $d \times d$ games, each seven-action relay block halves the lower-bound exponent; for fixed $0 &lt; η\le 1/2048$, both the all-matrix and unique-interior optimal uniform best-iterate exponents satisfy $2^{-O(d^2 \log d)} \le p_d^{\mathrm{all}} \le p_d^{\mathrm{int}} \le 2^{-Ω(d)}$, with $p_2^{\mathrm{all}} = p_2^{\mathrm{int}} = 1/2$ and $p_d^{\mathrm{int}} \le 1/3$ for all $d \ge 3$. We also prove an $Ω(D^2)$ prefix-length barrier for scale-isolation proofs along $R_{j+1}=R_j^{20}$, and sharpen the uniform random-iterate lower bound from $Ω(1/\log T)$ to a tight $Θ_d(1)$ for every $d \ge 2$. Together, these results separate even the best iterate of entropic OMWU for $d \ge 3$ from the $O(T^{-1/2})$ last-iterate rate of Euclidean OGDA and reflected gradient.</description>
+    </item>
+    <item>
       <title>Revisiting Optimal Selfish Mining: Revenue Bounds and Optimal Stationary Policies</title>
       <link>http://arxiv.org/abs/2612.24760v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.24760v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2204.10956</guid>
       <pubDate>Fri, 22 Apr 2022 00:00:00 -0000</pubDate>
       <description>Auto-bidding is an area of increasing importance in the domain of online advertising. We study the problem of designing auctions in an auto-bidding setting with the goal of maximizing welfare at system equilibrium. Previous results showed that the price of anarchy (PoA) under VCG is 2 and also that this is tight even with two bidders. This raises an interesting question as to whether VCG yields the best efficiency in this setting, or whether the PoA can be improved upon. We present a prior-free randomized auction in which the PoA is approx. 1.896 for the case of two bidders, proving that one can achieve an efficiency strictly better than that under VCG in this setting. We also provide a stark impossibility result for the problem in general as the number of bidders increases -- we show that no (randomized) anonymous truthful auction can have a PoA strictly better than 2 asymptotically as the number of bidders per query increases. While it was shown in previous work that one can improve on the PoA of 2 if the auction is allowed to use the bidder's values for the queries in addition to the bidder's bids, we note that our randomized auction is prior-free and does not use such additional information; our impossibility result also applies to auctions without additional value information.</description>
-    </item>
-    <item>
-      <title>Strategyproof and Proportional Chore Division for Piecewise Uniform Preferences</title>
-      <link>https://arxiv.org/abs/2204.00456</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2204.00456</guid>
-      <pubDate>Fri, 01 Apr 2022 00:00:00 -0000</pubDate>
-      <description>Chore division is the problem of fairly dividing some divisible, undesirable bad, such as a set of chores, among a number of players. Each player has their own valuation of the chores, and must be satisfied they did not receive more than their fair share. In this paper, I consider the problem of strategyproof chore division, in which the algorithm must ensure that each player cannot benefit from mis-representing their position. I present an algorithm that performs proportional and strategyproof chore division for any number of players given piecewise uniform valuation functions.</description>
-    </item>
-    <item>
-      <title>Continuous Blackjack: Equilibrium, Deviation and Adaptive Strategy</title>
-      <link>https://arxiv.org/abs/2011.10315</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2011.10315</guid>
-      <pubDate>Wed, 23 Mar 2022 00:00:00 -0000</pubDate>
-      <description>We introduce a variant of the classic poker game blackjack -- the continuous blackjack. We study the Nash Equilibrium as well as the case where players deviate from it. We then pivot to the study of a large class of adaptive strategies and obtain a model-free strategy. Finally, we apply reinforcement learning techniques to the game and address several associated engineering challenges.</description>
     </item>
   </channel>
 </rss>

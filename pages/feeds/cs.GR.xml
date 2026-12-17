@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Vibe-Anime: Making 2D Performances Programmable through a Unified Object Model and Synchronized Spatial Computation</title>
+      <link>http://arxiv.org/abs/2612.26712v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.26712v1</guid>
+      <pubDate>Wed, 16 Dec 2026 14:55:49 +0000</pubDate>
+      <description>Vibe-Anime Engine organizes characters, parts, actions, and constraints as performance objects that can be saved and revised. Authors first stage whole-body motion, then specify local control for a part during a named phase of the action. Synchronized spatial computation means that rendering and spatial queries read one evaluated snapshot of pose, contact, support, ownership, and draw order: a question about who holds a cup and a question about how much of it is visible refer to the state that produced the image. We replay individual controls and remove foreground layers to distinguish ineffective edits from motion hidden in the composite. Four rounds of agent-driven motion-comic production yielded 11 retained shorts totaling 484 seconds. An index-finger press followed the second step of all five character models. In a separate canvas test, all 224 frames outside that step matched their baselines pixel for pixel. Of 272 control and view combinations, 26 hid the target by design. The other 246 changed the isolated part. Of these, 232 changed the composite and 14 became visible only after foreground removal. The representation also covers a non-humanoid assembly and fixed-position handoffs between independently controlled instances. After recasting, adjusting an action, or reframing a shot, the performance can be reused, with its control targets and results still traceable.</description>
+    </item>
+    <item>
+      <title>ReCache-GPIS: Realization Caching for Fast GPU Path Tracing of Stochastic Geometry</title>
+      <link>http://arxiv.org/abs/2612.25430v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.25430v1</guid>
+      <pubDate>Tue, 15 Dec 2026 20:09:34 +0000</pubDate>
+      <description>Gaussian process implicit surfaces (GPIS) describe solids, rough surfaces and granular media with one random implicit function; their appearance is the average image over all realizations of that function. Existing renderers sample the function along every ray, conditioned on what the path has seen, and run on the CPU at minutes to hours per image. We observe that a single realization can be shared by all paths of a sample: every pixel stays an unbiased estimate of the ensemble average under the Global memory model, and the realization is paid once per sample instead of once per ray step. ReCache makes the shared realization cheap to trace. The static mean is stored once; only the noise is evaluated per sample, on adaptive tiles whose resolution follows the local length scale, restricted to the band where a surface can occur. Interval bounds of the cached realization give exact empty-space skipping, and a Lipschitz-guided root finder recovers the surface. On the tested scenes, our GPU renderer reaches 1.4-53x lower error than validated GPU ports of the state of the art after two minutes of rendering, and its error keeps decreasing where the approximations of other methods plateau.</description>
+    </item>
+    <item>
+      <title>LeafAlias: real-time importance sampling of dynamic emissive textures for video-based lighting</title>
+      <link>http://arxiv.org/abs/2612.25379v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.25379v1</guid>
+      <pubDate>Tue, 15 Dec 2026 19:25:11 +0000</pubDate>
+      <description>We present a method for fast importance sampling HDR textured lights that allows real-time video-driven lighting. Our method partitions a light's texture into a budgeted, variance-driven quadtree and builds an alias table over the resulting leaves, avoiding the cost of a dense per-frame CDF while still capturing the texture's overall energy distribution. We present two variants: one that reuses the per-frame hierarchical partitions already present in the metadata of modern video codecs, and another that builds a budgeted quadtree to fit the entire sampling structure in the L1 cache of the GPU. Compared to the dense 2D CDF-inversion baseline, at a matched real-time frame-time budget our technique reduces RMSE by 9-53% depending on scene, by letting the saved sampling cost be reinvested in additional light samples. With the same number of samples, our technique does not introduce considerable error compared to 2D CDF, and is up to 3 times faster. It also reduces memory consumption and transfers by several orders of magnitude when compared to state-of-the-art samplers.</description>
+    </item>
+    <item>
       <title>Envelopes of Nonlinear Geometry</title>
       <link>http://arxiv.org/abs/2612.14059v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.14059v1</guid>

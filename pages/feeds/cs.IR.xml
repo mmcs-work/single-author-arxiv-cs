@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Hierarchical Encoders Outperform Large Language Models on Speaker and Role Attribution in Court Judgments</title>
+      <link>http://arxiv.org/abs/2612.26491v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.26491v1</guid>
+      <pubDate>Wed, 16 Dec 2026 12:38:46 +0000</pubDate>
+      <description>Standard chunk-based legal RAG indexes court judgments without separating who is speaking from what legal role each sentence performs. Scoring all 2,581,578 digitized Indian court and tribunal judgments (247.18M sentences across 12 forums) reveals that 55.89% of judicial sentences are not spoken in the deciding court's own voice, consisting instead of counsel submissions (18.63%), quoted precedents (12.87%), headers (8.07%), lower-court orders (7.13%), exhibits (6.13%), and statutory extracts (3.05%), while 28.65% reside in long judgments exceeding 250 sentences. We introduce Cassie-Juris-400M, a 395M-parameter hierarchical tagger combining an 8,192-token domain-adapted ModernBERT-large encoder, a 2-layer document Transformer, dual Linear-Chain CRFs (6 Roles, 7 Speakers, 4 Parties) with an asymmetric Argument-to-Court leakage penalty, and a zero-parameter Verbatim-Paraphrase Discourse Guard (VP-Guard). Across a 200-judgment blind multi-forum benchmark (31,993 sentences across 8 court and tribunal categories, $κ= 0.9542$), Cassie-Juris-400M outperforms frontier LLMs on India's empirical 2.58M-case distribution (87.30% Role-6 and 88.15% Core-4 F1 vs. 85.15% and 83.38% for Claude Sonnet 5.5) and on unweighted Core-4 F1 (84.41% vs. 83.28% Claude Sonnet 5.5, 82.33% Gemini 3.5 Flash, and 82.30% Gemini 3.8 Flash), with 0.97% outcome leakage, 60-262x higher throughput (1,916 sentences/s), and under USD 50 total corpus compute.</description>
+    </item>
+    <item>
+      <title>From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation</title>
+      <link>http://arxiv.org/abs/2612.25729v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.25729v1</guid>
+      <pubDate>Wed, 16 Dec 2026 01:47:40 +0000</pubDate>
+      <description>We introduce TR-FinReg, a retrieval benchmark for Turkish financial legislation. TR-FinReg contains 1305 generated questions and 5795 articles from 173 legal instruments. We compare ten embedding models and BM25 to test whether rankings on a general Turkish benchmark carry over to this domain. Qwen3-Embedding-8B scored 87.6 on article-level nDCG@10 (0-100), BM25 scored 82.7 and Bilge-embedding-1B scored 77.2. Qwen led Bilge by 10.4 points (95% instrument-clustered interval 8.6 to 12.2), reversing their order on a developer-reported general benchmark. Bilge ranked first in a separate heading-to-body task. For document retrieval, taking the maximum article score improved Recall@1 for all ten embedding models. Reranking narrowed the range of first-stage scores from 12.5 to 4.9 points on 500 questions. In an exploratory analysis of 723 questions with uniquely aligned supporting text, 64-word windows more often overlapped the source article within a 1024-word budget, whereas whole articles more often supplied the complete supporting text for all 11 systems. For Qwen3-Embedding-8B, complete coverage rose from 88.5% to 93.5%. The preferred indexing unit therefore depends on what the evaluation requires a retrieved passage to contain.</description>
+    </item>
+    <item>
       <title>Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory</title>
       <link>http://arxiv.org/abs/2612.25039v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.25039v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2301.08794</guid>
       <pubDate>Fri, 20 Jan 2023 00:00:00 -0000</pubDate>
       <description>Why do we not profit from our long-existing classical robotics knowledge and look for some alternative way for data collection? The situation ignoring all existing methods might be such a waste. This article argues that a dataset created using a classical robotics algorithm is a crucial part of future development. This developed classic algorithm has a perfect domain adaptation and generalization property, and most importantly, collecting datasets based on them is quite easy. It is well known that current robot skill-learning approaches perform exceptionally badly in the unseen domain, and their performance against adversarial attacks is quite limited as long as they do not have a very exclusive big dataset. Our experiment is the initial steps of using a dataset created by classical robotics codes. Our experiment investigated possible trajectory collection based on classical robotics. It addressed some advantages and disadvantages and pointed out other future development ideas.</description>
-    </item>
-    <item>
-      <title>Towards an Automatic Consolidation of French Law</title>
-      <link>https://arxiv.org/abs/2301.06469</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2301.06469</guid>
-      <pubDate>Mon, 16 Jan 2023 00:00:00 -0000</pubDate>
-      <description>We present preliminary results about Legistix, a tool we are developing to automatically consolidate the French and European law. Legistix is based both on regular expressions used in several compound grammars, similar to the successive passes of a compiler, and on a new specialized language of functional type, allowing to describe the changes applied to the texts. Instead of creating manually a full consolidated version of a text at each modification date, Legistix generates automatically programs from legal documents written in natural language to automatically create the consolidated versions.</description>
-    </item>
-    <item>
-      <title>Convex Surrogate Loss Functions for Contextual Pricing with Transaction Data</title>
-      <link>https://arxiv.org/abs/2202.10944</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2202.10944</guid>
-      <pubDate>Wed, 11 Jan 2023 00:00:00 -0000</pubDate>
-      <description>We study an off-policy contextual pricing problem where the seller has access to samples of prices that customers were previously offered, whether they purchased at that price, and auxiliary features describing the customer and/or item being sold. This is in contrast to the well-studied setting in which samples of the customer's valuation (willingness to pay) are observed. In our setting, the observed data is influenced by the previous pricing policy, and we do not know how customers would have responded to alternative prices. We introduce suitable loss functions for this setting that can be directly optimized to find an effective pricing policy with expected revenue guarantees, without the need for estimation of an intermediate demand function. We focus on convex loss functions. This is particularly relevant when linear pricing policies are desired for interpretability reasons, resulting in a tractable convex revenue optimization problem. We propose generalized hinge and quantile pricing loss functions that price at a multiplicative factor of the conditional expected valuation or a particular quantile of the prices that sold, despite the valuation data not being observed. We prove expected revenue bounds for these pricing policies respectively when the valuation distribution is log-concave, and we provide generalization bounds for the finite sample case. Finally, we conduct simulations on both synthetic and real-world data to demonstrate that this approach is competitive with, and in some settings outperforms, state-of-the-art methods in contextual pricing.</description>
     </item>
   </channel>
 </rss>

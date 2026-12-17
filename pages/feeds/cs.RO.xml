@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar</title>
+      <link>http://arxiv.org/abs/2612.26667v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.26667v1</guid>
+      <pubDate>Wed, 16 Dec 2026 14:34:38 +0000</pubDate>
+      <description>Marine X-band radar is installed on virtually every commercial vessel, and it keeps working in fog, rain and at night, which makes it an attractive sensor for navigation when satellite positioning is jammed, spoofed or simply unavailable. However, existing radar odometry and SLAM methods for ships work on Cartesian radar images at a fixed range setting, and they struggle with the low update rate and the coarse resolution of these radars. In this paper, we introduce SpokeSLAM, a GNSS-denied SLAM system that works directly on the raw polar spokes of a marine X-band radar. It combines a fixed-lag factor-graph smoother with per-spoke motion compensation, dense warping of the raw polar images, yaw estimation from circular correlation of azimuth profiles, and the ship compass with an online estimate of its bias, with circular place recognition and loop closures managed in groups that can be withdrawn. We evaluate the system on nine runs of the REFRACT dataset, covering 241 km and 17.6 hours of coastal and estuary navigation with range settings from 400 m to 27.5 km. With the radar alone, our odometry has a lower drift than the state of the art in marine X-band radar odometry, also in two range-adaptive variants, on seven of the nine runs, and with the ship compass it has a lower drift and ATE than all baselines on all nine runs, as the only method that keeps track on all of them. In addition, the system relocalizes the vessel in the map of another run without any prior position. Half of the start points relocalize within 6.6 km, and no first relocalization is at a wrong place.</description>
+    </item>
+    <item>
       <title>Weight-Space In-Context Reinforcement Learning</title>
       <link>http://arxiv.org/abs/2612.24990v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.24990v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2407.10133</guid>
       <pubDate>Sun, 28 Jul 2024 00:00:00 -0000</pubDate>
       <description>We propose an instructions-based approach for robot programming where the programmer interacts with the robot by issuing simple commands in a scripting language, like python. Internally, these commands make use of pre-programmed motion and manipulation skills coordinated by a behaviour tree task controller. A knowledge graph keeps track of the state of the robot and the environment and of all the instructions given to the robot by the programmer. This allows to easily transform sequences of instructions into new skills that can be reused in the same or in other tasks. An advantage of this approach is that the programmer does not need to be located physically next to the robot, but can work remotely, either with a physical robot or with a digital twin. To demonstrate the concept, we show an interactive simulation of a robot manipulator in a pick and place scenario.</description>
-    </item>
-    <item>
-      <title>Equivariant Symmetries for Aided Inertial Navigation</title>
-      <link>https://arxiv.org/abs/2407.14297</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2407.14297</guid>
-      <pubDate>Fri, 19 Jul 2024 00:00:00 -0000</pubDate>
-      <description>Respecting the geometry of the underlying system and exploiting its symmetry have been driving concepts in deriving modern geometric filters for inertial navigation systems (INSs). Despite their success, the explicit treatment of inertial measurement unit (IMU) biases remains challenging, unveiling a gap in the current theory of filter design. In response to this gap, this dissertation builds upon the recent theory of equivariant systems to address and overcome the limitations in existing methodologies. The goal is to identify new symmetries of inertial navigation systems that include a geometric treatment of IMU biases and exploit them to design filtering algorithms that outperform state-of-the-art solutions in terms of accuracy, convergence rate, robustness, and consistency. This dissertation leverages the semi-direct product rule and introduces the tangent group for inertial navigation systems as the first equivariant symmetry that properly accounts for IMU biases. Based on that, we show that it is possible to derive an equivariant filter (EqF) algorithm with autonomous navigation error dynamics. The resulting filter demonstrates superior to state-of-the-art solutions. Through a comprehensive analysis of various symmetries of inertial navigation systems, we formalized the concept that every filter can be derived as an EqF with a specific choice of symmetry. This underlines the fundamental role of symmetry in determining filter performance. This dissertation advances the understanding of equivariant symmetries in the context of inertial navigation systems and serves as a basis for the next generation of equivariant estimators, marking a significant leap toward more reliable navigation solutions.</description>
     </item>
   </channel>
 </rss>

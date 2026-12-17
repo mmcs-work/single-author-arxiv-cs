@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>A Combinatorial $(9+ε)$-Approximation for $k$-Means with Outliers</title>
+      <link>http://arxiv.org/abs/2612.26117v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.26117v1</guid>
+      <pubDate>Wed, 16 Dec 2026 08:11:40 +0000</pubDate>
+      <description>In the $k$-Means with Outliers problem, we are given a set of points and a set of candidate centers in a metric space. The goal is to open $k$ centers and discard $z$ points so as to minimize the sum of squared distances from the remaining points to their nearest open centers. We give a deterministic combinatorial $(9+ε)$-approximation algorithm that runs in $2^{O(1/ε^3)}N^4\log N$ time, where $N$ is the total number of points and candidate centers. This significantly improves upon the previous $(53.002+ε)$-approximation based on iterative rounding with $N^{O(1/ε^3)}$ runtime, and even matches the best known approximation ratio of combinatorial algorithms for standard $k$-Means.</description>
+    </item>
+    <item>
       <title>Mandatory Pairs and Minimum Query Sets for Quantiles of Nearest-Neighbor Distances</title>
       <link>http://arxiv.org/abs/2612.24566v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.24566v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1504.04839</guid>
       <pubDate>Wed, 22 Jul 2015 00:00:00 -0000</pubDate>
       <description>In some sense, the world is composed of shapes and words, of continuous things and discrete things. The recognition and study of continuous objects in the form of shapes occupies a significant part of the effort of unraveling many geometric questions. Shapes can be rep- resented with great generality by objects called currents. While the enormous variety and representational power of currents is useful for representing a huge variety of phenomena, it also leads to the problem that knowing something is a respectable current tells you little about how nice or regular it is. In these brief notes I give an intuitive explanation of a result that says that an important class of minimal shape decompositions will be nice if the input shape (current) is nice. These notes are an exposition of the paper by Ibrahim, Krishnamoorthy and Vixie which can be found on the arXiv:1411.0882 and any reference to these notes, should include a reference to that paper as well.</description>
-    </item>
-    <item>
-      <title>Algorithms for Dynamic Reeb Graphs</title>
-      <link>https://arxiv.org/abs/1402.2812</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1402.2812</guid>
-      <pubDate>Fri, 17 Jul 2015 00:00:00 -0000</pubDate>
-      <description>We present an algorithm for updating the Reeb graph under fully dynamic changes of the function values. The basic event is the interchange of two consecutive vertex values. The algorithm updates the Reeb graph in $O(l g{n})$ worst-case deterministic time for each such interchange, where $l$ is an upper bound on the size of the star of the involved vertices, and g(n) is a worst-case bound for the dynamic graph connectivity problem. Moreover, we argue that $O(l)$ is a lower bound for this operation in general.</description>
     </item>
   </channel>
 </rss>

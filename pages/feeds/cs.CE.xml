@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Quantitative Analysis of ESG Micro-Investment Strategies Using Monte Carlo Simulation</title>
+      <link>http://arxiv.org/abs/2612.25560v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.25560v1</guid>
+      <pubDate>Tue, 15 Dec 2026 22:15:26 +0000</pubDate>
+      <description>This dissertation investigates whether ESG (Environmental, Social, and Governance) micro-investment strategies can generate meaningful returns for UK retail investors. Round-up investing, where spare change from daily purchases is automatically invested in ESG funds, has seen growing commercial adoption, yet no peer-reviewed study has examined its performance with statistical thoroughness. Using Monte Carlo simulation with 10,000 synthetic users across UK income quintiles (1,000 scenarios each, totalling 10+ million paths), the research combines real Yahoo Finance market data with ONS household expenditure figures to model outcomes over a 5-year horizon. The project also delivers a Streamlit-based fintech web application with interactive portfolio projections. The results show an average 5-year return of approximately 36% (yearly parameter mode) with 84.6% probability of profit. Percentage returns are statistically identical across all income quintiles (p &gt; 0.05), which is partly a consequence of the model design since all quintiles share the same market parameters. The ESG round-up strategy outperforms a savings account (approximately 10.5% over 5 years with weekly deposits at 4% annual interest) while achieving returns close to the S&amp;P 500 (SPY: 14.48% annual versus ESGU: 13.29%). Walk-forward analysis achieved 75% overall predictive accuracy (15/20 correct): 15/15 under normal market conditions and 0/5 during the 2022 downturn, which is expected given the limitations of the GBM model. The research contributes a statistically validated study of round-up investing using UK household data, a fintech application, and a replicable Monte Carlo framework.</description>
+    </item>
+    <item>
+      <title>Re-encoding Continuous Markowitz Portfolio Optimization as Discrete QUBO Problems</title>
+      <link>http://arxiv.org/abs/2612.25382v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.25382v1</guid>
+      <pubDate>Tue, 15 Dec 2026 19:26:32 +0000</pubDate>
+      <description>Continuous mean-variance portfolio optimization admits closed-form or quadratic-programming solutions, but practically relevant variants with lot-size or bit-encoded weights, integer holdings, and cardinality constraints are discrete and NP-hard. We re-encode these problems as Quadratic Unconstrained Binary Optimization (QUBO) instances suitable for quantum annealers and classical samplers, and evaluate two encodings: a bit-encoded weight-discretization QUBO for mean-variance and minimum-variance objectives, and a cardinality-constrained asset-selection QUBO built on a K-medoid market-graph formulation. Cardinality selection recovers the certified best-K subset, yet the in-sample optimum does not win out of sample, so it is a modeling capability rather than an out-of-sample advantage. A quartic volatility-band constraint is handled by outer-gamma bisection over degree-2 solves, which lands in band on all tested instances, whereas single-solve quadratization is only about half cap-feasible. Both Markowitz encodings are convex-cored and near-degenerate, leaving classical solvers little optimization gap for quantum hardware to exploit. The results are self-attested and limited to small instances.</description>
+    </item>
+    <item>
       <title>HexaMSH: a Gmsh-based tool for semi-automatic structured hexahedral meshing of CAD models</title>
       <link>http://arxiv.org/abs/2612.24051v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.24051v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1002.4061</guid>
       <pubDate>Mon, 22 Feb 2010 00:00:00 -0000</pubDate>
       <description>We present an approach for flux analysis in process algebra models of biological systems. We perceive flux as the flow of resources in stochastic simulations. We resort to an established correspondence between event structures, a broadly recognised model of concurrency, and state transitions of process models, seen as Petri nets. We show that we can this way extract the causal resource dependencies in simulations between individual state transitions as partial orders of events. We propose transformations on the partial orders that provide means for further analysis, and introduce a software tool, which implements these ideas. By means of an example of a published model of the Rho GTP-binding proteins, we argue that this approach can provide the substitute for flux analysis techniques on ordinary differential equation models within the stochastic setting of process algebras.</description>
-    </item>
-    <item>
-      <title>Exploiting Grids for applications in Condensed Matter Physics</title>
-      <link>https://arxiv.org/abs/1002.2321</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1002.2321</guid>
-      <pubDate>Thu, 11 Feb 2010 00:00:00 -0000</pubDate>
-      <description>Grids - the collection of heterogeneous computers spread across the globe - present a new paradigm for the large scale problems in variety of fields. We discuss two representative cases in the area of condensed matter physics outlining the widespread applications of the Grids. Both the problems involve calculations based on commonly used Density Functional Theory and hence can be considered to be of general interest. We demonstrate the suitability of Grids for the problems discussed and provide a general algorithm to implement and manage such large scale problems.</description>
-    </item>
-    <item>
-      <title>A note on evolutionary stochastic portfolio optimization and probabilistic constraints</title>
-      <link>https://arxiv.org/abs/1001.5421</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1001.5421</guid>
-      <pubDate>Fri, 29 Jan 2010 00:00:00 -0000</pubDate>
-      <description>In this note, we extend an evolutionary stochastic portfolio optimization framework to include probabilistic constraints. Both the stochastic programming-based modeling environment as well as the evolutionary optimization environment are ideally suited for an integration of various types of probabilistic constraints. We show an approach on how to integrate these constraints. Numerical results using recent financial data substantiate the applicability of the presented approach.</description>
     </item>
   </channel>
 </rss>

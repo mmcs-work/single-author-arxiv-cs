@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Offensive--Defensive Elo Ratings for Tactical Analytics in International Football</title>
+      <link>http://arxiv.org/abs/2612.25619v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.25619v1</guid>
+      <pubDate>Tue, 15 Dec 2026 23:22:05 +0000</pubDate>
+      <description>Standard Elo ratings summarize a football team with a single number, which works well for leaderboards and seeding but hides how teams play. Two equally rated sides can look very different on the pitch, one relying on attacking volume and the other on defensive organization. This paper introduces a two-dimensional offensive--defensive Elo model (\textsf{2EloOD}) that updates attacking output and defensive solidity separately through closed-form goal-residual exchanges across 49,520 international matches from 1872 to 2026. Normalizing both dimensions against contemporary elite peers places squads from different decades on the same tactical scale. Applied to 76 years of modern international football, the model tests the widely discussed 1982 World Cup turning point: Italy's victory over Brazil in Barcelona marked the start of a 28-year defensive shift across both World Cup champions and the World Top-20 before elite play returned to its pre-1982 balance after 2011. At the same time, the data separate Brazil's sharp absolute defensive tightening after 1982 from its later peer-relative defensive shift. The framework also maps multi-decade national identities, tracks tactical changes inside single federations, and quantifies the underdog effect in Paraguay's 2026 World Cup upset over Germany and across 4,035 competitive underdog matches.</description>
+    </item>
+    <item>
+      <title>TACTIC: Routing Collective Intelligence for Evidence-Efficient Transportation Planning</title>
+      <link>http://arxiv.org/abs/2612.25617v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.25617v1</guid>
+      <pubDate>Tue, 15 Dec 2026 23:21:53 +0000</pubDate>
+      <description>Fragmented public discourse presents an information-routing problem: individual contributions may describe experiences, causes, remedies or supporting evidence, yet engagement volume alone does not reveal how these contributions connect or when additional information becomes redundant. This study introduces TACTIC (Topological Analysis of Collective Transportation Intelligence for Cost-Efficient Planning), a tiki-taka-inspired multilayer information-network framework for evidence-efficient transportation planning. Using three months of Road Planners Bangladesh discourse, the study analyzes 2,071 evidence units across 492 threads through semantic flow motifs, decision-state reachability, topological diagnostics, entropy-weighted prioritization and nested evidence packages. Problem-Solution-Implementation and Cause-Solution-Implementation sequences showed positive deviations under 500 thread-length-preserving permutations, but none of the six tested patterns remained significant after Holm adjustment. Under the fixed six-step network specification, 234 threads (47.6%) satisfied the modeled decision-sink reachability criterion. Structural rankings agreed more closely with evidence-unit frequency (Kendall's tau = 0.905) than with thread frequency (tau = 0.524). Human-authored posts and comments preserved all three leading topics and maintained high agreement with the full ranking (tau = 0.905), while avoiding 9.4% of modeled analytical burden. TACTIC supports information-network analysis and evidence triage rather than causal inference, population-level estimation or automatic project selection. The findings motivate more targeted preliminary investigation without establishing monetary savings or externally validated decision accuracy.</description>
+    </item>
+    <item>
       <title>ShadowNet: Streaming Differentially Private Temporal Network Generation</title>
       <link>http://arxiv.org/abs/2612.24356v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.24356v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2011.02412</guid>
       <pubDate>Wed, 04 Nov 2020 00:00:00 -0000</pubDate>
       <description>Digital identity seems like a prerequisite for digital democracy: how can we ensure "one person, one vote" online without identifying voters? But digital identity solutions - ID checking, biometrics, self-sovereign identity, and trust networks - all present flaws, leaving users vulnerable to exclusion, identity loss or theft, and coercion. These flaws may be insurmountable because digital identity is a cart pulling the horse. We cannot achieve digital identity secure enough for the weight of digital democracy, until we build it on a solid foundation of "digital personhood." While identity is about distinguishing one person from another through attributes or affiliations, personhood is about giving all real people inalienable digital participation rights independent of identity, including protection against erosion of their democratic rights through identity loss, theft, coercion, or fakery. We explore and analyze alternative approaches to "proof of personhood" that may provide this missing foundation. Pseudonym parties marry the transparency of periodic physical-world events with the power of digital tokens between events. These tokens represent limited-term but renewable claims usable for purposes such as online voting or liquid democracy, sampled juries or deliberative polls, abuse-resistant social communication, or minting universal basic income in a permissionless cryptocurrency. Enhancing pseudonym parties to provide participants a moment of enforced physical security and privacy can address coercion and vote-buying risks that plague today's E-voting systems. We also examine other proposed approaches to proof of personhood, some of which offer conveniences such as all-online participation. These alternatives currently fall short of satisfying all the key digital personhood goals, unfortunately, but offer valuable insights into the challenges we face.</description>
-    </item>
-    <item>
-      <title>Centrality Measures: A Tool to Identify Key Actors in Social Networks</title>
-      <link>https://arxiv.org/abs/2011.01627</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2011.01627</guid>
-      <pubDate>Tue, 03 Nov 2020 00:00:00 -0000</pubDate>
-      <description>Experts from several disciplines have been widely using centrality measures for analyzing large as well as complex networks. These measures rank nodes/edges in networks by quantifying a notion of the importance of nodes/edges. Ranking aids in identifying important and crucial actors in networks. In this chapter, we summarize some of the centrality measures that are extensively applied for mining social network data. We also discuss various directions of research related to these measures.</description>
-    </item>
-    <item>
-      <title>Large-scale, Language-agnostic Discourse Classification of Tweets During COVID-19</title>
-      <link>https://arxiv.org/abs/2008.00461</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2008.00461</guid>
-      <pubDate>Sat, 31 Oct 2020 00:00:00 -0000</pubDate>
-      <description>Quantifying the characteristics of public attention is an essential prerequisite for appropriate crisis management during severe events such as pandemics. For this purpose, we propose language-agnostic tweet representations to perform large-scale Twitter discourse classification with machine learning. Our analysis on more than 26 million COVID-19 tweets shows that large-scale surveillance of public discourse is feasible with computationally lightweight classifiers by out-of-the-box utilization of these representations.</description>
     </item>
   </channel>
 </rss>
