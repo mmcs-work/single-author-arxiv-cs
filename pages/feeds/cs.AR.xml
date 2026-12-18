@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>A Transaction-Identity Framework for Deterministic Timeout Root-Cause Isolation in Subsystem and SoC Verification</title>
+      <link>http://arxiv.org/abs/2612.27919v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.27919v1</guid>
+      <pubDate>Thu, 17 Dec 2026 05:10:22 +0000</pubDate>
+      <description>Simulation timeouts are a recurring class of regression failure in modern SoC verification, yet existing tools offer no mechanism to classify their root cause: every timeout manifests as a silent termination with identical symptom, masking fundamentally different underlying failure classes. We present a progress-based timeout debug framework that reframes simulation timeouts as forward-progress violations: observable, classifiable, and diagnosable at first occurrence without simulation restart. The framework introduces a lightweight unique-identifier (UID) mechanism assigned exclusively at the scenario layer, three protocol-agnostic progress monitors, and a subsystem telemetry agent that correlates per-channel RTL state with transaction identity to produce three-layer diagnostic reports spanning sequence, RTL, and bus layers. We validate the framework across three AMBA protocol DUTs (AHB-Lite DMA, AXI-Lite DMA, AHB2APB bridge) covering nine injected fault scenarios in three distinct failure classes. The framework detects all nine faults at first occurrence with zero re-runs, identifies failures invisible to conventional scoreboards, and ports across protocols with a shared monitor core requiring zero modification. The approach generalises to any transaction-oriented block (DMA engines, bridges, interconnects, and coherency agents) where a request-to-completion lifecycle can be instrumented.</description>
+    </item>
+    <item>
+      <title>Credit-Based vs. Windowed Bulk-Commit Flow Control: A Hardware Microarchitecture and Buffer-Sizing Guide</title>
+      <link>http://arxiv.org/abs/2612.27735v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.27735v1</guid>
+      <pubDate>Thu, 17 Dec 2026 01:29:42 +0000</pubDate>
+      <description>Digital design and Design Verification (DV) engineers routinely build high-throughput on-chip links using two established bounded-buffer flow-control protocols: traditional Credit-Based Flow Control (CBFC) and Windowed Bulk-Commit Flow Control (implemented over random-offset circular receiver SRAMs). Although both protocols prevent buffer overflow across retimed producer-consumer interfaces, textbooks and interview guides almost always teach CBFC in isolation and rarely compare it directly against Windowed Bulk-Commit Flow Control. Written for students, interns, new college graduates, interview-prep readers, and practicing RTL/DV engineers, this guide walks through both established protocols from first principles -- using cycle-by-cycle timing traces, concrete pointer walkthroughs, a "four locked buckets" buffer-sizing model, an architectural comparison matrix, and wrap-safe SystemVerilog Assertions (SVA).</description>
+    </item>
+    <item>
       <title>LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise Floors</title>
       <link>http://arxiv.org/abs/2612.23670v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.23670v1</guid>

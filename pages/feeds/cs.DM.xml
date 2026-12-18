@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>The Weisfeiler--Leman dimension of strongly regular graphs</title>
+      <link>http://arxiv.org/abs/2612.29404v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.29404v1</guid>
+      <pubDate>Thu, 17 Dec 2026 18:54:04 +0000</pubDate>
+      <description>We show that the Weisfeiler--Leman dimension of strongly regular graphs of order $n$ is $Θ(\log n)$. Every strongly regular graph of order $n$ is identified by the $O(\log n)$-dimensional Weisfeiler--Leman algorithm, and for infinitely many $n$ there are non-isomorphic strongly regular graphs of order $n$ that the $k$-dimensional algorithm cannot distinguish for some $k=Ω(\log n)$. For the upper bound we prove that every primitive strongly regular graph, apart from the triangular graphs, the square lattice graphs and their complements, has a set of $O(\log n)$ vertices whose individualisation, followed by colour refinement, produces a discrete colouring. In particular, these graphs have bases of logarithmic size and automorphism groups of order $n^{O(\log n)}$, as conjectured by Babai. The lower bound is attained by the Latin square graphs of two groups of nilpotency class two that are separated by a trace identity. Symmetric dimension expanders over $\mathbb F_2$ allow Duplicator to maintain a local group isomorphism throughout the bijective pebble game.</description>
+    </item>
+    <item>
+      <title>A three-comparator step for selection networks and the optimality of the median networks on 10, 11 and 12 inputs</title>
+      <link>http://arxiv.org/abs/2612.27521v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.27521v1</guid>
+      <pubDate>Wed, 16 Dec 2026 20:51:52 +0000</pubDate>
+      <description>A selection network moves the $t$ largest of $n$ inputs to $t$ fixed lines using compare-exchange elements only. We prove that in every such network with $4 \le t \le n-4$ some input meets at least three comparators either when it is the smallest or when it is the largest of all inputs. The least size $U_t(n)$ of a selection network therefore satisfies $U_t(n) \ge \min\{U_t(n-1), U_{t-1}(n-1)\} + 3$, one more than the step known so far. The argument is short, needs no computer, and extends to networks that select on two sides at once, which includes median networks. For these we prove a stronger form, new in this paper: if the network selects the $t_1$ largest and the $t_2$ largest, it is enough that $t_1 \le n-4$ and $t_2 \ge 4$. The proof has been checked formally in Lean 4. Three kinds of consequences follow. First, the smallest known median networks for 10, 11 and 12 inputs, with 22, 25 and 29 comparators, are optimal; optimality was known up to 9 inputs, and an independent proof for 11 inputs was made public three weeks before this work. Second, $U_5(10)=20$, $U_5(11)=23$, $U_5(12)=U_6(12)=26$ and $U_5(13)=29$, so the halvers on 10 and 12 inputs with 20 and 26 comparators are optimal, and $U_t(n) \ge 3n-11$ for all $t \ge 4$ and $n \ge 2t$. Third, we give the exact sizes of all networks that select on two sides for up to 10 inputs, and $U_4(13)=29$, $U_4(14)=32$. Every computer search behind the base cases was run twice, with two programs or in two orientations, and the path-limited searches can write certificates that a separate program containing no search verifies.</description>
+    </item>
+    <item>
       <title>A combinatorial proof of Gowers's $\mathrm{FIN}_k$ theorem</title>
       <link>http://arxiv.org/abs/2612.25362v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.25362v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2310.14252</guid>
       <pubDate>Fri, 24 Nov 2023 00:00:00 -0000</pubDate>
       <description>We prove a recent conjecture of Sean A. Irvine about a nonlinear recurrence, using mechanized guessing and verification. The theorem-prover Walnut plays a large role in the proof.</description>
-    </item>
-    <item>
-      <title>Closeness of Some Graph Operations</title>
-      <link>https://arxiv.org/abs/2308.14491</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2308.14491</guid>
-      <pubDate>Tue, 21 Nov 2023 00:00:00 -0000</pubDate>
-      <description>Closeness is an important measure of network centrality. In this article we will calculate the closeness of graphs, created by using operations on graphs. We will prove a formula for the closeness of shadow graphs. We will calculate the closeness of line graphs of some wellknown graphs (like path, star, cycle, and complete graphs) and the closeness of line graphs of two of these graphs, connected by a bridge (like lollipop, tadpole, broom, and bistar graphs).</description>
-    </item>
-    <item>
-      <title>Packing mixed hyperarborescences</title>
-      <link>https://arxiv.org/abs/2309.14513</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.14513</guid>
-      <pubDate>Sat, 18 Nov 2023 00:00:00 -0000</pubDate>
-      <description>The aim of this paper is twofold. We first provide a new orientation theorem which gives a natural and simple proof of a result of Gao, Yang \cite{GY} on matroid-reachability-based packing of mixed arborescences in mixed graphs by reducing it to the corresponding theorem of Cs. Király \cite{cskir} on directed graphs. Moreover, we extend another result of Gao, Yang \cite{GY2} by providing a new theorem on mixed hypergraphs having a packing of mixed hyperarborescences such that their number is at least $\ell$ and at most $\ell'$, each vertex belongs to exactly $k$ of them, and each vertex $v$ is the root of least $f(v)$ and at most $g(v)$ of them.</description>
     </item>
   </channel>
 </rss>

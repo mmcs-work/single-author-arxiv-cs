@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words</title>
+      <link>http://arxiv.org/abs/2612.29266v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.29266v1</guid>
+      <pubDate>Thu, 17 Dec 2026 17:57:28 +0000</pubDate>
+      <description>In the balanced setting, every non-periodic binary-balanced sequence satisfies $ρ^{\mathrm{ab}}(2m+1)=2$ and $ρ^{\mathrm{ab}}(2m)=3$, while base-$3$ binary sequences of constant aligned block sum~$2$ have $3$-automatic abelian complexity in $\{1, 2, 3\}$. For the arithmetic-progression balanced family $\mathcal{M}_2^{(m)}$ ($m \geq 2$), we express $ρ^{\mathrm{ab}}$ via a carry-transducer difference set: this establishes $m$-automaticity for all $m$, yields closed-form values under full residue coverage, and classifies the three-level values $\{113, 121, 129\}$ at $m = 8$ along single-digit multiples $q = c \cdot 8^e$. Once balance is dropped, modulo-$2$ reductions of meta-regular Stern sequences exhibit unbounded $2$-regular abelian complexities of logarithmic or Fibonacci growth, while a $9$-state non-balanced base-$4$ rule displays exponential empirical $2$-kernel growth. We also generalize $\mathcal{M}_2^{(m)}$ to arbitrary Lucas companion matrices and steps~$d$ via $m$-adic ruler words, and obtain closed-form factor complexities without \texttt{Walnut} for Campbell and Cloitre's remaining base-$4$ specializations $a_{24}, a_{25}, a_{16}, a_{21}$.</description>
+    </item>
+    <item>
+      <title>4-VASS Reachability and Beyond</title>
+      <link>http://arxiv.org/abs/2612.28913v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.28913v1</guid>
+      <pubDate>Thu, 17 Dec 2026 15:25:06 +0000</pubDate>
+      <description>The reachability problem for vector addition systems with states (VASS) asks whether a run connects two given configurations. For binary-encoded 4-VASS, some reachable pairs of configurations can be connected only by runs of doubly exponential length. We prove a matching upper bound: every positive instance has a witnessing run of length at most doubly exponential in the input size. Consequently, reachability for 4-VASS is in EXPSPACE. New separation results for fixed dimension VASS reachability problems have emerged very recently. For every fixed even dimension $d\ge 6$, the OpenVASS/Reachability-in-Fixed-Dimensions project provides a Lean 4 proof that reachability for d-VASS is $\mathsf{F}_{d/2}$-complete, giving a machine-checked complexity classification across an infinite family of fixed dimensions. In dimension five, the OpenVASS/Reachability-Upper-bound-for-5-vass reports a 5-EXPSPACE upper bound for reachability.</description>
+    </item>
+    <item>
       <title>Positivity Is Undecidable for Polynomial Maps</title>
       <link>http://arxiv.org/abs/2612.22225v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.22225v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1611.10276</guid>
       <pubDate>Wed, 30 Nov 2016 00:00:00 -0000</pubDate>
       <description>In this paper we consider the class of lambda-nondeterministic linear automata as a model of the class of linear languages. As usual in other automata models, lambda-moves do not increase the acceptance power. The main contribution of this paper is to introduce the deterministic linear automata and even linear automata, i.e. the natural restriction of nondeterministic linear automata for the deterministic and even linear language classes, respectively. In particular, there are different, but not equivalents, proposals for the class of "deterministic" linear languages. We proved here that the class of languages accepted by the deterministic linear automata are not contained in any of the these classes and in fact they properly contain these classes. Another, contribution is the generation of an infinite hierarchy of formal languages, going from the class of languages accepted by deterministic linear automata and achieved, in the limit, the class of linear languages.</description>
-    </item>
-    <item>
-      <title>A Chomsky-Schützenberger representation for weighted multiple context-free languages</title>
-      <link>https://arxiv.org/abs/1606.03982</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1606.03982</guid>
-      <pubDate>Mon, 28 Nov 2016 00:00:00 -0000</pubDate>
-      <description>We prove a Chomsky-Schützenberger representation theorem for multiple context-free languages weighted over complete commutative strong bimonoids.</description>
-    </item>
-    <item>
-      <title>On the algebraicity of generalized power series</title>
-      <link>https://arxiv.org/abs/1508.01836</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1508.01836</guid>
-      <pubDate>Thu, 24 Nov 2016 00:00:00 -0000</pubDate>
-      <description>Let K be an algebraically closed field of characteristic p. We exhibit a counterexample against a theorem asserted in one of our earlier papers, which claims to characterize the integral closure of K((t)) within the field of Hahn-Mal'cev-Neumann generalized power series. We then give a corrected characterization, generalizing our earlier description in terms of finite automata in the case where K is the algebraic closure of a finite field. We also characterize the integral closure of K(t), thus generalizing a well-known theorem of Christol and suggesting a possible framework for computing in this integral closure. We recover various corollaries on the structure of algebraic generalized power series; one of these is an extension of Derksen's theorem on the zero sets of linear recurrent sequences in characteristic $p$.</description>
     </item>
   </channel>
 </rss>

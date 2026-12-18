@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Modelling Templates: an open, object-oriented modelling language for engineers and agents</title>
+      <link>http://arxiv.org/abs/2612.29043v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.29043v1</guid>
+      <pubDate>Thu, 17 Dec 2026 16:14:40 +0000</pubDate>
+      <description>Product development rests on model descriptions owned by proprietary files and reachable only through vendor interfaces. Knowledge-based engineering, design optimisation and product lifecycle management have built considerable automation on these descriptions, but every integration remains an adapter to a model it cannot fully read. Agent harnesses, in which language models carry out engineering tasks through tools, are likely to become the next integration layer, and on closed models they only add adapters. This paper argues that the model description must change and introduces Modelling Templates (.mt), an open, object-oriented modelling language for engineering models with declarative classes, inheritance and replaceable components, typed ports with units, class libraries and synchronised views of one textual source. User-defined classes receive the same guarantees as library classes, connections are explicit and typed, the structure of a model can be analysed without execution, and changes are structured operations verified before review. In LOOM (Lab for Object-Oriented Modeling), the environment implementing .mt, a declared class becomes part of a knowledge graph and available to agents through the harness's contract tools, without curation or automation scripts. Instead of following a procedure written for one task, an agent plans a route through this graph for each request, and LOOM verifies every proposal before an engineer reviews it. The language is applied first to exact geometry and demonstrated in four cases from aerospace, automotive production, robotics and architecture, whose case models were written with general-purpose coding agents. Controlled comparisons and multidisciplinary use are left to subsequent papers.</description>
+    </item>
+    <item>
+      <title>Efficient Simulation and Monitoring of Boolean Networks with Weighted Asynchrony</title>
+      <link>http://arxiv.org/abs/2612.28520v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.28520v1</guid>
+      <pubDate>Thu, 17 Dec 2026 12:18:53 +0000</pubDate>
+      <description>Simulations of Boolean networks often assume a fully asynchronous update mode, where a single unstable variable is selected uniformly at random and then updated at each step of the trajectory. We propose a taxonomy of weighted mixed asynchronous semantics where multiple updates are possible, and the probability of each variable update is proportional to a fixed weight. Our taxonomy allows for both eager semantics, where at least one variable changes value after every transition, and lazy semantics, which allow for transitions with no change. We prove that instantiations of eager mixed semantics can exactly replicate the synchronous update mode and approximate fully asynchronous trajectories; similarly, lazy mixed semantics approximate continuous-time dynamics that may be obtained through kinetic Monte Carlo methods. Then, we propose efficient algorithms for these semantics, which sample from the (exponentially large) successor set with a single random draw, avoiding full enumeration. We experimentally find these algorithms consistently faster than existing discrete-time tools, with speedups approaching or exceeding an order of magnitude on larger networks. Lastly, we present a symbolic technique to determine, when possible, whether all infinite-length trajectories rooted in an arbitrary network state will visit a subspace of interest infinitely often. We call this technique monitoring, borrowing from a similar concept in runtime verification. The subspace of interest need not be a trap space or attractor, and our technique supports both fully asynchronous and mixed update modes, under either eager or lazy semantics.</description>
+    </item>
+    <item>
+      <title>Invariant Neural Closures for Fiber Orientation: Tensor Structure, Realizability, and Admissible Reconstruction</title>
+      <link>http://arxiv.org/abs/2612.27655v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.27655v1</guid>
+      <pubDate>Wed, 16 Dec 2026 23:43:15 +0000</pubDate>
+      <description>A neural closure can preserve tensor symmetry, contraction and rotational covariance while predicting moments that no fiber orientation distribution can realize. We analyze an invariant neural closure developed for short-fiber suspensions. It maps two invariants of the second moment to three coefficients of a fourth-order tensor basis. For any network weights, unscaled sigmoid outputs in this representation limit the aligned axial fourth moment to at most $143/175$ and force a negative transverse fourth moment. For a fixed axis of transverse isotropy, the realizable axial fourth moments $k$ at axial second moment $s$ form the interval $s^2\leq k\leq s$. Clipping to this interval gives the closest admissible tensor in Frobenius norm. On a grid of 81 axisymmetric Bingham distributions, the coefficient range alone excludes realizability in 59 cases. The frozen network fails in 65 cases. Projection eliminates these failures and reduces the mean relative Frobenius error from 0.2943 to 0.0390. A projected linear closure achieves 0.0357. Both projections select the same lower bound in 63 cases. These static tests isolate the effect of the physical constraint. A separate analytical calculation shows how the constraint controls the direction of evolution at the boundaries of the axisymmetric state space.</description>
+    </item>
+    <item>
       <title>Quantitative Analysis of ESG Micro-Investment Strategies Using Monte Carlo Simulation</title>
       <link>http://arxiv.org/abs/2612.25560v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.25560v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1003.4657</guid>
       <pubDate>Wed, 24 Mar 2010 00:00:00 -0000</pubDate>
       <description>The detailed mathematical model of heat and mass transfer of steel ingot of curvilinear continuous casting machine is proposed. The process of heat and mass transfer is described by nonlinear partial differential equations of parabolic type. Position of phase boundary is determined by Stefan conditions. The temperature of cooling water in mould channel is described by a special balance equation. Boundary conditions of secondary cooling zone include radiant and convective components of heat exchange and account for the complex mechanism of heat-conducting due to airmist cooling using compressed air and water. Convective heat-transfer coefficient of secondary cooling zone is unknown and considered as distributed parameter. To solve this problem the algorithm of initial adjustment of parameter and the algorithm of operative adjustment are developed.</description>
-    </item>
-    <item>
-      <title>Gene Expression Data Knowledge Discovery using Global and Local Clustering</title>
-      <link>https://arxiv.org/abs/1003.4079</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1003.4079</guid>
-      <pubDate>Mon, 22 Mar 2010 00:00:00 -0000</pubDate>
-      <description>To understand complex biological systems, the research community has produced huge corpus of gene expression data. A large number of clustering approaches have been proposed for the analysis of gene expression data. However, extracting important biological knowledge is still harder. To address this task, clustering techniques are used. In this paper, hybrid Hierarchical k-Means algorithm is used for clustering and biclustering gene expression data is used. To discover both local and global clustering structure biclustering and clustering algorithms are utilized. A validation technique, Figure of Merit is used to determine the quality of clustering results. Appropriate knowledge is mined from the clusters by embedding a BLAST similarity search program into the clustering and biclustering process. To discover both local and global clustering structure biclustering and clustering algorithms are utilized. To determine the quality of clustering results, a validation technique, Figure of Merit is used. Appropriate knowledge is mined from the clusters by embedding a BLAST similarity search program into the clustering and biclustering process.</description>
-    </item>
-    <item>
-      <title>Biology-Derived Algorithms in Engineering Optimization</title>
-      <link>https://arxiv.org/abs/1003.1888</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1003.1888</guid>
-      <pubDate>Tue, 09 Mar 2010 00:00:00 -0000</pubDate>
-      <description>Biology-derived algorithms are an important part of computational sciences, which are essential to many scientific disciplines and engineering applications. Many computational methods are derived from or based on the analogy to natural evolution and biological activities, and these biologically inspired computations include genetic algorithms, neural networks, cellular automata, and other algorithms.</description>
-    </item>
-    <item>
-      <title>Flux Analysis in Process Models via Causality</title>
-      <link>https://arxiv.org/abs/1002.4061</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1002.4061</guid>
-      <pubDate>Mon, 22 Feb 2010 00:00:00 -0000</pubDate>
-      <description>We present an approach for flux analysis in process algebra models of biological systems. We perceive flux as the flow of resources in stochastic simulations. We resort to an established correspondence between event structures, a broadly recognised model of concurrency, and state transitions of process models, seen as Petri nets. We show that we can this way extract the causal resource dependencies in simulations between individual state transitions as partial orders of events. We propose transformations on the partial orders that provide means for further analysis, and introduce a software tool, which implements these ideas. By means of an example of a published model of the Rho GTP-binding proteins, we argue that this approach can provide the substitute for flux analysis techniques on ordinary differential equation models within the stochastic setting of process algebras.</description>
     </item>
   </channel>
 </rss>

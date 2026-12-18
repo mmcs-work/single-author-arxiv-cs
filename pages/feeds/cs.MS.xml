@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>A Multi-GPU Study of 2D Operator Dynamics: Timing, Autocorrelation, and Pauli Weight</title>
+      <link>http://arxiv.org/abs/2612.27778v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.27778v1</guid>
+      <pubDate>Thu, 17 Dec 2026 02:30:20 +0000</pubDate>
+      <description>Simulating the dynamics of an operator on a two-dimensional lattice is a compromise among memory, speed, and the accuracy of the observables we want to compute and, eventually, measure in practice. We use tensor networks and our own GPU-native implementation to investigate three things: the performance available from the several GPUs of a single node, the role of the precision of the linear-algebra routines, and the numerical quirks and pitfalls that appear as the lattice grows toward the scale of today's largest quantum processors, about a thousand qubits. A mixed-precision SVD and QR make a step about 5x faster on one card and closer to double precision; two and three cards add about 1.7x and 2.5x. We follow lattices of up to 21x21 sites for tens of Trotter steps (epsilon=0.1), and 1024 qubits for a short perturbed-coupling scan. Where the estimate of the Pauli weight fails, the simulation shows it from the inside: the weight map jumps in one step while the autocorrelation stays smooth. Exact contractions on strips of two to five rows show that the exact weight of the stored state has no jump, and we trace ours to two causes: a shortcut of the estimate, which keeps only the diagonal terms of the sum and whose exact value goes wrong on a lattice with loops, and our restart of a few messages, which moved the belief propagation onto it. With the messages kept the jump is gone. What remains is a quiet difference between the belief propagation with vector messages and the one with matrix messages, which we measure and leave open.</description>
+    </item>
+    <item>
       <title>Arbitrary-precision elementary functions in FLINT 3.7</title>
       <link>http://arxiv.org/abs/2612.26963v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.26963v1</guid>

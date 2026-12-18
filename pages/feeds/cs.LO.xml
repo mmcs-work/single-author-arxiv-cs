@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Efficient Simulation and Monitoring of Boolean Networks with Weighted Asynchrony</title>
+      <link>http://arxiv.org/abs/2612.28520v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.28520v1</guid>
+      <pubDate>Thu, 17 Dec 2026 12:18:53 +0000</pubDate>
+      <description>Simulations of Boolean networks often assume a fully asynchronous update mode, where a single unstable variable is selected uniformly at random and then updated at each step of the trajectory. We propose a taxonomy of weighted mixed asynchronous semantics where multiple updates are possible, and the probability of each variable update is proportional to a fixed weight. Our taxonomy allows for both eager semantics, where at least one variable changes value after every transition, and lazy semantics, which allow for transitions with no change. We prove that instantiations of eager mixed semantics can exactly replicate the synchronous update mode and approximate fully asynchronous trajectories; similarly, lazy mixed semantics approximate continuous-time dynamics that may be obtained through kinetic Monte Carlo methods. Then, we propose efficient algorithms for these semantics, which sample from the (exponentially large) successor set with a single random draw, avoiding full enumeration. We experimentally find these algorithms consistently faster than existing discrete-time tools, with speedups approaching or exceeding an order of magnitude on larger networks. Lastly, we present a symbolic technique to determine, when possible, whether all infinite-length trajectories rooted in an arbitrary network state will visit a subspace of interest infinitely often. We call this technique monitoring, borrowing from a similar concept in runtime verification. The subspace of interest need not be a trap space or attractor, and our technique supports both fully asynchronous and mixed update modes, under either eager or lazy semantics.</description>
+    </item>
+    <item>
       <title>Specifying and Verifying Properties of Numerical Schemes</title>
       <link>http://arxiv.org/abs/2612.27144v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.27144v1</guid>
@@ -24,6 +31,13 @@
       <guid isPermaLink="true">http://arxiv.org/abs/2612.26449v1</guid>
       <pubDate>Wed, 16 Dec 2026 12:12:19 +0000</pubDate>
       <description>We give an unconditional, machine-checked proof in Lean 4 resolving the Brocard-Ramanujan problem (Erdős problem #398): for $n\in\mathbb{N}$, the integer $n!+1$ is a square if and only if $n\in\{4,5,7\}$. For any solution $n!+1=m^2$ with $n\ge 15$ and $m&gt;0$, the proof applies a recently formalized degree-six cyclic spectral height inequality twice, in opposite orientations, to the consecutive coprime factors $(m-1)/2$ and $(m+1)/2$ of $n!/4$. Summing both orientations removes any dependence on how prime powers distribute between the two factors and, without factoring $m$, forces $n&lt;10^6$ via elementary primorial and binomial bounds. A modular certificate checked inside the Lean kernel excludes every integer $n$ with $8\le n&lt;10^6$. The complete classification depends only on Lean's three standard axioms, with no additional hypotheses.</description>
+    </item>
+    <item>
+      <title>Algorithmic Stability of LTL Safety Specification Mining for LLM Agent Runtime Monitors</title>
+      <link>http://arxiv.org/abs/2612.27492v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.27492v1</guid>
+      <pubDate>Tue, 15 Dec 2026 17:57:59 +0000</pubDate>
+      <description>Passive mining of Linear Temporal Logic (LTL) invariants from benign agent trajectories is the prevailing paradigm for constructing runtime safety monitors in LLM agent systems. This paradigm is known to leave large fractions of injection attacks undetected, but the cause of this coverage gap has not been formally characterized: is it algorithmic instability (the mined specification changes with small perturbations to training data) or distributional shift (attacks use tool patterns structurally absent from the benign training distribution)? We adapt the algorithmic stability framework of Bousquet and Elisseeff (2002) to LTL specification mining over finite template families. We prove that unanimous LTL mining is beta-stable with beta &lt;= K_b/K, where K is the template cardinality and K_b is the number of templates with positive benign firing probability, and that E[beta] decays exponentially with training size n. This is a distance between selected rule sets, not a loss-based uniform stability, and yields no generalization bound. Empirically on 147 AgentDojo benign trajectories and K = 8 templates, leave-one-out beta reaches 0 at n = 147, and coverage varies by only 0.003 across a 10x increase in training size. Our main empirical result is a decomposition of the coverage gap. Because every template in our family requires at least two tool calls to fire, and 59.3% of the injection attacks are shorter than that, no family of this form can exceed 40.7% injection coverage: the dominant term is a limit of the specification language, not of the mining algorithm or the benign data. Against that ceiling, unanimous mining reaches 27.3% and Consensus Mining (CMine) 45.5% on the form-reachable subset. Our template family was derived from the attacks it is evaluated on; under a held-out protocol the re-derived families detect no injections, so in-sample figures are upper bounds.</description>
     </item>
     <item>
       <title>Undecidability of bag query containment and unconditional linear information inequalities</title>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2508.00014</guid>
       <pubDate>Thu, 24 Jul 2025 00:00:00 -0000</pubDate>
       <description>The Value Problem for weighted timed games (wtgs) consists in determining, given a two-player weighted timed game with a reachability objective and a rational threshold, whether or not the value of the game exceeds the threshold. When restrained to wtgs with non-negative weight, this problem is known to be undecidable for weighted timed games with three or more clocks, and decidable for one-clock wtgs. The Value Problem for two-clock non-negative wtgs, which remained stubbornly open for a decade, was recently shown to be undecidable. In this article, we show that the Value Problem is decidable when considering two-clock almost non-Zeno wtgs.</description>
-    </item>
-    <item>
-      <title>On the generalized coloring numbers</title>
-      <link>https://arxiv.org/abs/2501.08698</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2501.08698</guid>
-      <pubDate>Thu, 24 Jul 2025 00:00:00 -0000</pubDate>
-      <description>The \emph{coloring number} $\mathrm{col}(G)$ of a graph $G$, which is equal to the \emph{degeneracy} of $G$ plus one, provides a very useful measure for the uniform sparsity of $G$. The coloring number is generalized by three series of measures, the \emph{generalized coloring numbers}. These are the \emph{$r$-admissibility} $\mathrm{adm}_r(G)$, the \emph{strong $r$-coloring number} $\mathrm{col}_r(G)$ and the \emph{weak $r$-coloring number} $\mathrm{wcol}_r(G)$, where $r$ is an integer parameter. The generalized coloring numbers measure the edge density of bounded-depth minors and thereby provide an even more uniform measure of sparsity of graphs. They have found many applications in graph theory and in particular play a key role in the theory of bounded expansion and nowhere dense graph classes introduced by Nešetřil and Ossona de Mendez. We overview combinatorial and algorithmic applications of the generalized coloring numbers, emphasizing new developments in this area. We also present a simple proof for the existence of uniform orders and improve known bounds, e.g., for the weak coloring numbers on graphs with excluded topological minors.</description>
-    </item>
-    <item>
-      <title>Learning Concepts Definable in First-Order Logic with Counting</title>
-      <link>https://arxiv.org/abs/1909.03820</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1909.03820</guid>
-      <pubDate>Thu, 24 Jul 2025 00:00:00 -0000</pubDate>
-      <description>We study Boolean classification problems over relational background structures in the logical framework introduced by Grohe and Turán (TOCS 2004). It is known (Grohe and Ritzert, LICS 2017) that classifiers definable in first-order logic over structures of polylogarithmic degree can be learned in sublinear time, where the degree of the structure and the running time are measured in terms of the size of the structure. We generalise the results to the first-order logic with counting FOCN, which was introduced by Kuske and Schweikardt (LICS 2017) as an expressive logic generalising various other counting logics. Specifically, we prove that classifiers definable in FOCN over classes of structures of polylogarithmic degree can be consistently learned in sublinear time. This can be seen as a first step towards extending the learning framework to include numerical aspects of machine learning. We extend the result to agnostic probably approximately correct (PAC) learning for classes of structures of degree at most $(\log \log n)^c$ for some constant $c$. Moreover, we show that bounding the degree is crucial to obtain sublinear-time learning algorithms. That is, we prove that, for structures of unbounded degree, learning is not possible in sublinear time, even for classifiers definable in plain first-order logic.</description>
     </item>
   </channel>
 </rss>

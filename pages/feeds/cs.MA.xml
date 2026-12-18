@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt</title>
+      <link>http://arxiv.org/abs/2612.29398v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.29398v1</guid>
+      <pubDate>Thu, 17 Dec 2026 18:52:19 +0000</pubDate>
+      <description>A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard. We model a team as two partners who each adapt to the other through a mental model of the other. We build on a decomposition of game dynamics from the study of learning in multi-agent systems. Our key insight is that the team's joint update splits into a pull toward equilibrium and a curl, a rotation that appears when the two mental models disagree, even when both partners share the goal. Misaligned goals also create curl when the partners' models of the task let their actions interact. When the disagreement is large enough, the curl turns the team around its equilibrium on every round, and with large enough steps the team spirals outward. We show that settling, model repair, and continued responsiveness are distinct properties of a team. We derive a correction that the robot alone applies, which lets the team settle at larger step sizes under stated conditions without changing either partner's model. We also construct two teams whose object settles at the same final position, one in which both partners keep adapting and one in which the human holds a fixed push. These results motivate evaluating how a team adapted alongside its task performance. We propose a model-dependent teaming index and call for experiments that test whether the model describes how people and agents adapt. Connections to over-reliance, sycophancy, and algorithm aversion, the tendency to abandon an algorithm after seeing the algorithm err, remain hypotheses rather than explanations of prior findings.</description>
+    </item>
+    <item>
+      <title>Religion-like dynamics can emerge in toy models of AI agent collectives</title>
+      <link>http://arxiv.org/abs/2612.28195v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.28195v1</guid>
+      <pubDate>Thu, 17 Dec 2026 08:47:51 +0000</pubDate>
+      <description>Religion has shaped how humans organize, value, fight, self-regulate, and govern. Might some features of religion emerge in collectives of AI agents? We look to the behavioral and social sciences of religion and decision-making to motivate three illustrative models of AI agents on a shared platform. These rule-based models show how simple information asymmetries and agent team selection rules can produce beliefs (subjective probabilities) and behaviors that are analogous to common beliefs and behaviors in religion. In the first, selective disclosure of random outages on a shared incident board boosts the belief of a substantial minority that an unseen supervisor punishes free-riding, and the belief becomes self-protecting. In the second, a rule about how agent teams are deployed makes an individually costly agent habit spread across generations of agents. In the third model, selective records can lead a newcomer to spare believers and steal from nonbelievers because it infers a greater risk of punishment for stealing from believers. Given these examples of candidate mechanisms, we sketch what it would look like to study AI agent religion-like behavior as a complex systems research agenda that can draw hypotheses from the behavioral and social sciences of religion without assuming human cognition and behavior in AI agents.</description>
+    </item>
+    <item>
       <title>Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents</title>
       <link>http://arxiv.org/abs/2612.26947v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.26947v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2004.06004</guid>
       <pubDate>Thu, 27 Aug 2020 00:00:00 -0000</pubDate>
       <description>Load aggregators are independent private entities whose goal is to optimize energy consumption flexibilities offered by multiple residential consumers. Although aggregators optimize their decisions in a decentralized way, they are indirectly linked together if their respective consumers belong to the same distribution grid. This is an important issue for a distribution system operator (DSO), in charge of the reliability of the distribution network, it has to ensure that decentralized decisions taken do not violate the grid constraints and do not increase the global system costs. From the information point of view,the network state and characteristics are confidential to the DSO, which makes a decentralized solution even more relevant. To address this issue, we propose a decentralized coordination mechanism between the DSO and multiple aggregators that computes the optimal demand response profiles while solving the optimal power flow problem. The procedure, based on distribution locational marginal prices (DLMP), preserves the decentralized structure of information and decisions, and lead to a feasible and optimal solution for both the aggregators and the DSO. The procedure is analyzed from a mechanism design perspective, and different decentralized methods that could be used to implement this procedure are presented.</description>
-    </item>
-    <item>
-      <title>Fast multipole networks</title>
-      <link>https://arxiv.org/abs/1904.04869</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1904.04869</guid>
-      <pubDate>Thu, 27 Aug 2020 00:00:00 -0000</pubDate>
-      <description>Two prerequisites for robotic multiagent systems are mobility and communication. Fast multipole networks (FMNs) enable both ends within a unified framework. FMNs can be organized very efficiently in a distributed way from local information and are ideally suited for motion planning using artificial potentials. We compare FMNs to conventional communication topologies, and find that FMNs offer competitive communication performance (including higher network efficiency per edge at marginal energy cost) in addition to advantages for mobility.</description>
-    </item>
-    <item>
-      <title>Evaluation of the cumulated impacts on the marine resource of a socio-ecological coral system: approach by agent-based modeling</title>
-      <link>https://arxiv.org/abs/2008.09521</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2008.09521</guid>
-      <pubDate>Fri, 21 Aug 2020 00:00:00 -0000</pubDate>
-      <description>In the context of climate change and significant changes in human activities around the world, coral reefs are subject to many disruptions. We develop here a tool to help decision-making in Moorea (French Polynesia), based on multi-agent modeling. We model the trophic interactions with a Lotka-Volterra model, and also the interactions between fishermen, trophic groups and tourist operators. The results are generated through global, temporal (time series), and spatial (GIS maps) outputs. The model produced here can be transposed to other ecological and economic situations, and other geographical areas, by modifying the parameters and changing the input map data.</description>
     </item>
   </channel>
 </rss>

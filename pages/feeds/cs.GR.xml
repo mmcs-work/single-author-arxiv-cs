@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>NePO: Matrix-Free Multilevel Preconditioning and Learned Optimization for Injective Surface Parameterization</title>
+      <link>http://arxiv.org/abs/2612.29053v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.29053v1</guid>
+      <pubDate>Thu, 17 Dec 2026 16:17:15 +0000</pubDate>
+      <description>Standard low-distortion surface parameterization solvers such as SLIM and Composite Majorization rely on CPU sparse direct factorizations, whose fill-in scales superlinearly with mesh resolution (O(N^1.5-N^2)). Matrix-free GPU alternatives---including diagonal Newton steps, L-BFGS, and 1-hop graph neural optimizers---execute in O(N) time per iteration, but converge slowly on curved surfaces because Tutte-collapsed triangles create severe local stiffness jumps (~10^16) while 1-hop stencils diffuse low-frequency error slowly across large mesh diameters. We study a matrix-free multilevel framework built around two complementary components: (1) a seam-triangle diagonal Galerkin BPX preconditioner, and (2) NePO (Neural Parameterization Optimizer), an unsupervised learned multigrid optimizer trained solely on small synthetic grids (14x14 to 38x38, &lt;= 2.7K faces). Under piecewise-constant cluster prolongation, translation invariance of finite-element gradients cancels every interior triangle, so the exact 2x2 block diagonal of P^T H_FEM P across all hierarchy levels reduces to O(F) scatter additions over seam triangles alone, reusing fine-level SVDs with zero sparse matrices and zero interior cluster shear. Paired with median-scale H^{-1/2} whitening, radial asinh compression, SO(2)-equivariant V-cycle blocks, per-vertex inversion truncation (Local-LIT), and directional boundary truncation (Planar-DAT), a 113.7K-parameter model trained in 823 s generalizes zero-shot across unseen real meshes, ARAP distortion, and foldover untangling. Project page and interactive demo: https://zlyfunction.github.io/nepo/ . Code: https://github.com/zlyfunction/nepo . Developed in collaboration with Google Gemini.</description>
+    </item>
+    <item>
       <title>Vibe-Anime: Making 2D Performances Programmable through a Unified Object Model and Synchronized Spatial Computation</title>
       <link>http://arxiv.org/abs/2612.26712v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.26712v1</guid>

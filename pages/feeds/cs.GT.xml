@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Sharp 1/n Convergence Rates in Prophet Inequalities</title>
+      <link>http://arxiv.org/abs/2612.28096v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.28096v1</guid>
+      <pubDate>Thu, 17 Dec 2026 07:32:25 +0000</pubDate>
+      <description>In single-choice prophet inequalities, a gambler observes $n$ independent nonnegative values with known distributions and irrevocably accepts at most one, competing against the expected maximum. Across fixed order, random order with visible identities ($\mathrm{ro}$, prophet secretary), order selection ($\mathrm{os}$), and i.i.d. ($\mathrm{iid}$), how fast do the worst-case competitive ratios $R_n^\bullet$ approach their limits? In fixed order, the classical $1/2$ ratio is tight for all $n\ge 2$. At the other end, the i.i.d. limit $Γ^\star=(1+α_\star)^{-1}\approx 0.74544$ ($\int_0^1(α_\star+x-x\log x)^{-1}\,dx=1$) comes from the Hill-Kertz recursion, and prior work proved that order selection shares $Γ^\star$ with a $Θ(1/n)$ gap for both. In random order, successive bounds narrow the unknown limit $ρ$ to $[0.7000149,0.7235)$, leaving open its convergence rate and the exact i.i.d. leading constant. We resolve both. Controlling the singular endpoint of the Hill-Kertz recursion yields $R_n^{\mathrm{iid}}-Γ^\star = C_{\mathrm{iid}}/n - (C_{\mathrm{iid}}/6)(\log n)/n^2 + O(n^{-2})$, where $C_{\mathrm{iid}}=(Γ^\star)^2/(2D_\star)\approx 0.2435486590$ and $D_\star=\int_0^1(α_\star+x-x\log x)^{-2}\,dx$. This gives the exact leading constant, a logarithmic second-order term, and $\limsup_n n(R_n^{\mathrm{os}}-Γ^\star)\le C_{\mathrm{iid}}$ for order selection. For random order, without knowing $ρ$, we prove $R_n^{\mathrm{ro}}-ρ=Θ(1/n)$ ($R_n^{\mathrm{ro}}\geρ$). The upper bound compresses large instances and controls continuation-value curvature; the lower bound pairs an observation of the remaining rare-item count near a threshold with a three-rate comparison. The existence and values of the leading constants for order selection and random order remain open.</description>
+    </item>
+    <item>
+      <title>On t-stable matchings for roommates. Part I: Existence and algorithmic complexity</title>
+      <link>http://arxiv.org/abs/2612.27472v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.27472v1</guid>
+      <pubDate>Wed, 16 Dec 2026 19:55:36 +0000</pubDate>
+      <description>We define and explore the notion of t-stability for the roommates problem. A matching is called t-stable if no unmatched pair would each gain at least t by switching from their partners. The case t=1 is the usual notion of stability, and study for t &gt; 1 is motivated by the classical fact that not all instances of roommates admit a stable matching. We first describe the results of an extensive literature search: this notion seems to have re-appeared, explicitly or implicitly, multiple times independently, and as yet without a consistent notation or terminology. We then formulate what we consider three natural questions and prove theorems which answer the first in full and the second in part. Results on the third, which involve probabilistic techniques, are deferred to a follow-up paper. Several AI-assisted documents have appeared in a short period at the end of November 2026 with similar results to those given here. Ours were produced independently at about the same time, also with AI assistance, but as far as we know this is the first presentation covering both existence and complexity issues, and completely written and verified by a human author.</description>
+    </item>
+    <item>
+      <title>Four ranks suffice for optimal additive distortion</title>
+      <link>http://arxiv.org/abs/2612.27412v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.27412v1</guid>
+      <pubDate>Wed, 16 Dec 2026 19:07:58 +0000</pubDate>
+      <description>The same ranking can reflect a slight preference or an overwhelming one. How much social welfare can be lost when voters report only rankings? Suppose each voter's nonnegative utilities sum to at most one. Kahng and Kehne bounded the optimal worst-case loss in mean utility between $5/18$ and $11/27$. We determine the sharp bound and give a polynomial-time voting rule that attains it using only each voter's first four ranks. Our rule extends their full-ranking algorithm, AddOpt. A single linear program computes a lottery with expected loss at most $0.2783015936\ldots$ for any number of voters and candidates. No randomized rule can guarantee a smaller uniform bound even with complete rankings. Every rule using only the first three ranks incurs loss at least $2/7$ on some election. Three-candidate elections approach the sharp bound arbitrarily closely. We characterize the ballot frequencies near equality. For any fixed numbers of voters and candidates, four ranks preserve the exact worst-case loss over profiles whenever there are at least 35 voters. OpenAI Codex developed the proofs and drafted the manuscript. Section 8 describes its role and the computational checks.</description>
+    </item>
+    <item>
       <title>Online Fair Division with Unreliable Predictions</title>
       <link>http://arxiv.org/abs/2612.26547v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.26547v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2105.10433</guid>
       <pubDate>Fri, 20 May 2022 00:00:00 -0000</pubDate>
       <description>Assortment optimization concerns the problem of selling items with fixed prices to a buyer who will purchase at most one. Typically, retailers select a subset of items, corresponding to an "assortment" of brands to carry, and make each selected item available for purchase at its brand-recommended price. Despite the tremendous importance in practice, the best method for selling these fixed-price items is not well understood, as retailers have begun experimenting with making certain items available only through a lottery. In this paper we analyze the maximum possible revenue that can be earned in this setting, given that the buyer's preference is private but drawn from a known distribution. In particular, we introduce a Bayesian mechanism design problem where the buyer has a random ranking over fixed-price items and an outside option, and the seller optimizes a (randomized) allocation of up to one item. We show that allocations corresponding to assortments are suboptimal in general, but under many commonly-studied Bayesian priors for buyer rankings such as the MNL and Markov Chain choice models, assortments are in fact optimal. Therefore, this large literature on assortment optimization has much greater significance than appreciated before -- it is not only computing optimal assortments; it is computing the economic limit of the seller's revenue for these fixed-price substitute items. We derive several further results -- a more general sufficient condition for assortments being optimal that captures choice models beyond Markov Chain, a proof that Nested Logit choice models cannot be captured by Markov Chain but can be partially captured by our condition, and suboptimality gaps for assortments when our condition does not hold. Finally, we show that our mechanism design problem provides the tightest-known LP relaxation for assortment optimization under the ranking distribution model.</description>
-    </item>
-    <item>
-      <title>Are Condorcet and minimax voting systems the best?</title>
-      <link>https://arxiv.org/abs/1807.01366</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1807.01366</guid>
-      <pubDate>Mon, 09 May 2022 00:00:00 -0000</pubDate>
-      <description>For decades the minimax voting system was well known to experts on voting systems but was not widely considered to be one of the best systems. But in recent years two important experts, Nicolaus Tideman and Andrew Myers, have both recognized minimax as one of the best systems. I agree with that. This paper presents my own reasons for preferring minimax. The paper explicitly discusses about 20 systems.</description>
-    </item>
-    <item>
-      <title>Improved Approximation to First-Best Gains-from-Trade</title>
-      <link>https://arxiv.org/abs/2205.00140</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2205.00140</guid>
-      <pubDate>Sat, 30 Apr 2022 00:00:00 -0000</pubDate>
-      <description>We study the two-agent single-item bilateral trade. Ideally, the trade should happen whenever the buyer's value for the item exceeds the seller's cost. However, the classical result of Myerson and Satterthwaite showed that no mechanism can achieve this without violating one of the Bayesian incentive compatibility, individual rationality and weakly balanced budget conditions. This motivates the study of approximating the trade-whenever-socially-beneficial mechanism, in terms of the expected gains-from-trade. Recently, Deng, Mao, Sivan, and Wang showed that the random-offerer mechanism achieves at least a 1/8.23 approximation. We improve this lower bound to 1/3.15 in this paper. We also determine the exact worst-case approximation ratio of the seller-pricing mechanism assuming the distribution of the buyer's value satisfies the monotone hazard rate property.</description>
-    </item>
-    <item>
-      <title>Auction Design in an Auto-bidding Setting: Randomization Improves Efficiency Beyond VCG</title>
-      <link>https://arxiv.org/abs/2204.10956</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2204.10956</guid>
-      <pubDate>Fri, 22 Apr 2022 00:00:00 -0000</pubDate>
-      <description>Auto-bidding is an area of increasing importance in the domain of online advertising. We study the problem of designing auctions in an auto-bidding setting with the goal of maximizing welfare at system equilibrium. Previous results showed that the price of anarchy (PoA) under VCG is 2 and also that this is tight even with two bidders. This raises an interesting question as to whether VCG yields the best efficiency in this setting, or whether the PoA can be improved upon. We present a prior-free randomized auction in which the PoA is approx. 1.896 for the case of two bidders, proving that one can achieve an efficiency strictly better than that under VCG in this setting. We also provide a stark impossibility result for the problem in general as the number of bidders increases -- we show that no (randomized) anonymous truthful auction can have a PoA strictly better than 2 asymptotically as the number of bidders per query increases. While it was shown in previous work that one can improve on the PoA of 2 if the auction is allowed to use the bidder's values for the queries in addition to the bidder's bids, we note that our randomized auction is prior-free and does not use such additional information; our impossibility result also applies to auctions without additional value information.</description>
     </item>
   </channel>
 </rss>
