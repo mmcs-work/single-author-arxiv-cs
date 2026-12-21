@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Loaded but Not Fixed: An Empirical Study of Livepatch Fidelity in Linux</title>
+      <link>http://arxiv.org/abs/2612.30076v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.30076v1</guid>
+      <pubDate>Fri, 18 Dec 2026 05:28:48 +0000</pubDate>
+      <description>Linux distributions ship kernel security fixes as livepatches, which replace vulnerable functions without a reboot. A loaded livepatch reports itself enabled, but nothing checks that the running code is its fix, and to our knowledge no study has measured how often it is not. LPFid, our static checks of this property, livepatch fidelity, compare a livepatch with an independent compile of its source fix. We applied them to 681 livepatches from six distributions, 680 Oracle Ksplice updates, modules from 230 real kernel fixes, and 5,383 injected faults. Almost all shipped livepatches put their fix into effect, but four shipped security fixes do not. One is an openEuler hotpatch, since corrected by its vendor, and the details of the other three are withheld here while coordinated disclosure with their vendors is open. The openEuler hotpatch and two of the others carry the fixed code in a compiler-made clone that they never register. All three come from one kpatch-build rule, which omits the clone for every fix of this shape, 0.5% of sampled stable fixes. Each loaded and reported success, and one shipped for 19 months. LPFid flagged every fault we found, in seconds per livepatch, with no false alarm on held-out kpatch-build modules. Distributions should run such a check before signing and report a livepatch as fixed only once verified.</description>
+    </item>
+    <item>
+      <title>bpfix-adversarial: scoring eBPF verifier diagnostics against developers' fixes</title>
+      <link>http://arxiv.org/abs/2612.30048v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.30048v1</guid>
+      <pubDate>Fri, 18 Dec 2026 05:07:00 +0000</pubDate>
+      <description>When the Linux kernel verifier rejects an extended Berkeley Packet Filter (eBPF) program, the location named in its terminal error often differs from the source location at which the missing safety obligation should have been established. We present bpfix-adversarial, a Python evaluation harness that scores where eBPF diagnostic tools point against the lines that developers changed to fix the program, and checks whether that answer holds under program rewrites that the verifier still checks. On all 75 cases of upstream bpfix's main split, scored against the lines each developer's fix changes, bpfix's primary location, its arrow, is on the fix in 34 of 74 scorable cases, against 7 expected for a random line. bpfix's arrow always names the line where the kernel verifier stopped, so this result belongs to the verifier; bpfix's own contribution is in its labels, one of which is on the fix in 50 cases, against 13 for as many random lines. On five rejections fixed in public projects, a bpfix label reaches the fix in 4. Under padding that the verifier processes, no tool's reported line moves off the fix. The scores come from one kernel pin, and there is no formal proof that pads and renames preserve semantics. bpfix-adversarial thus lets builders of eBPF diagnostic tools measure, against the fixes developers actually made, how much their tool adds to the line where the verifier stopped.</description>
+    </item>
+    <item>
       <title>Creators, Turtles and Puppeteers: Three Axes of Runtime Reflection for Simpler, Safer Computing</title>
       <link>http://arxiv.org/abs/2612.24412v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.24412v1</guid>

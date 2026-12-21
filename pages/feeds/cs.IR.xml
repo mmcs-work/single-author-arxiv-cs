@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>What Survives the Proof? How Lean Proof Packaging Changes Premise Retrieval Scores</title>
+      <link>http://arxiv.org/abs/2612.30549v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.30549v1</guid>
+      <pubDate>Fri, 18 Dec 2026 11:37:36 +0000</pubDate>
+      <description>When a Lean proof uses one direction of an equivalence, a dependency extractor may credit the equivalence itself, both directions, or the lemmas behind the chosen direction. How much does that choice matter to a retrieval score? We replace projections with their original component proofs and submit each rewrite to Lean's kernel. In a fixed sample of 1,834 mathlib modules, 2,090 of 2,573 rewritten consumers gain direct theorem references, while 927 lose transitive theorem references beyond the disappearing bundles. Holding rankings fixed, mean Recall@5 falls from 22.64% to 15.06% for a statement-based BM25 retriever on 2,093 paired queries. A frozen ReProver reranker on a smaller sample scores 21.56% and 12.04% on the same two label conventions. Much of the asymmetry is visible before reranking. We then vary the argument and the final reduction in two separate developments. In a logged proof of Ramanujan's series, six of 25 stage labels change while all other reachable declarations remain fixed. These results motivate reporting sensitivity to accepted proofs alongside retrieval scores and recording search decisions at the time they occur.</description>
+    </item>
+    <item>
       <title>How access assignments shape audits of protected vector search</title>
       <link>http://arxiv.org/abs/2612.28824v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.28824v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2205.07268</guid>
       <pubDate>Thu, 26 Jan 2023 00:00:00 -0000</pubDate>
       <description>Artificial intelligence and machine learning algorithms have become ubiquitous. Although they offer a wide range of benefits, their adoption in decision-critical fields is limited by their lack of interpretability, particularly with textual data. Moreover, with more data available than ever before, it has become increasingly important to explain automated predictions. Generally, users find it difficult to understand the underlying computational processes and interact with the models, especially when the models fail to generate the outcomes or explanations, or both, correctly. This problem highlights the growing need for users to better understand the models' inner workings and gain control over their actions. This dissertation focuses on two fundamental challenges of addressing this need. The first involves explanation generation: inferring high-quality explanations from text documents in a scalable and data-driven manner. The second challenge consists in making explanations actionable, and we refer to it as critiquing. This dissertation examines two important applications in natural language processing and recommendation tasks. Overall, we demonstrate that interpretability does not come at the cost of reduced performance in two consequential applications. Our framework is applicable to other fields as well. This dissertation presents an effective means of closing the gap between promise and practice in artificial intelligence.</description>
-    </item>
-    <item>
-      <title>How search engine marketing influences user knowledge gain: Development and empirical testing of an information search behavior model</title>
-      <link>https://arxiv.org/abs/2301.10086</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2301.10086</guid>
-      <pubDate>Tue, 24 Jan 2023 00:00:00 -0000</pubDate>
-      <description>People use search engines to find answers to questions related to their health, finances, or other socially relevant issues. However, most users are unaware that search results are considerably influenced by search engine marketing (SEM). SEM measures are driven by commercial, political, or other motives. Due to these motivations, two questions arise: What information quality is mediated through SEM? And how is collecting documents of different quality affecting user knowledge gain? Both questions are not considered by existing models of information behavior. Hence, the doctoral research project described in this paper aims to develop and empirically test an information search behavior model on the influences of SEM on user knowledge gain and thereby contribute to the search as learning body of research.</description>
     </item>
   </channel>
 </rss>

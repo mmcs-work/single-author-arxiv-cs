@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Learning under Target-Dependent Erasure: Risk Laws and Shift Propagation in Millimeter-Wave Pose Sensing</title>
+      <link>http://arxiv.org/abs/2612.29965v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.29965v1</guid>
+      <pubDate>Fri, 18 Dec 2026 03:23:50 +0000</pubDate>
+      <description>Millimeter-wave radar senses human pose through information that is heterogeneous across body parts, intermittent across frames, and erased by the pose itself through occlusion. An estimator trained on such data borrows the parts that it cannot measure from the training prior, and when the population changes while the sensor does not, the change reaches these parts through two channels: the shrinkage bias of the visible parts, propagated through the conditional prior, and a change of the conditional prior itself. For Gaussian priors, the propagated bias is unavoidable in the minimax sense without target data, and its minimax regret is the product of a propagation factor of order (σ2)\b{eta}J , where \b{eta}J &lt; 2 is the lower-tail exponent of the information and σ2 the noise level, and an estimation factor of order 1/N in the number of unlabelled target observations; halving it costs either twice the target data or 3.01/\b{eta}J dB of signal-to-noise ratio. Under self-masking erasure, a further component, the price of self-masking, depends on neither. The same information profile sets the Bayes risk, which decays as σ2 min(\b{eta},mT,1) in terms of the lower tails of the pose-dependent gain and of the scintillation over T looks. Exact Bayes computations on real poses reproduce these rates, and on two public mmWave datasets trained networks apply the source conditional prior to their own visible estimates, with an excess risk that grows with the noise level at a rate comparable to that of the risk.</description>
+    </item>
+    <item>
       <title>Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt</title>
       <link>http://arxiv.org/abs/2612.29398v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.29398v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2504.17906</guid>
       <pubDate>Thu, 24 Apr 2025 00:00:00 -0000</pubDate>
       <description>Access control needs have broad design implications, but access control specifications may be elicited before, during, or after these needs are captured. Because access control knowledge is distributed, we need to make knowledge asymmetries more transparent, and use expertise already available to stakeholders. In this paper, we present a tool-supported technique identifying knowledge asymmetries around access control based on asset and goal models. Using simple and conventional modelling languages that complement different design techniques, we provide boundary objects to make access control transparent, thereby making knowledge about access control concerns more symmetric. We illustrate this technique using a case study example considering the suitability of a reusable software component in a new military air system.</description>
-    </item>
-    <item>
-      <title>Improving Human-Autonomous Vehicle Interaction in Complex Systems</title>
-      <link>https://arxiv.org/abs/2504.17170</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2504.17170</guid>
-      <pubDate>Thu, 24 Apr 2025 00:00:00 -0000</pubDate>
-      <description>Unresolved questions about how autonomous vehicles (AVs) should meet the informational needs of riders hinder real-world adoption. Complicating our ability to satisfy rider needs is that different people, goals, and driving contexts have different criteria for what constitutes interaction success. Unfortunately, most human-AV research and design today treats all people and situations uniformly. It is crucial to understand how an AV should communicate to meet rider needs, and how communications should change when the human-AV complex system changes. I argue that understanding the relationships between different aspects of the human-AV system can help us build improved and adaptable AV communications. I support this argument using three empirical studies. First, I identify optimal communication strategies that enhance driving performance, confidence, and trust for learning in extreme driving environments. Findings highlight the need for task-sensitive, modality-appropriate communications tuned to learner cognitive limits and goals. Next, I highlight the consequences of deploying faulty communication systems and demonstrate the need for context-sensitive communications. Third, I use machine learning (ML) to illuminate personal factors predicting trust in AVs, emphasizing the importance of tailoring designs to individual traits and concerns. Together, this dissertation supports the necessity of transparent, adaptable, and personalized AV systems that cater to individual needs, goals, and contextual demands. By considering the complex system within which human-AV interactions occur, we can deliver valuable insights for designers, researchers, and policymakers. This dissertation also provides a concrete domain to study theories of human-machine joint action and situational awareness, and can be used to guide future human-AI interaction research. [shortened for arxiv]</description>
     </item>
   </channel>
 </rss>

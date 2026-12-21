@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Tracing Semantic Table Annotations at Scale with MammoTab 2026</title>
+      <link>http://arxiv.org/abs/2612.31350v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.31350v1</guid>
+      <pubDate>Fri, 18 Dec 2026 18:55:17 +0000</pubDate>
+      <description>We present MammoTab 2026 (v3.0 alpha), a dataset of 1,640,075 English Wikipedia tables for semantic table interpretation. Its annotations link 43,244,466 cells to Wikidata entities, assign classes to 1,903,853 columns and specify Wikidata properties for 524,932 ordered pairs of columns. The dataset contains 1.67 times as many tables as the 2022 edition and 1.95 times as many as the 2025 edition. Earlier editions relied on Wikipedia links spanning entire cells to identify entities. The 2026 edition also uses repeated mentions and column context to resolve unlinked or ambiguous names. Each table record includes the cell text, retained links, entity resolution decisions and direct type information. We used these records to examine whether agreement with Wikipedia and Wikidata is sufficient to establish semantic correctness. In a retrospective experiment, we masked Wikipedia links on validation pages. Using other occurrences of the same name, we predicted entities for 34.83% of eligible repeated mentions. Of these predictions, 99.94% matched the hidden entities and all coincided with direct title lookup. In a separate AI-assisted review, we judged 46 of 301 previously flagged property assignments incompatible with the roles of the columns, even though Wikidata supported each property for a majority of eligible entity pairs. MammoTab thus enables researchers to examine where annotations agree with the source data yet misrepresent the table's meaning. Estimating accuracy across the dataset requires independent human assessment.</description>
+    </item>
+    <item>
       <title>AI-Powered Text-to-SQL System for Large Databases</title>
       <link>http://arxiv.org/abs/2612.28376v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.28376v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1303.1950</guid>
       <pubDate>Fri, 08 Mar 2013 00:00:00 -0000</pubDate>
       <description>The ever-increasing volumes of scientific data present new challenges for distributed computing and Grid technologies. The emerging Big Data revolution drives exploration in scientific fields including nanotechnology, astrophysics, high-energy physics, biology and medicine. New initiatives are transforming data-driven scientific fields enabling massive data analysis in new ways. In petascale data processing scientists deal with datasets, not individual files. As a result, a task (comprised of many jobs) became a unit of petascale data processing on the Grid. Splitting of a large data processing task into jobs enabled fine-granularity checkpointing analogous to the splitting of a large file into smaller TCP/IP packets during data transfers. Transferring large data in small packets achieves reliability through automatic re-sending of the dropped TCP/IP packets. Similarly, transient job failures on the Grid can be recovered by automatic re-tries to achieve reliable six sigma production quality in petascale data processing on the Grid. The computing experience of the ATLAS and CMS experiments provides foundation for reliability engineering scaling up Grid technologies for data processing beyond the petascale.</description>
-    </item>
-    <item>
-      <title>Adaptive Partitioning and its Applicability to a Highly Scalable and Available Geo-Spatial Indexing Solution</title>
-      <link>https://arxiv.org/abs/1303.0866</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1303.0866</guid>
-      <pubDate>Mon, 04 Mar 2013 00:00:00 -0000</pubDate>
-      <description>Satellite Tracking of People (STOP) tracks thousands of GPS-enabled devices 24 hours a day and 365 days a year. With locations captured for each device every minute, STOP servers receive tens of millions of points each day. In addition to cataloging these points in real-time, STOP must also respond to questions from customers such as, "What devices of mine were at this location two months ago?" They often then broaden their question to one such as, "Which of my devices have ever been at this location?" The processing requirements necessary to answer these questions while continuing to process inbound data in real-time is non-trivial. To meet this demand, STOP developed Adaptive Partitioning to provide a cost-effective and highly available hardware platform for the geographical and time-spatial indexing capabilities necessary for responding to customer data requests while continuing to catalog inbound data in real-time.</description>
     </item>
   </channel>
 </rss>

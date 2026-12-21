@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>CVDP-Verified: Auditing Verifier Soundness, Automated Harness Repair, and Cross-Family Equivalence Gaps in Hardware LLM Benchmarks</title>
+      <link>http://arxiv.org/abs/2612.29579v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.29579v1</guid>
+      <pubDate>Thu, 17 Dec 2026 19:37:50 +0000</pubDate>
+      <description>Hardware coding benchmarks now grade autonomous agents and supply reward signals for reinforcement learning. When a benchmark's grading harness has bugs, broken hardware designs pass silently and corrupt both leaderboards and trained models. We audit all 872 tasks in NVIDIA's Comprehensive Verilog Design Problems (CVDP v1.1.0) using Python AST reachability analysis. Excluding dead code, 8.1% of executable tasks (61/749) contain unmasked silent-pass bugs, and 32.8% (246/749) contain reachable Python grading bugs overall. We build an automated patcher that repairs all 213 auto-patchable reachable-bug tasks with zero syntax errors and quarantines 39 assertion-free testbenches. To test whether real agents exploit weak checks, we evaluate 5 models across 2 families on all 15 nonzero-baseline area-optimization tasks (75 runs), backed by real CVDP simulation. Overall, 9.1% (5/55) of area-passing designs are broken, including 7.4% (4/54) that pass CVDP's full testbench and area gate. Catching all five failures requires combining parameterized simulation, differential testing, and triaged bounded formal checks.</description>
+    </item>
+    <item>
       <title>A Transaction-Identity Framework for Deterministic Timeout Root-Cause Isolation in Subsystem and SoC Verification</title>
       <link>http://arxiv.org/abs/2612.27919v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.27919v1</guid>

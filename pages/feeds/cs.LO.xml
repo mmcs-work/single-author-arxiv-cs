@@ -5,6 +5,34 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Self-Encoding Interactive-Handshake Languages on Single-Tape Universal Nondeterministic Machines</title>
+      <link>http://arxiv.org/abs/2612.31130v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.31130v1</guid>
+      <pubDate>Fri, 18 Dec 2026 16:45:48 +0000</pubDate>
+      <description>We construct and analyze a parameterized family of self-encoding interactive-handshake languages L^{delta,j}_{eta,K} (and their symmetric differences Delta^{(j)}_{eta,K}) decided by a single-tape universal nondeterministic Turing machine across two architectural regimes (fixed rho=2 and scaling rho(ell)=ell^eta), both with a stationary spin-to-reject target. We prove five unconditional results: (1) a concrete single-tape overlapped realization with exact t-isolation, in-place SDMC halving, zero-failure non-minimized Kleene self-encoding, Format B Huffman transition parity, and lockstep B_STICKY plus balanced XOR verdicts inside NP; (2) exact 16-atom Boolean independence across (delta,j) together with the Run-Swap Involution dichotomy; (3) lock-free, polylog-time logspace bit-computable quasilinear NP-completeness of the languages and DP-completeness of the symmetric differences; (4) zero-loss transfer of Williams's 2*cos(pi/7) approx 1.8019 deterministic (and full sublinear-space) time-space lower bound to the languages, and the 4^{1/3} approx 1.5874 nondeterministic bound to the differences, clearing relativization, algebrization, and natural proofs for s&lt;1; and (5) a meta-complexity limitation audit isolating the open decider-side compression hypothesis (star_k). Both (star_k) and P != NP remain open.</description>
+    </item>
+    <item>
+      <title>Two consecutive coalition announcements can do more than one</title>
+      <link>http://arxiv.org/abs/2612.30854v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.30854v1</guid>
+      <pubDate>Fri, 18 Dec 2026 14:27:53 +0000</pubDate>
+      <description>In coalition announcement logic (CAL), $\langle[G]\rangle\varphi$ says that coalition $G$ has a truthful public announcement such that $\varphi$ holds afterwards, whatever the remaining agents announce at the same time. Whether two consecutive announcements of the same coalition can always be replaced by a single one, that is, whether $\langle[G]\rangle\langle[G]\rangle\varphi\to\langle[G]\rangle\varphi$ is valid, has been an open question. We show that this formula is not valid. The counterexample is a model with five states, two agents and one propositional variable.</description>
+    </item>
+    <item>
+      <title>What Survives the Proof? How Lean Proof Packaging Changes Premise Retrieval Scores</title>
+      <link>http://arxiv.org/abs/2612.30549v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.30549v1</guid>
+      <pubDate>Fri, 18 Dec 2026 11:37:36 +0000</pubDate>
+      <description>When a Lean proof uses one direction of an equivalence, a dependency extractor may credit the equivalence itself, both directions, or the lemmas behind the chosen direction. How much does that choice matter to a retrieval score? We replace projections with their original component proofs and submit each rewrite to Lean's kernel. In a fixed sample of 1,834 mathlib modules, 2,090 of 2,573 rewritten consumers gain direct theorem references, while 927 lose transitive theorem references beyond the disappearing bundles. Holding rankings fixed, mean Recall@5 falls from 22.64% to 15.06% for a statement-based BM25 retriever on 2,093 paired queries. A frozen ReProver reranker on a smaller sample scores 21.56% and 12.04% on the same two label conventions. Much of the asymmetry is visible before reranking. We then vary the argument and the final reduction in two separate developments. In a logged proof of Ramanujan's series, six of 25 stage labels change while all other reachable declarations remain fixed. These results motivate reporting sensitivity to accepted proofs alongside retrieval scores and recording search decisions at the time they occur.</description>
+    </item>
+    <item>
+      <title>Resolving RTA Open Problem #24: LPO and RPO Constraint Satisfiability are Undecidable for Non-Total Precedences</title>
+      <link>http://arxiv.org/abs/2612.30337v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.30337v1</guid>
+      <pubDate>Fri, 18 Dec 2026 09:06:57 +0000</pubDate>
+      <description>RTA Open Problem #24, posed by Jouannaud in 1991, asks whether the existential fragment of satisfiability of lexicographic or recursive path-ordering constraints is decidable when the precedence on function symbols is non-total. For total precedences this fragment is known to be decidable, while the full first-order theory is undecidable. We survey the origin of the problem, the history of advances towards its solution, and explain how it is settled negatively.</description>
+    </item>
+    <item>
       <title>Efficient Simulation and Monitoring of Boolean Networks with Weighted Asynchrony</title>
       <link>http://arxiv.org/abs/2612.28520v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.28520v1</guid>
@@ -6975,34 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2507.19010</guid>
       <pubDate>Fri, 25 Jul 2025 00:00:00 -0000</pubDate>
       <description>We present an experimental, verified clause processor ctv-cp that fits into the framework used at Arm for formal verification of arithmetic hardware designs. This largely automates the ACL2 proof development effort for integer multiplier modules that exist in designs ranging from floating-point division to matrix multiplication.</description>
-    </item>
-    <item>
-      <title>RV32I in ACL2</title>
-      <link>https://arxiv.org/abs/2507.19009</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2507.19009</guid>
-      <pubDate>Fri, 25 Jul 2025 00:00:00 -0000</pubDate>
-      <description>We present a simple ACL2 simulator for the RISC-V 32-bit base instruction set architecture, written in the operational semantics style. Like many other ISA models, our RISC-V state object is a single-threaded object and we prove read-over-write, write-over-write, writing-the-read, and state well-formedness theorems. Unlike some other models, we separate the instruction decoding functions from their semantic counterparts. Accordingly, we verify encoding / decoding functions for each RV32I instruction, the proofs for which are entirely automatic.</description>
-    </item>
-    <item>
-      <title>A Proof of the Schröder-Bernstein Theorem in ACL2</title>
-      <link>https://arxiv.org/abs/2507.19008</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2507.19008</guid>
-      <pubDate>Fri, 25 Jul 2025 00:00:00 -0000</pubDate>
-      <description>The Schröder-Bernstein theorem states that, for any two sets P and Q, if there exists an injection from P to Q and an injection from Q to P, then there must exist a bijection between the two sets. Classically, it follows that the ordering of the cardinal numbers is antisymmetric. We describe a formulation and verification of the Schröder-Bernstein theorem in ACL2 following a well-known proof, introducing a theory of chains to define a non-computable witness.</description>
-    </item>
-    <item>
-      <title>Towards Bug-Free Distributed Go Programs</title>
-      <link>https://arxiv.org/abs/2506.15135</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2506.15135</guid>
-      <pubDate>Fri, 25 Jul 2025 00:00:00 -0000</pubDate>
-      <description>Programmers of distributed systems need to reason about concurrency to avoid races. However, reasoning about concurrency is difficult, and unexpected races show up as bugs. Data race detection in shared memory systems is well-studied (dynamic data race detection [13], behavioral types [15], dynamic race detection [31]). Similar to how a data race consists of reads and writes not related by happens-before at a shared memory location, a communication race consists of receives and sends not related by happens-before on a shared channel. Communication races are problematic: a receiver expects a specific message from a specific sender, but with a communication race, the receiver can receive a message meant for another receiver, or not receive anything at all. In this work, we describe a verification framework that can prove the absence of communication races for distributed programs that use a subset of the Go programming language, where synchronization is mainly achieved via message passing. We statically reason about how a distributed program executes, using a happens-before order, extended to buffered and unbuffered channels.</description>
-    </item>
-    <item>
-      <title>Deciding the Value of Two-Clock Almost Non-Zeno Weighted Timed Games</title>
-      <link>https://arxiv.org/abs/2508.00014</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2508.00014</guid>
-      <pubDate>Thu, 24 Jul 2025 00:00:00 -0000</pubDate>
-      <description>The Value Problem for weighted timed games (wtgs) consists in determining, given a two-player weighted timed game with a reachability objective and a rational threshold, whether or not the value of the game exceeds the threshold. When restrained to wtgs with non-negative weight, this problem is known to be undecidable for weighted timed games with three or more clocks, and decidable for one-clock wtgs. The Value Problem for two-clock non-negative wtgs, which remained stubbornly open for a decade, was recently shown to be undecidable. In this article, we show that the Value Problem is decidable when considering two-clock almost non-Zeno wtgs.</description>
     </item>
   </channel>
 </rss>

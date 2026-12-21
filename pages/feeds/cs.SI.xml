@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>What Kinds of LinkedIn Posts Get More Reactions? The Person, the Post and the Team at B2B Companies</title>
+      <link>http://arxiv.org/abs/2612.30300v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.30300v1</guid>
+      <pubDate>Fri, 18 Dec 2026 08:35:40 +0000</pubDate>
+      <description>Founders and marketers at business-to-business (B2B) companies often copy the format of popular LinkedIn posts, hoping for better results. But LinkedIn's feed is a black box, and a post may be popular more because of the person's account than because of how the post is structured or presented. If AI agents write and publish more of these posts, copying a format may get cheaper. The question I investigate is which patterns still hold once I control for differences between accounts. I studied about 91,000 posts from 2025 and 2026 by 2,300 people with at least 10 posts each, at nearly 600 selected B2B companies, mostly tech startups. My contributions are twofold. First, I tested how well I can predict reactions to LinkedIn posts. Given the month, an account's other posts predict reactions far better than all the post traits I measured together, including format, topic and length. I did not test the wording itself. Second, I compared each account's posts with its own other posts. Posts with images got more reactions than text posts, and text posts more than link previews (images &gt; text &gt; link previews). Longer posts got more reactions. I had an AI label posts by topic, and posts labeled celebration, hiring news or personal story got more reactions than those labeled industry insight. Reactions varied very little by day or hour. I found no clear difference when a coworker I track at the same company posted within a day. In weeks with 2 or 3 posts, people tended to get fewer reactions per post but more in total than in their 1-post weeks. I had no view or impression counts and ran no experiments, so this only shows what goes with more reactions. I also correct my October blog numbers, which overstated the image gap. Before copying a popular post, I would check the account behind it, because about 62% of the top 10% of posts come from the 10% of accounts that usually get the most reactions.</description>
+    </item>
+    <item>
       <title>The Gap Between Link Prediction and Network Reconstruction in Financial Market</title>
       <link>http://arxiv.org/abs/2612.28327v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.28327v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2007.15254</guid>
       <pubDate>Thu, 12 Nov 2020 00:00:00 -0000</pubDate>
       <description>Following Henry Small in his approach to co-citation analysis, highly cited sources are seen as concept symbols of research fronts. But instead of co-cited sources I cluster citation links, which are the thematically least heterogenous elements in bibliometric studies. To obtain clusters representing topics characterised by concepts I restrict link clustering to citation links to highly cited sources. Clusters of citation links between papers in a political-science subfield (International Relations) and 300 of their sources most cited in the period 2006-2015 are constructed by a local memetic algorithm. It finds local minima in a cost landscape corresponding to clusters, which can overlap each other pervasively. The clusters obtained are well separated from the rest of the network but can have suboptimal cohesion. Cohesive cores of topics are found by applying an algorithm that constructs core-periphery structures in link sets. In this methodological paper I only discuss some first clustering results for the second half of the 10-years period.</description>
-    </item>
-    <item>
-      <title>Toward Edge-Centric Network Embeddings</title>
-      <link>https://arxiv.org/abs/2011.05650</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2011.05650</guid>
-      <pubDate>Wed, 11 Nov 2020 00:00:00 -0000</pubDate>
-      <description>Existing network embedding approaches tackle the problem of learning low-dimensional node representations. However, networks can also be seen in the light of edges interlinking pairs of nodes. The broad goal of this paper is to introduce edge-centric network embeddings. We present an approach called ECNE, which instead of computing node embeddings directly, computes edge embeddings by relying on the notion of line graph coupled with an edge weighting mechanism to preserve the dynamic of the original graph in the line graph. We also present a link prediction framework called ECNE-LP, which given a target link (u,v) first collects paths between nodes u and v, then directly embeds the edges in these paths, and finally aggregates them toward predicting the existence of a link. We show that both ECNE and ECNE-LP bring benefit wrt the state-of-the-art.</description>
     </item>
   </channel>
 </rss>

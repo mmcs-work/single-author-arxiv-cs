@@ -5,6 +5,55 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>A 2/3 Kraft Bound and Redundancy Guarantees for Binary Fix-Free Codes</title>
+      <link>http://arxiv.org/abs/2612.31352v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.31352v1</guid>
+      <pubDate>Fri, 18 Dec 2026 18:55:36 +0000</pubDate>
+      <description>A binary code is fix-free if no word is a prefix or a suffix of another. We prove that every list of positive integer lengths with Kraft sum at most $2/3$ admits such a code. For $m$ prescribed lengths we construct a compact representation of the code in $\mathcal O(m\log^2 m)$ time. For any finite source we obtain a code with mean redundancy at most one bit and pointwise redundancy below $\log_2 3$ bits for every symbol of positive probability. The same code has mean redundancy below $p_1+0.6711$ bits, where $p_1$ is the largest symbol probability.</description>
+    </item>
+    <item>
+      <title>A Note on Lossless Online Rounding for Unit-Job Reservations</title>
+      <link>http://arxiv.org/abs/2612.31276v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.31276v1</guid>
+      <pubDate>Fri, 18 Dec 2026 18:20:55 +0000</pubDate>
+      <description>In this note, we study lossless online rounding for unit-job reservations on $k$ identical machines. At each integer time, a batch of jobs arrives together with a feasible fractional allocation over eligible execution slots. The scheduler must immediately and irrevocably reserve an execution slot for each accepted job. We ask whether a randomized online algorithm can preserve every prescribed job-slot marginal while maintaining feasibility. We establish a sharp threshold in terms of job slack. For jobs with slack at most two, every feasible fractional allocation admits lossless online rounding. For jobs with slack at most three, no online rounding algorithm can achieve a rounding factor greater than $(6k+2)/(6k+3)$, even with only two arrival batches. Our positive result extends to capacitated bipartite matching with known resource availability intervals, provided that at most two resources span each batch boundary. The construction combines integral flow decomposition with a coupling argument that preserves the joint distribution of outstanding reservation counts.</description>
+    </item>
+    <item>
+      <title>A near-linear $(1+ε)$-approximation for MVC in Congest</title>
+      <link>http://arxiv.org/abs/2612.31242v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.31242v1</guid>
+      <pubDate>Fri, 18 Dec 2026 18:04:39 +0000</pubDate>
+      <description>Finding a minimum vertex cover in the distributed Congest model requires $\tildeΩ(n^2)$ rounds [Abboud, Censor-Hillel, Khoury and Paz, TALG 2021]. Fast algorithms are known for a $2$-approximation. For constant approximation factors strictly below $2$, it was unclear whether a near-quadratic number of rounds is necessary. We give a deterministic $(1+\varepsilon)$-approximation algorithm for minimum vertex cover in Congest that runs in $O(n\log(n)/\varepsilon)$ rounds, going below a near-quadratic complexity for any constant approximation factor strictly between $1$ and $2$.</description>
+    </item>
+    <item>
+      <title>Waypoint: Exact Gap-Affine DNA Alignment with a 10$\times$ Median Speedup over BiWFA on a Mixed Long-Read Benchmark</title>
+      <link>http://arxiv.org/abs/2612.29843v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.29843v1</guid>
+      <pubDate>Fri, 18 Dec 2026 01:06:30 +0000</pubDate>
+      <description>Waypoint computes exact global pairwise DNA alignments under single and dual gap-affine scoring. It combines four certificates: interior cuts, tile-based pruning that accounts for open gaps, splits for opposing insertions and deletions, and an exact contraction for tandem repeats. Waypoint matched WFA2 scores and produced valid alignment traces on all tested pairs, including one million adversarial fuzz pairs on Apple M1 Max. On a fixed 30-pair long-read grid and five fresh seeds (83 pairs per scoring mode), median speedup over BiWFA exceeded 10x for both scoring models on M1 Max and x86-64 AVX2. These pools cover reads of 10,000 to 500,000 bases at 1 to 15 percent measured divergence. With 48 additional Oxford Nanopore pairs, the single-affine median was 10.29x on M1 Max and 7.58x on AVX2. The dual-affine medians were 67.70x and 26.69x, respectively. On 38 structured long-read pairs within the same divergence range, the medians were 0.82x for single-affine and 0.96x for dual-affine. Some pairs with tandem repeats, shifts in divergence, or large, uneven insertions and deletions took more time and memory than BiWFA. The paper reports results by benchmark group, records measured losses, and proves a worst-case limit for algorithms that try a faster method before falling back.</description>
+    </item>
+    <item>
+      <title>Detecting Short Induced Paths and Cycles in CONGEST</title>
+      <link>http://arxiv.org/abs/2612.29677v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.29677v1</guid>
+      <pubDate>Thu, 17 Dec 2026 21:14:02 +0000</pubDate>
+      <description>We study induced detection of short cycles and paths in CONGEST. Le Gall and Miyamoto show that induced $C_k$ detection for $k\ge4$ requires $\tildeΩ(n)$ rounds. We show tight bounds for $5\le k\le7$ by proving that randomized $\tilde O(n)$-round algorithms exist. For $C_5$ and $C_6$, the algorithms can be derandomized at the cost of a polylogarithmic factor. Our algorithms rely on the local-counting framework of Censor-Hillel and Ewaied, and introduce new routing techniques to deterministically count and list copies of $\overline{C_k}$ in $O(n\log n)$ rounds, which we prove is optimal up to a polylogarithmic factor. We also detect induced $P_4$ and $P_5$ deterministically in $O(1)$ and $O(Δ)$ rounds, matching the best randomized algorithms. For $P_4$, we show that if the graph is induced-$P_4$-free, then the graph is reconstructible at one vertex in $O(1)$ rounds, hence proving that induced-$P_4$-freeness significantly simplifies many problems.</description>
+    </item>
+    <item>
+      <title>Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves</title>
+      <link>http://arxiv.org/abs/2612.29654v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.29654v1</guid>
+      <pubDate>Thu, 17 Dec 2026 20:51:40 +0000</pubDate>
+      <description>Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant $\mathrm{Res}_{3,3}$ in 12 generic multiplications (down from 15 via Bezoutian expansion and 65 via Sylvester determinants, with an $\mathbb{F}_2$-optimal 5-product bilinear stage), $\mathrm{Res}_{3,2}$ in 6, $\mathrm{Res}_{4,3}$ in 15, the symmetric $4 \times 4$ determinant in 22, and non-native elliptic-curve zero-knowledge witness tables in 219 columns ($3.73\times$ down from 817). (2) A depth-3 eight-arm cyclic-arc Voronoi join solving modular subset-sum in certified time $&lt; 2^{0.339998 n} &lt; 2^{0.3400 n}$ and space $&lt; 2^{0.2500 n}$ across all densities $ρ= n / \log_2 p \in (0, \infty)$. (3) Syzygy structure for Semaev summation polynomials on $E_7 : y^2 = x^3 + 7$, including Kronecker rank $5 \cdot 3^{m-1}$, an 18-term self-isotropic quartic dropping $f_6(3 \mid 3)$ to rank $68 &lt; 70$, right-way 3-SAT and modular subset-sum reductions into arbitrary-point zero-sum ideals, and $84.26\text{ KiB}$ evaluation of degree-$2^{35}$ doubling-orbit polynomials. (4) Torsion-layer Hilbert polynomials through depth 5 ($1024 d - 10260$ at $d_5^\star = 23$), central trinomial $\mathrm{SL}_3$ pullback spectra, and Cauchy separation rank $2 \cdot 4^m + 4k - 3$. (5) Hasse-binomial stencils proving minimum integer moment-annihilating norms $2 \gcd(M, H^k(2k)!/k!)$ on $H\mathbb{Z} \cup (H\mathbb{Z}+1)$. (6) Extremal endpoints $(W-1)^2$, $W(W-1)$ and step bound $c \ge 2^k - 1$ ($k \ge 4$) for monochromatic dyadic Thue-Morse progressions.</description>
+    </item>
+    <item>
+      <title>Mixing in bipartite graphs</title>
+      <link>http://arxiv.org/abs/2612.29631v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.29631v1</guid>
+      <pubDate>Thu, 17 Dec 2026 20:26:23 +0000</pubDate>
+      <description>Given a graph $G$, the $reconfiguration$ $graph$ of $k$-colorings of $G$ is a graph whose vertices are $k$-colorings of $G$ and there is an edge between two $k$-colorings if they in color on exactly one vertex. The authors of ``Mixing 3-colourings in bipartite graphs" (Lecture Notes in Computer Science, 2007) proved that given a bipartite graph $G$, deciding whether $R_k(G)$ is connected, for $k$ = 3, is co-NP-complete and left open the case for $k\ge 4$. In this short note we prove that the decision problem is co-NP-hard when $k\ge 4$.</description>
+    </item>
+    <item>
       <title>The Weisfeiler--Leman dimension of strongly regular graphs</title>
       <link>http://arxiv.org/abs/2612.29404v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.29404v1</guid>
@@ -6954,55 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2512.23657</guid>
       <pubDate>Mon, 29 Dec 2025 00:00:00 -0000</pubDate>
       <description>It is shown that the minimal depth of an optimal prefix circuit (i.e., a zero-deficiency circuit) on $N$ inputs with fanout bounded by $k$ is ${\log_{α_k} N \pm O(1)}$, where $α_k$ is the unique positive root of the polynomial ${2+x+ x^2+\ldots + x^{k-2}-x^k}$. This bound was previously known in the cases $k=2$ and $k=\infty$.</description>
-    </item>
-    <item>
-      <title>Computational Lower Bounds for Correlated Random Graphs via Algorithmic Contiguity</title>
-      <link>https://arxiv.org/abs/2502.09832</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2502.09832</guid>
-      <pubDate>Mon, 29 Dec 2025 00:00:00 -0000</pubDate>
-      <description>In this paper, assuming the low-degree conjecture, we provide evidence of computational hardness for two problems: (1) the (partial) matching recovery problem in the sparse correlated Erdős-Rényi graphs $\mathcal G(n,q;ρ)$ when the edge-density $q=n^{-1+o(1)}$ and the correlation $ρ&lt;\sqrtα$ lies below the Otter's threshold, this resolves a remaining problem in \cite{DDL23+}; (2) the detection problem between a pair of correlated sparse stochastic block models $\mathcal S(n,\tfracλ{n};k,ε;s)$ and a pair of independent stochastic block models $\mathcal S(n,\tfrac{λs}{n};k,ε)$ when $ε^2 λs&lt;1$ lies below the Kesten-Stigum (KS) threshold and $s&lt;\sqrtα$ lies below the Otter's threshold, this resolves a remaining problem in \cite{CDGL24+}. One of the main ingredient in our proof is to derive certain forms of \emph{algorithmic contiguity} between two probability measures based on bounds on their low-degree advantage. To be more precise, consider the high-dimensional hypothesis testing problem between two probability measures $\mathbb{P}$ and $\mathbb{Q}$ based on the sample $\mathsf Y$. We show that if the low-degree advantage $\mathsf{Adv}_{\leq D} \big( \frac{\mathrm{d}\mathbb{P}}{\mathrm{d}\mathbb{Q}} \big)=O(1)$, then (assuming the low-degree conjecture) there is no efficient algorithm $\mathcal A$ such that $\mathbb{Q}(\mathcal A(\mathsf Y)=0)=1-o(1)$ and $\mathbb{P}(\mathcal A(\mathsf Y)=1)=Ω(1)$. This framework provides a useful tool for performing reductions between different inference tasks, without requiring a strengthened version of the low-degree conjecture as in \cite{MW23+, DHSS25+}.</description>
-    </item>
-    <item>
-      <title>Review of Three Algorithms That Build k-d Trees</title>
-      <link>https://arxiv.org/abs/2506.20687</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2506.20687</guid>
-      <pubDate>Sun, 28 Dec 2025 00:00:00 -0000</pubDate>
-      <description>The original description of the k-d tree recognized that rebalancing techniques, such as used to build an AVL tree or a red-black tree, are not applicable to a k-d tree. Hence, in order to build a balanced k-d tree, it is necessary to find the median of a set of data for each recursive subdivision of that set. The sort or selection used to find the median, and the technique used to partition the set about that median, strongly influence the computational complexity of building a k-d tree. This article describes and contrasts three k-d tree-building algorithms that differ in their technique used to partition the set, and compares the performance of the algorithms. In addition, dual-threaded execution is proposed for one of the three algorithms.</description>
-    </item>
-    <item>
-      <title>Building a Balanced k-d Tree in O(kn log n) Time</title>
-      <link>https://arxiv.org/abs/1410.5420</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1410.5420</guid>
-      <pubDate>Sun, 28 Dec 2025 00:00:00 -0000</pubDate>
-      <description>The original description of the k-d tree recognized that rebalancing techniques, such as are used to build an AVL tree or a red-black tree, are not applicable to a k-d tree. Hence, in order to build a balanced k-d tree, it is necessary to find the median of the data for each recursive subdivision of those data. The sort or selection that is used to find the median for each subdivision strongly influences the computational complexity of building a k-d tree. This paper discusses an alternative algorithm that builds a balanced k-d tree by presorting the data in each of k dimensions prior to building the tree. It then preserves the order of these k sorts during tree construction and thereby avoids the requirement for any further sorting. Moreover, this algorithm is amenable to parallel execution via multiple threads. Compared to an algorithm that finds the median for each recursive subdivision, this presorting algorithm has equivalent performance for four dimensions and better performance for three or fewer dimensions.</description>
-    </item>
-    <item>
-      <title>Sparse Random Matrices for Dimensionality Reduction</title>
-      <link>https://arxiv.org/abs/2512.23756</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.23756</guid>
-      <pubDate>Sat, 27 Dec 2025 00:00:00 -0000</pubDate>
-      <description>The Johnson-Lindenstrauss (JL) theorem states that a set of points in high-dimensional space can be embedded into a lower-dimensional space while approximately preserving pairwise distances with high probability Johnson and Lindenstrauss (1984). The standard JL theorem uses dense random matrices with Gaussian entries. However, for some applications, sparse random matrices are preferred as they allow for faster matrix-vector multiplication. I outline the constructions and proofs introduced by Achlioptas (2003) and the contemporary standard by Kane and Nelson (2014). Further, I implement and empirically compare these sparse constructions with standard Gaussian JL matrices.</description>
-    </item>
-    <item>
-      <title>An O(nlogn) approximate knapsack algorithm</title>
-      <link>https://arxiv.org/abs/2512.21195</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.21195</guid>
-      <pubDate>Sat, 27 Dec 2025 00:00:00 -0000</pubDate>
-      <description>A modified dynamic programming algorithm rapidly and accurately solves large 0/1 knapsack problems. It has computational O(nlogn), space O(nlogn) and predictable maximum error. Experimentally it's accuracy increases faster than linearly with the solution size k. Problems with k=1e3 are solved with an average maximum fractional error of 1e-4 and problems with k=1e5 with an average maximum fractional error of 1e-7. The algorithm runs in constant time for all problems with a given n. On a common desktop computer the algorithm processes n=1e3 problems in 1e-3 seconds and n=1e6 problems in 2 seconds.</description>
-    </item>
-    <item>
-      <title>A 58-Addition, Rank-23 Scheme for General 3x3 Matrix Multiplication</title>
-      <link>https://arxiv.org/abs/2512.21980</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.21980</guid>
-      <pubDate>Fri, 26 Dec 2025 00:00:00 -0000</pubDate>
-      <description>This paper presents a new state-of-the-art algorithm for exact $3\times3$ matrix multiplication over general non-commutative rings, achieving a rank-23 scheme with only 58 scalar additions. This improves the previous best additive complexity of 60 additions without a change of basis. The result was discovered through an automated search combining ternary-restricted flip-graph exploration with greedy intersection reduction for common subexpression elimination. The resulting scheme uses only coefficients from $\{-1, 0, 1\}$, ensuring both efficiency and portability across arbitrary fields. The total scalar operation count is reduced from 83 to 81.</description>
-    </item>
-    <item>
-      <title>Precomputed Dominant Resource Fairness</title>
-      <link>https://arxiv.org/abs/2507.08846</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2507.08846</guid>
-      <pubDate>Thu, 25 Dec 2025 00:00:00 -0000</pubDate>
-      <description>Although resource allocation is a well studied problem in computer science, until the prevalence of distributed systems, such as computing clouds and data centres, the question had been addressed predominantly for single resource type scenarios. At the beginning of the last decade, with the introuction of Dominant Resource Fairness, the studies of the resource allocation problem has finally extended to the multiple resource type scenarios. Dominant Resource Fairness is a solution, addressing the problem of fair allocation of multiple resource types, among users with heterogeneous demands. Based on Max-min Fairness, which is a well established algorithm in the literature for allocating resources in the single resource type scenarios, Dominant Resource Fairness generalises the scheme to the multiple resource case. It has a number of desirable properties that makes it preferable over alternatives, such as Sharing Incentive, Envy-Freeness, Pareto Efficiency, and Strategy Proofness, and as such, it is widely adopted in distributed systems. In the present study, we revisit the original study, and analyse the structure of the algorithm in closer view, to come up with an alternative algorithm, which approximates the Dominant Resource Fairness allocation in fewer steps. We name the new algorithm Precomputed Dominant Resource Fairness, after its main working principle.</description>
     </item>
   </channel>
 </rss>

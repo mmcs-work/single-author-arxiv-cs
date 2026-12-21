@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Looms of uniformity four</title>
+      <link>http://arxiv.org/abs/2612.30945v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.30945v1</guid>
+      <pubDate>Fri, 18 Dec 2026 15:12:21 +0000</pubDate>
+      <description>Aharoni et al. initiated the study of looms. A loom is a pair of hypergraphs $(\mathcal{A},\mathcal{B})$ such that each is the family of all minimum covers of the other and the two are orthogonal, i.e., $|A\cap B|=1$ for every $A\in\mathcal{A}$ and every $B\in\mathcal{B}$. Aharoni conjectured that if both hypergraphs in a loom have uniformity $r$, then each has fractional matching number $r$. The author, together with Aharoni, Berger, Briggs, and Zerbib, proved the conjecture when $r=3$ by showing that the matching number of each hypergraph is $3$. In this note, we prove a stronger form of the conjecture for $r=4$. We show that every $(4,4)$-loom has exactly $16$ vertices and that both components admit perfect half-integral fractional matchings. Furthermore, we determine all possible pairs of matching numbers of the two components. Up to interchanging the components, these are $(4,4)$ and $(2,4)$. In the latter case, the component with matching number $2$ contains eight edges covering each vertex exactly twice, and the maximum size of the union of four edges of that component is $14$. One motivation for studying looms is that they arise naturally in the context of a conjecture of Gyárfás and Lehel on the covering number of cross-intersecting hypergraphs. If the loom conjecture is true for some uniformity $r$, then the Gyárfás--Lehel conjecture is true for the same uniformity.</description>
+    </item>
+    <item>
+      <title>Counting Stable Matchings: One-Sided Entropy and Sharp Stable-Pair Bounds</title>
+      <link>http://arxiv.org/abs/2612.30765v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.30765v1</guid>
+      <pubDate>Fri, 18 Dec 2026 13:39:40 +0000</pubDate>
+      <description>Knuth asked how many stable matchings can coexist under the same preferences. Let $\mathrm{SM}(n)$ be the maximum number of stable matchings over all strict, complete instances with $n$ men and $n$ women. We prove $\mathrm{SM}(n)&lt;3.3248^n$ for every $n\ge1$, improving the previous upper bound $3.55^n+O(1)$. We develop a one-sided entropy encoding in which a revealed matching edge gives an oriented cut valid across all stable completions of the revealed prefix. These cuts enclose each conditional partner set in an interval whose width, given the target's random reveal priority, is dominated by the sum of two independent geometric waiting times minus one. This reduction bounds the entropy of each of the $n$ male partner coordinates. Local endpoint and rotation witnesses give a fixed expected loss at each target where they occur. A deletion argument on rotation boundaries shows that a uniformly random stable matching has linearly many such targets in expectation, yielding a linear improvement in the total entropy bound. A second theorem gives the sharp bound $|\mathrm{Stab}(I)|\le2^{m/4}$, where $m$ counts distinct pairs appearing in stable matchings. The bound has an additional exponential penalty for rotations of length greater than two, where rotations are elementary cyclic exchanges between stable matchings. Equality in the uncorrected bound holds precisely when the rotation poset is an antichain of disjoint binary rotations covering the men. The proof converts participant conflicts between rotations into hypergraph matching constraints and establishes an incidence-budget counting bound for labeled multihypergraphs with no isolated double-edge component. Participant chains and monotone partner movement verify this condition for the rotation hypergraph. By the first bound, Kavitha's Popular Roommates algorithm runs in $O^*(6.9717^N)$ time on $N$ participants.</description>
+    </item>
+    <item>
+      <title>Mixing in bipartite graphs</title>
+      <link>http://arxiv.org/abs/2612.29631v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.29631v1</guid>
+      <pubDate>Thu, 17 Dec 2026 20:26:23 +0000</pubDate>
+      <description>Given a graph $G$, the $reconfiguration$ $graph$ of $k$-colorings of $G$ is a graph whose vertices are $k$-colorings of $G$ and there is an edge between two $k$-colorings if they in color on exactly one vertex. The authors of ``Mixing 3-colourings in bipartite graphs" (Lecture Notes in Computer Science, 2007) proved that given a bipartite graph $G$, deciding whether $R_k(G)$ is connected, for $k$ = 3, is co-NP-complete and left open the case for $k\ge 4$. In this short note we prove that the decision problem is co-NP-hard when $k\ge 4$.</description>
+    </item>
+    <item>
       <title>The Weisfeiler--Leman dimension of strongly regular graphs</title>
       <link>http://arxiv.org/abs/2612.29404v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.29404v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2301.08988</guid>
       <pubDate>Mon, 27 Nov 2023 00:00:00 -0000</pubDate>
       <description>This paper introduces the \emph{$d$-distance $b$-matching problem}, in which we are given a bipartite graph $G=(S,T;E)$ with $S=\{s_1,\dots,s_n\}$, a weight function on the edges, an integer $d\in\mathbb{Z}_+$ and a degree bound function $b:S\cup T\to\mathbb{Z}_+$. The goal is to find a maximum-weight subset $M\subseteq E$ of the edges satisfying the following two conditions: 1) the degree of each node $v\in S\cup T$ is at most $b(v)$ in $M$, 2) if $s_it,s_jt\in M$, then $|i-j|\geq d$. In the cyclic version of the problem, the nodes in $S$ are considered to be in cyclic order. We get back the \emph{(cyclic) $d$-distance matching problem} when $b(s) = 1$ for $s\in S$ and $b(t) = \infty$ for $t\in T$. We prove that the $d$-distance matching problem is APX-hard even in the unweighted case. We show that $(2-\frac{1}{d})$ is a tight upper bound on the integrality gap of the natural integer programming model for the cyclic $d$-distance $b$-matching problem provided that $(2d-1)$ divides the size of $S$. For the non-cyclic case, the integrality gap is shown to be at most $(2-\frac{2}{d})$. The proofs give approximation algorithms with guarantees matching these bounds, and also improve the best known algorithms for the (cyclic) $d$-distance matching problem. In a related problem, our goal is to find a permutation of $S$ maximizing the weight of the optimal $d$-distance $b$-matching. This problem can be solved in polynomial time for the (cyclic) $d$-distance matching problem -- even though the (cyclic) $d$-distance matching problem itself is NP-hard and also hard to approximate arbitrarily. For (cyclic) $d$-distance $b$-matchings, however, we prove that finding the best permutation is NP-hard even if $b\equiv 2$ or $d=2$, and we give $e$-approximation algorithms.</description>
-    </item>
-    <item>
-      <title>Plane Multigraphs with One-Bend and Circular-Arc Edges of a Fixed Angle</title>
-      <link>https://arxiv.org/abs/2311.15043</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2311.15043</guid>
-      <pubDate>Sat, 25 Nov 2023 00:00:00 -0000</pubDate>
-      <description>For an angle $α\in (0,π)$, we consider plane graphs and multigraphs in which the edges are either (i) one-bend polylines with an angle $α$ between the two edge segments, or (ii) circular arcs of central angle $2(π-α)$. We derive upper and lower bounds on the maximum density of such graphs in terms of $α$. As an application, we improve upon bounds for the number of edges in $αAC_1^=$ graphs (i.e., graphs that can be drawn in the plane with one-bend edges such that any two crossing edges meet at angle $α$). This is the first improvement on the size of $αAC_1^=$ graphs in over a decade.</description>
-    </item>
-    <item>
-      <title>A Survey and Analysis of Evolutionary Operators for Permutations</title>
-      <link>https://arxiv.org/abs/2311.14595</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2311.14595</guid>
-      <pubDate>Fri, 24 Nov 2023 00:00:00 -0000</pubDate>
-      <description>There are many combinatorial optimization problems whose solutions are best represented by permutations. The classic traveling salesperson seeks an optimal ordering over a set of cities. Scheduling problems often seek optimal orderings of tasks or activities. Although some evolutionary approaches to such problems utilize the bit strings of a genetic algorithm, it is more common to directly represent solutions with permutations. Evolving permutations directly requires specialized evolutionary operators. Over the years, many crossover and mutation operators have been developed for solving permutation problems with evolutionary algorithms. In this paper, we survey the breadth of evolutionary operators for permutations. We implemented all of these in Chips-n-Salsa, an open source Java library for evolutionary computation. Finally, we empirically analyze the crossover operators on artificial fitness landscapes isolating different permutation features.</description>
-    </item>
-    <item>
-      <title>Proof of Irvine's Conjecture via Mechanized Guessing</title>
-      <link>https://arxiv.org/abs/2310.14252</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2310.14252</guid>
-      <pubDate>Fri, 24 Nov 2023 00:00:00 -0000</pubDate>
-      <description>We prove a recent conjecture of Sean A. Irvine about a nonlinear recurrence, using mechanized guessing and verification. The theorem-prover Walnut plays a large role in the proof.</description>
     </item>
   </channel>
 </rss>

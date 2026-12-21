@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Accelerating multiple-precision complex LU decomposition with the 2M method on Ozaki scheme II</title>
+      <link>http://arxiv.org/abs/2612.30057v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.30057v1</guid>
+      <pubDate>Fri, 18 Dec 2026 05:18:37 +0000</pubDate>
+      <description>For multiple-precision complex LU decomposition beyond binary64, we run all large matrix products, including those in the panel factorization and the triangular solves, on Ozaki scheme II with the 2M method, which needs two real modular products per modulus instead of three. With pivots predicted in binary64 under a threshold test, the LU of order 2048 in our library mpoz2 becomes 1.9-2.9 times faster than the Schur-update-only version on an H100 and 2.1-2.4 times on a GB10 GPU, with the accuracy and backward error of plain MPC on both GPUs. At 12544 bits, slicing with modular Toom-Cook cuts the time on a GB10 from 811 s to 305 s.</description>
+    </item>
+    <item>
       <title>A Multi-GPU Study of 2D Operator Dynamics: Timing, Autocorrelation, and Pauli Weight</title>
       <link>http://arxiv.org/abs/2612.27778v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.27778v1</guid>

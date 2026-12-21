@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>WebSfM: photogrammetry in a browser tab</title>
+      <link>http://arxiv.org/abs/2612.31255v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.31255v1</guid>
+      <pubDate>Fri, 18 Dec 2026 18:12:51 +0000</pubDate>
+      <description>Structure-from-Motion and multi-view stereo software asks its users to install a desktop application or to upload their images to a server. We present WebSfM, an open-source photogrammetric pipeline that runs entirely in a web browser, from photographs to georeferenced dense point clouds, digital elevation models, orthophotos and textured meshes, with nothing installed and nothing uploaded. Its kernels are written in Rust, compiled to WebAssembly and run in parallel web workers, using the graphics card through WebGPU. We compare it with COLMAP, Agisoft Metashape and OpenDroneMap on the same machine and images, against laser-scanned ground truth, RTK camera positions, surveyed checkpoints, airborne LiDAR and ground control on scanned historical film. On ETH3D, its camera errors are up to 0.8 mm larger than Metashape's and smaller than COLMAP's, repeating within 0.02 mm between runs; its dense clouds lead Metashape's on low-texture interiors and trail them on most open outdoor scenes. Out of the box, it completes the whole pipeline on a drone block faster than Metashape and OpenDroneMap, with a smaller mesh and a coarser orthophoto, and processes 1,940 photographs in one browser tab. We describe how the pipeline works within the browser's limits. WebSfM 1.0.0 is available at https://websfm.app/v/1.0.0/.</description>
+    </item>
+    <item>
       <title>NePO: Matrix-Free Multilevel Preconditioning and Learned Optimization for Injective Surface Parameterization</title>
       <link>http://arxiv.org/abs/2612.29053v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.29053v1</guid>
