@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>How Fast Do DNS Filters Block Fresh Phishing? A Pre-registered Three-Vantage Re-measurement of Quad9, Cloudflare 1.1.1.2 and Public Blocklists</title>
+      <link>http://arxiv.org/abs/2612.34034v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.34034v1</guid>
+      <pubDate>Mon, 21 Dec 2026 05:06:28 +0000</pubDate>
+      <description>A home or small-office resolver can forward to one upstream and also load local blocklists. Quad9 and Cloudflare 1.1.1.2 filter malicious domains in general; this paper measures one slice of that job: which combination blocks the most fresh phishing, how fast, and at what false-positive cost? It replaces a one-week pilot whose analysis undercounted wildcard blocklists, refreshed lists once a day and counted every resolving domain as live. From 27 November to 4 December 2026 we sampled newly listed domains from two feeds (OpenPhish and the CERT Polska warning list; 9,646 domains common to three vantages) and queried Quad9, Cloudflare 1.1.1.2 and an unfiltered control from Atlanta, Frankfurt and Singapore at 13 checkpoints over 168 hours. An isolated machine fetched each page so that only live phishing is counted, and hourly list versions were matched with wildcard-aware rules. Hypotheses, tests and decision rules were registered before collection. On the pre-registered pooled tests Quad9 is far ahead at 6 hours (88% against 19%), the two are level at 24 hours (93% and 94%), and Cloudflare is ahead at 168 hours (95% against 86%); at one hour the leader depends on the vantage. But 82% of the live own-domain sample came from the CERT Polska list, and all four consumers of public intelligence we tested appear to ingest it. On the OpenPhish feed, which we treat as the independent sample, Cloudflare 1.1.1.2 leads (70% against 12% at one hour, 69% against 18% at 168 hours), Quad9's blocks of the same domains lapse within days, and Hagezi TIF alone reaches 81% at 24 hours. On shared-hosting phishing Cloudflare blocks 97% and Quad9 8%, mostly because of one platform. Popular-domain false positives are 0.2 to 0.9% for the malware filters and 4.6% for the ad-oriented Hagezi PRO++.</description>
+    </item>
+    <item>
+      <title>RFSoC-UE: An Open-Source Self-Contained 5G UE</title>
+      <link>http://arxiv.org/abs/2612.33688v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.33688v1</guid>
+      <pubDate>Sun, 20 Dec 2026 21:52:39 +0000</pubDate>
+      <description>In this paper, we present RFSoC-UE, a self-contained 5G New Radio user equipment (UE) that integrates the radio transceiver, baseband modem, protocol stack, and IP applications on a single radio-frequency system-on-chip (RFSoC) board. We partition the processing functions across protocol layers among the programmable logic, real-time Arm Cortex-R5F cores, and application-class Arm Cortex-A53 cores according to their computational complexity, timing requirements, and programmability needs. We propose an AI-assisted development pipeline for the incremental implementation and verification of hardware processing blocks, using OpenAirInterface (OAI) as an executable reference in simulation and, for selected physical layer and medium access control functions, during live network operation. We evaluate RFSoC-UE at channel bandwidths of 40 and 100MHz in a standalone 5G network with an OAI O-DU, a commercial O-RU, and an external 10MHz reference. At 40MHz, RFSoC-UE achieves mean single-layer TCP throughputs of 132.9Mbit/s on the downlink and 26.2Mbit/s on the uplink, comparable to those of a commercial off-the-shelf smartphone. Moreover, RFSoC-UE achieves a mean idle round-trip time (RTT) of 21.7ms, comparable to the commercial smartphone's 20.9ms and 21\% lower than the 27.5ms measured on the USRP X300-based OAI UE. We release the source code of RFSoC-UE at https://github.com/int-lab/rfsoc-ue-public.</description>
+    </item>
+    <item>
+      <title>The World as a Second Information Path in the Internet of Federated Digital Twins</title>
+      <link>http://arxiv.org/abs/2612.32141v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.32141v1</guid>
+      <pubDate>Sat, 19 Dec 2026 13:27:56 +0000</pubDate>
+      <description>Digital-twin (DT) federations exchange information over cyber links, but the twinned systems share a world. One twin's actuation reaches another's observations along a path nobody provisions, so a twin can act on a consequence before its cause's notice arrives. This paper models both paths as superimposed graphs, defines actionable causal inversion, and gives a per-edge method: each receiver's measured influence profile compiles into a causal-consistency contract discharged by a sender's lead, a faster path, or a receiver's hold-off, with intent always sent and state only on residual information. A roadside twin's 41 days of records and a simulated energy edge cross half inversion near one inversion number with different tails. The sender's notification policy, not the broker's location, decides how often the road edge inverts, waiting is affordable on the energy edge but costly on the road, and residual-information requests cut state traffic 36% below periodic push at equal error.</description>
+    </item>
+    <item>
       <title>BabelFish: Decoupled Transport and Buffering for Full-Duplex Multimodal Serving Over Real WANs</title>
       <link>http://arxiv.org/abs/2612.30159v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.30159v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1605.03999</guid>
       <pubDate>Tue, 29 May 2018 00:00:00 -0000</pubDate>
       <description>Obtaining a "snapshot" of the Internet topology remains an elusive task. Existing active topology discovery techniques and systems require significant probing time -- time during which the underlying network may experience transient dynamics. This work considers how active probing can gather the Internet topology in minutes rather than days. Conventional approaches to active topology mapping face two primary speed and scale impediments: i) per-trace state maintenance; and ii) a low-degree of parallelism. Based on this observation, we develop Yarrp (Yelling at Random Routers Progressively), a new traceroute technique designed for high-rate, Internet-scale probing. Yarrp is stateless, reconstituting all necessary information from ICMP replies as they arrive asynchronously. To avoid overloading routers or links with probe traffic, Yarrp randomly permutes an input IP x TTL space. We run Yarrp at 100Kpps, a rate at which the paths to all /24's on the IPv4 Internet can be mapped in approximately one hour from a single vantage point. We compare Yarrp against existing systems, and present examples of topological dynamics exposed via the high sampling rates Yarrp enables.</description>
-    </item>
-    <item>
-      <title>Task and Energy Aware Node Placement in Wirelessly Rechargeable WSNs</title>
-      <link>https://arxiv.org/abs/1805.07795</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1805.07795</guid>
-      <pubDate>Sun, 20 May 2018 00:00:00 -0000</pubDate>
-      <description>In this paper, we present a novel problem of optimal placement of sensor nodes in wirelessly rechargeable Wireless Sensor Networks (WSNs) wrt. a charging requirement constraint and a task utility requirement constraint. We call this problem Task and Energy Aware Node Placement (TENP) problem. We have devised an algorithm to solve the TENP problem. Our theoretical analysis shows that the devised algorithm is an incomplete but tractable method for solving TENP. We have performed an empirical evaluation of the devised algorithm for three different version of TENP in various experimental settings. The experimental results reveal numbers of interesting insights on the relationship between sensor node placement, charge harvest, and task utility.</description>
-    </item>
-    <item>
-      <title>MAC Address De-Anonymisation</title>
-      <link>https://arxiv.org/abs/1805.07613</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1805.07613</guid>
-      <pubDate>Sat, 19 May 2018 00:00:00 -0000</pubDate>
-      <description>This project is an exploration into analysing WiFi probe requests, a management frame described as part of the IEEE 802.11 protocol which publicly broadcasts the senders MAC address. The intention was to collect these probe requests to use as a basis to link people's information to the MAC of their device. This would enable people to be identified in future by the presence of their device near a probe request detector. Due to data protection and privacy issues preventing access to real data of people's names and locations, this project was divided into two parts. Firstly, an identification algorithm was developed and tested on simulated data sets of MAC addresses and names, to prove MAC address identification is possible. And secondly, a distributed system of probe request detectors coupled with a centralised MAC address database was developed to demonstrate that these simulated MAC addresses are obtainable in the real world. The capturing software was initially developed for Unix systems and uses a Django-powered web server to store data from multiple capturing devices. Python was used to model and test the identification algorithm.</description>
-    </item>
-    <item>
-      <title>ACR: a cluster-based routing protocol for VANET</title>
-      <link>https://arxiv.org/abs/1805.07565</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1805.07565</guid>
-      <pubDate>Sat, 19 May 2018 00:00:00 -0000</pubDate>
-      <description>Clustering is a technique used in network routing to enhance the performance and conserve the network resources. This paper presents a cluster-based routing protocol for VANET utilizing a new addressing scheme in which each node gets an address according to its mobility pattern. Hamming distance technique is used then to partition the network in an address-centric manner. The simulation results show that this protocol enhances routing reachability, whereas reduces routing end-to-end delay and traffic received comparing with two benchmarks namely AODV and DSDV.</description>
     </item>
   </channel>
 </rss>

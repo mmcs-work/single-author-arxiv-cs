@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>The orthoscheme dissection of a simplex</title>
+      <link>http://arxiv.org/abs/2612.32687v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.32687v1</guid>
+      <pubDate>Sun, 20 Dec 2026 00:38:39 +0000</pubDate>
+      <description>We show that every Euclidean $d$-simplex can be dissected into a finite number of orthoschemes, for any dimension $d\geq 3$.</description>
+    </item>
+    <item>
+      <title>Linear-Time Construction of Open Spanning Trails on $D_4$-Symmetric Convex Grid Graphs</title>
+      <link>http://arxiv.org/abs/2612.32347v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.32347v1</guid>
+      <pubDate>Sat, 19 Dec 2026 16:01:28 +0000</pubDate>
+      <description>We study open spanning trails in grid graphs obtained by digitizing compact convex planar domains with $D_4$ symmetry. We give a direct geometric proof of an exact necessary and sufficient condition for the existence of an open spanning trail: apart from the trivial one-vertex case, such a trail exists if and only if the induced grid graph has no vertex of degree one. The proof is constructive and is based on a stratified peeling of the digitised domain. We show that convexity and $D_4$ symmetry impose a rigid structure on the successive layers: every nonterminal two-dimensional layer contains a unique simple boundary cycle, while all lower-dimensional residues are confined to the coordinate axes. A monotone residual-connectivity theorem then allows these nested cycles and axial residues to be stitched into a single edge-simple spanning trail. The construction yields a deterministic linear-time algorithm in the number $N$ of grid vertices. The resulting trail has $N+O(\sqrt{N})$ edges, and its length is therefore asymptotically optimal. Computational examples on convex domains illustrate the layer decomposition and the resulting spanning trails.</description>
+    </item>
+    <item>
       <title>On the Steiner ratio conjecture of Gilbert and Pollak</title>
       <link>http://arxiv.org/abs/2612.29841v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.29841v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1508.03381</guid>
       <pubDate>Thu, 13 Aug 2015 00:00:00 -0000</pubDate>
       <description>An important problem in geometric computing is defining and computing similarity between two geometric shapes, e.g. point sets, curves and surfaces, etc. Important geometric and topological information of many shapes can be captured by defining a tree structure on them (e.g. medial axis and contour trees). Hence, it is natural to study the problem of comparing similarity between trees. We study gapped edit distance between two ordered labeled trees, first proposed by Touzet \cite{Touzet2003}. Given two binary trees $T_{1}$ and $T_{2}$ with $m$ and $n$ nodes. We compute the general gap edit distance in $O(m^{3}n^{2} + m^{2}n^{3})$ time. The computation of this distance in the case of arbitrary trees has shown to be NP-hard \cite{Touzet2003}. We also give an algorithm for computing the complete subtree gap edit distance, which can be applied to comparing contour trees of terrains in $\mathbb{R}^{3}$.</description>
-    </item>
-    <item>
-      <title>A generalised isodiametric problem</title>
-      <link>https://arxiv.org/abs/1507.01631</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1507.01631</guid>
-      <pubDate>Tue, 04 Aug 2015 00:00:00 -0000</pubDate>
-      <description>Fix positive integers $a$ and $b$ such that $a&gt; b\geq 2$ and a positive real $δ&gt;0$. Let $S$ be a planar set of diameter $δ$ having the following property: for every $a$ points in $S$, at least $b$ of them have pairwise distances that are all less than or equal to $2$. What is the maximum Lebesgue measure of $S$? In this paper we investigate this problem. We discuss the, devious, motivation that leads to its formulation and provide upper bounds on the Lebesgue measure of $S$. Our main result is based on a generalisation of a theorem that is due to Heinrich Jung. In certain instances we are able to find the extremal set but the general case seems elusive.</description>
-    </item>
-    <item>
-      <title>About embedded quarters and points at infinity in the hyperbolic plane</title>
-      <link>https://arxiv.org/abs/1507.08495</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1507.08495</guid>
-      <pubDate>Thu, 30 Jul 2015 00:00:00 -0000</pubDate>
-      <description>In this paper, we prove two results. First, there is a family of sequences of embedded quarters of the hyperbolic plane such that any sequence converges to a limit which is an end of the hyperbolic plane. Second, there is no algorithm which would allow us to check whether two given ends are equal or not.</description>
     </item>
   </channel>
 </rss>

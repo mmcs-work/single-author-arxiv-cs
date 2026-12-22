@@ -5,6 +5,55 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Weighted scoring committees with three alternatives</title>
+      <link>http://arxiv.org/abs/2612.34911v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.34911v1</guid>
+      <pubDate>Mon, 21 Dec 2026 14:39:12 +0000</pubDate>
+      <description>A weighted scoring committee chooses one of three alternatives by applying the scoring rule with scores $(1,s,0)$, $0\le s\le 1$, to the rankings of voters with nonnegative weights, and ties are broken lexicographically. For three voters we determine all realizable games for every $s$. The set of realizable games changes at exactly $48$ critical values, which are algebraic of degree at most three, and at most $229$ games are realizable for a single $s$. Of the $1068$ games that occur at all, $122$ are realizable for a single value of $s$ only. One of them is realizable only at $s=1/\sqrt2$ and only with irrational weights, so a computation restricted to rational parameters misses it. For an arbitrary number $n$ of voters we show that realizing weights can be chosen as polynomials in $s$ of degree at most $n-1$ on each of finitely many intervals, which is sharp, and that the critical values are algebraic of degree at most $n$, a bound attained for every $n\ge3$. For four voters we determine the number of realizable games at seven parameters by an exact enumeration.</description>
+    </item>
+    <item>
+      <title>Everyone Learns, No One Experiments: Free-Riding in Collaborative Data Acquisition</title>
+      <link>http://arxiv.org/abs/2612.34801v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.34801v1</guid>
+      <pubDate>Mon, 21 Dec 2026 13:46:16 +0000</pubDate>
+      <description>Firms increasingly pool data to estimate models that none of them could estimate as well alone. We study a consortium in which each firm divides its operating capacity between regular, revenue-generating operation and controlled experiments whose data are pooled into a shared estimate. We measure the quality of the pooled estimate with the D-optimal criterion of experimental design, so that the value of a firm's experiments depends on what the other firms already explore. Because the pooled estimate benefits every member while each firm bears the revenue cost of its own experiments, firms have an incentive to free-ride. We show that the resulting game has a simple structure: its equilibria are the solutions of a single convex optimization problem, they all lead to the same pooled estimate, and they are reached by simple decentralized adjustment dynamics. Free-riding has a sharp consequence: however many firms join, the total revenue they give up for experimentation at equilibrium stays below a fixed cap, so the gap to the best achievable estimate can grow in proportion to the number of firms. We then propose a payment that rewards each firm for the information it adds for the others. Each firm can compute it locally, it restores efficient experimentation, and it always costs less than the value it creates. In a computational study with up to 32 firms, the payment reduces the estimation error bound of the equilibrium by a factor of three.</description>
+    </item>
+    <item>
+      <title>When More Advice Is Worse</title>
+      <link>http://arxiv.org/abs/2612.34306v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.34306v1</guid>
+      <pubDate>Mon, 21 Dec 2026 08:42:06 +0000</pubDate>
+      <description>Can a user protect herself against a potentially misaligned AI by consulting a second one? We study the payoff a decision maker can guarantee when misaligned advisers can pool their evidence. A second opinion can destroy the entire value of the first even when each adviser is more likely aligned than not: the information that makes a second truthful adviser useful lets two misaligned advisers make their reports jointly uninformative. Isolating advisers prevents this loss. More generally, adding advisers never hurts if the original advisers' access to evidence is unchanged. We also characterize the value of advice in large panels with correlated signals. Under pooling, the decision maker may be better off if all advisers run the same test than if each runs an independent one. Finally, sequential consultation preserves the value of earlier opinions, but unlimited sequential consultation may be worth less than a handful of isolated advisers.</description>
+    </item>
+    <item>
+      <title>Minimax Regret in Extensive-Form Games with Unknown Trees</title>
+      <link>http://arxiv.org/abs/2612.33765v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.33765v1</guid>
+      <pubDate>Mon, 21 Dec 2026 00:10:33 +0000</pubDate>
+      <description>We study regret minimization in extensive-form games with perfect recall and trajectory feedback. The player learns its information sets and available actions only as it encounters them. For games with $H$ stages, $d$ information set and action pairs, and losses in $[0,1]$ at each stage, we develop an algorithm for $T$ episodes of play that achieves $\widetilde{\mathcal{O}}(\sqrt{HdT})$ regret against adaptive opponents with high probability. This improves the regret bound of Adaptive FTRL by a factor of $\sqrt{H}$ and matches the minimax lower bound for general action sets up to logarithmic factors. The algorithm requires no prior knowledge of the tree or its size and updates only the nodes on the sampled trajectory. Our main idea is to use empirical action frequencies to regularize the policy as the tree is revealed. Averaging these frequencies over time allows us to control the regularization cost along an entire path even when the weights at different nodes increase in different episodes.</description>
+    </item>
+    <item>
+      <title>Robust Reward Scheduling under Endogenous Participation: Hyperbolic Sharing and an Application to Bitcoin</title>
+      <link>http://arxiv.org/abs/2612.33561v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.33561v1</guid>
+      <pubDate>Sun, 20 Dec 2026 18:47:52 +0000</pubDate>
+      <description>A community may split recovered assets between finders and a common reserve. Larger rewards can accelerate recovery but reduce funding per claim. Early recoveries may attract participants or deplete future opportunities. Classical pricing models often derive optimal schedules from assumptions about demand. We approach the problem in reverse. Given a reward schedule, we derive a sharp threshold for how strongly past recoveries can increase future opportunities. Up to this threshold, a competing schedule must raise less for the reserve if it never trails in cumulative recovery, leads at some point and reaches the same final volume. When participation is proportional to the reward share, the hyperbolic sharing rule uniquely maximizes this threshold in continuous time among schedules that decline immediately from full payment to a fixed final share. Its reserve-to-claimant ratio increases linearly. A pooling algorithm maximizes nominal funding under robustness and recovery constraints. A convex program bounds potential gains beyond the threshold. In a four-year model, the hyperbolic rule achieves 97.93% of optimal funding at its original recovery volume. Pooling reveals when alternative schedules offer substantial gains. The framework provides a quantitative basis for evaluating alternative sharing rules for legacy claims during Bitcoin's proposed post-quantum migration.</description>
+    </item>
+    <item>
+      <title>Square-Root Revenue Loss of Approximate Correlated Equilibria in First-Price Auctions</title>
+      <link>http://arxiv.org/abs/2612.32572v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.32572v1</guid>
+      <pubDate>Sat, 19 Dec 2026 20:50:47 +0000</pubDate>
+      <description>When bidders in a repeated first-price auction run no-swap-regret algorithms, their empirical play is an approximate correlated equilibrium, so the seller's revenue after finitely many rounds is governed by the worst revenue of an epsilon-approximate correlated equilibrium. For bid grid 1/k, Ipsen and Skoulakis proved that this revenue is at least v_2 - Theta(1/k) - Theta(epsilon k^2), where v_2 is the second-highest value, and conjectured that the right bound is v_2 - Theta(1/k) - Theta(epsilon). We disprove the conjecture and find the correct rate. Every epsilon-approximate correlated equilibrium has revenue at least v_2 - 2/k - 2 sqrt(2 v_2 epsilon), for any number of bidders. Conversely, two bidders with equal values have an explicit epsilon-approximate Nash equilibrium with revenue at most v_2 - 2 sqrt(2 v_2 epsilon) + 2 epsilon + 4/k. The worst loss is therefore Theta(min{v_2, 1/k + sqrt(v_2 epsilon)}) with the exact leading constant, and its ratio to the conjectured 1/k + epsilon reaches sqrt(2k) + O(1). When t bidders share the top value, the loss is of order epsilon^{(t-1)/t}, so the conjectured linear rate appears only as t grows. The proofs rest on a discrete Gronwall inequality for the distribution of the price.</description>
+    </item>
+    <item>
+      <title>Aumann Meets Spohn in the Tropics: Agreement and Speculation with Ranking Functions</title>
+      <link>http://arxiv.org/abs/2612.31864v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.31864v1</guid>
+      <pubDate>Sat, 19 Dec 2026 02:54:04 +0000</pubDate>
+      <description>Ranking functions (Spohn, 1988, 1990, 2012, Goldszmidt and Pearl, 1992a, b, 1996) are used in artificial intelligence and formal epistemology to model degrees of disbelief. We prove two agreement theorems for ranking functions. The first extends Aumann's (1976) ``No agreeing to disagree'' theorem: If agents with a common prior ranking function commonly know their posterior ranks of an event, then these ranks coincide. The second replaces common knowledge by common belief with firmness $f$, the analog of Monderer and Samet's (1989) common $p$-belief. Unlike in the probabilistic case, agreement is then exact rather than approximate. Replacing sums by minima and products by sums, as in tropical mathematics, we define the expectation of a random variable with respect to a ranking function and prove a no-speculative-betting theorem. In contrast to the probabilistic case, its converse fails. The absence of commonly known acceptable bets is equivalent to the much weaker condition that every common knowledge component contains a state that no agent disbelieves. We show that the absence of commonly known acceptable bets from every common endowment characterizes a common prior, using a characterization of common priors as potentials of the agents' rank differences. We also show that agents who publicly announce their posterior ranks learn to agree in finitely many rounds. Finally, unlike their probabilistic counterparts, the agreement theorem and the no-betting theorem under a common prior extend to non-partitional information structures without any requirement other than that agents do not know false events.</description>
+    </item>
+    <item>
       <title>Obviously Strategyproof Binary Allocation: the Power of Two Directions</title>
       <link>http://arxiv.org/abs/2612.30975v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.30975v1</guid>
@@ -24,6 +73,13 @@
       <guid isPermaLink="true">http://arxiv.org/abs/2612.30700v1</guid>
       <pubDate>Fri, 18 Dec 2026 13:16:07 +0000</pubDate>
       <description>We study EFX allocations of indivisible chores among three agents with nonnegative additive costs. We show that an EFX allocation exists, for any number $m$ of chores, whenever the $3\times m$ cost matrix has rank at most two; this includes all instances in which the costs of one agent are a positive linear combination of the costs of the other two. The result follows from a more general sufficient condition, which is invariant under scaling the costs of each agent and is inherited by subsets of the chores: the agents can be named $a$, $b$, $c$ so that, for all disjoint sets $U$ and $V$ of chores, if both $a$ and $b$ find $U$ strictly costlier than $V$ even after removing their cheapest chore from $U$, then $c$ does not find $U$ cheaper than $V$. The proof is constructive and gives an algorithm that uses $O(m^2)$ arithmetic operations. It sets aside a cheapest chore of each agent together with the chores that are cheap for $c$, solves the remaining instance recursively, and inserts the chores that were set aside one at a time. When an insertion step fails, the condition gives enough structure to rebuild the allocation and to find an EFX allocation among a constant number of candidates. The rank condition does not suffice for four or more agents, since the counterexamples of He and Tao have only two types of agents.</description>
+    </item>
+    <item>
+      <title>Can Players Follow the Equilibrium? Auditing Observation Rules in Imperfect-Information Games</title>
+      <link>http://arxiv.org/abs/2612.34651v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.34651v1</guid>
+      <pubDate>Fri, 18 Dec 2026 05:02:02 +0000</pubDate>
+      <description>In a game with sealed bids, a solver can return an equilibrium that requires one player to see the other's bid before acting. We identify the pairs of histories that every optimal strategy must distinguish when the model reveals information the rules withhold. We audit information sets in one-die Liar's Dice and four-round Goofspiel. In Goofspiel we reveal every pending bid to the second bidder, impose a common response distribution on one pair of histories at a time and solve the game again. We also check how language models translate six pairs of written rules into tables specifying what each player can see. Revealing the bids lowers the first bidder's value from 0 to -2 points. Of 4,056 repairs, 1,702 improve the local value. Only 97 of these raise the initial value, by at most 3/8 of a point. Revealing an independent bit leaves both game values unchanged. The 19 incorrect tables among 240 generated tables came from three of the six rule pairs. Local checks missed 12 of the 19. All 12 misses came from just two rule pairs. In Goofspiel with revealed bids, every optimal second bidder must distinguish the two histories in each of the 97 pairs by assigning them different response distributions. The 12 tables that passed local checks despite errors either exposed a private handbook or hid a public label.</description>
     </item>
     <item>
       <title>Sharp 1/n Convergence Rates in Prophet Inequalities</title>
@@ -6947,62 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2207.04845</guid>
       <pubDate>Fri, 08 Jul 2022 00:00:00 -0000</pubDate>
       <description>We calculated a fixed strategy that minimizes the average number of guesses (minimum strategy) for the number-guessing game MOO by exhaustive search. Although the minimum strategy for a similar game, mastermind, has been reported, this study seems to be the first to find the minimum strategy for MOO with a larger search space. When two players play against each other in MOO, the minimum strategy is not always the strongest fixed strategy. First, we compute a fixed strategy that has the maximum winning rate when played against the minimum strategy. Then we confirm that there is no fixed strategy with a winning rate exceeding 0.5 against this strategy. This result shows that MOO is a game with the strongest fixed strategy.</description>
-    </item>
-    <item>
-      <title>Providing slowdown information to improve selfish routing</title>
-      <link>https://arxiv.org/abs/2207.01721</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2207.01721</guid>
-      <pubDate>Mon, 04 Jul 2022 00:00:00 -0000</pubDate>
-      <description>Recent research in the social sciences has identified situations in which small changes in the way that information is provided to consumers can have large aggregate effects on behavior. This has been promoted in popular media in areas of public health and wellness, but its application to other areas has not been broadly studied. This paper presents a simple model which expresses the effect of providing commuters with carefully-curated information regarding aggregate traffic "slowdowns" on the various roads in a transportation network. Much of the work on providing information to commuters focuses specifically on travel-time information. However, the model in the present paper allows a system planner to provide slowdown information as well; that is, commuters are additionally told how much slower each route is as compared to its uncongested state. We show that providing this additional information can improve equilibrium routing efficiency when compared to the case when commuters are only given information about travel time, but that these improvements in congestion are not universal. That is, transportation networks exist on which any provision of slowdown information can harm equilibrium congestion. In addition, this paper illuminates a deep connection between the effects of commuter slowdown-sensitivity and the study of marginal-cost pricing and altruism in congestion games.</description>
-    </item>
-    <item>
-      <title>Necessary and Sufficient Condition for the Existence of Zero-Determinant Strategies in Repeated Games</title>
-      <link>https://arxiv.org/abs/2205.14799</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2205.14799</guid>
-      <pubDate>Mon, 04 Jul 2022 00:00:00 -0000</pubDate>
-      <description>Zero-determinant strategies are a class of memory-one strategies in repeated games which unilaterally enforce linear relationships between payoffs. It has long been unclear for what stage games zero-determinant strategies exist. We provide a necessary and sufficient condition for the existence of zero-determinant strategies. This condition can be interpreted as the existence of two different actions which unilaterally adjust the total value of a linear combination of payoffs. A relation between the class of stage games where zero-determinant strategies exist and other class of stage games is also provided.</description>
-    </item>
-    <item>
-      <title>The Public Good index for games with several levels of approval in the input and output</title>
-      <link>https://arxiv.org/abs/2107.10458</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2107.10458</guid>
-      <pubDate>Wed, 29 Jun 2022 00:00:00 -0000</pubDate>
-      <description>The Public Good index is a power index for simple games introduced by Holler and later axiomatized by Holler and Packel, so that some authors also speak of the Holler--Packel index. A generalization to the class of games with transferable utility was given by Holler and Li. Here we generalize the underlying ideas to games with several levels of approval in the input and output -- so-called $(j,k)$ simple games. Corresponding axiomatizations are also provided.</description>
-    </item>
-    <item>
-      <title>A comparative study of scoring systems by simulations</title>
-      <link>https://arxiv.org/abs/2101.05744</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2101.05744</guid>
-      <pubDate>Tue, 28 Jun 2022 00:00:00 -0000</pubDate>
-      <description>Scoring rules aggregate individual rankings by assigning some points to each position in each ranking such that the total sum of points provides the overall ranking of the alternatives. They are widely used in sports competitions consisting of multiple contests. We study the tradeoff between two risks in this setting: (1) the threat of early clinch when the title has been clinched before the last contest(s) of the competition take place; (2) the danger of winning the competition without finishing first in any contest. In particular, four historical points scoring systems of the Formula One World Championship are compared with the family of geometric scoring rules, recently proposed by an axiomatic approach. The schemes used in practice are found to be competitive with respect to these goals, and the current rule seems to be a reasonable compromise close to the Pareto frontier. Our results shed more light on the evolution of the Formula One points scoring systems and contribute to the issue of choosing the set of point values.</description>
-    </item>
-    <item>
-      <title>A Robust Efficient Dynamic Mechanism</title>
-      <link>https://arxiv.org/abs/2110.15219</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2110.15219</guid>
-      <pubDate>Mon, 27 Jun 2022 00:00:00 -0000</pubDate>
-      <description>Athey and Segal introduced an efficient budget-balanced mechanism for a dynamic stochastic model with quasilinear payoffs and private values, using the solution concept of perfect Bayesian equilibrium. We show that this implementation is not robust in multiple senses, especially for at least 3 agents. For example, we will show a generic setup where all efficient strategy profiles can be eliminated by iterative elimination of weakly dominated strategies. Furthermore, this model used strong assumptions about the information of the agents, and the mechanism was not robust to the relaxation of these assumptions. In this paper, we will show a different mechanism that implements efficiency under weaker assumptions and uses the stronger solution concept of ``efficient Nash equilibrium with guaranteed expected payoffs''.</description>
-    </item>
-    <item>
-      <title>You Are the Best Reviewer of Your Own Papers: An Owner-Assisted Scoring Mechanism</title>
-      <link>https://arxiv.org/abs/2110.14802</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2110.14802</guid>
-      <pubDate>Fri, 17 Jun 2022 00:00:00 -0000</pubDate>
-      <description>I consider a setting where reviewers offer very noisy scores for several items for the selection of high-quality ones (e.g., peer review of large conference proceedings), whereas the owner of these items knows the true underlying scores but prefers not to provide this information. To address this withholding of information, in this paper, I introduce the Isotonic Mechanism, a simple and efficient approach to improving imprecise raw scores by leveraging certain information that the owner is incentivized to provide. This mechanism takes the ranking of the items from best to worst provided by the owner as input, in addition to the raw scores provided by the reviewers. It reports the adjusted scores for the items by solving a convex optimization problem. Under certain conditions, I show that the owner's optimal strategy is to honestly report the true ranking of the items to her best knowledge in order to maximize the expected utility. Moreover, I prove that the adjusted scores provided by this owner-assisted mechanism are significantly more accurate than the raw scores provided by the reviewers. This paper concludes with several extensions of the Isotonic Mechanism and some refinements of the mechanism for practical consideration.</description>
-    </item>
-    <item>
-      <title>Fair distributions for more participants than allocations</title>
-      <link>https://arxiv.org/abs/2110.03600</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2110.03600</guid>
-      <pubDate>Tue, 14 Jun 2022 00:00:00 -0000</pubDate>
-      <description>We study the existence of fair distributions when we have more guests than pieces to allocate, focusing on envy-free distributions among those who receive a piece. The conditions on the demand from the guests can be weakened from those of classic cake-cutting and rent-splitting results of Stromquist, Woodall, and Su. We extend existing variations of the cake-cutting problem with secretive guests and those that resist the removal of any sufficiently small set of guests.</description>
-    </item>
-    <item>
-      <title>Don't "research fast and break things": On the ethics of Computational Social Science</title>
-      <link>https://arxiv.org/abs/2206.06370</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2206.06370</guid>
-      <pubDate>Sun, 12 Jun 2022 00:00:00 -0000</pubDate>
-      <description>This article is concerned with setting up practical guardrails within the research activities and environments of CSS. It aims to provide CSS scholars, as well as policymakers and other stakeholders who apply CSS methods, with the critical and constructive means needed to ensure that their practices are ethical, trustworthy, and responsible. It begins by providing a taxonomy of the ethical challenges faced by researchers in the field of CSS. These are challenges related to (1) the treatment of research subjects, (2) the impacts of CSS research on affected individuals and communities, (3) the quality of CSS research and to its epistemological status, (4) research integrity, and (5) research equity. Taking these challenges as a motivation for cultural transformation, it then argues for the end-to-end incorporation of habits of responsible research and innovation (RRI) into CSS practices, focusing on the role that contextual considerations, anticipatory reflection, impact assessment, public engagement, and justifiable and well-documented action should play across the research lifecycle. In proposing the inclusion of habits of RRI in CSS practices, the chapter lays out several practical steps needed for ethical, trustworthy, and responsible CSS research activities. These include stakeholder engagement processes, research impact assessments, data lifecycle documentation, bias self-assessments, and transparent research reporting protocols.</description>
     </item>
   </channel>
 </rss>

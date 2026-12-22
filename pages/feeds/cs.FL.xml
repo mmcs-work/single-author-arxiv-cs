@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>A Sharp Bound on the Palindromic Length of Factors and Binary Extremal Words</title>
+      <link>http://arxiv.org/abs/2612.34732v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.34732v1</guid>
+      <pubDate>Mon, 21 Dec 2026 13:08:53 +0000</pubDate>
+      <description>Let $P(w)$ and $F(w)$ denote the suprema of the palindromic lengths of the finite prefixes and factors of a word $w$, respectively. Saarela (WORDS 2017) proved that $F(w)\le 2P(w)$ and asked whether this bound could be improved by one. We answer this question affirmatively: for every nonempty finite or infinite word with $P(w)&lt;\infty$, $F(w)\le 2P(w)-1$. The proof uses reflection of a cut inside a block of an optimal palindromic factorization. Moreover, for every integer $n\ge1$ we construct a finite binary word $w$ with $P(w)=n$ and $F(w)=2n-1$. Consequently, the extremal bound is attained on every alphabet of size at least two. A construction based on a word of period six suffices for all $n\ge5$. The upper bound and the binary sharpness result are formalized in Lean 4.</description>
+    </item>
+    <item>
+      <title>On the automaticity of zeros of deterministic random walks</title>
+      <link>http://arxiv.org/abs/2612.33655v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.33655v1</guid>
+      <pubDate>Sun, 20 Dec 2026 20:56:39 +0000</pubDate>
+      <description>In joint work with Henk Bruin, we studied the records and zeros of deterministic random walks. Such a walk is given by $S_n=\sum_{j=1}^n(-1)^{\lfloor 2jξ\rfloor}$, where $ξ$ is irrational. Using Ostrowski numeration, we ask when its zeros form an automatic set. Perhaps surprisingly, for quadratic $ξ$ this happens precisely when the walk is bounded on one side. Parity of the convergent denominators gives a simple test, by a result of Ying and Zheng. One of the two subsequences, indexed by odd and even integers respectively, must eventually consist of even numbers. Replacing $2jξ$ by $2jξ+γ$ in the definition of $S_n$ allows us to vary the starting point of the walk. The same characterization holds for visits to any fixed integer level when $ξ$ is quadratic and $γ\in\Q(ξ)$. Given such $ξ$ and $γ$, we can decide whether the level sets are automatic and, if so, construct the corresponding automata. Applying a result of Ralston, we find infinitely many distinct offsets modulo $2$ in $\Q(ξ)$ for which the walk is nonnegative and returns to zero infinitely often. Zeros and records appear to behave differently: for walks without an offset, the records are reported to be automatic for all quadratic irrationals in a recent Lean formalization on Left to Solve. Arias de Reyna and van de Lune conjectured that the record times satisfy a system of linear recurrence relations, and we show that a single linear recurrence follows from their automaticity.</description>
+    </item>
+    <item>
+      <title>Blackboards on Trees : Cooperating Distributed Bottom-up Tree Automata and the Synchronising Power of Block Modes</title>
+      <link>http://arxiv.org/abs/2612.32231v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.32231v1</guid>
+      <pubDate>Sat, 19 Dec 2026 14:48:09 +0000</pubDate>
+      <description>This paper introduces and studies cooperating distributed (blackboard-style) bottom-up tree automata (CDTA): several components, each a set of transition rules over a common state set, take turns rewriting one partially evaluated input tree. Control passes between components according to the classical protocols: the $\ast$-, $t$-, $=k$, $\ge k$ and $\le k$ modes. Accepting computations in the non-$t$ modes are characterised as partitions of the nodes of the tree into component-homogeneous blocks with an acyclic quotient. The $\ast$-, $\le k$, $=1$ and $\ge1$ modes characterise exactly the regular tree languages $\mathrm{REC}$, and every mode is regular on monadic trees. For every $k\ge2$, two components suffice for the $=k$ and $\ge k$ modes to accept a non-regular language, and one component never does. The inclusions between the resulting classes and $\mathrm{REC}$ are determined completely. The $t$-mode has its own schedule characterisation (a chain of ideals with a stuckness condition), but whether it exceeds $\mathrm{REC}$ is open, as is the hierarchy in the number of components.</description>
+    </item>
+    <item>
       <title>Self-Encoding Interactive-Handshake Languages on Single-Tape Universal Nondeterministic Machines</title>
       <link>http://arxiv.org/abs/2612.31130v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.31130v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1610.06832</guid>
       <pubDate>Mon, 02 Jan 2017 00:00:00 -0000</pubDate>
       <description>We extend Antimirov's partial derivatives from regular expressions to $μ$-regular expressions that describe context-free languages. We prove the correctness of partial derivatives as well as the finiteness of the set of iterated partial derivatives. The latter are used as pushdown symbols in our construction of a nondeterministic pushdown automaton, which generalizes Antimirov's NFA construction.</description>
-    </item>
-    <item>
-      <title>Minimum Critical Exponents for Palindromes</title>
-      <link>https://arxiv.org/abs/1612.05320</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1612.05320</guid>
-      <pubDate>Tue, 20 Dec 2016 00:00:00 -0000</pubDate>
-      <description>We determine the minimum possible critical exponent for all palindromes over finite alphabets.</description>
-    </item>
-    <item>
-      <title>Reducing Nondeterministic Tree Automata by Adding Transitions</title>
-      <link>https://arxiv.org/abs/1612.04981</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1612.04981</guid>
-      <pubDate>Thu, 15 Dec 2016 00:00:00 -0000</pubDate>
-      <description>We introduce saturation of nondeterministic tree automata, a technique that consists of adding new transitions to an automaton while preserving its language. We implemented our algorithm on minotaut - a module of the tree automata library libvata that reduces the size of automata by merging states and removing superfluous transitions - and we show how saturation can make subsequent merge and transition-removal operations more effective. Thus we obtain a Ptime algorithm that reduces the size of tree automata even more than before. Additionally, we explore how minotaut alone can play an important role when performing hard operations like complementation, allowing to both obtain smaller complement automata and lower computation times. We then show how saturation can extend this contribution even further. We tested our algorithms on a large collection of automata from applications of libvata in shape analysis, and on different classes of randomly generated automata.</description>
-    </item>
-    <item>
-      <title>Knapsack problem for automaton groups</title>
-      <link>https://arxiv.org/abs/1609.09274</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1609.09274</guid>
-      <pubDate>Wed, 14 Dec 2016 00:00:00 -0000</pubDate>
-      <description>The knapsack problem is a classic optimisation problem that has been recently extended in the setting of groups. Its study reveals to be interesting since it provides many different behaviours, depending on the considered class of groups. In this paper we deal with groups generated by Mealy automata-a class that is often used to study group-theoretical conjectures-and prove that the knapsack problem is undecidable for this class. In a second time, we construct a graph that, if finite, provides a solution to the knapsack problem. We deduce that the knapsack problem is decidable for the so-called bounded automaton groups, a class where the order and conjugacy problems are already known to be decidable.</description>
     </item>
   </channel>
 </rss>

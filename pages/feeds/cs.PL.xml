@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Blackboards on Trees : Cooperating Distributed Bottom-up Tree Automata and the Synchronising Power of Block Modes</title>
+      <link>http://arxiv.org/abs/2612.32231v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.32231v1</guid>
+      <pubDate>Sat, 19 Dec 2026 14:48:09 +0000</pubDate>
+      <description>This paper introduces and studies cooperating distributed (blackboard-style) bottom-up tree automata (CDTA): several components, each a set of transition rules over a common state set, take turns rewriting one partially evaluated input tree. Control passes between components according to the classical protocols: the $\ast$-, $t$-, $=k$, $\ge k$ and $\le k$ modes. Accepting computations in the non-$t$ modes are characterised as partitions of the nodes of the tree into component-homogeneous blocks with an acyclic quotient. The $\ast$-, $\le k$, $=1$ and $\ge1$ modes characterise exactly the regular tree languages $\mathrm{REC}$, and every mode is regular on monadic trees. For every $k\ge2$, two components suffice for the $=k$ and $\ge k$ modes to accept a non-regular language, and one component never does. The inclusions between the resulting classes and $\mathrm{REC}$ are determined completely. The $t$-mode has its own schedule characterisation (a chain of ideals with a stuckness condition), but whether it exceeds $\mathrm{REC}$ is open, as is the hierarchy in the number of components.</description>
+    </item>
+    <item>
+      <title>What Does a Paused Writer Cost? Exact Space Bounds for Direct CAS Publication</title>
+      <link>http://arxiv.org/abs/2612.32075v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.32075v1</guid>
+      <pubDate>Sat, 19 Dec 2026 10:28:23 +0000</pubDate>
+      <description>A writer paused immediately before a compare-and-swap (CAS) can both tie up a prepared buffer and block reuse of the comparison identity it expects. We determine whether an adaptive allocator can always collapse these two losses onto the same buffer in fixed pools with $R$ roots, at most $f$ stopped calls, $T$ comparison identities per slot per root, and $d$ clients entitled to retain their targets. When validated reads complete irrevocably, only the issuer publishes, and successful CAS requires an uninterrupted source history, the exact minimum pool size under sequential consistency and system-wide progress is $R+f+1+\lfloor\min(d,f)/T\rfloor$ payload slots. Our lower bound uses temporary reader pins to force reserved targets and exhausted identities onto disjoint slot sets, while a matching issuer-only protocol recovers unpublishable targets without helper-executed root CAS or livelock-inducing cancellation. We also analyze contract relaxations and randomization, partially mechanize the proofs in Lean 4, and check bounded weak-memory executions with GenMC. Paired CPU and GPU benchmarks measure the throughput cost of early release. In our layout, its memory savings depend on the number of slots saved and the metadata cost per client.</description>
+    </item>
+    <item>
       <title>A survey of AMLs in stochastic programming</title>
       <link>http://arxiv.org/abs/2612.28591v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.28591v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1904.06750</guid>
       <pubDate>Sun, 14 Apr 2019 00:00:00 -0000</pubDate>
       <description>I present a new approach to teaching a graduate-level programming languages course focused on using systems programming ideas and languages like WebAssembly and Rust to motivate PL theory. Drawing on students' prior experience with low-level languages, the course shows how type systems and PL theory are used to avoid tricky real-world errors that students encounter in practice. I reflect on the curricular design and lessons learned from two years of teaching at Stanford, showing that integrating systems ideas can provide students a more grounded and enjoyable education in programming languages. The curriculum, course notes, and assignments are freely available: http://cs242.stanford.edu/f18/</description>
-    </item>
-    <item>
-      <title>Verification Logics for Quantum Programs</title>
-      <link>https://arxiv.org/abs/1904.04304</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1904.04304</guid>
-      <pubDate>Mon, 08 Apr 2019 00:00:00 -0000</pubDate>
-      <description>We survey the landscape of Hoare logics for quantum programs. We review three papers: "Reasoning about imperative quantum programs" by Chadha, Mateus and Sernadas; "A logic for formal verification of quantum programs" by Yoshihiko Kakutani; and "Floyd-hoare logic for quantum programs" by Mingsheng Ying. We compare the mathematical foundations of the logics, their underlying languages, and the expressivity of their assertions. We also use the languages to verify the Deutsch-Jozsa Algorithm, and discuss their relative usability in practice.</description>
-    </item>
-    <item>
-      <title>Exploring and Benchmarking High Performance &amp; Scientific Computing using R R HPC Packages and Lower level compiled languages A Comparative Study</title>
-      <link>https://arxiv.org/abs/1904.03343</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1904.03343</guid>
-      <pubDate>Sat, 06 Apr 2019 00:00:00 -0000</pubDate>
-      <description>R is a robust open-source programming language mainly used for statistical computing . Many areas of statistical research are experiencing rapid growth in the size of data sets. Methodological advances drive increased use of simulations. A common approach is to use parallel/concurrent computing. This paper presents an overview of techniques for parallel computing with R on ACI (a PSU Infrastructure) and benchmark it with C/C++. We review the scalabilty concern of R, and look at the simplicity of using R as a primary language in Coding for HPC. We will look at the various R packages for HPC like Rmpi, Rcpp, snow and snowfall. We utilize a series of algorithms to benchmark and will illustrate each benchmark with a representative graph for ease of understanding. The paper concludes with a better understanding of which language to use when in high performance computing .</description>
     </item>
   </channel>
 </rss>

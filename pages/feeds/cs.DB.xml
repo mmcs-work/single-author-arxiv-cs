@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>BiblioVALOR: Bibliometric Data Cleaning, Analysis, and Interpretation with Built-In Validation in the Web Browser</title>
+      <link>http://arxiv.org/abs/2612.34500v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.34500v1</guid>
+      <pubDate>Mon, 21 Dec 2026 10:45:29 +0000</pubDate>
+      <description>Bibliometric reviews rest on many analytic choices, such as how records from several databases are merged, which keywords enter a map, and which clustering resolution and random start are used. However, the software that produces the maps and rankings rarely reports whether a result would survive a different choice. BiblioVALOR is open-source software, written in JavaScript, that runs entirely in the web browser and covers the usual workflow of science mapping: import and merging of Web of Science, Scopus, OpenAlex and other exports, performance analysis, and conceptual, intellectual and social structure. Its distinctive part is a validation module that reruns the main analyses under other random seeds, resolutions, link normalizations, occurrence thresholds, bootstrap samples and databases, measures agreement with the adjusted Rand index, normalized mutual information and Kendall rank correlation coefficient, lists contradictions between indicators, and summarizes each check with a plain flag. The software also implements a staged keyword-analysis workflow with reporting items and a weighted composite indicator for actors with a three-part sensitivity test. The analysis code has no third-party dependencies, runs unchanged in Node.js, and is covered by 152 automated tests. We describe the design and the statistical procedures, illustrate them on an open sample of 1,834 OpenAlex records, and compare the results with bibliometrix and VOSviewer.</description>
+    </item>
+    <item>
+      <title>Pipette: A Self-Checking Query Language for LLM Agents -- Learned from One Page, Trained into a 4B Model</title>
+      <link>http://arxiv.org/abs/2612.33805v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.33805v1</guid>
+      <pubDate>Mon, 21 Dec 2026 01:13:14 +0000</pubDate>
+      <description>SQL was designed for people, but much of it is now written by language models, which rarely make syntax errors yet often write queries that run and return plausible wrong answers. We ask whether a query language designed for model authors can be more accurate than SQL. Pipette is a pipeline language compiled to PostgreSQL SQL: relationships come from declared foreign keys, SQL's silent defaults (ties at a limit, nulls in comparisons and sorts, window frames) become explicit policies, and data-dependent checks run in the query's snapshot before an answer is returned. Given only a 750-word reference, three Claude models (Fable 5.2, Sonnet 5.5, Haiku 5.5) wrote Pipette about as accurately as SQL on a 122-question suite of our own and on BIRD Mini-Dev, but not more accurately: against blind-audited BIRD answers, Pipette and SQL score 97.3% and 96.9% (Fable), 92.2% and 92.0% (Sonnet), and 83.1% and 84.0% (Haiku), with no statistically significant paired difference, at about 1.5 times the prompt tokens. As a by-product, two blind readers agree that 63 of the 495 BIRD Mini-Dev gold answers we kept are wrong, capping a fully correct system at about 87% against the benchmark's own gold. We then trained Qwen3.5-4B on Pipette and, on the same questions, on SQL, from a frontier teacher's verified answers. Untrained, the 4B model used Pipette poorly (38.0% on BIRD questions held out from training, against 59.0% in SQL); after compiler fixes and a second round that added repairs of its own refused programs, the two tie (66.3% and 66.5%) with no reference in the prompt. Pipette gained more from repair turns (+3.7 against +2.2 points) and was silently wrong less often on our suite (12 questions against 18), though no second-round difference is statistically significant. Code: https://github.com/genezhang/pipette</description>
+    </item>
+    <item>
       <title>Tracing Semantic Table Annotations at Scale with MammoTab 2026</title>
       <link>http://arxiv.org/abs/2612.31350v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.31350v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1303.3047</guid>
       <pubDate>Tue, 12 Mar 2013 00:00:00 -0000</pubDate>
       <description>This paper describes an advanced SQL injection technique where DNS resolution process is exploited for retrieval of malicious SQL query results. Resulting DNS requests are intercepted by attackers themselves at the controlled remote name server extracting valuable data. Open source SQL injection tool sqlmap has been adjusted to automate this task. With modifications done, attackers are able to use this technique for fast and low profile data retrieval, especially in cases where other standard ones fail.</description>
-    </item>
-    <item>
-      <title>Approximate k-nearest neighbour based spatial clustering using k-d tree</title>
-      <link>https://arxiv.org/abs/1303.1951</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1303.1951</guid>
-      <pubDate>Fri, 08 Mar 2013 00:00:00 -0000</pubDate>
-      <description>Different spatial objects that vary in their characteristics, such as molecular biology and geography, are presented in spatial areas. Methods to organize, manage, and maintain those objects in a structured manner are required. Data mining raised different techniques to overcome these requirements. There are many major tasks of data mining, but the mostly used task is clustering. Data set within the same cluster share common features that give each cluster its characteristics. In this paper, an implementation of Approximate kNN-based spatial clustering algorithm using the K-d tree is proposed. The major contribution achieved by this research is the use of the k-d tree data structure for spatial clustering, and comparing its performance to the brute-force approach. The results of the work performed in this paper revealed better performance using the k-d tree, compared to the traditional brute-force approach.</description>
-    </item>
-    <item>
-      <title>Advancements in Big Data Processing in the ATLAS and CMS Experiments</title>
-      <link>https://arxiv.org/abs/1303.1950</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1303.1950</guid>
-      <pubDate>Fri, 08 Mar 2013 00:00:00 -0000</pubDate>
-      <description>The ever-increasing volumes of scientific data present new challenges for distributed computing and Grid technologies. The emerging Big Data revolution drives exploration in scientific fields including nanotechnology, astrophysics, high-energy physics, biology and medicine. New initiatives are transforming data-driven scientific fields enabling massive data analysis in new ways. In petascale data processing scientists deal with datasets, not individual files. As a result, a task (comprised of many jobs) became a unit of petascale data processing on the Grid. Splitting of a large data processing task into jobs enabled fine-granularity checkpointing analogous to the splitting of a large file into smaller TCP/IP packets during data transfers. Transferring large data in small packets achieves reliability through automatic re-sending of the dropped TCP/IP packets. Similarly, transient job failures on the Grid can be recovered by automatic re-tries to achieve reliable six sigma production quality in petascale data processing on the Grid. The computing experience of the ATLAS and CMS experiments provides foundation for reliability engineering scaling up Grid technologies for data processing beyond the petascale.</description>
     </item>
   </channel>
 </rss>

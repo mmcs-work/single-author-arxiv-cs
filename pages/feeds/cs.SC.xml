@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates</title>
+      <link>http://arxiv.org/abs/2612.34217v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.34217v1</guid>
+      <pubDate>Mon, 21 Dec 2026 07:46:19 +0000</pubDate>
+      <description>The truncated product $c = ab \bmod x^n$ of two binary polynomials of degree less than $n$ is a basic primitive of polynomial arithmetic. Its bilinear complexity over $\mathbb{F}_2$, the least number of multiplications in a bilinear algorithm, is known exactly only for small $n$. We first correct the baseline. Two published results combine to give 35, 39 and 44 multiplications for $n=11$, $12$ and $13$, one fewer than the values listed in recent tables, and interpolation on algebraic curves, also published, lowers the bound for $n=13$ to 43 and for several larger sizes. We then go below this baseline. A search restricted to symmetric algorithms gives 38 for $n=12$. It also reaches 25, 30 and 34 for $n=9$, $10$ and $11$, values that other authors posted in December 2026. For larger $n$ we insert into the interpolation a small bilinear map that computes the lowest coefficients and the cross term of a split product together, an idea recently used over $\mathbb{F}_3$. We find versions of this map with 16, 20 and 28 multiplications, where the old rule needs 17 and 22 and its extension to five terms 31, and the combination improves the baseline for $n=14$, $15$, $18$ and every $n$ from 21 to 30. Each of our 22 algorithms is checked by two separately written programs and by a Lean 4 certificate, which proves the identity in every ring of characteristic 2, commutative or not.</description>
+    </item>
+    <item>
       <title>Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves</title>
       <link>http://arxiv.org/abs/2612.29654v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.29654v1</guid>

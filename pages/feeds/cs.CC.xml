@@ -5,6 +5,97 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Inner product is hard for randomized PP protocols</title>
+      <link>http://arxiv.org/abs/2612.35214v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.35214v1</guid>
+      <pubDate>Mon, 21 Dec 2026 16:59:01 +0000</pubDate>
+      <description>We prove that randomized PP protocols for inner product modulo two on $n$ bits per party have cost $Ω(n^{1/4})$ at error $1/3$. Consequently $\mathsf{BP}\cdot\mathsf{PP}^{\mathrm{cc}}\subsetneq\mathsf{PP}\cdot\mathsf{PP}^{\mathrm{cc}}$. If an integer matrix without zero entries agrees in sign with the Walsh-Hadamard matrix on at least two thirds of the entries, its real rank $r$ and largest absolute entry $U$ satisfy $\log(2+r)\log(2+U)=Ω(\sqrt n)$. The proof uses OpenAI's modular approximation theorem and a multiplicity cutoff that preserves an exponentially small signed correlation when clearing denominators. The margin complexity remains at least $2^{Ω(n^{1/4})}$ after changing up to one third of the signs. Conversely, for any fixed $0&lt;ε&lt;1/2$ we give a randomized PP protocol of cost $O_ε(\sqrt{n\log n})$. It yields a counterexample to Linial and Shraibman's conjecture on the rigidity of margin complexity.</description>
+    </item>
+    <item>
+      <title>A Refutation of #ETH via Ring CSPs, and Its Algorithmic Consequences</title>
+      <link>http://arxiv.org/abs/2612.34699v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.34699v1</guid>
+      <pubDate>Mon, 21 Dec 2026 12:51:38 +0000</pubDate>
+      <description>We generalize recent subexponential-time algorithms for #$k$-SAT to Ring CSPs. We start with a short proof that refutes #ETH, then recover the running times of the original algorithms, and analyse the consequences for simplicity and generality. A Ring CSP gives every constraint a function into a commutative ring, and its partition function sums their product over all assignments. Our fastest algorithm computes the partition function of an instance whose constraint widths (logarithms of their numbers of assignments) are at most $B$ and sum to $L$ using $2^{O(L/\sqrt{\log(2+L/B)})}$ operations in polynomial space, with a division-free decomposition of the crossing test. This decomposition also writes the product of two sums of $N$ squares as a sum of $N^{\sqrt2+o(1)}$ products of two bilinear forms with integer coefficients, an identity that holds over every commutative ring. A toolkit of reductions to Ring CSPs, often simpler than to CNF formulas, computes the chromatic number in time subexponential in the number of edges. For integer weights, we give deterministic algorithms whose running times are polynomial in the largest weight: for Weighted $k$-Set Cover, in the running time previously known without weights; for TSP on digraphs of any density, in time subexponential in the number of vertices; and for Maximum-Weight $d$-Set Packing, in time subexponential in the solution size and in polynomial space, partially answering an open question of Kundu, Panolan, Saurabh and Zehavi. Finally, we compute the amplitudes of quantum circuits with $m$ gates, each acting on a bounded number of qubits, exactly for gate entries in a fixed number field, and within any additive error $\varepsilon$ for gates of operator norm at most 1 with efficiently approximable entries, in time $2^{O(m/\sqrt{\log m})}$ times a polynomial in the input size and $\log(1/\varepsilon)$.</description>
+    </item>
+    <item>
+      <title>Hamming Approximation for Strict 3-SAT with Vanishing Advantage</title>
+      <link>http://arxiv.org/abs/2612.34664v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.34664v1</guid>
+      <pubDate>Mon, 21 Dec 2026 12:29:20 +0000</pubDate>
+      <description>For strict 3-SAT on an odd number $N$ of variables, we ask for one word agreeing with some satisfying assignment in a majority of positions. A uniform guess succeeds against a fixed solution with probability $1/2$. For each fixed $0\le e&lt;1/2$, raising the success probability to $1/2+cN^{-e}$ for some $c&gt;0$ in randomized polynomial time is equivalent to $\mathrm{RP}=\mathrm{NP}$, even with a unique solution and exactly five occurrences per variable. At $e=1/2$ we give an unconditional algorithm for all satisfiable instances with at most five occurrences per variable. When the radius differs from $N/2$ by $Θ(N^a)$, $0&lt;a\le1/2$, the threshold exponent in this class becomes $1/2-a$, again measured against a uniform guess for a fixed solution.</description>
+    </item>
+    <item>
+      <title>Prequadratic Diophantine Satisfiability: Is NEXPTIME-Complete</title>
+      <link>http://arxiv.org/abs/2612.34346v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.34346v1</guid>
+      <pubDate>Mon, 21 Dec 2026 09:07:50 +0000</pubDate>
+      <description>A prequadratic Diophantine system consists of linear integer constraints together with inequalities of the form $x\le yz$ over the nonnegative integers. Givan, McAllester, Witty, and Kozen proved that the satisfiability problem for such systems is in NEXPTIME and conjectured that it is in NP. We prove that it is NEXPTIME-complete. A short prequadratic system can force a doubly exponential integer, which in turn allows us to express exact multiplication on a large bounded domain. Using the Chinese remainder theorem, we then represent exponentially long Boolean tables and certify their positions by arithmetic constraints. This yields a polynomial-time reduction from dependency quantified Boolean formulas. As a consequence, consistency of XML specifications with absolute primary multi-attribute keys and unary foreign keys is NEXPTIME-complete, even for nonrecursive document type definitions, document trees of depth at most one, and keys of arity at most two.</description>
+    </item>
+    <item>
+      <title>Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates</title>
+      <link>http://arxiv.org/abs/2612.34217v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.34217v1</guid>
+      <pubDate>Mon, 21 Dec 2026 07:46:19 +0000</pubDate>
+      <description>The truncated product $c = ab \bmod x^n$ of two binary polynomials of degree less than $n$ is a basic primitive of polynomial arithmetic. Its bilinear complexity over $\mathbb{F}_2$, the least number of multiplications in a bilinear algorithm, is known exactly only for small $n$. We first correct the baseline. Two published results combine to give 35, 39 and 44 multiplications for $n=11$, $12$ and $13$, one fewer than the values listed in recent tables, and interpolation on algebraic curves, also published, lowers the bound for $n=13$ to 43 and for several larger sizes. We then go below this baseline. A search restricted to symmetric algorithms gives 38 for $n=12$. It also reaches 25, 30 and 34 for $n=9$, $10$ and $11$, values that other authors posted in December 2026. For larger $n$ we insert into the interpolation a small bilinear map that computes the lowest coefficients and the cross term of a split product together, an idea recently used over $\mathbb{F}_3$. We find versions of this map with 16, 20 and 28 multiplications, where the old rule needs 17 and 22 and its extension to five terms 31, and the combination improves the baseline for $n=14$, $15$, $18$ and every $n$ from 21 to 30. Each of our 22 algorithms is checked by two separately written programs and by a Lean 4 certificate, which proves the identity in every ring of characteristic 2, commutative or not.</description>
+    </item>
+    <item>
+      <title>Adjusted Interval Digraphs and the Dichotomy of List Homomorphisms</title>
+      <link>http://arxiv.org/abs/2612.34013v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.34013v1</guid>
+      <pubDate>Mon, 21 Dec 2026 04:47:31 +0000</pubDate>
+      <description>There are many generalizations of interval graphs to the world of reflexive digraphs. However, it is the adjusted interval digraphs that best mirror the appealing features of interval graphs including geometric representation, matrix and ordering characterizations, and forbidden substructure characterizations. As the right analogue of undirected interval graphs, they were also expected to correspond precisely to the tractable cases of the list homomorphism problem. Nevertheless, this remained only a conjecture. We prove this conjecture via a new structural characterization of adjustable interval digraphs, by the absence of a digraph analogue of asteroidal triples. Using this characterization, the conjecture follows from existing proofs; we also offer a short direct proof. Finally, we add another characterization of adjustable interval digraphs, analogous to the clique enumeration characterization of interval graphs.</description>
+    </item>
+    <item>
+      <title>Clique-width is para-NP-complete</title>
+      <link>http://arxiv.org/abs/2612.33509v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.33509v1</guid>
+      <pubDate>Sun, 20 Dec 2026 17:38:25 +0000</pubDate>
+      <description>Clique-width is a well-known graph parameter. In 2009, Fellows, Rosamond, Rotics, and Szeider proved that if k is part of the input, it is NP-complete to decide whether a graph has clique-width at most k. We prove that recognizing graphs of clique-width at most 92 is NP-complete. This rules out an exact FPT or XP algorithm for this problem parameterized by k unless P = NP.</description>
+    </item>
+    <item>
+      <title>The Power of Forward-Only Access to Unknown Quantum Dynamics</title>
+      <link>http://arxiv.org/abs/2612.33389v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.33389v1</guid>
+      <pubDate>Sun, 20 Dec 2026 15:29:25 +0000</pubDate>
+      <description>What can we do with an unknown quantum evolution if we can only replay a fixed pulse and apply controls on the same \(d\)-level system? For a traceless generator of norm at most \(r&lt;π/d\), sweeping one control phase returns every state close to its starting point. Stopping one call short yields inversion with the optimal \(Θ(b)\) queries for uniform error \(\varepsilon\) up to phase, where \(b=1+\log(1/\varepsilon)\). With exact controls, shifting a grid of known controls produces a fractional step in \(O(b^2\log(2b))\) calls. Inserting rotations during the sweep implements any fixed analytic transformation of \(k\) inputs in \(O(b^{k(d^2-1)})\) calls, an order necessary for one computable target even with inverse access. Under sufficiently small stationary drift in a finite universal control library, a continuous target is uniformly approximable precisely when it respects every compatible change of basis. For such targets of the inputs alone, the uniform error infimum at each input query budget equals that with exact controls. This criterion distinguishes a change of duration from selection of a laboratory axis, for which we compute an exact error floor. We also obtain optimal inverse-amplitude scaling for coherent projection at fixed error and determine when isotropic loss makes idling preferable to any qubit inversion sequence on a small ball.</description>
+    </item>
+    <item>
+      <title>Minimum-Density Sign Representations of Boolean Functions Beyond the Fourier Support</title>
+      <link>http://arxiv.org/abs/2612.33232v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.33232v1</guid>
+      <pubDate>Sun, 20 Dec 2026 13:07:28 +0000</pubDate>
+      <description>A real multilinear polynomial $p$ strictly sign-represents a bipolar Boolean function $f$ taking values in $\{-1,+1\}$ if $fp&gt;0$ at every vertex of the Boolean cube. The density of such a representation is the number of its nonzero monomial coefficients. In 1993, Saks asked whether the minimum density of a sign representation can always be attained using only monomials in the Fourier support of the function, i.e., those with nonzero Fourier coefficients. We answer this question negatively under the strict sign representation convention. For every $n\geq 7$, we construct an explicit monotone Boolean function of $n$ variables whose minimum density is $n+2$, whereas its minimum density restricted to the Fourier support is $n+3$. Both minimum densities are established analytically. Furthermore, for these functions, intersecting the monomial support of any minimum-density representation with the Fourier support leaves a set of monomials on which no strict sign representation exists.</description>
+    </item>
+    <item>
+      <title>Color-Constrained Paths in Multipartite Tournaments of Independence Number Two</title>
+      <link>http://arxiv.org/abs/2612.33211v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.33211v1</guid>
+      <pubDate>Sun, 20 Dec 2026 12:49:28 +0000</pubDate>
+      <description>A semicomplete multipartite digraph is a simple directed graph whose vertex set is partitioned into color classes such that two vertices are connected by at least one arc if and only if they belong to different color classes. A quasi-Hamiltonian path is a path containing at least one vertex from each color class. Bang-Jensen, Maddaloni and Simonsen (Discrete Appl. Math. 2013) proved that deciding whether such a path with prescribed start and end vertices exists is NP-complete. We prove that the problem remains NP-complete on multipartite tournaments in which every color class has size two. The same holds if the path must intersect each color class exactly once, or if it may intersect each color class at most once.</description>
+    </item>
+    <item>
+      <title>Sum-difference entropy and the classical value of repeated GHZ</title>
+      <link>http://arxiv.org/abs/2612.32114v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.32114v1</guid>
+      <pubDate>Sat, 19 Dec 2026 13:03:26 +0000</pubDate>
+      <description>How much information can the difference of two dependent random variables carry if each variable and their sum take at most $2^n$ values? For every $n \ge 2$ we construct a real-valued pair, uniform on its joint support, that can be recovered without error from its difference. The entropy of the difference is at least $n\log_2(2\sqrt{3})-\frac12\log_2 n-7$ bits. This gives the lower bound $\log_2(2\sqrt{3})$ for the Katz-Tao restricted sum-difference exponent. The same construction gives a classical all-win probability of at least $(\sqrt{3}/2)^n/(27\sqrt{3πn})$ in $n$ parallel copies of the three-player GHZ game. The common object is a family of integer zero-sum triples in which the parity vector of each entry determines that entry. A shared random linear map enforces this condition at the cost of two hash values. We also give a type-class argument yielding examples with three uniform projections of equal size.</description>
+    </item>
+    <item>
+      <title>On the Budgeted Maximum Monitoring Edge-Geodetic Set</title>
+      <link>http://arxiv.org/abs/2612.31946v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.31946v1</guid>
+      <pubDate>Sat, 19 Dec 2026 04:52:43 +0000</pubDate>
+      <description>We study Budgeted Maximum Monitoring Edge-Geodetic Set, a generalization of Monitoring Edge-Geodetic Set (MEG-set) in which vertices have positive costs, edges have nonnegative profits, and the objective is to maximize the total profit of monitored edges subject to a budget constraint. We resolve an open question by establishing that classical MEG-set is W[1]-hard parameterized by treewidth. Even with unit costs and profits, the budgeted problem is W[1]-hard parameterized by the combined feedback vertex number, pathwidth, and budget on \(2\)-degenerate graphs. It remains W[1]-hard parameterized by the budget on split graphs of diameter two and graphs of maximum degree three. For arbitrary costs and profits, we develop a separator-based dynamic programming framework yielding an exact pseudo-FPT algorithm and an FPT approximation scheme parameterized by treewidth and chordality. On graphs of treewidth at most two, we obtain an exact algorithm using \(O(n^7(b+1)^2)\) arithmetic operations and an FPTAS, where \(b\) denotes the budget. In particular, classical MEG-set can be solved using \(O(n^7)\) arithmetic operations on this graph class. Our main technical insight is that two extremal distance differences suffice to represent cross-separator monitoring information at two-vertex separators.</description>
+    </item>
+    <item>
+      <title>An oracle relative to which the Boolean hierarchy collapses to its second level and $Σ^p_2\neqΠ^p_2$</title>
+      <link>http://arxiv.org/abs/2612.31912v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.31912v1</guid>
+      <pubDate>Sat, 19 Dec 2026 03:54:05 +0000</pubDate>
+      <description>We construct a recursive oracle $A$ relative to which the Boolean hierarchy collapses to its second level, $\mathrm{BH}^A=\mathrm{DP}^A=\mathrm{coDP}^A$, while $Σ^{p,A}_2\neqΠ^{p,A}_2$; the separation is witnessed by a unary language. Relative to the same oracle the polynomial hierarchy equals $Σ^{p,A}_3$, $\mathrm{P}^{\mathrm{NP}^A}=\mathrm{DP}^A$, and one query to $\mathrm{NP}^A$ is strictly weaker than two. In particular the Boolean hierarchy collapses and differs from the polynomial hierarchy, which answers Problem 5.4 of Fortnow's list of open oracle questions. The collapse is enforced by positive codings that must remain correct when one row of an exponentially large oracle table is emptied; the construction achieves this with two random restrictions per coding layer over a large alphabet.</description>
+    </item>
+    <item>
       <title>Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature</title>
       <link>http://arxiv.org/abs/2612.31234v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.31234v1</guid>
@@ -6912,97 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2209.03075</guid>
       <pubDate>Wed, 31 Jul 2024 00:00:00 -0000</pubDate>
       <description>We consider the tasks of learning quantum states, measurements and channels generated by continuous-variable (CV) quantum circuits. This family of circuits is suited to describe optical quantum technologies and in particular it includes state-of-the-art photonic processors capable of showing quantum advantage. We define classes of functions that map classical variables, encoded into the CV circuit parameters, to outcome probabilities evaluated on those circuits. We then establish efficient learnability guarantees for such classes, by computing bounds on their pseudo-dimension or covering numbers, showing that CV quantum circuits can be learned with a sample complexity that scales polynomially with the circuit's size, i.e., the number of modes. Our results show that CV circuits can be trained efficiently using a number of training samples that, unlike their finite-dimensional counterpart, does not scale with the circuit depth.</description>
-    </item>
-    <item>
-      <title>NP-Completeness of Neighborhood Balanced Colorings</title>
-      <link>https://arxiv.org/abs/2407.19793</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2407.19793</guid>
-      <pubDate>Mon, 29 Jul 2024 00:00:00 -0000</pubDate>
-      <description>A Neighborhood Balanced Coloring (NBC) of a graph is a red-blue coloring where each vertex has the same number of red and blue neighbors. This work proves that determining if a graph admits an NBC is NP-complete. We present a genetic algorithm to solve this problem, which we implemented and compared against exact and randomized algorithms.</description>
-    </item>
-    <item>
-      <title>On SAT information content, its polynomial-time solvability and fixed code algorithms</title>
-      <link>https://arxiv.org/abs/2401.00947</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.00947</guid>
-      <pubDate>Thu, 25 Jul 2024 00:00:00 -0000</pubDate>
-      <description>The amount of information in satisfiability problem (SAT) is considered. SAT can be polynomial-time solvable when the solving algorithm holds an exponential amount of information. It is also established that SAT Kolmogorov complexity is constant. It is argued that the amount of information in SAT grows at least exponentially with the size of the input instance. The amount of information in SAT is compared with the amount of information in the fixed code algorithms and generated over runtime.</description>
-    </item>
-    <item>
-      <title>Elementary Quantum Recursion Schemes That Capture Quantum Polylogarithmic Time Computability of Quantum Functions</title>
-      <link>https://arxiv.org/abs/2311.15884</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2311.15884</guid>
-      <pubDate>Tue, 23 Jul 2024 00:00:00 -0000</pubDate>
-      <description>Quantum computing has been studied over the past four decades based on two computational models of quantum circuits and quantum Turing machines. To capture quantum polynomial-time computability, a new recursion-theoretic approach was taken lately by Yamakami [J. Symb. Logic 80, pp.~1546--1587, 2020] by way of recursion schematic definition, which constitutes six initial quantum functions and three construction schemes of composition, branching, and multi-qubit quantum recursion. By taking a similar approach, we look into quantum polylogarithmic-time computability and further explore the expressing power of elementary schemes designed for such quantum computation. In particular, we introduce an elementary form of the quantum recursion, called the fast quantum recursion, and formulate $EQS$ (elementary quantum schemes) of ``elementary'' quantum functions. This class $EQS$ captures exactly quantum polylogarithmic-time computability, which forms the complexity class BQPOLYLOGTIME. We also demonstrate the separation of BQPOLYLOGTIME from NLOGTIME and PPOLYLOGTIME. As a natural extension of $EQS$, we further consider an algorithmic procedural scheme that implements the well-known divide-and-conquer strategy. This divide-and-conquer scheme helps compute the parity function but the scheme cannot be realized within our system $EQS$.</description>
-    </item>
-    <item>
-      <title>The Complexity of (P3, H)-Arrowing and Beyond</title>
-      <link>https://arxiv.org/abs/2407.15193</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2407.15193</guid>
-      <pubDate>Sun, 21 Jul 2024 00:00:00 -0000</pubDate>
-      <description>Often regarded as the study of how order emerges from randomness, Ramsey theory has played an important role in mathematics and computer science, giving rise to applications in numerous domains such as logic, parallel processing, and number theory. The core of graph Ramsey theory is arrowing: For fixed graphs $F$ and $H$, the $(F, H)$-Arrowing problem asks whether a given graph, $G$, has a red/blue coloring of the edges of $G$ such that there are no red copies of $F$ and no blue copies of $H$. For some cases, the problem has been shown to be coNP-complete, or solvable in polynomial time. However, a more systematic approach is needed to categorize the complexity of all cases. We focus on $(P_3, H)$-Arrowing as $F = P_3$ is the simplest meaningful case for which the complexity question remains open, and the hardness for this case likely extends to general $(F, H)$-Arrowing for nontrivial $F$. In this pursuit, we also gain insight into the complexity of a class of matching removal problems, since $(P_3, H)$-Arrowing is equivalent to $H$-free Matching Removal. We show that $(P_3, H)$-Arrowing is coNP-complete for all $2$-connected $H$ except when $H = K_3$, in which case the problem is in P. We introduce a new graph invariant to help us carefully combine graphs when constructing the gadgets for our reductions. Moreover, we show how $(P_3,H)$-Arrowing hardness results can be extended to other $(F,H)$-Arrowing problems. This allows for more intuitive and palatable hardness proofs instead of ad-hoc constructions of SAT gadgets, bringing us closer to categorizing the complexity of all $(F, H)$-Arrowing problems.</description>
-    </item>
-    <item>
-      <title>Liquid Amortization: Proving Amortized Complexity with LiquidHaskell (Functional Pearl)</title>
-      <link>https://arxiv.org/abs/2407.13671</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2407.13671</guid>
-      <pubDate>Thu, 18 Jul 2024 00:00:00 -0000</pubDate>
-      <description>Formal reasoning about the time complexity of algorithms and data structures is usually done in interactive theorem provers like Isabelle/HOL. This includes reasoning about amortized time complexity which looks at the worst case performance over a series of operations. However, most programs are not written within a theorem prover and thus use the data structures of the production language. To verify the correctness it is necessary to translate the data structures from the production language into the language of the prover. Such a translation step could introduce errors, for example due to a mismatch in features between the two languages. We show how to prove amortized complexity of data structures directly in Haskell using LiquidHaskell. Besides skipping the translation step, our approach can also provide a didactic advantage. Learners do not have to learn an additional language for proofs and can focus on the new concepts only. For this paper, we do not assume prior knowledge of amortized complexity as we explain the concepts and apply them in our first case study, a simple stack with multipop. Moving to more complicated (and useful) data structures, we show that the same technique works for binomial heaps which can be used to implement a priority queue. We also prove amortized complexity bounds for Claessen's version of the finger tree, a sequence-like data structure with constant-time cons/uncons on either end. Finally we discuss the current limitations of LiquidHaskell that made certain versions of the data structures not feasible.</description>
-    </item>
-    <item>
-      <title>Classical and quantum Merlin-Arthur automata</title>
-      <link>https://arxiv.org/abs/2212.13801</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2212.13801</guid>
-      <pubDate>Wed, 17 Jul 2024 00:00:00 -0000</pubDate>
-      <description>We introduce Merlin-Arthur (MA) automata where Merlin provides a certificate at the beginning of computation and it is scanned by Arthur before reading the input. We define Merlin-Arthur deterministic, probabilistic, and quantum finite state automata (resp., MA-DFAs, MA-PFAs, and MA-QFAs) and postselecting MA-PFAs and MA-QFAs (resp., MA-PostPFA and MA-PostQFA). We present several results using different certificate lengths. We show that MA-DFAs use constant length certificates, and they are equivalent to multi-entry DFAs. Thus, they recognize all and only regular languages, but they can be exponential and polynomial state efficient over binary and unary languages, respectively. With sublinear length certificates, MA-PFAs can recognize several nonstochastic unary languages with cutpoint 1/2. With linear length certificates, MA-PostPFAs can recognize these nonstochastic unary languages with bounded error. With arbitrarily long certificates, bounded-error MA-PostPFAs can verify every unary decidable language. With sublinear length certificates, bounded-error MA-PostQFAs can verify several nonstochastic unary languages. With linear length certificates, they can verify every unary language and some NP-complete binary languages. With exponential length certificates, they can verify every binary language.</description>
-    </item>
-    <item>
-      <title>Border Ranks of Monomials</title>
-      <link>https://arxiv.org/abs/1608.02530</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1608.02530</guid>
-      <pubDate>Tue, 16 Jul 2024 00:00:00 -0000</pubDate>
-      <description>Young flattenings, introduced by Landsberg and Ottaviani, give determinantal equations for secant varieties and their non-vanishing provides lower bounds for border ranks of tensors and in particular polynomials. We study monomial-optimal shapes for Young flattenings, which exhibit the limits of the Young flattening method. In particular, they provide the best possible lower bound for large classes of monomials including all monomials up to degree 6, monomials in 3 variables, and any power of the product of variables. On the other hand, for degree 7 and higher there are monomials for which no Young flattening can give a lower bound that matches the conjecturally tight upper bound of Landsberg and Teitler.</description>
-    </item>
-    <item>
-      <title>There Are No Post-Quantum Weakly Pseudo-Free Families in Any Nontrivial Variety of Expanded Groups</title>
-      <link>https://arxiv.org/abs/2302.10847</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2302.10847</guid>
-      <pubDate>Mon, 15 Jul 2024 00:00:00 -0000</pubDate>
-      <description>Let $Ω$ be a finite set of finitary operation symbols and let $\mathfrak V$ be a nontrivial variety of $Ω$-algebras. Assume that for some set $Γ\subseteqΩ$ of group operation symbols, all $Ω$-algebras in $\mathfrak V$ are groups under the operations associated with the symbols in $Γ$. In other words, $\mathfrak V$ is assumed to be a nontrivial variety of expanded groups. In particular, $\mathfrak V$ can be a nontrivial variety of groups or rings. Our main result is that there are no post-quantum weakly pseudo-free families in $\mathfrak V$, even in the worst-case setting and/or the black-box model. In this paper, we restrict ourselves to families $(H_d\mathbin|d\in D)$ of computational and black-box $Ω$-algebras (where $D\subseteq\{0,1\}^*$) such that for every $d\in D$, each element of $H_d$ is represented by a unique bit string of length polynomial in the length of $d$. In our main result, we use straight-line programs to represent nontrivial relations between elements of $Ω$-algebras. Note that under certain conditions, this result depends on the classification of finite simple groups. Also, we define and study some types of weak pseudo-freeness for families of computational and black-box $Ω$-algebras.</description>
-    </item>
-    <item>
-      <title>Low communication protocols for fair allocation of indivisible goods</title>
-      <link>https://arxiv.org/abs/2407.07641</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2407.07641</guid>
-      <pubDate>Wed, 10 Jul 2024 00:00:00 -0000</pubDate>
-      <description>We study the multi-party randomized communication complexity of computing a fair allocation of $m$ indivisible goods to $n &lt; m$ equally entitled agents. We first consider MMS allocations, allocations that give every agent at least her maximin share. Such allocations are guaranteed to exist for simple classes of valuation functions. We consider the expected number of bits that each agent needs to transmit, on average over all agents. For unit demand valuations, we show that this number is only $O(1)$ (but $Θ(\log n)$, if one seeks EF1 allocations instead of MMS allocations), for binary additive valuations we show that it is $Θ(\log \frac{m}{n})$, and for 2-valued additive valuations we show a lower bound of $Ω(\frac{m}{n})$. For general additive valuations, MMS allocations need not exist. We consider a notion of {\em approximately proportional} (Aprop) allocations, that approximates proportional allocations in two different senses, being both Prop1 (proportional up to one item), and $\frac{n}{2n-1}$-TPS (getting at least a $\frac{n}{2n-1}$ fraction of the {\em truncated proportional share}, and hence also at least a $\frac{n}{2n-1}$ fraction of the MMS). We design randomized protocols that output Aprop allocations, in which the expected average number of bits transmitted per agent is $O(\log m)$. For the stronger notion of MXS ({\em minimum EFX share}) we show a lower bound of $Ω(\frac{m}{n})$.</description>
-    </item>
-    <item>
-      <title>On Kolmogorov Structure Functions</title>
-      <link>https://arxiv.org/abs/2406.05903</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2406.05903</guid>
-      <pubDate>Tue, 09 Jul 2024 00:00:00 -0000</pubDate>
-      <description>All strings with low mutual information with the halting sequence will have flat Kolmogorov Structure Functions, in the context of Algorithmic Statistics. Assuming the Independence Postulate, strings with non-negligible information with the halting sequence are purely mathematical constructions, and cannot be found in nature. Thus Algorithmic Statistics does not study strings in the physical world. This leads to the general thesis that two part codes require limitations as shown in the Minimum Description Length Principle. We also discuss issues with set-restricted Kolmogorov Structure Functions.</description>
-    </item>
-    <item>
-      <title>Quantum Multiplier Based on Exponent Adder</title>
-      <link>https://arxiv.org/abs/2309.10204</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2309.10204</guid>
-      <pubDate>Sun, 07 Jul 2024 00:00:00 -0000</pubDate>
-      <description>Quantum multiplication is a fundamental operation in quantum computing. It is important to have a quantum multiplier with low complexity. In this paper, we propose the Quantum Multiplier Based on Exponent Adder (QMbead), a new approach that requires just $\log_2(n)$ qubits to multiply two $n$-bit integer numbers, in addition to $O(n)$ ancillary qubits used for quantum state preparation. The QMbead uses a so-called exponent encoding to respectively represent two multiplicands as two superposition states which are prepared by a quantum state preparation method, then employs a quantum adder to obtain the sum of these two superposition states, and subsequently measures the outputs of the quantum adder to calculate the product of the multiplicands. Different quantum adders can be used in the QMbead. The circuit depth and time complexity of the QMbead, using a logarithmic-depth quantum carry lookahead adder (QCLA) as adder, are $O(\log n)$ and $O(n \log n)$, respectively. The gate complexity of the QMbead is $O(n)$. The circuit depth and gate complexity of the QMbead is better than existing quantum multipliers such as the quantum Karatsuba multiplier and the QFT based multiplier. The time complexity of the QMbead is identical to that of the fastest classical multiplication algorithm, Harvey-Hoeven algorithm. Interestingly, the QMbead maintains an advantage over the Harvey-Hoeven algorithm, given that the latter is only suitable for excessively large numbers, whereas the QMbead is valid for both small and large numbers. The multiplicand can be either an integer or a decimal number. The QMbead has been implemented on quantum simulators to compute products with a bit length of up to 273 bits using only 17 qubits, excluding the ancillary qubits used for quantum state preparation. This establishes QMbead as an efficient solution for multiplying large integer or decimal numbers with many bits.</description>
-    </item>
-    <item>
-      <title>Weighted basic parallel processes and combinatorial enumeration</title>
-      <link>https://arxiv.org/abs/2407.03638</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2407.03638</guid>
-      <pubDate>Thu, 04 Jul 2024 00:00:00 -0000</pubDate>
-      <description>We study weighted basic parallel processes (WBPP), a nonlinear recursive generalisation of weighted finite automata inspired from process algebra and Petri net theory. Our main result is an algorithm of 2-EXPSPACE complexity for the WBPP equivalence problem. While (unweighted) BPP language equivalence is undecidable, we can use this algorithm to decide multiplicity equivalence of BPP and language equivalence of unambiguous BPP, with the same complexity. These are long-standing open problems for the related model of weighted context-free grammars. Our second contribution is a connection between WBPP, power series solutions of systems of polynomial differential equations, and combinatorial enumeration. To this end we consider constructible differentially finite power series (CDF), a class of multivariate differentially algebraic series introduced by Bergeron and Reutenauer in order to provide a combinatorial interpretation to differential equations. CDF series generalise rational, algebraic, and a large class of D-finite (holonomic) series, for which decidability of equivalence was an open problem. We show that CDF series correspond to commutative WBPP series. As a consequence of our result on WBPP and commutativity, we show that equivalence of CDF power series can be decided with 2-EXPTIME complexity. The complexity analysis is based on effective bounds from algebraic geometry, namely on the length of chains of polynomial ideals constructed by repeated application of finitely many, not necessarily commuting derivations of a multivariate polynomial ring. This is obtained by generalising a result of Novikov and Yakovenko in the case of a single derivation, which is noteworthy since generic bounds on ideal chains are non-primitive recursive in general. On the way, we develop the theory of \WBPP~series and \CDF~power series, exposing several of their appealing properties.</description>
-    </item>
-    <item>
-      <title>Two Simple Proofs of Müller's Theorem</title>
-      <link>https://arxiv.org/abs/2402.05328</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2402.05328</guid>
-      <pubDate>Tue, 02 Jul 2024 00:00:00 -0000</pubDate>
-      <description>Due to Müller's theorem, the Kolmogorov complexity of a string was shown to be equal to its quantum Kolmogorov complexity. Thus there are no benefits to using quantum mechanics to compress classical information. The quantitative amount of information in classical sources is invariant to the physical model used. These consequences make this theorem arguably the most important result in the intersection of algorithmic information theory and physics. The original proof is quite extensive. This paper contains two simple proofs of this theorem. This paper also contains new bounds for quantum Kolmogorov complexity with error.</description>
     </item>
   </channel>
 </rss>

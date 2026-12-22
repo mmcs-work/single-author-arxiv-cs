@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>BiblioVALOR: Bibliometric Data Cleaning, Analysis, and Interpretation with Built-In Validation in the Web Browser</title>
+      <link>http://arxiv.org/abs/2612.34500v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.34500v1</guid>
+      <pubDate>Mon, 21 Dec 2026 10:45:29 +0000</pubDate>
+      <description>Bibliometric reviews rest on many analytic choices, such as how records from several databases are merged, which keywords enter a map, and which clustering resolution and random start are used. However, the software that produces the maps and rankings rarely reports whether a result would survive a different choice. BiblioVALOR is open-source software, written in JavaScript, that runs entirely in the web browser and covers the usual workflow of science mapping: import and merging of Web of Science, Scopus, OpenAlex and other exports, performance analysis, and conceptual, intellectual and social structure. Its distinctive part is a validation module that reruns the main analyses under other random seeds, resolutions, link normalizations, occurrence thresholds, bootstrap samples and databases, measures agreement with the adjusted Rand index, normalized mutual information and Kendall rank correlation coefficient, lists contradictions between indicators, and summarizes each check with a plain flag. The software also implements a staged keyword-analysis workflow with reporting items and a weighted composite indicator for actors with a three-part sensitivity test. The analysis code has no third-party dependencies, runs unchanged in Node.js, and is covered by 152 automated tests. We describe the design and the statistical procedures, illustrate them on an open sample of 1,834 OpenAlex records, and compare the results with bibliometrix and VOSviewer.</description>
+    </item>
+    <item>
+      <title>Pre-registered stop rules for binary-assessment ensembles in thermodynamic screening: a protocol, two informative systems and two negative gates</title>
+      <link>http://arxiv.org/abs/2612.31689v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.31689v1</guid>
+      <pubDate>Fri, 18 Dec 2026 21:45:20 +0000</pubDate>
+      <description>Computational screening with CALPHAD thermodynamics usually treats one published assessment as ground truth, even though independent assessments of the same binary systems disagree. We describe a protocol that merges every available binary assessment of a ternary system into an ensemble of databases, retains only the combinations whose merged database reproduces each of its binaries (edge check), computes one scalar observable for each survivor, and applies three pre-registered stop rules (survival, lineage coverage, and signal against noise) before any interpretation. For Nd-Fe-B (78 of 84 combinations survive) and Al-Fe-Mn (78 of 144), both computed before the gates were adopted, the ensemble quantifies the spread of a formation-energy threshold and attributes it to specific edges: Fe-B from 1000 K upward in Nd-Fe-B, and the Al-Mn edge (94-99% of the variance) in Al-Fe-Mn. For Ni-Mn-Sn the gates failed on all three criteria (24 of 154 survive, one Ni-Sn lineage, signal-to-noise 1.35 against a required factor of 2); the planned test against transformation temperatures was not run. The main cause is two incompatible lattice stabilities of fcc Sn among the source files. For Cr-Fe-Ni a frozen and hashed pilot found the sigma-phase observable invisible at the chosen composition (0 of 81 survivors above the noise floor), so the question on sublattice conventions remains unanswered. We state one deviation from our own pre-registration procedure. Negative gates are reported as results, not as failures of the method.</description>
+    </item>
+    <item>
       <title>Tree Score Model</title>
       <link>http://arxiv.org/abs/2612.26248v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.26248v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1301.5387</guid>
       <pubDate>Wed, 23 Jan 2013 00:00:00 -0000</pubDate>
       <description>This paper describes the growth of Open Access (OA) repositories and journals as reported by monitoring initiatives such as ROAR (Registry of Open Access Repositories), Open DOAR (Open Directory of Open Access Repositories), DOAJ (Directory of Open Access Journals), Directory of Web Ranking of World Repositories by the Cybermetrics Laboratory in Spain and published literature. The performance of Malaysian OA repositories and journals is highlighted. The strength of OA channels in increasing visibility and citations are evidenced by research findings. It is proposed that libraries champion OA initiatives by making university or institutional governance aware; encouraging institutional journal publishers to adopt OA platform; collaborating with research groups to jumpstart OA institutional initiatives and to embed OA awareness into user and researcher education programmes. By actively involved, libraries will be free of permission, licensing and archiving barriers usually imposed in traditional publishing situation.</description>
-    </item>
-    <item>
-      <title>Publication productivity and citation analysis of the Medical Journal of Malaysia: 2004 - 2008</title>
-      <link>https://arxiv.org/abs/1301.5380</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1301.5380</guid>
-      <pubDate>Wed, 23 Jan 2013 00:00:00 -0000</pubDate>
-      <description>We analysed 580 articles (original articles only) published in Medical Journal of Malaysia between 2004 and 2008, the resources referenced by the articles and the citations and impact received. Our aim was to examine article and author productivity, the age of references used and impact of the journal. Publication data was obtained from MyAIS database and Google Scholar provided the citation data. From the 580 articles analyzed, contributors mainly come from the hospitals, universities and clinics. Contributions from foreign authors are low. The useful lives of references cited were between 3 to 11 years. ISI derived Impact factor for MJM ranged between 0.378 to 0.616. Journal self-citation is low. Out of the 580 sampled articles, 76.8% have been cited at least once over the 5 years and the ratio of total publications to citations is 1: 2.6.</description>
-    </item>
-    <item>
-      <title>Science 3.0: Corrections to the Science 2.0 paradigm</title>
-      <link>https://arxiv.org/abs/1301.2522</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1301.2522</guid>
-      <pubDate>Sat, 19 Jan 2013 00:00:00 -0000</pubDate>
-      <description>The concept of Science 2.0 was introduced almost a decade ago to describe the new generation of online-based tools for researchers allowing easier data sharing, collaboration and publishing. Although technically sound, the concept still does not work as expected. Here we provide a systematic line of arguments to modify the concept of Science 2.0, making it more consistent with the spirit and traditions of science and Internet. Our first correction to the Science 2.0 paradigm concerns the open-access publication models charging fees to the authors. As discussed elsewhere, we show that the monopoly of such publishing models increases biases and inequalities in the representation of scientific ideas based on the author's income. Our second correction concerns post-publication comments online, which are all essentially non-anonymous in the current Science 2.0 paradigm. We conclude that scientific post-publication discussions require special anonymization systems. We further analyze the reasons of the failure of the current post-publication peer-review models and suggest what needs to be changed in Science 3.0 to convert Internet into a large journal club.</description>
     </item>
   </channel>
 </rss>
