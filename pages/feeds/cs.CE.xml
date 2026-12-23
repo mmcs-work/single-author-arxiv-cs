@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Inverting Heat with a Physics-Driven Residual RNN: Bayesian Estimation via RML</title>
+      <link>http://arxiv.org/abs/2612.36084v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.36084v1</guid>
+      <pubDate>Tue, 22 Dec 2026 01:15:24 +0000</pubDate>
+      <description>Inverse heat conduction problems (IHCPs) estimate unknown boundary conditions or material properties from noisy temperature measurements. Bayesian inference quantifies the uncertainty of these estimates but requires many forward-model evaluations. We combine three components to reduce this cost. A truncated Karhunen-Loeve (K-L) expansion represents the unknown function with a few coefficients. A physics-driven deep residual recurrent neural network (DR-RNN), whose layers follow the residual of an implicit time-integration scheme and whose first layer is initialized with the Newton matrix, serves as a fast surrogate of the heat-conduction model. Randomized maximum likelihood (RML) then turns posterior sampling into a set of independent optimization problems, solved with the surrogate, that yield an ensemble of posterior estimates. We test the framework on three one-dimensional problems: estimation of a time-dependent boundary heat flux, estimation of a time-dependent convective heat-transfer coefficient in a medium with temperature-dependent diffusivity, and reconstruction of a spatially varying diffusivity field. The surrogates are trained on as few as ten forward simulations. In all cases, the posterior-mean estimates reproduce the main features of the reference profiles, including profiles not used in training, and the predicted temperatures agree with the measurements at the noise level. Step-shaped profiles and weakly constrained regions are the hardest to recover, and the ensemble shows larger uncertainty there. The results show that the approach can reconstruct unknown boundary quantities and material fields with quantified uncertainty.</description>
+    </item>
+    <item>
+      <title>A scalable computational electrodynamics framework for the analysis and design of MRI systems</title>
+      <link>http://arxiv.org/abs/2612.35737v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.35737v1</guid>
+      <pubDate>Mon, 21 Dec 2026 19:45:32 +0000</pubDate>
+      <description>MRI radiofrequency (RF) coil simulations involving finely discretized anatomical models, arrays with hundreds of elements and large patient populations can be computationally prohibitive. Yet these are precisely the applications where simulations offer the greatest practical value, given the cost of physical prototyping and the difficulty of systematic experimental evaluation. We present three integrated tools for RF design: modeling (AMPERE), simulation (MARIANA) and evaluation (VOLT). We modeled each RF design presented here in under an hour using AMPERE. Validation against analytical and semi-analytical solutions yielded relative field errors below 1% across a 323-fold frequency range. MARIANA achieved 47-fold and 31-fold speedups over a commercial and a specialized MRI solver, with relative differences below 6% and 3%, respectively. We computed whole-body specific absorption rate at 1 mm resolution in &lt;3.5 hours, simulated coil geometries with up to 256 elements, and performed a population study using 100 head models in &lt;2 hours.</description>
+    </item>
+    <item>
       <title>Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports</title>
       <link>http://arxiv.org/abs/2612.33978v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.33978v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/0909.5583</guid>
       <pubDate>Tue, 31 Aug 2010 00:00:00 -0000</pubDate>
       <description>In this study, we investigate the appeared complexity of two-phase flow (air/water) in a heterogeneous soil where the supposed porous media is non-deformable media which is under the timedependent gas pressure. After obtaining of governing equations and considering the capillary pressuresaturation and permeability functions, the evolution of the model unknown parameters were obtained. In this way, using COMSOL (FEMLAB) and fluid flow/script Module, the role of heterogeneity in intrinsic permeability was analysed. Also, the evolution of relative permeability of wetting and non-wetting fluid, capillary pressure and other parameters were elicited. In the last part, a complex network approach to analysis of emerged patterns will be employed.</description>
-    </item>
-    <item>
-      <title>Removing the Barrier to Scalability in Parallel FMM</title>
-      <link>https://arxiv.org/abs/1008.2410</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1008.2410</guid>
-      <pubDate>Sat, 14 Aug 2010 00:00:00 -0000</pubDate>
-      <description>The Fast Multipole Method (FMM) is well known to possess a bottleneck arising from decreasing workload on higher levels of the FMM tree [Greengard and Gropp, Comp. Math. Appl., 20(7), 1990]. We show that this potential bottleneck can be eliminated by overlapping multipole and local expansion computations with direct kernel evaluations on the finest level grid.</description>
-    </item>
-    <item>
-      <title>Data visualization in political and social sciences</title>
-      <link>https://arxiv.org/abs/1008.1188</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1008.1188</guid>
-      <pubDate>Fri, 06 Aug 2010 00:00:00 -0000</pubDate>
-      <description>The basic objective of data visualization is to provide an efficient graphical display for summarizing and reasoning about quantitative information. During the last decades, political science has accumulated a large corpus of various kinds of data such as comprehensive factbooks and atlases, characterizing all or most of existing states by multiple and objectively assessed numerical indicators within certain time lapse. As a consequence, there exists a continuous trend for political science to gradually become a more quantitative scientific field and to use quantitative information in the analysis and reasoning. It is believed that any objective analysis in political science must be multidimensional and combine various sources of quantitative information; however, human capabilities for perception of large massifs of numerical information are limited. Hence, methods and approaches for visualization of quantitative and qualitative data (and, especially multivariate data) is an extremely important topic. Data visualization approaches can be classified into several groups, starting from creating informative charts and diagrams (statistical graphics and infographics) and ending with advanced statistical methods for visualizing multidimensional tables containing both quantitative and qualitative information. In this article we provide a short review of existing methods of data visualization methods with applications in political and social science.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Conformal Packet Delay Budget Estimation for TSN-5G Networks</title>
+      <link>http://arxiv.org/abs/2612.37468v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.37468v1</guid>
+      <pubDate>Tue, 22 Dec 2026 16:52:53 +0000</pubDate>
+      <description>Integrating 5G into Time-Sensitive Networking (TSN) requires the wireless network to expose a packet delay budget (PDB) for TSN schedule computation. A static PDB either over-provisions the schedule or fails to stay reliable as wireless conditions change. We formulate PDB estimation for a mobile TSN-5G endpoint as an epoch-updated quantile estimation problem and propose a conformal prediction based estimator. We show that a condition-agnostic conformal estimator provides only marginal coverage and under-covers after the channel condition changes, and propose a localized variant that conditions its calibration window on the operating condition to restore per-condition coverage. On a 5G delay trace from a simulated warehouse scenario, the localized estimator is the only method meeting the 99.9\% target in every operating condition, while also achieving a lower average delay budget than static allocation.</description>
+    </item>
+    <item>
+      <title>Certified Quantum-Cost-Optimal Synthesis of 4-Bit Reversible Circuits with Layered A*</title>
+      <link>http://arxiv.org/abs/2612.37056v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.37056v1</guid>
+      <pubDate>Tue, 22 Dec 2026 13:39:19 +0000</pubDate>
+      <description>Reversible circuits are a candidate technology for energy-efficient computing and an essential part of quantum computing, where every classical subroutine of a quantum algorithm must be implemented reversibly. For quantum implementations one of the relevant measures of a circuit is quantum cost, the number of elementary quantum gates it requires. Existing synthesis methods find circuits for four-bit reversible functions, but do not assess their optimality. We compute the exact minimum quantum cost of four-bit reversible functions in a library of NOT, controlled-NOT, Toffoli and Peres gates and certify it. For every function we give an optimal circuit and a proof that no cheaper circuit exists. We formulate synthesis as a shortest-path problem among all permutations of sixteen rows and solve it with Layered A*, a variant of A* search that expands whole buckets of states of equal priority in parallel. We design admissible lower bounds for the quantum cost: a two-column pattern database, an exact perimeter around the identity, and a parity bound for odd functions. We check both parts of every result, the optimal circuit (upper bound) and the proof that no cheaper circuit exists (lower bound), independently. A simulation checks each circuit, and an independent reconstruction checks the tables behind the lower bounds. We certify the optimum of fifty-six benchmark functions. For most of them an earlier method had found optimal circuits without being able to prove their optimality. For eleven functions the optimum is lower than the best published value.</description>
+    </item>
+    <item>
       <title>From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins</title>
       <link>http://arxiv.org/abs/2612.35342v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.35342v1</guid>

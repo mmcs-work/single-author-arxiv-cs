@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing</title>
+      <link>http://arxiv.org/abs/2612.36307v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.36307v1</guid>
+      <pubDate>Tue, 22 Dec 2026 05:20:17 +0000</pubDate>
+      <description>CROWS (CRowdsourced Open World Speech) is a multilingual speech dataset encompassing 16 languages, accompanied by a curation framework designed to characterize how rewards-based prompt reading affects large-scale multilingual speech quality. The public release contains roughly 821k utterances (about 8k hours of audio) from approximately 46k distinct contributor profiles, curated from an initial pool of 5.47M utterances under contributor-granted usage rights. Rewards-driven crowdsourced data collection enables rapid acquisition of audio from long-tail speaker populations, diverse accents and dialects, varied recording devices, and broad prompt reading sets. However, it also introduces adversarial behaviors such as off-target content, inattentive readings, and high fidelity synthetic speech. We release an audit-friendly and curated dataset with empirical analyses showing how incentive structures have shaped the underlying data distribution. Our curation pipeline shows that language verification accounts for a loss of about 27% in usable yield before content alignment. We show that contributor-profile-level activity patterns predict human-perceived failures more effectively than utterance-level features alone. Each audio file in our dataset includes provenance metadata, preprocessing and quality scores, benchmark splits, and aggregate exclusion rates. We hope that, taken together, these resources position CROWS as a key benchmark for multilingual ASR, synthetic audio detection, provenance-aware learning, and for analyzing the impact of incentivized speech collection.</description>
+    </item>
+    <item>
       <title>File Invariance: A False-Positive Audit of AI-Music Detectors</title>
       <link>http://arxiv.org/abs/2612.33975v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.33975v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1801.02155</guid>
       <pubDate>Sun, 07 Jan 2018 00:00:00 -0000</pubDate>
       <description>Speech coding forms a crucial element in speech communications. An important area concerning it lies in feature extraction which can be used for analyzing Hindustani Classical Music. An important feature in this respect is the fundamental frequency often referred to as the pitch. In this work, the terms pitch and its acoustical sensation, the frequency is used interchangeably. There exists numerous pitch detection algorithms which detect the main/ fundamental frequency in a given musical piece, but we have come up with a unique algorithm for pitch detection using the binning method as described in the paper using appropriate bin size. Previous work on this subject throws light on pitch identification for Hindustani Classical Music. Pitch Class Distribution has been employed in this work. It can be used to identify pitches in Hindustani Classical Music which is based on suitable intonations and swaras. It follows a particular ratio pattern which is a tuning for diatonic scale proposed by Ptolemy and confirmed by Zarlino is explored in this paper. We have also given our estimated of these ratios and compared the error with the above. The error produced by varying the bin size in our algorithm is investigated and an estimate for an appropriate bin size is suggested and tested. The binning algorithm thus helps to segregate the important pitches in a given musical piece.</description>
-    </item>
-    <item>
-      <title>Learning audio and image representations with bio-inspired trainable feature extractors</title>
-      <link>https://arxiv.org/abs/1801.00688</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1801.00688</guid>
-      <pubDate>Tue, 02 Jan 2018 00:00:00 -0000</pubDate>
-      <description>Recent advancements in pattern recognition and signal processing concern the automatic learning of data representations from labeled training samples. Typical approaches are based on deep learning and convolutional neural networks, which require large amount of labeled training samples. In this work, we propose novel feature extractors that can be used to learn the representation of single prototype samples in an automatic configuration process. We employ the proposed feature extractors in applications of audio and image processing, and show their effectiveness on benchmark data sets.</description>
     </item>
   </channel>
 </rss>

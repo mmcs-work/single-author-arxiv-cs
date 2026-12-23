@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Title Anchors Help, Tested Co-occurrence Edges Do Not: A Component Analysis of LLM-Free Entity Graphs on Wikipedia Multi-Hop Benchmarks</title>
+      <link>http://arxiv.org/abs/2612.36692v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.36692v1</guid>
+      <pubDate>Tue, 22 Dec 2026 10:04:12 +0000</pubDate>
+      <description>Graph-based retrieval for multi-hop question answering often builds entity graphs with large language models (LLMs). We ask which components of an LLM-free passage-entity graph, built from named-entity mentions and walked with personalized PageRank from dense seeds, improve retrieval. We tested topic-conditioned co-occurrence nulls for edge selection in simplified all-null synthetic corpora at a nominal false-discovery rate (FDR) of 0.10. After tuning on 3,000 previously evaluated questions, we fixed the configuration, recorded its cryptographic hash and ran it once on 3,000 new questions from the 2WikiMultiHopQA, HotpotQA and MuSiQue development splits. A transfer test used MultiHop-RAG news, whose passages are not titled by entities. The nulls failed to control the FDR when plugged in (0.33), when the number of topics was misspecified (0.18-0.22) and when documents were duplicated (0.95). The walk raised macro Recall@5 from 70.3 to 80.4 (+10.08 points, 95% CI [9.23, 10.92]), with gains on every dataset; a dense-BM25 hybrid and LinearRAG, run afterwards, both trailed it. Title anchoring, which links an entity mention to the passage titled by that entity, added 4.27 points, whereas entity-entity edges changed Recall@5 by a negligible -0.16 points. With a 7B open reader, exact match rose from 34.2 to 40.6. On news, the walk changed Recall@5 by -3.32 points and BM25 was strongest. LLM-free entity walks help on entity-titled corpora, through both the walk and title anchors, but are not a general addition to dense retrieval.</description>
+    </item>
+    <item>
+      <title>Averaging, Not Adding: A Second Relevant Passage Can Lower an LLM Reader's Odds</title>
+      <link>http://arxiv.org/abs/2612.36181v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.36181v1</guid>
+      <pubDate>Tue, 22 Dec 2026 03:10:58 +0000</pubDate>
+      <description>Retrieval for retrieval-augmented generation is tuned with metrics like recall and nDCG, under which adding a relevant passage never lowers a list's score. We test whether this holds for the large language model that reads the passages. On questions from NQ and TriviaQA that a model cannot answer alone, we give it a passage that leads to the correct answer, with filler text. We then replace the filler with a second relevant passage of the same length, which also leads to that answer, but less strongly. In all ten open-weight models (1.5B to 72B parameters), this lowers the odds of that answer. In their outputs, the models combine the evidence of the two passages as a weighted average that leans on the stronger one, not as a sum. Yet in a list of ten with irrelevant passages, the same passage raises the odds. What a passage contributes depends on the rest of the list.</description>
+    </item>
+    <item>
+      <title>Towards a Broad View on Meaningful Data Context for Agentic AI</title>
+      <link>http://arxiv.org/abs/2612.35735v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.35735v1</guid>
+      <pubDate>Mon, 21 Dec 2026 19:44:54 +0000</pubDate>
+      <description>Large Language Models have introduced powerful capabilities for developing AI agents that are able to reason and operate autonomously. However, they also come with non-deterministic, unpredictable and hallucinatory behavior and do not have knowledge of the specific data sources or of other characteristics of the organizational setting. This study introduces a broad perspective on meaningful data-related context that grounds AI agents in the setting they operate in. The theoretical view features three levels of data context, namely 1) raw data, 2) metadata and prepped data, and 3) contextualized data. In addition, three context management patterns are introduced, i.e. the top-down, bottom-up and self-managed patterns.</description>
+    </item>
+    <item>
       <title>Online Retriever Selection from Large Pools under Partial Feedback</title>
       <link>http://arxiv.org/abs/2612.35104v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.35104v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2303.04188</guid>
       <pubDate>Tue, 07 Mar 2023 00:00:00 -0000</pubDate>
       <description>In many applications of X-ray computed tomography, an unsupervised segmentation of the reconstructed 3D volumes forms an important step in the image processing chain for further investigation of the digitized object. Therefore, the goal is to train a clustering algorithm on the volume, which produces a voxelwise classification by assigning a cluster index to each voxel. However, clustering methods, e.g., K-Means, typically have an asymptotic polynomial runtime with respect to the dataset size, and thus, these techniques are rarely applicable to large volumes. In this work, we introduce a novel clustering technique based on random sampling, which allows for the voxelwise classification of arbitrarily large volumes. The presented method conducts efficient linear passes over the data to extract a representative random sample of a fixed size on which the classifier can be trained. Then, a final linear pass performs the segmentation and assigns a cluster index to each individual voxel. Quantitative and qualitative evaluations show that excellent results can be achieved even with a very small sample size. Consequently, the unsupervised segmentation by means of clustering becomes feasible for arbitrarily large volumes.</description>
-    </item>
-    <item>
-      <title>Effective Visualization and Analysis of Recommender Systems</title>
-      <link>https://arxiv.org/abs/2303.01136</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2303.01136</guid>
-      <pubDate>Thu, 02 Mar 2023 00:00:00 -0000</pubDate>
-      <description>Recommender system exists everywhere in the business world. From Goodreads to TikTok, customers of internet products become more addicted to the products thanks to the technology. Industrial practitioners focus on increasing the technical accuracy of recommender systems while at same time balancing other factors such as diversity and serendipity. In spite of the length of the research and development history of recommender systems, there has been little discussion on how to take advantage of visualization techniques to facilitate the algorithmic design of the technology. In this paper, we use a series of data analysis and visualization techniques such as Takens Embedding, Determinantal Point Process and Social Network Analysis to help people develop effective recommender systems by predicting intermediate computational cost and output performance. Our work is pioneering in the field, as to our limited knowledge, there have been few publications (if any) on visualization of recommender systems.</description>
-    </item>
-    <item>
-      <title>Extending English IR methods to multi-lingual IR</title>
-      <link>https://arxiv.org/abs/2302.14723</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2302.14723</guid>
-      <pubDate>Tue, 28 Feb 2023 00:00:00 -0000</pubDate>
-      <description>This paper describes our participation in the 2023 WSDM CUP - MIRACL challenge. Via a combination of i) document translation; ii) multilingual SPLADE and Contriever; and iii) multilingual RankT5 and many other models, we were able to get first place in both the known and surprise languages tracks. Our strategy mostly revolved around getting the most diverse runs for the first stage and then throwing all possible reranking techniques. While this was not a first for many techniques, we had some things that we believe were never tried before, for example, we train the first SPLADE model that is effectively capable of working in more than 10 languages. However, a more careful study of the results is needed in order to verify if we were able to get first place just due to brute force or if the hybrids we developed really brought improvements over the other team's solutions.</description>
-    </item>
-    <item>
-      <title>Novel Intent Detection and Active Learning Based Classification (Student Abstract)</title>
-      <link>https://arxiv.org/abs/2304.11058</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2304.11058</guid>
-      <pubDate>Wed, 22 Feb 2023 00:00:00 -0000</pubDate>
-      <description>Novel intent class detection is an important problem in real world scenario for conversational agents for continuous interaction. Several research works have been done to detect novel intents in a mono-lingual (primarily English) texts and images. But, current systems lack an end-to-end universal framework to detect novel intents across various different languages with less human annotation effort for mis-classified and system rejected samples. This paper proposes NIDAL (Novel Intent Detection and Active Learning based classification), a semi-supervised framework to detect novel intents while reducing human annotation cost. Empirical results on various benchmark datasets demonstrate that this system outperforms the baseline methods by more than 10% margin for accuracy and macro-F1. The system achieves this while maintaining overall annotation cost to be just ~6-10% of the unlabeled data available to the system.</description>
     </item>
   </channel>
 </rss>

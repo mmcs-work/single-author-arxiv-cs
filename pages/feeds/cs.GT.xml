@@ -5,6 +5,41 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Learning Bundle Auctions for KV-Cache Trading Across Handovers in Vehicular Edge LLM Services</title>
+      <link>http://arxiv.org/abs/2612.37445v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.37445v1</guid>
+      <pubDate>Tue, 22 Dec 2026 16:43:14 +0000</pubDate>
+      <description>In vehicular edge large language model (LLM) services, retaining the key-value (KV) cache across conversation turns reduces the time to first token (TTFT). An edge computing provider must allocate and price scarce KV memory among competing LLM service providers (LSPs), whose valuations depend on private session data and vehicle mobility. We derive TTFT-based valuations that account for multiple handovers between consecutive turns and establish their monotonicity and superadditivity under separable session values. We then propose a handover-aware KV auction (HA-KVA) that learns allocation and payment rules from bundle bids. Its lottery allocation guarantees integral supply feasibility, and its budget-capped payments guarantee budget feasibility and individual rationality in expectation over the lottery for truthful bidders. An augmented-Lagrangian objective reduces the empirical regret without guaranteeing dominant-strategy truthfulness. In a three-server vehicular edge market, HA-KVA earns 31.5% more revenue at truthful bids than its single-server-bid counterpart and 57.4% more than budget-clipped Vickrey-Clarke-Groves. Under simultaneous approximate best-response deviations, its revenue remains 14.8% higher than that of the single-server-bid counterpart. In the tested settings, the benefit of bundle pricing is largest at high vehicle speeds and intermediate backhaul rates.</description>
+    </item>
+    <item>
+      <title>The Welfare-Stability Equilibrium: Escaping the Prisoner's Dilemma via Individual Subsidies</title>
+      <link>http://arxiv.org/abs/2612.37030v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.37030v1</guid>
+      <pubDate>Tue, 22 Dec 2026 13:28:21 +0000</pubDate>
+      <description>In the Prisoner's Dilemma, rational agents converge to mutual defection even though cooperation benefits everyone. We introduce a new solution concept, the Welfare-Stability Equilibrium (WSE): a coordinator commits to a public rule that pays conditional subsidies to offset players' unilateral deviation gains. Under this rule, complying with any recommended or independently chosen strategy profile becomes each player's best response. A single parameter alpha &gt;= 1, the empirically measured marginal cost of public funds (MCPF), trades a profile's welfare gain against the subsidy needed to sustain it. We develop a basic theory of WSE: a WSE exists for every finite game; a Nash equilibrium is a WSE exactly when the MCPF meets or exceeds a profile-dependent threshold; and a WSE is a Nash equilibrium of the induced exact potential game. Exploiting that structure, our BlockAscent algorithm finds an epsilon-WSE from any initialization in polynomial time, and from a Nash start it never regresses in welfare. Unlike the search for an approximate Nash equilibrium, which is PPAD-complete, an approximate WSE is an approximate block-coordinate maximum, found by simple coordinate ascent. We demonstrate WSE on the Braess paradox, a two-player matrix game, and smart-grid demand response, tracing BlockAscent's computation and the welfare gains over Nash.</description>
+    </item>
+    <item>
+      <title>EFX exists for four agents along a cycle or at most ten goods</title>
+      <link>http://arxiv.org/abs/2612.36871v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.36871v1</guid>
+      <pubDate>Tue, 22 Dec 2026 11:55:29 +0000</pubDate>
+      <description>Whether an EFX allocation always exists for four additive agents dividing indivisible goods is a major open problem in fair division. We prove two existence results for complete allocations. First, if the four agents sit around a round table and EFX is required only between neighbors, we prove an EFX allocation always exists. In fact, our result is stronger. Second, we give a partially computer-assisted proof that an EFX allocation exists when there are at most ten goods.</description>
+    </item>
+    <item>
+      <title>Distributed Clearing of Electric Aircraft Charging Under PLL Synchronization Constraints</title>
+      <link>http://arxiv.org/abs/2612.36269v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.36269v1</guid>
+      <pubDate>Tue, 22 Dec 2026 04:41:50 +0000</pubDate>
+      <description>Flight schedules determine where electric aircraft can charge and which chargers can supply reactive power. On a weak feeder, these decisions also affect the ability of grid-following converters to synchronize. We formulate joint fleet and feeder scheduling as a second-order cone program with a sufficient stability condition for a reduced model of phase-locked loops (PLLs) with common proportional and integral gains. The condition bounds each pairwise interaction over a continuous interval of voltage angle differences. A scaled diagonally dominant decomposition then couples these bounds to the squared voltages and power flows used in dispatch. A two-block alternating direction method of multipliers separates the fleet and network decisions. On a public 33-bus feeder with four synthetic airports, imposing the synchronization condition raises system cost by 0.22%. At the selected stiffness requirement, disabling reactive support makes the constrained problem infeasible even with vehicle-to-grid discharge available. The distributed method meets both stopping tolerances in 71 iterations. Independent AC power-flow recovery confirms steady-state feasibility for the reported feasible policies. The stability guarantee applies at the scheduled voltage magnitudes and uniformly over the prescribed angle intervals of the reduced model.</description>
+    </item>
+    <item>
+      <title>Flight-Aware Pricing for Voltage Stability Margin Support in Low-Altitude Aircraft Charging Networks</title>
+      <link>http://arxiv.org/abs/2612.36236v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.36236v1</guid>
+      <pubDate>Tue, 22 Dec 2026 03:56:47 +0000</pubDate>
+      <description>An electric aircraft can sometimes recharge at several vertiports after a flight. An inexpensive charging site may also be electrically weak, so the choice of site can reduce the loadability margin of a distribution feeder. We study how a distribution system operator can price this effect while leaving charging decisions to the fleet operator. The grid operator estimates the sensitivity of the loading margin to charging and reactive power at each site. The fleet operator schedules replenishment subject to flight windows, route alternatives, and inverter limits. In a four-vertiport benchmark, pricing active power, reactive support, and reserved inverter capacity raises the minimum estimated margin from 0.9146 to 1.1577, above the target of 1.08, while meeting all task energy requirements. On a 33-bus feeder, the fleet moves about 58\% of its charging demand to stronger sites under an active-power price signal. The resulting margin is 0.7381, compared with 0.6488 for fixed sites under the same price. Across 39 selected stress cases, the one-cut and adaptive two-cut pricing procedures meet the margin target in 9 and 29 cases, respectively.</description>
+    </item>
+    <item>
       <title>Weighted scoring committees with three alternatives</title>
       <link>http://arxiv.org/abs/2612.34911v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.34911v1</guid>
@@ -6968,41 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1909.07457</guid>
       <pubDate>Thu, 14 Jul 2022 00:00:00 -0000</pubDate>
       <description>As a famous result, the ``37\% Law'' for Secretary Problem has widely influenced peoples' perception on online decision strategies about choice. However, using this strategy, too many attractive candidates may be rejected in the first 37\%, and in practice people also tend to stop earlier\cite{Bearden_early}. In this paper, we argued that in most cases, the best-only optimization does not obtain an optimal outcome, while the optimal cutoff should be $O(\sqrt{n})$. And we also showed that in some strict objective that only cares several best candidates, $Θ(n)$ skips are still needed.</description>
-    </item>
-    <item>
-      <title>A Simple Adaptive Procedure Converging to Forgiving Correlated Equilibria</title>
-      <link>https://arxiv.org/abs/2207.06548</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2207.06548</guid>
-      <pubDate>Wed, 13 Jul 2022 00:00:00 -0000</pubDate>
-      <description>Simple adaptive procedures that converge to correlated equilibria are known to exist for normal form games (Hart and Mas-Colell 2000), but no such analogue exists for extensive-form games. Leveraging inspiration from Zinkevich et al. (2008), we show that any internal regret minimization procedure designed for normal-form games can be efficiently extended to finite extensive-form games of perfect recall. Our procedure converges to the set of forgiving correlated equilibria, a refinement of various other proposed extensions of the correlated equilibrium solution concept to extensive-form games (Forges 1986a; Forges 1986b; von Stengel and Forges 2008). In a forgiving correlated equilibrium, players receive move recommendations only upon reaching the relevant information set instead of all at once at the beginning of the game. Assuming all other players follow their recommendations, each player is incentivized to follow her recommendations regardless of whether she has done so at previous infosets. The resulting procedure is completely decentralized: players need neither knowledge of their opponents' actions nor even a complete understanding of the game itself beyond their own payoffs and strategies.</description>
-    </item>
-    <item>
-      <title>Hierarchical Bayesian Persuasion: Importance of Vice Presidents</title>
-      <link>https://arxiv.org/abs/2204.05304</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2204.05304</guid>
-      <pubDate>Wed, 13 Jul 2022 00:00:00 -0000</pubDate>
-      <description>We study strategic information transmission in a hierarchical setting where information gets transmitted through a chain of agents up to a decision maker whose action is of importance to every agent. This situation could arise whenever an agent can communicate to the decision maker only through a chain of intermediaries, for example, an entry-level worker and the CEO in a firm, or an official in the bottom of the chain of command and the president in a government. Each agent can decide to conceal part or all the information she receives. Proving we can focus on simple equilibria, where the only player who conceals information is the first one, we provide a tractable recursive characterization of the equilibrium outcome, and show that it could be inefficient. Interestingly, in the binary-action case, regardless of the number of intermediaries, there are a few pivotal ones who determine the amount of information communicated to the decision maker. In this case, our results underscore the importance of choosing a pivotal vice president for maximizing the payoff of the CEO or president.</description>
-    </item>
-    <item>
-      <title>Cognition in Dynamical Systems, Second Edition</title>
-      <link>https://arxiv.org/abs/1805.00787</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1805.00787</guid>
-      <pubDate>Tue, 12 Jul 2022 00:00:00 -0000</pubDate>
-      <description>Cognition is the process of knowing. As carried out by a dynamical system, it is the process by which the system absorbs information into its state. A complex network of agents cognizes knowledge about its environment, internal dynamics and initial state by forming emergent, macro-level patterns. Such patterns require each agent to find its place while partially aware of the whole pattern. Such partial awareness can be achieved by separating the system dynamics into two parts by timescale: the propagation dynamics and the pattern dynamics. The fast propagation dynamics describe the spread of signals across the network. If they converge to a fixed point for any quasi-static state of the slow pattern dynamics, that fixed point represents an aggregate of macro-level information. On longer timescales, agents coordinate via positive feedback to form patterns, which are defined using closed walks in the graph of agents. Patterns can be coherent, in that every part of the pattern depends on every other part for context. Coherent patterns are acausal, in that (a) they cannot be predicted and (b) no part of the stored knowledge can be mapped to any part of the pattern, or vice versa. A cognitive network's knowledge is encoded or embodied by the selection of patterns which emerge. The theory of cognition summarized here can model autocatalytic reaction-diffusion systems, artificial neural networks, market economies and ant colony optimization, among many other real and virtual systems. This theory suggests a new understanding of complexity as a lattice of contexts rather than a single measure.</description>
-    </item>
-    <item>
-      <title>On Tree Equilibria in Max-Distance Network Creation Games</title>
-      <link>https://arxiv.org/abs/2106.15961</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2106.15961</guid>
-      <pubDate>Mon, 11 Jul 2022 00:00:00 -0000</pubDate>
-      <description>We study the Nash equilibrium and the price of anarchy in the max-distance network creation game. Network creation game, first introduced and studied by Fabrikant et al., is a classic model for real-world networks from a game-theoretic point of view. In a network creation game with n selfish vertex agents, each vertex can build undirected edges incident to a subset of the other vertices. The goal of every agent is to minimize its creation cost plus its usage cost, where the creation cost is the unit edge cost $α$ times the number of edges it builds, and the usage cost is the sum of distances to all other agents in the resulting network. The max-distance network creation game, introduced and studied by Demaine et al., is a key variant of the original game, where the usage cost takes into account the maximum distance instead. The main result of this paper shows that for $α&gt; 19$ all equilibrium graphs in the max-distance network creation game must be trees, while the best bound in previous work is $α&gt; 129$. We also improve the constant upper bound on the price of anarchy to 3 for tree equilibria. Our work brings new insights into the structure of Nash equilibria and takes one step forward in settling the so-called tree conjecture in the max-distance network creation game.</description>
-    </item>
-    <item>
-      <title>An optimal MOO strategy</title>
-      <link>https://arxiv.org/abs/2207.04845</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2207.04845</guid>
-      <pubDate>Fri, 08 Jul 2022 00:00:00 -0000</pubDate>
-      <description>We calculated a fixed strategy that minimizes the average number of guesses (minimum strategy) for the number-guessing game MOO by exhaustive search. Although the minimum strategy for a similar game, mastermind, has been reported, this study seems to be the first to find the minimum strategy for MOO with a larger search space. When two players play against each other in MOO, the minimum strategy is not always the strongest fixed strategy. First, we compute a fixed strategy that has the maximum winning rate when played against the minimum strategy. Then we confirm that there is no fixed strategy with a winning rate exceeding 0.5 against this strategy. This result shows that MOO is a game with the strongest fixed strategy.</description>
     </item>
   </channel>
 </rss>

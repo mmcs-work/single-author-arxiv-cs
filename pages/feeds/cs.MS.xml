@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>einsum++: An Optimizing Generalized Einsum Compiler</title>
+      <link>http://arxiv.org/abs/2612.36277v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.36277v1</guid>
+      <pubDate>Tue, 22 Dec 2026 04:53:09 +0000</pubDate>
+      <description>The "einsum" operator, inspired by the Einstein summation convention for tensor contractions, is widely used in machine learning software to express complicated tensor expressions in a compact way. In this paper we describe a generalization of this operator to encompass three more operations that are critical for equivariant neural networks in particular: convolution, sparse gathers and the Clebsch-Gordan product. Combining multiple operations in a single einsum expression permits backend optimizations that can greatly increase performance. We present an einsum compiler called einsum++ that translates such generalized einsum expressions to C++ and CUDA in a large number of alternative ways and selects the fastest variant for the given hardware. einsum++ can be called directly from PyTorch, in which case it functions as a JIT compiler for generalized einsum expressions.</description>
+    </item>
+    <item>
       <title>linkageaudit: Sampling-based audits of linked data for statistical analysis in R</title>
       <link>http://arxiv.org/abs/2612.35426v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.35426v1</guid>

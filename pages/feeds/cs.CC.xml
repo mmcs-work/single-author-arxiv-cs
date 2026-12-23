@@ -5,6 +5,34 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>SMITH Is PPA-Complete</title>
+      <link>http://arxiv.org/abs/2612.36592v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.36592v1</guid>
+      <pubDate>Tue, 22 Dec 2026 09:04:03 +0000</pubDate>
+      <description>Given one Hamiltonian cycle in a graph whose vertices all have odd degree, how hard is it to find another? We prove that this problem, SMITH, is PPA-complete even when all but one vertex have degree three, answering a question of Papadimitriou (1994). Our reduction takes a circuit describing a graph of maximum degree two with $k$ leaves and constructs an explicit graph with exactly $k^2$ Hamiltonian cycles, one for each ordered pair of leaves. In an intermediate graph, exactly $k$ Hamiltonian paths start at a designated vertex and end at a vertex of degree two. We force all $k$ paths to end at the same vertex, so every Hamiltonian cycle in the final graph uses the same two edges at the exceptional vertex.</description>
+    </item>
+    <item>
+      <title>Gram Matrix Acceleration of Boosting-Based Temporal Response Function Estimation in Eelbrain</title>
+      <link>http://arxiv.org/abs/2612.36135v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.36135v1</guid>
+      <pubDate>Tue, 22 Dec 2026 02:17:14 +0000</pubDate>
+      <description>Temporal response functions (TRFs) model the relationship between time-varying predictors and neural responses across different time delays. In Eelbrain, TRFs can be estimated using boosting, which repeatedly evaluates small changes to individual coefficients. This process becomes computationally expensive when long recordings and many neural response locations are analyzed. We present a Gram matrix formulation of L2 boosting that reduces the computational cost of each iteration from $O(TP)$ to $O(P)$, where $T$ is the number of time samples and $P=DL$ is the number of TRF coefficients for $D$ predictor channels with $L$ lags each. The method precomputes inner products between lagged predictors and incrementally updates their inner products with the residual. These predictor-dependent matrices can be shared across neural targets. We adapt the formulation to Eelbrain's segment-specific convolution, cross-validation and stopping procedures. In 768 paired source-space MEG fits, 97.7% of the coefficient arrays were numerically identical, the largest absolute coefficient difference among non-failed fits was $1.73\times10^{-18}$. In single-threaded benchmarks, Gram matrix-based fitting was slower for one vertex (38.4s versus 7.7s) because of precomputation. For 3,801 vertices in the cortical regions selected by Eelbrain's ftp parcellation, sharing the matrices reduced fitting time to 257.6s, including precomputation, making Gram matrix-based boosting approximately 144 times faster than the conventional solver (estimated at 10.3h). These results show that Gram matrix-based L2 boosting can substantially reduce fitting time in large-scale TRF analyses while retaining numerical agreement with the original solver in the tested settings.</description>
+    </item>
+    <item>
+      <title>Exact subexponential counting of linear extensions</title>
+      <link>http://arxiv.org/abs/2612.36006v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.36006v1</guid>
+      <pubDate>Mon, 21 Dec 2026 23:31:13 +0000</pubDate>
+      <description>We give a deterministic algorithm for counting linear extensions of any partial order on $n$ indexed elements in polynomial space and $2^{O(n(\log\log n)^2/\sqrt{\log n})}\operatorname{poly}(n)$ bit time. Unary bounds and an order-dependent list replace dense comparisons. A canonical spanning tree encodes grid maps, and sparse parity tests and signed equality expansions reduce counting to local tables. Modular compression extends the algorithm to binary grid bounds, products of piecewise unary polynomials of linear total degree, and sparse circuits on comparison outcomes. Consequences include order polynomials, exact marked order-polytope integrals and the full Tutte polynomial of sparse graphs. We prove the contraction bound and sharpen it for sparse lists and supplied covers.</description>
+    </item>
+    <item>
+      <title>More on Correlation Bounds for Polynomials</title>
+      <link>http://arxiv.org/abs/2612.35847v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.35847v1</guid>
+      <pubDate>Mon, 21 Dec 2026 20:59:18 +0000</pubDate>
+      <description>We study correlation bounds between explicit Boolean functions on $n$ bits and low-degree polynomials. A recent work of Chattopadhyay, Hatami, Lee, Lovett, Tal, and Viola proves that the XOR of majority functions on disjoint blocks has correlation $2^{-Ω(n/d^2)}$ with degree-$d$ polynomials over $\mathbb F_2$, breaking the longstanding logarithmic-degree barrier for exponentially small correlation bounds. Here we give several complementary results. For degree $d$ polynomials, the XOR-of-Majority construction with blocks of size $Θ(d^2)$ achieves correlation $2^{-Ω(n/d^2)}$ using a function of algebraic degree $Θ(d^2)$ over $\mathbb F_2$. We achieve the same correlation bound with degree $d+1$, the minimum possible, whenever $n \geq C(d+1)^2$ for some constant $C&gt;1$. We show that the XOR of any symmetric functions on disjoint blocks has correlation at least $2^{-O( n/d^2)}$ with some degree $d$ polynomial over $\mathbb F_2$, thus this kind of construction cannot achieve better asymptotic bounds. This also extends to every input distribution. We show that for any $p \ge 3$ and prime power $q$ such that $\mathbb {gcd}(p,q)=1$, the XOR of MOD$_p$ functions on disjoint blocks of odd size $Θ(p^2 d^2)$ has correlation $2^{-Ω_p(n/d^2)}$ with all Boolean-valued degree-$d$ polynomials over $\mathbb F_q$. Furthermore, for $p \ge 2$ coprime to $q$ the modular phase $x \mapsto e^{2πi|x|/p}$ itself has the same asymptotic correlation bound whenever $n \ge Cp^2d^2$ for some constant $C&gt;1$, without an XOR of Boolean MOD functions.</description>
+    </item>
+    <item>
       <title>Inner product is hard for randomized PP protocols</title>
       <link>http://arxiv.org/abs/2612.35214v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.35214v1</guid>
@@ -6975,34 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2401.09543</guid>
       <pubDate>Tue, 13 Aug 2024 00:00:00 -0000</pubDate>
       <description>Let $G$ be a planar graph and $I_s$ and $I_t$ be two independent sets in $G$, each of size $k$. We begin with a "token" on each vertex of $I_s$ and seek to move all tokens to $I_t$, by repeated "token jumping", removing a single token from one vertex and placing it on another vertex. We require that each intermediate arrangement of tokens again specifies an independent set of size $k$. Given $G$, $I_s$, and $I_t$, we ask whether there exists a sequence of token jumps that transforms $I_s$ to $I_t$. When $k$ is part of the input, this problem is known to be PSPACE-complete. However, it was shown by Ito, Kamiński, and Ono to be fixed-parameter tractable. That is, when $k$ is fixed, the problem can be solved in time polynomial in the order of $G$. Here we strengthen the upper bound on the running time in terms of $k$ by showing that the problem has a kernel of size linear in $k$. More precisely, we transform an arbitrary input problem on a planar graph into an equivalent problem on a (planar) graph with order $O(k)$.</description>
-    </item>
-    <item>
-      <title>On the NP-Hardness Approximation Curve for Max-2Lin(2)</title>
-      <link>https://arxiv.org/abs/2408.04832</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2408.04832</guid>
-      <pubDate>Mon, 12 Aug 2024 00:00:00 -0000</pubDate>
-      <description>In the Max-2Lin(2) problem you are given a system of equations on the form $x_i + x_j \equiv b \pmod{2}$, and your objective is to find an assignment that satisfies as many equations as possible. Let $c \in [0.5, 1]$ denote the maximum fraction of satisfiable equations. In this paper we construct a curve $s (c)$ such that it is NP-hard to find a solution satisfying at least a fraction $s$ of equations. This curve either matches or improves all of the previously known inapproximability NP-hardness results for Max-2Lin(2). In particular, we show that if $c \geqslant 0.9232$ then $\frac{1 - s (c)}{1 - c} &gt; 1.48969$, which improves the NP-hardness inapproximability constant for the min deletion version of Max-2Lin(2). Our work complements the work of O'Donnell and Wu that studied the same question assuming the Unique Games Conjecture. Similar to earlier inapproximability results for Max-2Lin(2), we use a gadget reduction from the $(2^k - 1)$-ary Hadamard predicate. Previous works used $k$ ranging from $2$ to $4$. Our main result is a procedure for taking a gadget for some fixed $k$, and use it as a building block to construct better and better gadgets as $k$ tends to infinity. Our method can be used to boost the result of both smaller gadgets created by hand $(k = 3)$ or larger gadgets constructed using a computer $(k = 4)$.</description>
-    </item>
-    <item>
-      <title>On the Satisfaction Probabilities of $k$-CNF Formulas</title>
-      <link>https://arxiv.org/abs/2201.08895</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2201.08895</guid>
-      <pubDate>Fri, 09 Aug 2024 00:00:00 -0000</pubDate>
-      <description>The satisfaction probability Pr[$ϕ$] := Pr$_{β:vars(ϕ) \to \{0,1\}}[β\models ϕ]$ of a propositional formula $ϕ$ is the likelihood that a random assignment $β$ makes the formula true. We study the complexity of the problem $k$SAT-Pr$_{&gt;p}$ = {$ϕ$ is a $k$CNF formula | Pr[$ϕ$] &gt; p} for fixed $k$ and $p$. While 3SAT-Pr$_{&gt;0}$ = 3SAT is NP-complete and SAT-Pr$_{&gt;1/2}$ is PP-complete, Akmal and Williams recently showed that 3SAT-Pr$_{&gt;1/2}$ lies in P and 4SAT-Pr$_{&gt;1/2}$ is NP-complete; but the methods used to prove these striking results stay silent about, say, 4SAT-Pr$_{&gt;3/4}$, leaving the computational complexity of $k$SAT-Pr$_{&gt;p}$ open for most $k$ and $p$. In the present paper we give a complete characterization in the form of a trichotomy: $k$SAT-Pr$_{&gt;p}$ lies in AC$^0$, is NL-complete, or is NP-complete. The proof of the trichotomy hinges on a new order-theoretic insight: Every set of $k$CNF formulas contains a formula of maximum satisfaction probability. This deceptively simple statement allows us to (1) kernelize $k$SAT-Pr$_{\ge p}$ for the joint parameters $k$ and $p$, (2) show that the variables of the kernel form a backdoor set when the trichotomy states membership in AC$^0$ or NL, and (3) prove locality properties for $k$CNF formulas $ϕ$, by which Pr[$ϕ$] &lt; $p$ implies that Pr[$ψ$] &lt; $p$ holds already for a subset $ψ$ of $ϕ$'s clauses whose size depends only on $k$ and $p$, and Pr[$ϕ$] = $p$ implies $ϕ\equiv ψ$ for some $k$CNF formula $ψ$ whose size once more depends only on $k$ and $p$.</description>
-    </item>
-    <item>
-      <title>On the Complexity of the Conditional Independence Implication Problem With Bounded Cardinalities</title>
-      <link>https://arxiv.org/abs/2408.02550</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2408.02550</guid>
-      <pubDate>Mon, 05 Aug 2024 00:00:00 -0000</pubDate>
-      <description>We show that the conditional independence (CI) implication problem with bounded cardinalities, which asks whether a given CI implication holds for all discrete random variables with given cardinalities, is co-NEXPTIME-hard. The problem remains co-NEXPTIME-hard if all variables are binary. The reduction goes from a variant of the tiling problem and is based on a prior construction used by Cheuk Ting Li to show the undecidability of a related problem where the cardinality of some variables remains unbounded. The CI implication problem with bounded cardinalities is known to be in EXPSPACE, as its negation can be stated as an existential first-order logic formula over the reals of size exponential with regard to the size of the input.</description>
-    </item>
-    <item>
-      <title>A learning theory for quantum photonic processors and beyond</title>
-      <link>https://arxiv.org/abs/2209.03075</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2209.03075</guid>
-      <pubDate>Wed, 31 Jul 2024 00:00:00 -0000</pubDate>
-      <description>We consider the tasks of learning quantum states, measurements and channels generated by continuous-variable (CV) quantum circuits. This family of circuits is suited to describe optical quantum technologies and in particular it includes state-of-the-art photonic processors capable of showing quantum advantage. We define classes of functions that map classical variables, encoded into the CV circuit parameters, to outcome probabilities evaluated on those circuits. We then establish efficient learnability guarantees for such classes, by computing bounds on their pseudo-dimension or covering numbers, showing that CV quantum circuits can be learned with a sample complexity that scales polynomially with the circuit's size, i.e., the number of modes. Our results show that CV circuits can be trained efficiently using a number of training samples that, unlike their finite-dimensional counterpart, does not scale with the circuit depth.</description>
     </item>
   </channel>
 </rss>

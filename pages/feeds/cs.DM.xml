@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Better coverage by three perfect matchings in cyclically $4$-connected cubic graphs</title>
+      <link>http://arxiv.org/abs/2612.35967v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.35967v1</guid>
+      <pubDate>Mon, 21 Dec 2026 22:46:25 +0000</pubDate>
+      <description>For a bridgeless cubic graph $G$, let $m_3(G)$ be the largest fraction of its edges covered by three perfect matchings. We prove $m_3(G)\ge 27/35+1/150675$ for $G$ with cyclic connectivity at least $4$. For any nonnegative weighting of the edges, three perfect matchings cover at least $149/189$ of the total weight if $G$ has no cycle-separating $5$-edge cut, and at least $115/143&gt;4/5$ if $G$ has no cycle-separating edge cuts of sizes $5$, $7$ or $9$. Every rational in $[4/5,1)$, $[7/8,1)$, $[25/27,1)$ and $[58/59,1)$ equals $m_3(G)$ for infinitely many cubic graphs $G$ of cyclic connectivity $3$, $4$, $5$ and $6$, respectively.</description>
+    </item>
+    <item>
       <title>A graph characterization of totally equimodular matrices</title>
       <link>http://arxiv.org/abs/2612.34857v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.34857v1</guid>
@@ -17,6 +24,13 @@
       <guid isPermaLink="true">http://arxiv.org/abs/2612.34732v1</guid>
       <pubDate>Mon, 21 Dec 2026 13:08:53 +0000</pubDate>
       <description>Let $P(w)$ and $F(w)$ denote the suprema of the palindromic lengths of the finite prefixes and factors of a word $w$, respectively. Saarela (WORDS 2017) proved that $F(w)\le 2P(w)$ and asked whether this bound could be improved by one. We answer this question affirmatively: for every nonempty finite or infinite word with $P(w)&lt;\infty$, $F(w)\le 2P(w)-1$. The proof uses reflection of a cut inside a block of an optimal palindromic factorization. Moreover, for every integer $n\ge1$ we construct a finite binary word $w$ with $P(w)=n$ and $F(w)=2n-1$. Consequently, the extremal bound is attained on every alphabet of size at least two. A construction based on a word of period six suffices for all $n\ge5$. The upper bound and the binary sharpness result are formalized in Lean 4.</description>
+    </item>
+    <item>
+      <title>Beyond Diameter 5: Regular K-Geodetic Graphs from Generalized Polygons, Partial Truncations, and Distance-Regularity</title>
+      <link>http://arxiv.org/abs/2612.35535v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.35535v1</guid>
+      <pubDate>Sun, 20 Dec 2026 22:03:06 +0000</pubDate>
+      <description>A graph is K-geodetic if every pair of vertices is joined by at most K shortest paths; the cases where K=1,2,3 are called geodetic, bigeodetic, and trigeodetic, respectively. This paper investigates the full truncation of incidence graphs of generalized polygons alongside partial truncation, which yields flag graphs, and compares both constructions with distance-regularity. For the incidence graph of a generalized n-gon of order (q,q), full truncation replaces each vertex with a clique to produce a (q+1)-regular, (q+1)-connected bigeodetic graph of diameter 2n. When n takes the values 3, 4, and 6, this construction yields infinite families of bigeodetic graphs with diameters 6, 8, and 12. In the cubic case (q=2) for n=4 and n=6, partial truncation of one color class produces strictly trigeodetic, 3-connected flag graphs of diameters 6 and 9. We use the Tutte 12-cage as a distance-regular benchmark: its intersection array guarantees the graph is trigeodetic. While its full truncation is bigeodetic, the 60-vertex flag graph derived from the generalized quadrangle GQ(2,2) is trigeodetic yet not distance-regular. Alongside proving the principal path-counting and connectivity results, we explain the role of the symmetric 2-(15,7,3) design, separate formal theorems from supplied computational counts and open research questions, and establish a general structural obstruction showing that no bipartite graph with a minimum degree of at least three can be bigeodetic. By situating these results within incidence geometry, combinatorial designs, and distance-regularity, this work provides a unified foundation for comparing geodetic, bigeodetic, and trigeodetic graphs within their broader classification program.</description>
     </item>
     <item>
       <title>Explicit Reconstruction of Graphs from Walk Matrices of Corank Two</title>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2309.03848</guid>
       <pubDate>Mon, 18 Dec 2023 00:00:00 -0000</pubDate>
       <description>Given $n$-vertex simple graphs $X$ and $Y$, the friends-and-strangers graph $\mathsf{FS}(X, Y)$ has as its vertices all $n!$ bijections from $V(X)$ to $V(Y)$, where two bijections are adjacent if and only if they differ on two adjacent elements of $V(X)$ whose mappings are adjacent in $Y$. We consider the setting where $X$ and $Y$ are both edge-subgraphs of $K_{r,r}$: due to a parity obstruction, $\mathsf{FS}(X,Y)$ is always disconnected in this setting. Modestly improving a result of Bangachev, we show that if $X$ and $Y$ respectively have minimum degrees $δ(X)$ and $δ(Y)$ and they satisfy $δ(X) + δ(Y) \geq \lfloor 3r/2 \rfloor + 1$, then $\mathsf{FS}(X,Y)$ has exactly two connected components. This proves that the cutoff for $\mathsf{FS}(X,Y)$ to avoid isolated vertices is equal to the cutoff for $\mathsf{FS}(X,Y)$ to have exactly two connected components. We also consider a probabilistic setup in which we fix $Y$ to be $K_{r,r}$, but randomly generate $X$ by including each edge in $K_{r,r}$ independently with probability $p$. Invoking a result of Zhu, we exhibit a phase transition phenomenon with threshold function $(\log r)/r$: below the threshold, $\mathsf{FS}(X,Y)$ has more than two connected components with high probability, while above the threshold, $\mathsf{FS}(X,Y)$ has exactly two connected components with high probability. Altogether, our results settle a conjecture and completely answer two problems of Alon, Defant, and Kravitz.</description>
-    </item>
-    <item>
-      <title>Multifold 1-perfect codes</title>
-      <link>https://arxiv.org/abs/2212.03644</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2212.03644</guid>
-      <pubDate>Fri, 15 Dec 2023 00:00:00 -0000</pubDate>
-      <description>A multifold $1$-perfect code ($1$-perfect code for list decoding) in any graph is a set $C$ of vertices such that every vertex of the graph is at distance not more than $1$ from exactly $μ$ elements of $C$. In $q$-ary Hamming graphs, where $q$ is a prime power, we characterize all parameters of multifold $1$-perfect codes and all parameters of additive multifold $1$-perfect codes. In particular, we show that additive multifold $1$-perfect codes are related to special multiset generalizations of spreads, multispreads, and that multispreads of parameters corresponding to multifold $1$-perfect codes always exist. Keywords: perfect codes, multifold packing, multiple covering, list-decoding codes, additive codes, spreads, multispreads, completely regular codes, intriguing sets.</description>
-    </item>
-    <item>
-      <title>Contributions to the Domino Problem: Seeding, Recurrence and Satisfiability</title>
-      <link>https://arxiv.org/abs/2312.08911</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2312.08911</guid>
-      <pubDate>Thu, 14 Dec 2023 00:00:00 -0000</pubDate>
-      <description>We study the seeded domino problem, the recurring domino problem and the $k$-SAT problem on finitely generated groups. These problems are generalization of their original versions on $\mathbb{Z}^2$ that were shown to be undecidable using the domino problem. We show that the seeded and recurring domino problems on a group are invariant under changes in the generating set, are many-one reduced from the respective problems on subgroups, and are positive equivalent to the problems on finite index subgroups. This leads to showing that the recurring domino problem is decidable for free groups. Coupled with the invariance properties, we conjecture that the only groups in which the seeded and recurring domino problems are decidable are virtually free groups. In the case of the $k$-SAT problem, we introduce a new generalization that is compatible with decision problems on finitely generated groups. We show that the subgroup membership problem many-one reduces to the $2$-SAT problem, that in certain cases the $k$-SAT problem many one reduces to the domino problem, and finally that the domino problem reduces to $3$-SAT for the class of scalable groups.</description>
     </item>
   </channel>
 </rss>

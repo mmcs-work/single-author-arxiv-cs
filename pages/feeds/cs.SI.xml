@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Relational Hyperevent Stochastic Blockmodels for Temporal Hypergraphs</title>
+      <link>http://arxiv.org/abs/2612.36675v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.36675v1</guid>
+      <pubDate>Tue, 22 Dec 2026 09:54:27 +0000</pubDate>
+      <description>In many complex systems, interactions involve more than two entities at once and unfold over time, which temporal hypergraphs naturally describe. Relational hyperevent models (RHEMs) estimate how such higher-order interactions depend on earlier ones, for example, through triadic closure, the tendency of nodes that have interacted with the same third node to interact with each other. Interacting entities may also share unrecorded contexts, such as school classes, and history effects estimated without these contexts may partly reflect them. We propose the relational hyperevent stochastic blockmodel (RHE-SBM), which adds latent blocks of nodes estimated from the events to an RHEM, and use it to examine how history effects change when such blocks are taken into account. In synthetic data with blocks but without triadic closure, the RHEM estimates an effect of triadic closure, whereas the RHE-SBM nearly recovers the true blocks and coefficients. In many empirical data sets, the blocks significantly improve the prediction of later events, and the estimated effect of triadic closure becomes weaker, while most history effects keep their signs. History effects estimated by RHEMs, in particular triadic closure, can thus partly reflect latent blocks, and we suggest comparing RHEMs with and without blocks before interpreting them.</description>
+    </item>
+    <item>
+      <title>CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing</title>
+      <link>http://arxiv.org/abs/2612.36307v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.36307v1</guid>
+      <pubDate>Tue, 22 Dec 2026 05:20:17 +0000</pubDate>
+      <description>CROWS (CRowdsourced Open World Speech) is a multilingual speech dataset encompassing 16 languages, accompanied by a curation framework designed to characterize how rewards-based prompt reading affects large-scale multilingual speech quality. The public release contains roughly 821k utterances (about 8k hours of audio) from approximately 46k distinct contributor profiles, curated from an initial pool of 5.47M utterances under contributor-granted usage rights. Rewards-driven crowdsourced data collection enables rapid acquisition of audio from long-tail speaker populations, diverse accents and dialects, varied recording devices, and broad prompt reading sets. However, it also introduces adversarial behaviors such as off-target content, inattentive readings, and high fidelity synthetic speech. We release an audit-friendly and curated dataset with empirical analyses showing how incentive structures have shaped the underlying data distribution. Our curation pipeline shows that language verification accounts for a loss of about 27% in usable yield before content alignment. We show that contributor-profile-level activity patterns predict human-perceived failures more effectively than utterance-level features alone. Each audio file in our dataset includes provenance metadata, preprocessing and quality scores, benchmark splits, and aggregate exclusion rates. We hope that, taken together, these resources position CROWS as a key benchmark for multilingual ASR, synthetic audio detection, provenance-aware learning, and for analyzing the impact of incentivized speech collection.</description>
+    </item>
+    <item>
       <title>ClockRace on TGB-Seq: Exact Paths and Walks for Predicting Unseen Temporal Links</title>
       <link>http://arxiv.org/abs/2612.34514v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.34514v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2011.12290</guid>
       <pubDate>Tue, 24 Nov 2020 00:00:00 -0000</pubDate>
       <description>This paper compares networks of foreign fighters who joined the Islamic State of Iraq and Syria (ISIS) from Europe and the Arabian Peninsula in order to test whether there are differences in their recruitment and how those differences affect the nature of the foreign fighter mobilization. It is the first study to compare different networks of foreign fighters that joined the same group in the same conflict at the same period of time. This study finds that foreign fighter recruitment resembles an efficiency-secrecy tradeoff: in places where recruitment needs to be hidden from legal scrutiny, recruitment networks are decentralized; composed of small and more local recruitment cells. These cells can operate more secretly and the group as a whole is more resilient to disruption. In exchange, it is hard for the group to attract large numbers of recruits. Whereas in places where recruitment could occur more freely, recruitment networks are more hierarchical; comprised of a larger number of recruits with more geographically diverse connections. The hierarchical design of their recruitment networks may be easier to disrupt, but it also helps the group efficiently recruit more followers if left undisturbed. This study concludes that the ISIS foreign fighter recruitment process varied significantly. Researchers and policymakers focused on recruitment and radicalization should therefore carefully frame their results or policies based on the different types of recruitment processes and the various social, political, and legal contexts where their work takes place.</description>
-    </item>
-    <item>
-      <title>User Questions from Tweets on COVID-19: An Exploratory Study</title>
-      <link>https://arxiv.org/abs/2012.05836</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2012.05836</guid>
-      <pubDate>Fri, 20 Nov 2020 00:00:00 -0000</pubDate>
-      <description>Social media platforms, such as Twitter, provide a suitable avenue for users (people or patients) concerned on health questions to discuss and share information with each other. In December 2019, a few coronavirus disease cases were first reported in China. Soon after, the World Health Organization (WHO) declared a state of emergency due to the rapid spread of the virus in other parts of the world. In this work, we used automated extraction of COVID-19 discussion from Twitter and a natural language processing (NLP) method based on topic modeling to discover the main questions related to COVID-19 from tweets. Moreover, we created a Named Entity Recognition (NER) model to identify the main entities of four different categories: disease, drug, person, and organization. Our findings can help policy makers and health care organizations to understand the issues of people on COVID-19 and it can be used to address them appropriately.</description>
-    </item>
-    <item>
-      <title>Influence of User Emotion on Information Propagation with Public Sentiment in the Chinese Sina-microblog</title>
-      <link>https://arxiv.org/abs/2011.07694</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2011.07694</guid>
-      <pubDate>Mon, 16 Nov 2020 00:00:00 -0000</pubDate>
-      <description>Social networks are flooded with different pieces of emotional information, the propagation of which helps to shape the development of public sentiment. To help designing effective communication strategies during the entire development of an event,we propose an emotion-based susceptible-forwarding-immune (E-SFI) propagation dynamic model, that takes into account of the categories of emotions into positive, neutral and negative and the emotional choices of user communities, to investigate the information propagation process that leads to public sentiment. Our Model-based analytic and numerical analyses show that three types of forwarding probabilities involved in our E-SFI model are in accordance with the actual accident situation, and our sensitivity analyses describe important factors that affect the emotional choices of user communities in support for decision strategies to guide the public sentiment.</description>
     </item>
   </channel>
 </rss>

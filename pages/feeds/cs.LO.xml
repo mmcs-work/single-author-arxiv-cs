@@ -5,6 +5,48 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Prelinearity and Russell's Paradox: The Inconsistency of Cantor--Łukasiewicz Set Theory</title>
+      <link>http://arxiv.org/abs/2612.36986v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.36986v1</guid>
+      <pubDate>Tue, 22 Dec 2026 13:04:58 +0000</pubDate>
+      <description>We prove that MTLset, the naive set theory obtained by adding rules for universal quantification and unrestricted comprehension to monoidal t-norm logic MTL, is inconsistent. As a corollary, we answer the consistency question for Cantor--Łukasiewicz set theory in the negative. The key observation is that prelinearity can partially substitute for contraction. More precisely, if $B$ is derivable from finitely many copies of $\neg A\to A$, then $B$ is derivable from two copies of $A$. We use this observation to reconstruct Russell's paradox and derive a contradiction without contraction.</description>
+    </item>
+    <item>
+      <title>Quantified Logic of Team Properties</title>
+      <link>http://arxiv.org/abs/2612.36758v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.36758v1</guid>
+      <pubDate>Tue, 22 Dec 2026 10:50:00 +0000</pubDate>
+      <description>In Quantified Logic of Team Properties (QLTP) a predicate denotes a family of relations. We show that uniform substitution preserves consequence. Requiring each predicate to denote the powerset of a relation gives Team Logic with lax semantics. We give a normal form for QLTP in which quantification over supplements of a team precedes quantification over individuals. We use it to relate Kontinen and Yang's logic FOT, Independence Logic and Team Logic and to determine when the possibility operator can replace split disjunction. Finally, we characterize the consequences of Team Logic preserved under all uniform substitutions, allowing fresh predicate symbols. Over finite structures this schematic fragment coincides with QLTP. Over arbitrary structures it strictly contains QLTP, already for sentences with a single unary predicate.</description>
+    </item>
+    <item>
+      <title>Strict Rule-Implication over Grounded Arithmetic</title>
+      <link>http://arxiv.org/abs/2612.36035v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.36035v1</guid>
+      <pubDate>Tue, 22 Dec 2026 00:06:11 +0000</pubDate>
+      <description>Grounded arithmetic allows conditional proof only from a provably decided hypothesis; without that restriction, conditional proof yields Curry's paradox. This paper adds to Inductive Grounded Arithmetic (IGA) one formula former, a strict rule-implication: "from the antecedent that a fixed table assigns to a constant at given arguments, conclude $b$". It is introduced by conditional proof from that antecedent, at arguments that are provably numbers, and eliminated by modus ponens. A table meets two conditions: a guard on self-mention, and accessibility along the guard's order. At every table over orders computed by terms of the system, the system, the host, is sound and complete for an evaluation whose certificates are its own proofs, hence consistent; with primitive recursive table coders, proof checking is decidable. At named tables it derives sentences that IGA does not: well-foundedness of orders of ordinal notations, IGA's consistency sentence, and a reflection sentence for IGA. In a family of tables, each host derives the consistency sentence of the checker of the host before it, which that host does not derive. For each hypothesis of the soundness theorem, a control shows the two rules deriving $0=1$ where it alone fails. These results are machine-checked in Isabelle/HOL. The orders come from the proof-theoretic literature, a Veblen notation for the ordinals below $Γ_0$ and Buchholz's system at each finite level and over all finite levels, except the last, which extends Buchholz's system at level $ω$. A host proves two sentences that $\mathrm{ID}_ω$ and $(Π^1_1\text{-}\mathrm{CA})+\mathrm{BI}$ do not prove: well-foundedness of that last order, and Buchholz's termination sentence at $ω$. This non-provability rests on a machine-checked proof of Buchholz's bound theorem and on short steps labeled cited or argued; upper bounds on the hosts are predicted only.</description>
+    </item>
+    <item>
+      <title>Goldblatt--Thomason Theorems for Finite-Variable Modal Languages</title>
+      <link>http://arxiv.org/abs/2612.35917v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.35917v1</guid>
+      <pubDate>Mon, 21 Dec 2026 22:01:00 +0000</pubDate>
+      <description>We first present a simple observation: an analogue of the Goldblatt--Thomason theorem for elementary classes of frames definable by modal theories whose formulas contain at most $n$ propositional variables. Reflection of ultrafilter extensions is replaced by reflection of the canonical frames of subalgebras generated by at most $n$ elements. Analogous characterizations are given for the universal modality and for relative definability on finite frames. In particular, a modally definable class is definable by variable-free formulas if and only if it reflects surjective bounded morphisms, answering a question of Goldblatt about constant modal logics. We distinguish definability by theories from definability by single formulas and give a counterexample to a recent conjecture of van Benthem, ten Cate and Yang. As applications, we recover exact variable bounds for several familiar frame conditions and obtain bounds for height-dependent branching and cluster size. We show that variable minimization is undecidable even when both a first-order and a modal definition are given.</description>
+    </item>
+    <item>
+      <title>Logical Ecumenism Through Inferential Reinterpretation: a Play in Three Acts</title>
+      <link>http://arxiv.org/abs/2612.35881v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.35881v1</guid>
+      <pubDate>Mon, 21 Dec 2026 21:35:45 +0000</pubDate>
+      <description>It has recently been argued that ecumenical systems may be obtained either by interpreting the connectives of a logic into another or by interpreting its very notion of proof. This paper advances a novel perspective in which ecumenism is achieved through reinterpretation of contested inferences, arguing that it allows the difference to be characterised in an interesting way. It also shows that this idea can be implemented both in natural deduction and in sequent calculus, producing very different results in each setting. Following a long tradition of dialogical presentations in logic and philosophy, the paper is written in the form of a play. The ideas are presented through a humorous dialogue between two fictional characters, the French philosopher Louis Charles Perrault and the British mathematician Eleanor Pembridge.</description>
+    </item>
+    <item>
+      <title>Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus</title>
+      <link>http://arxiv.org/abs/2612.35870v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.35870v1</guid>
+      <pubDate>Mon, 21 Dec 2026 21:20:38 +0000</pubDate>
+      <description>Verifying normative reasoning across large, contested legal corpora requires formal guarantees that unconstrained language models cannot provide on their own, yet manual formalization rarely scales beyond isolated statutes or individual cases. Can we formalize an entire historical legal corpus inside a proof-checker kernel without introducing ungrounded axioms or collapsing genuine interpretive disputes into a single reading? This paper studies whole-corpus legal formalization through a two-layer architecture implemented in Lean 4 over the complete Babylonian Talmud. At the structural layer, we construct decidable canonical coordinate trees that verify pagination completeness, cross-reference integrity, and dialectical markers directly in the kernel. At the semantic layer, we encode legal doctrines inside closed, string-free decidable kernels whose opinion parameters explicitly represent competing rabbinic authorities, so that consistency, separation, and bilateral refutation are proved without custom axioms. To scale formalization from individual arguments to an entire canon while suppressing hallucinated mappings, we combine domain routing with three-pass provenance-checked consensus and extend the resulting kernels into a two-tier live verifier for natural-language legal queries. We validate this approach across all thirty-seven tractates of the Babylonian Talmud, revealing structural anomalies in the open link graph, compiling over three thousand consensus theorems across fourteen closed kernels, and confirming live bilateral verification across all four divisions of classical Jewish law.</description>
+    </item>
+    <item>
       <title>Prequadratic Diophantine Satisfiability: Is NEXPTIME-Complete</title>
       <link>http://arxiv.org/abs/2612.34346v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.34346v1</guid>
@@ -17,6 +59,13 @@
       <guid isPermaLink="true">http://arxiv.org/abs/2612.34236v1</guid>
       <pubDate>Mon, 21 Dec 2026 07:58:05 +0000</pubDate>
       <description>The logic of here and there (HT), or Gödel's $G_3$, is a three-valued superintuitionistic logic that plays a central role in logic programming. We prove Craig interpolation, right-uniform interpolation and left-uniform interpolation for HT, with constructive proofs intended as foundation for practical applications of interpolation in answer set programming. Our technical framework is three-layered, bridging HT and classical logic with a three-valued mediator logic, NHNNF. The interpolation theorems then specify how to construct an interpolant at each layer from one at the layer below, using classical logic as base where constructions are known and implemented. The construction of an HT interpolant involves a formula transformation that semantically strengthens the underlying NHNNF interpolant to an HT formula. We investigate this in detail. A semantic characterization of NHNNF linked to that of HT indicates that NHNNF is more than an ad-hoc tool. Semantically, it generalizes HT. Its natural syntax is a negation normal form with a straightforward correspondence to classical logic. The mediator logic enables to address advanced reasoning tasks, such as interpolation, largely within a three-valued nonclassical framework, while supporting the transfer of results from classical logic and the use of implemented classical automated reasoning tools.</description>
+    </item>
+    <item>
+      <title>Prometheon: LLM-Driven Application Generation under Logic-Based Methodological Governance with Verifiable Artifact Chains</title>
+      <link>http://arxiv.org/abs/2612.35537v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.35537v1</guid>
+      <pubDate>Sun, 20 Dec 2026 23:43:39 +0000</pubDate>
+      <description>Conversational code generation with large language models (LLMs) does not by itself guarantee a persistent, typed, contract-governed chain of intermediate artifacts. Prometheon is a methodology for LLM-driven application generation in which each LLM invocation is a bounded, typed frame on an interrupt stack with explicit input and typed output artifacts. A prescribed frame sequence yields a persisted artifact chain recorded by SHA-256 manifests; deterministic validators and an execution proof decide acceptance. The methodology is itself governed by Work Items, whose methodological knowledge is represented and reasoned about logically: in ErgoAI, the Work Item corpus is an F-logic knowledge base validated by rules, HiLog and reification let a meta level check the rule base, and defeasible rules whose priorities hold only on the authority of complete Work Items adjudicate conflicting evidence about archived runs. The contribution is the methodological function and integration of established formalisms, not the formalisms. The evaluation covers 660 archived runs: seven pipeline series with GPT-4.1-mini, Claude Haiku 4.5 and Claude Sonnet 4.5, a single-shot baseline and a ten-run ablation. Structural criteria accept 92-100% of pipeline runs, functional oracles 34-76% of checkable ones; structural determinism, artifact integrity, a valid execution proof and functional correctness are distinct properties. Retrospective defeasible adjudication decides 659 of the 660 runs; one stays undecided through a gap in the encoded precedence, not an undefined truth value. A pre-execution governance gate is implemented and verified by tests and replay over archived plans; generation with the gate active has not yet been evaluated. Results are checkable against archived evidence; generation is not exactly reproducible, as the models are not deterministic and one has been retired from its provider's API.</description>
     </item>
     <item>
       <title>Beyond Verified Code: Residual Proof Admission for Agentic Engineering</title>
@@ -6954,55 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2508.09851</guid>
       <pubDate>Wed, 13 Aug 2025 00:00:00 -0000</pubDate>
       <description>Interference is a phenomenon on proof systems for SAT solving that is both counter-intuitive and bothersome when developing proof-logging techniques. However, all existing proof systems that can produce short proofs for all inprocessing techniques deployed by SAT present this feature. Based on insights from propositional dynamic logic, we propose a framework that eliminates interference while preserving the same expressive power of interference-based proofs. Furthermore, we propose a first building blocks towards RUP-like decision procedures for our dynamic logic-based frameworks, which are essential to developing effective proof checking methods.</description>
-    </item>
-    <item>
-      <title>Value Function Initialization for Knowledge Transfer and Jump-start in Deep Reinforcement Learning</title>
-      <link>https://arxiv.org/abs/2508.09277</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2508.09277</guid>
-      <pubDate>Tue, 12 Aug 2025 00:00:00 -0000</pubDate>
-      <description>Value function initialization (VFI) is an effective way to achieve a jumpstart in reinforcement learning (RL) by leveraging value estimates from prior tasks. While this approach is well established in tabular settings, extending it to deep reinforcement learning (DRL) poses challenges due to the continuous nature of the state-action space, the noisy approximations of neural networks, and the impracticality of storing all past models for reuse. In this work, we address these challenges and introduce DQInit, a method that adapts value function initialization to DRL. DQInit reuses compact tabular Q-values extracted from previously solved tasks as a transferable knowledge base. It employs a knownness-based mechanism to softly integrate these transferred values into underexplored regions and gradually shift toward the agent's learned estimates, avoiding the limitations of fixed time decay. Our approach offers a novel perspective on knowledge transfer in DRL by relying solely on value estimates rather than policies or demonstrations, effectively combining the strengths of jumpstart RL and policy distillation while mitigating their drawbacks. Experiments across multiple continuous control tasks demonstrate that DQInit consistently improves early learning efficiency, stability, and overall performance compared to standard initialization and existing transfer techniques.</description>
-    </item>
-    <item>
-      <title>Numerical Considerations in Weighted Model Counting</title>
-      <link>https://arxiv.org/abs/2508.06264</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2508.06264</guid>
-      <pubDate>Fri, 08 Aug 2025 00:00:00 -0000</pubDate>
-      <description>Weighted model counting computes the sum of the rational-valued weights associated with the satisfying assignments for a Boolean formula, where the weight of an assignment is given by the product of the weights assigned to the positive and negated variables comprising the assignment. Weighted model counting finds applications across a variety of domains including probabilistic reasoning and quantitative risk assessment. Most weighted model counting programs operate by (explicitly or implicitly) converting the input formula into a form that enables arithmetic evaluation, using multiplication for conjunctions and addition for disjunctions. Performing this evaluation using floating-point arithmetic can yield inaccurate results, and it cannot quantify the level of precision achieved. Computing with rational arithmetic gives exact results, but it is costly in both time and space. This paper describes how to combine multiple numeric representations to efficiently compute weighted model counts that are guaranteed to achieve a user-specified precision. When all weights are nonnegative, we prove that the precision loss of arithmetic evaluation using floating-point arithmetic can be tightly bounded. We show that supplementing a standard IEEE double-precision representation with a separate 64-bit exponent, a format we call extended-range double (ERD), avoids the underflow and overflow issues commonly encountered in weighted model counting. For problems with mixed negative and positive weights, we show that a combination of interval floating-point arithmetic and rational arithmetic can achieve the twin goals of efficiency and guaranteed precision. For our evaluations, we have devised especially challenging formulas and weight assignments, demonstrating the robustness of our approach.</description>
-    </item>
-    <item>
-      <title>Recursive windows for grammar logics of bounded density</title>
-      <link>https://arxiv.org/abs/2507.14956</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2507.14956</guid>
-      <pubDate>Fri, 08 Aug 2025 00:00:00 -0000</pubDate>
-      <description>We introduce the family of multi-modal logics of bounded density and with a tableau-like approach using finite \emph{windows} which were introduced in \cite{BalGasq25} and that we generalize to recursive windows. We prove that their satisfiability problem is {\bfseries PSPACE}-complete. As a side effect, the monomodal logic of density is shown to be in para-{\bfseries PSPACE}.</description>
-    </item>
-    <item>
-      <title>Basic interactive algorithms: Preview</title>
-      <link>https://arxiv.org/abs/2508.05798</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2508.05798</guid>
-      <pubDate>Thu, 07 Aug 2025 00:00:00 -0000</pubDate>
-      <description>This dialog paper offers a preview and provides a foretaste of an upcoming work on the axiomatization of basic interactive algorithms. The modern notion of algorithm was elucidated in the 1930s--1950s. It was axiomatized a quarter of a century ago as the notion of ``sequential algorithm'' or ``classical algorithm''; we prefer to call it ``basic algorithm" now. The axiomatization was used to show that for every basic algorithm there is a behaviorally equivalent abstract state machine. It was also used to prove the Church-Turing thesis as it has been understood by the logicians. Starting from the 1960s, the notion of algorithm has expanded -- probabilistic algorithms, quantum algorithms, etc. -- prompting introduction of a much more ambitious version of the Church-Turing thesis commonly known as the ``physical thesis.'' We emphasize the difference between the two versions of the Church-Turing thesis and illustrate how nondeterministic and probabilistic algorithms can be viewed as basic algorithms with appropriate oracles. The same view applies to quantum circuit algorithms and many other classes of algorithms.</description>
-    </item>
-    <item>
-      <title>Reopening of the conjecture about the decidability of Quasi-Dense Modal Logics (Comments on Lyon &amp; Ostropolski-Nalewaja's result)</title>
-      <link>https://arxiv.org/abs/2507.11644</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2507.11644</guid>
-      <pubDate>Thu, 07 Aug 2025 00:00:00 -0000</pubDate>
-      <description>In \cite{Lyon24} the question of the decidability of quasi-dense modal logics is answered, and an upper bound in $\EXPSPACE$ is given. Unfortunately, authors' intricate proof seems to contain a major flaw that cannot be fixed, leaving the question wide open.</description>
-    </item>
-    <item>
-      <title>2-Coherent Internal Models of Homotopical Type Theory</title>
-      <link>https://arxiv.org/abs/2503.05790</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2503.05790</guid>
-      <pubDate>Wed, 06 Aug 2025 00:00:00 -0000</pubDate>
-      <description>The program of internal type theory seeks to develop the categorical model theory of dependent type theory using the language of dependent type theory itself. In the present work we study internal homotopical type theory by relaxing the notion of a category with families (cwf) to that of a wild, or precoherent higher cwf, and determine coherence conditions that suffice to recover properties expected of models of dependent type theory. The result is a definition of a split 2-coherent wild cwf, which admits as instances both the syntax and the "standard model" given by a universe type. This will allow us to give a straightforward internalization of the notion of a 2-coherent reflection of homotopical type theory in itself: namely as a 2-coherent wild cwf morphism from the syntax to the standard model. Our theory also easily specializes to give definitions of "low-dimensional" higher cwfs, and conjecturally includes the container higher model as a further instance.</description>
-    </item>
-    <item>
-      <title>Optimal Simultaneous Byzantine Agreement, Common Knowledge and Limited Information Exchange</title>
-      <link>https://arxiv.org/abs/2508.03418</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2508.03418</guid>
-      <pubDate>Tue, 05 Aug 2025 00:00:00 -0000</pubDate>
-      <description>In order to develop solutions that perform actions as early as possible, analysis of distributed algorithms using epistemic logic has generally concentrated on ``full information protocols'', which may be inefficient with respect to space and computation time. The paper reconsiders the epistemic analysis of the problem of Simultaneous Byzantine Agreement with respect to weaker, but more practical, exchanges of information. The paper first clarifies some issues concerning both the specification of this problem and the knowledge based program characterizing its solution, concerning the distinction between the notions of ``nonfaulty'' and ``not yet failed'', on which there are variances in the literature. It is then shown that, when implemented relative to a given failure model and an information exchange protocol satisfying certain conditions, this knowledge based program yields a protocol that is optimal relative to solutions using the same information exchange. Conditions are also identified under which this implementation is also an optimum, but an example is provided that shows this does not hold in general.</description>
     </item>
   </channel>
 </rss>

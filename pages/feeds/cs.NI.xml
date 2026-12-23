@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Learning Conditional and Joint Transmitter Placement from City Maps</title>
+      <link>http://arxiv.org/abs/2612.37681v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.37681v1</guid>
+      <pubDate>Tue, 22 Dec 2026 18:38:49 +0000</pubDate>
+      <description>Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We instead train networks to place interacting transmitters directly from the city map, so that a new map needs no search beyond ranking a shortlist of candidates. We study adding a transmitter next to an existing one whose radio map is known (conditional placement) and placing two transmitters jointly. For 60,000 urban maps, exhaustive search with a learned propagation model provides optimal reference deployments under coverage, signal-to-interference-plus-noise ratio (SINR) and capacity objectives. In conditional placement, predicting each site's objective value reaches 98.6% of the optimum. Joint placement has too many pairs for such a prediction, but each site has a value: the best objective of any pair containing it. Predicting these values and pairing the highest-ranked sites with partners proposed by the conditional models reaches 97.6% of the optimum with one propagation model evaluation and 99.1% with 86 on average; timed grid searches that do better on average take at least eight times as long. Interacting transmitters can thus be placed near-optimally from the city map with few propagation model evaluations.</description>
+    </item>
+    <item>
+      <title>Conformal Packet Delay Budget Estimation for TSN-5G Networks</title>
+      <link>http://arxiv.org/abs/2612.37468v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.37468v1</guid>
+      <pubDate>Tue, 22 Dec 2026 16:52:53 +0000</pubDate>
+      <description>Integrating 5G into Time-Sensitive Networking (TSN) requires the wireless network to expose a packet delay budget (PDB) for TSN schedule computation. A static PDB either over-provisions the schedule or fails to stay reliable as wireless conditions change. We formulate PDB estimation for a mobile TSN-5G endpoint as an epoch-updated quantile estimation problem and propose a conformal prediction based estimator. We show that a condition-agnostic conformal estimator provides only marginal coverage and under-covers after the channel condition changes, and propose a localized variant that conditions its calibration window on the operating condition to restore per-condition coverage. On a 5G delay trace from a simulated warehouse scenario, the localized estimator is the only method meeting the 99.9\% target in every operating condition, while also achieving a lower average delay budget than static allocation.</description>
+    </item>
+    <item>
       <title>How Fast Do DNS Filters Block Fresh Phishing? A Pre-registered Three-Vantage Re-measurement of Quad9, Cloudflare 1.1.1.2 and Public Blocklists</title>
       <link>http://arxiv.org/abs/2612.34034v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.34034v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1806.07476</guid>
       <pubDate>Tue, 19 Jun 2018 00:00:00 -0000</pubDate>
       <description>We present CommunityWatch, an open-source system that enables timely and accurate detection of BGP routing anomalies. CommunityWatch leverages meta-data encoded by AS operators on their advertised routes through the BGP Communities attribute. The BGP Communities values lack standardized semantics, offering the flexibility to attach a wide range of information, including AS relationships, location data, and route redistribution policies. Therefore, parsing and correlating Community values and their dynamics enables the detection and tracking of a variety of routing anomalies. We exhibit the efficacy of CommunityWatch through the detection of three different types of anomalies: infrastructure outages, route leaks, and traffic blackholing.</description>
-    </item>
-    <item>
-      <title>Geographic Centroid Routing for Vehicular Networks</title>
-      <link>https://arxiv.org/abs/1805.10535</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1805.10535</guid>
-      <pubDate>Thu, 14 Jun 2018 00:00:00 -0000</pubDate>
-      <description>A number of geolocation-based Delay Tolerant Networking (DTN) routing protocols have been shown to perform well in selected simulation and mobility scenarios. However, the suitability of these mechanisms for vehicular networks utilizing widely-available inexpensive Global Positioning System (GPS) hardware has not been evaluated. We propose a novel geolocation-based routing primitive (Centroid Routing) that is resilient to the measurement errors commonly present in low-cost GPS devices. Using this notion of Centroids, we construct two novel routing protocols and evaluate their performance with respect to positional errors as well as traditional DTN routing metrics. We show that they outperform existing approaches by a significant margin.</description>
-    </item>
-    <item>
-      <title>Yarrp'ing the Internet: Randomized High-Speed Active Topology Discovery</title>
-      <link>https://arxiv.org/abs/1605.03999</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1605.03999</guid>
-      <pubDate>Tue, 29 May 2018 00:00:00 -0000</pubDate>
-      <description>Obtaining a "snapshot" of the Internet topology remains an elusive task. Existing active topology discovery techniques and systems require significant probing time -- time during which the underlying network may experience transient dynamics. This work considers how active probing can gather the Internet topology in minutes rather than days. Conventional approaches to active topology mapping face two primary speed and scale impediments: i) per-trace state maintenance; and ii) a low-degree of parallelism. Based on this observation, we develop Yarrp (Yelling at Random Routers Progressively), a new traceroute technique designed for high-rate, Internet-scale probing. Yarrp is stateless, reconstituting all necessary information from ICMP replies as they arrive asynchronously. To avoid overloading routers or links with probe traffic, Yarrp randomly permutes an input IP x TTL space. We run Yarrp at 100Kpps, a rate at which the paths to all /24's on the IPv4 Internet can be mapped in approximately one hour from a single vantage point. We compare Yarrp against existing systems, and present examples of topological dynamics exposed via the high sampling rates Yarrp enables.</description>
     </item>
   </channel>
 </rss>

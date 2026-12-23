@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Bare-Metal Unikraft on the Raspberry Pi 5: A Comparison with Linux and KVM</title>
+      <link>http://arxiv.org/abs/2612.36329v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.36329v1</guid>
+      <pubDate>Tue, 22 Dec 2026 05:41:17 +0000</pubDate>
+      <description>Unikernels on Arm are mostly evaluated inside a virtual machine, where a comparison with Linux mixes the effects of the unikernel with those of the virtual machine. We added a bare-metal platform for the Raspberry Pi 5 to Unikraft 0.21 and ran the same applications directly on the board's firmware, under KVM on the board's Linux, and as native Linux programs on the same board. The platform uses all four Cortex-A76 cores and 7 of the 8 GiB of RAM, and drives the Ethernet controller in the RP1 I/O chip with a driver of our own. With interrupt batching, packet-processing core, clocks and the client matched, seven network servers on bare metal answer 1.14-1.24x as many requests per second as native Linux on one connection and when reconnecting for every request, and 1.15-1.43x on eight connections; Unikraft under KVM reaches 0.37-0.75x. Two loads fall outside these ranges: Redis with 16-request pipelines (1.02x on bare metal, 0.51x under KVM) and HAProxy on eight connections, which its backend limits (0.99x and 0.98x). Reaching this comparison took five corrections: for Linux's default interrupt batching, a missing TCP PSH flag in lwIP's vectored writes, an Ethernet-controller state that makes native Linux slower after boot than after a bulk transmit, a dentry cache Unikraft lacks, and, for SQLite, the placement of memory in DRAM. With the heap spread over DRAM regions as Linux does, SQLite's speedtest1 is level with native Linux or slightly faster (0.981x the native time on bare metal, 0.993x under KVM). In our PSE51-oriented POSIX test, 39 of 60 items pass on bare metal after one fix to lib-musl, the same as under KVM; signal handlers, priority scheduling and priority-aware mutexes are missing.</description>
+    </item>
+    <item>
       <title>Loaded but Not Fixed: An Empirical Study of Livepatch Fidelity in Linux</title>
       <link>http://arxiv.org/abs/2612.30076v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.30076v1</guid>
