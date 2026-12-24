@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Payload Growth and Label-Depth Risk in IOAM-Instrumented SR-MPLS VPNs: A Deployment Model for Trace-Option Telemetry</title>
+      <link>http://arxiv.org/abs/2612.38441v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.38441v1</guid>
+      <pubDate>Wed, 23 Dec 2026 06:55:24 +0000</pubDate>
+      <description>In-situ Operations, Administration, and Maintenance (IOAM) trace-option mode embeds hop-by-hop telemetry directly into data packets traversing a Segment Routing over MPLS (SR-MPLS) VPN, offering per-customer path and latency visibility without separate probe traffic. This visibility is not free: each participating hop's telemetry record increases packet size against the link MTU, and the IOAM indicator itself counts against each node's Maximum SID Depth (MSD) or, under the newer MPLS Network Actions encoding, its Readable Label Depth (RLD) budget, a constraint distinct from and, at some path lengths, more binding than MTU. This paper presents a deployment model quantifying both costs as a function of path length, IOAM field selection, and node-coverage strategy (full-path, edge-only, or sampled), grounded in the standards-track Edge-to-Edge/Hop-by-Hop encapsulation mechanism that realizes each coverage strategy in practice. We report computed payload-growth, MTU-risk, and label-depth-risk figures across the model's parameter space and discuss the resulting operator guidance. Forwarding-plane processing overhead and collector-side telemetry-ingestion scaling are explicitly out of scope and are identified as directions for empirical follow-up work.</description>
+    </item>
+    <item>
       <title>Learning Conditional and Joint Transmitter Placement from City Maps</title>
       <link>http://arxiv.org/abs/2612.37681v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.37681v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1807.05061</guid>
       <pubDate>Fri, 22 Jun 2018 00:00:00 -0000</pubDate>
       <description>BitTorrent is a popular communication protocol for peer-to-peer file sharing. It uses a data-centric approach, wherein the data is decentralized and peers request each other for pieces of the file(s). Aspects of this process is similar to the Named Data Networking (NDN) architecture, but is realized completely at the application level on top of TCP/IP networking. nTorrent is a peer-to-peer file sharing application that is based on NDN. The goal of this project is to port the application onto ndnSIM and illustrate the effects of routing and forwarding.</description>
-    </item>
-    <item>
-      <title>CommunityWatch: The Swiss-Army Knife of BGP Anomaly Detection</title>
-      <link>https://arxiv.org/abs/1806.07476</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1806.07476</guid>
-      <pubDate>Tue, 19 Jun 2018 00:00:00 -0000</pubDate>
-      <description>We present CommunityWatch, an open-source system that enables timely and accurate detection of BGP routing anomalies. CommunityWatch leverages meta-data encoded by AS operators on their advertised routes through the BGP Communities attribute. The BGP Communities values lack standardized semantics, offering the flexibility to attach a wide range of information, including AS relationships, location data, and route redistribution policies. Therefore, parsing and correlating Community values and their dynamics enables the detection and tracking of a variety of routing anomalies. We exhibit the efficacy of CommunityWatch through the detection of three different types of anomalies: infrastructure outages, route leaks, and traffic blackholing.</description>
     </item>
   </channel>
 </rss>

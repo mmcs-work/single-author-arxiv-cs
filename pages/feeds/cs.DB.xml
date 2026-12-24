@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture</title>
+      <link>http://arxiv.org/abs/2612.37956v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.37956v1</guid>
+      <pubDate>Tue, 22 Dec 2026 21:35:11 +0000</pubDate>
+      <description>Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologies rarely reach live site control due to four mismatches: monolithic ifcOWL reasoning latency; OWL's Open-World Assumption (OWA), which treats missing BIM properties and uninspected hidden works as non-violations; in-place updates that erase 4D history and push payment trust toward blockchains; and missing version-bound revocation after engineering design changes. We pair the four-layer TRACE framework with three-valued Runtime Assurance Contracts (RAC) in an event-sourced architecture, TRACE-aec-kg. A single Competency-Question-driven schema aligned with BOT, DiCon, QUDT, PROV-O, and a federated procurement namespace (pkg:) compiles into an operational property graph, an ISO 19650 Stage 3 OWL/SHACL/SKOS bundle, and an Apache Ossie OLAP model. Six non-compensatory gates evaluate requests over {PASS, VIOLATION, UNDETERMINED}, blocking silent pass-through and expiring approvals across bounded topological DesignChange cascades. Across 20 probes on an IFC4 facility (Site Alpha), executed baselines authorize 10/14 unsafe or incomplete cases under OWL OWA, 12/14 under weighted scoring, 14/14 under structural SHACL shapes alone, and 6/14 under unversioned binary SHACL with 15 SPARQL rules; RAC authorizes none, matches 19/20 target verdicts (ETC_REPLAY = 1.000), and limits DC-2026-01 to 4/11 elements (held-out IfcEditBench: recall 0.693, precision 0.428, median 18). On a fixed-horizon (H = 365 days) Prozorro benchmark (n = 3,095, sealed test n = 831, 4.45% positives), an auxiliary zero-token score (L2a) can prioritize human review but feeds no gate; its ranking (ROC-AUC = 0.921) is comparable to budget alone (0.918). Entity resolution makes 0/344 false contractor merges on the federated n = 179 slice.</description>
+    </item>
+    <item>
       <title>Towards a Broad View on Meaningful Data Context for Agentic AI</title>
       <link>http://arxiv.org/abs/2612.35735v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.35735v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1303.5313</guid>
       <pubDate>Thu, 21 Mar 2013 00:00:00 -0000</pubDate>
       <description>We present an incremental maintenance algorithm for leapfrog triejoin. The algorithm maintains rules in time proportional (modulo log factors) to the edit distance between leapfrog triejoin traces.</description>
-    </item>
-    <item>
-      <title>Discovery of Convoys in Network Proximity Log</title>
-      <link>https://arxiv.org/abs/1303.5175</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1303.5175</guid>
-      <pubDate>Thu, 21 Mar 2013 00:00:00 -0000</pubDate>
-      <description>This paper describes an algorithm for discovery of convoys in database with proximity log. Traditionally, discovery of convoys covers trajectories databases. This paper presents a model for context-aware browsing application based on the network proximity. Our model uses mobile phone as proximity sensor and proximity data replaces location information. As per our concept, any existing or even especially created wireless network node could be used as presence sensor that can discover access to some dynamic or user-generated content. Content revelation in this model depends on rules based on the proximity. Discovery of convoys in historical user's logs provides a new class of rules for delivering local content to mobile subscribers.</description>
     </item>
   </channel>
 </rss>

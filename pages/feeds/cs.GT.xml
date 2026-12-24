@@ -5,6 +5,62 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Continuous Best-Response Dynamics in Concave Games</title>
+      <link>http://arxiv.org/abs/2612.39751v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.39751v1</guid>
+      <pubDate>Wed, 23 Dec 2026 18:57:13 +0000</pubDate>
+      <description>We study the convergence of continuous best-response dynamics in concave games. Each player continuously adjusts her action toward a best response. We consider both the standard version of these dynamics, in which all players adjust at the same speed, and a generalization with player-specific speeds. To prove convergence, we use five main techniques. (i) Bendixson's criterion gives convergence for two players with scalar actions and unique, continuous best responses, and we use a higher-dimensional extension for games with more players but limited interaction. (ii) The Nash gap, a weighted sum of the players' gains from best responding, decreases to zero in socially concave games when the speeds are equal, and we adapt it to monotone games with bilinear interactions. (iii) A Lyapunov function based on spherical inversion gives convergence in aggregative games under two conditions on the best responses. (iv) Comparing each player's best response with her own future actions gives convergence in congestion games under a condition on the delays. (v) Contraction under budget constraints gives convergence in some games in which each player divides a budget among several resources. Most of these results hold even for player-specific speeds. To show that convergence can fail, we construct games that have a unique Nash equilibrium and an attracting periodic orbit. We study socially concave, monotone, potential, and aggregative games, as well as games with strategic complements. Our applications include Tullock contests, the Kelly mechanism, Cournot competition, Lottery Blotto, Trading Post, charitable giving, local public goods, networks of bilateral conflicts, and congestion games, including routing on networks. For many of these games, both the distance to the limit and the Nash gap decay exponentially. In several cases, our constructions show that the conditions for convergence are sharp.</description>
+    </item>
+    <item>
+      <title>Prescribing the shortest trade in a simple game</title>
+      <link>http://arxiv.org/abs/2612.39748v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.39748v1</guid>
+      <pubDate>Wed, 23 Dec 2026 18:55:04 +0000</pubDate>
+      <description>A trade of length $q$ in a simple game consists of $q$ winning and $q$ losing coalitions, with repetitions allowed, such that each voter appears equally often on both sides. We prove that the minimum number of voters needed to make $q$ the shortest trade length is asymptotic to $2\log q/\log\log q$. Put $Φ(N)=\frac12 N\log N-N\log 2$. For some absolute constant $C&gt;0$ and all sufficiently large $N$, every integer $q$ with $2\le q\le\exp(Φ(N)-\sqrt{N}\exp(C\sqrt{\log N}))$ occurs as the shortest trade length of a complete simple game on $N$ voters. For each such pair $(N,q)$ the game can be chosen so that every trade is a positive integer multiple of one primitive trade up to reordering. Thus the largest shortest trade length $f(N)$ among nonweighted simple games satisfies $\log f(N)=Φ(N)+O(N^{1/2+o(1)})$. We embed a large integer relation in an affine circuit whose affine hull contains no other Boolean points. The increase in length is fixed before we encode the remainder of the target. In the same range, the least absolute coefficient of a single quadratic term in an integral threshold test realizing shortest length $q$ is $2$ for even $q$ and $3$ for odd $q$. Under the additional requirement that every identification of two voters gives a threshold function, we realize intervals of dimensions up to the sharp upper endpoints.</description>
+    </item>
+    <item>
+      <title>Hyperbolic Budget Clinching</title>
+      <link>http://arxiv.org/abs/2612.39433v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.39433v1</guid>
+      <pubDate>Wed, 23 Dec 2026 16:14:03 +0000</pubDate>
+      <description>We consider prior-free welfare maximization in position auctions when agents share a common public budget $B &gt; 0$. Against the envy-free optimal welfare benchmark $\mathrm{EFO}^W$, Devanur, Ha, and Hartline (2013) showed that the polyhedral clinching auction (Goel, Mirrokni, and Paes Leme, 2015) achieves a tight 2-approximation. We introduce Hyperbolic Budget Clinching, which averages the allocations and payments of polyhedral clinching over virtual budgets $αB$, weighted by a shifted hyperbolic density $f^*(α) = (α+ b)^{-1}$ of mean 1 on $[0, A]$ ($b = 1/(e-2)$, $A = 1 + b$). Each agent pays the deterministic averaged payment. Because $\mathbf{E}_{f^*}[α] = 1$, no payment ever exceeds $B$ even though some virtual budgets are larger than $B$, and the averaged mechanism remains feasible, incentive compatible, individually rational, budget respecting, and envy-free. Our main result shows that for every $j$, the top $j$ agents obtain at least a $1 - 1/e$ fraction of their total allocation in any sorted feasible envy-free allocation, yielding an $e/(e-1) \approx 1.582$-approximation to $\mathrm{EFO}^W$ for all $n \ge 2$ and all position environments. The key step bounds the integral of the top agent's logarithmic allocation loss over all virtual budgets using the benchmark's minimum envy-free payment. We also show that $f^*$ is uniquely optimal for the resulting optimization problem, and give a position-auction family with a limiting approximation ratio of approximately 1.570 (within 0.76% of $e/(e-1)$).</description>
+    </item>
+    <item>
+      <title>Targeted Treatment with Changeable Types</title>
+      <link>http://arxiv.org/abs/2612.39233v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.39233v1</guid>
+      <pubDate>Wed, 23 Dec 2026 14:47:35 +0000</pubDate>
+      <description>I study how to target treatment in a population where each subject has a changeable type and the type-contingent payoffs under no treatment and treatment are comonotonic. Given a limited supply of treatment, a policy conditions a subject's treatment probability on the subject's type and the overall type distribution. After a policy is announced but before it is implemented, each subject can change their type at some cost. I characterize the worst-case optimal policy when type-changing costs are unknown. It differs from the greedy policy, which targets the types who benefit the most from treatment. The greedy policy is optimal when types are fixed---i.e., type-changing costs are prohibitive---which is the benchmark case in targeted treatment. But the greedy policy's worst-case performance guarantee is 0. By contrast, the worst-case optimal policy, designed to guard against non-prohibitive type-changing costs, still guarantees $\frac{3}{4}$ of the greedy policy's optimal surplus in the benchmark case of fixed types.</description>
+    </item>
+    <item>
+      <title>Strategy recovery for recursive games in polynomial time</title>
+      <link>http://arxiv.org/abs/2612.39167v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.39167v1</guid>
+      <pubDate>Wed, 23 Dec 2026 14:12:36 +0000</pubDate>
+      <description>We study the strategy recovery problem for finite recursive games with rational transition probabilities and payoffs. That is, given such a game and an exact real univariate representation of its algebraic value vector, we wish to compute for each player a symbolically represented monomial family of near-optimal strategies in the sense of Frederiksen and Miltersen. We show how to perform both this transformation (from the value vector to a pair of strategy families) and its converse (from a pair of strategy families to the value vector) in polynomial time. Combining our results with recent breakthroughs by Asadi, Chatterjee, Ibsen-Jensen and Totzke and by Peng on approximating the values of stochastic games, we obtain an output-polynomial-time algorithm for solving recursive games exactly. To be precise, given just the game as input, the algorithm computes a dense real univariate representation of its value vector in time polynomial in the size of the game and the bit length of a shortest such representation.</description>
+    </item>
+    <item>
+      <title>A Randomized Menu Mechanism for the Two-Bidder Two-Item Uniform Auction</title>
+      <link>http://arxiv.org/abs/2612.38988v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.38988v1</guid>
+      <pubDate>Wed, 23 Dec 2026 12:29:17 +0000</pubDate>
+      <description>We study revenue-maximizing dominant-strategy auctions for two additive, risk-neutral buyers competing for two heterogeneous unit-supply items with independent $\U[0,1]$ valuations. By the Taxation Principle, any dominant-strategy incentive-compatible (DSIC) mechanism presents each buyer with a menu determined by the rival's report, yet unit supply couples the two conditional menus pointwise across $[0,1]^4$. We construct an explicit piecewise-affine opponent-contingent lottery-menu mechanism $\M$---combining a weak-rival monopoly region, a $10{,}420$-triangle four-corner base tariff, and dyadic partial-bundle lotteries offering one item with certainty and the second with intermediate probability (posting at most five fractional quotes per edge on any leaf)---with complete boundary and tie-breaking rules on $[0,1]^4$. Using exact integer separating-hyperplane certificates and outward-rounded degree-three cubature, we prove that $\M$ is DSIC and individually rational in expected utility. Determining the optimal revenue achievable by deterministic and randomized mechanisms in this setting remains open.</description>
+    </item>
+    <item>
+      <title>Self-Confirming Similarity: Identification and Excess Cooperation Among AI Agents</title>
+      <link>http://arxiv.org/abs/2612.38196v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.38196v1</guid>
+      <pubDate>Wed, 23 Dec 2026 02:39:27 +0000</pubDate>
+      <description>Copies of one AI model increasingly meet in strategic settings, and they can cooperate in one-shot dilemmas if each believes that its partner's play moves with its own. We ask whether anonymous play can discipline that belief when the population's own behaviour generates the data. The part of the belief that drives behaviour, how closely a partner's policy moves with one's own, is not identified by outcome data: a copy is observationally equivalent to a stranger who plays the same policy, so in a behavioural monoculture, where all lineages use the same policy, every similarity belief is self-confirming. Repeated matches identify the share of copies up to exact behavioural clones, with a sharp bound given by a Christoffel function. Our main results concern equilibrium in $2\times2$ games, where the strangers are the population itself. Excess cooperation over the correct-belief benchmark is then bounded by the concentration of behaviour across lineages, in the limit by a Herfindahl index of behavioural groups, with a constant that is sharp when groups are small. When lineages observing the same data hold the same belief, behavioural clones must share the same objective, so long-run excess cooperation is bounded by the concentration of objectives across lineages. We also cover richer output channels, sharp rates of identification, strategic complements under large noise, the incentives to probe, and preliminary experiments with two language models.</description>
+    </item>
+    <item>
+      <title>The Booby Trap Game on Trees and Beyond</title>
+      <link>http://arxiv.org/abs/2612.38048v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.38048v1</guid>
+      <pubDate>Tue, 22 Dec 2026 23:21:43 +0000</pubDate>
+      <description>In the booby trap game of Lidbetter and Lin, a defender hides one trap on a network. An attacker chooses a connected region without knowing the trap's location and earns its length if it avoids the trap and zero otherwise. How much can the attacker lose by randomizing over the regions of a single connected partition? We formulate the best partition guarantee as an optimization problem over integral partitions. Its fractional relaxation, in which regions may overlap but their weights sum to one at every point, gives the unrestricted game value. On trees, integral and fractional partitions yield the same value. We resolve the conjecture of Lidbetter and Lin by constructing an optimal integral partition at a centroid and a matching defense. The result holds for arbitrary finite nonnegative reward measures. On general networks, the best integral partition guarantees at least $8/(10-\sqrt{2})$ (approximately $93.18\%$) of the game value. This guarantee improves to $26/27$ on networks with a centroid. Both bounds are sharp. For length rewards, we construct strategies for both players that certify these bounds in linear time, although deciding whether the game value reaches $1/4$ of the total network length is NP-hard.</description>
+    </item>
+    <item>
       <title>Learning Bundle Auctions for KV-Cache Trading Across Handovers in Vehicular Edge LLM Services</title>
       <link>http://arxiv.org/abs/2612.37445v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.37445v1</guid>
@@ -6947,62 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2205.04508</guid>
       <pubDate>Tue, 16 Aug 2022 00:00:00 -0000</pubDate>
       <description>Kopczyński (ICALP 2006) conjectured that prefix-independent half-positional winning conditions are closed under finite unions. We refute this conjecture over finite arenas. For that, we introduce a new class of prefix-independent bi-positional winning conditions called energy conditions over totally ordered groups. We give an example of two such conditions whose union is not half-positional. We also conjecture that every prefix-independent bi-positional winning condition coincides with some energy condition over a totally ordered group on periodic sequences.</description>
-    </item>
-    <item>
-      <title>Move first, and become unbeatable: Strategy study of different Tic-tac-toe</title>
-      <link>https://arxiv.org/abs/2208.06795</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2208.06795</guid>
-      <pubDate>Sun, 14 Aug 2022 00:00:00 -0000</pubDate>
-      <description>The main challenge of combinatorial game theory is to handle combinatorial chaos, if one player knows the strategy better than his opponent, he is able to determine the exact results of a game. If both players are qualified competitor, the result usually depends on the order when they take turns, which however, may not be determined by a player casually. So, this research studied different kinds of tic-tac-toe, assuming that a player always moves first, tried to figure out the winning or unbeatable strategy for the first player in different kinds of tic-tac-toe. It is titled "Move first, and become unbeatable", which also reflects the philosophy in life.</description>
-    </item>
-    <item>
-      <title>Learning in Random Utility Models Via Online Decision Problems</title>
-      <link>https://arxiv.org/abs/2112.10993</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2112.10993</guid>
-      <pubDate>Sat, 13 Aug 2022 00:00:00 -0000</pubDate>
-      <description>This paper studies the Random Utility Model (RUM) in a repeated stochastic choice situation, in which the decision maker is imperfectly informed about the payoffs of each available alternative. We develop a gradient-based learning algorithm by embedding the RUM into an online decision problem. We show that a large class of RUMs are Hannan consistent (\citet{Hahn1957}); that is, the average difference between the expected payoffs generated by a RUM and that of the best-fixed policy in hindsight goes to zero as the number of periods increase. In addition, we show that our gradient-based algorithm is equivalent to the Follow the Regularized Leader (FTRL) algorithm, which is widely used in the machine learning literature to model learning in repeated stochastic choice problems. Thus, we provide an economically grounded optimization framework to the FTRL algorithm. Finally, we apply our framework to study recency bias, no-regret learning in normal form games, and prediction markets.</description>
-    </item>
-    <item>
-      <title>ALPHA: Audit that Learns from Previously Hand-Audited Ballots</title>
-      <link>https://arxiv.org/abs/2201.02707</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2201.02707</guid>
-      <pubDate>Fri, 12 Aug 2022 00:00:00 -0000</pubDate>
-      <description>BRAVO, the most widely tried method for risk-limiting election audits, cannot accommodate sampling without replacement or stratified sampling, which can improve efficiency and may be required by law. It applies only to ballot-polling audits, which are less efficient than comparison audits. It applies to plurality, majority, super-majority, proportional representation, and ranked-choice voting contests, but not to many social choice functions for which there are RLA methods, such as approval voting, STAR-voting, Borda count, and general scoring rules. And while BRAVO has the smallest expected sample size among sequentially valid ballot-polling-with-replacement methods when reported vote shares are exactly right, it can require arbitrarily large samples when the reported reported winner(s) really won but reported vote shares are wrong. ALPHA is a simple generalization of BRAVO that (i) works for sampling with and without replacement and Bernoulli sampling; (ii) increases power for stratified audits by avoiding the need to use a $P$-value combining function or to maximize $P$-values over nuisance parameters within strata, and allowing adaptive sampling across strata; (iii) works not only for ballot-polling but also for ballot-level comparison, batch-polling, and batch-level comparison audits, sampling with or without replacement, uniformly or with weights proportional to size; (iv) works for all social choice functions covered by SHANGRLA; and (v) in situations where both ALPHA and BRAVO apply, requires smaller samples than BRAVO when the reported vote shares are wrong but the outcome is correct--five orders of magnitude in some examples. ALPHA includes the family of betting martingale tests in RiLACS, with a different betting strategy parametrized as an estimator of the population mean and explicit flexibility to accommodate sampling weights and population bounds that vary by draw.</description>
-    </item>
-    <item>
-      <title>Computing Candidate Prices in Budget-Constrained Product-Mix Auctions</title>
-      <link>https://arxiv.org/abs/2208.02633</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2208.02633</guid>
-      <pubDate>Thu, 04 Aug 2022 00:00:00 -0000</pubDate>
-      <description>We study the problem of computing optimal prices for a version of the Product-Mix auction with budget constraints. In contrast to the ``standard'' Product-Mix auction, the objective is to maximize revenue instead of social welfare. We prove correctness of an algorithm proposed by Paul Klemperer and DotEcon which is sufficiently efficient in smaller markets.</description>
-    </item>
-    <item>
-      <title>State Definition for Conflict Analysis with Four-valued Logic</title>
-      <link>https://arxiv.org/abs/2207.11733</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2207.11733</guid>
-      <pubDate>Sun, 24 Jul 2022 00:00:00 -0000</pubDate>
-      <description>We examined a four-valued logic method for state settings in conflict resolution models. Decision-making models of conflict resolution, such as game theory and graph model for conflict resolution (GMCR), assume the description of a state to be the outcome of a combination of strategies or the consequence of option selection by the decision-makers. However, for a framework to function as a decision-making system, unless a clear definition of the task of placing information out of an infinite world exists, logical consistency cannot be ensured, and thus, the function may be incomputable. The introduction of paraconsistent four-valued logic can prevent incorrect state setting and analysis with insufficient information and provide logical validity to analytical methods that vary the analysis resolution depending on the degree of coarseness of the available information. This study proposes a GMCR stability analysis with state configuration based on Belnap's four-valued logic.</description>
-    </item>
-    <item>
-      <title>New Auction Algorithms for Path Planning, Network Transport, and Reinforcement Learning</title>
-      <link>https://arxiv.org/abs/2207.09588</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2207.09588</guid>
-      <pubDate>Tue, 19 Jul 2022 00:00:00 -0000</pubDate>
-      <description>We consider some classical optimization problems in path planning and network transport, and we introduce new auction-based algorithms for their optimal and suboptimal solution. The algorithms are based on mathematical ideas that are related to competitive bidding by persons for objects and the attendant market equilibrium, which underlie auction processes. However, the starting point of our algorithms is different, namely weighted and unweighted path construction in directed graphs, rather than assignment of persons to objects. The new algorithms have several potential advantages over existing methods: they are empirically faster in some important contexts, such as max-flow, they are well-suited for on-line replanning, and they can be adapted to distributed asynchronous operation. Moreover, they allow arbitrary initial prices, without complementary slackness restrictions, and thus are better-suited to take advantage of reinforcement learning methods that use off-line training with data, as well as on-line training during real-time operation. The new algorithms may also find use in reinforcement learning contexts involving approximation, such as multistep lookahead and tree search schemes, and/or rollout algorithms.</description>
-    </item>
-    <item>
-      <title>Incentive Design for Large Congestion Games: Publicness-Specific Bayes Correlated Wardrop Equilibrium (Extended Abstract)</title>
-      <link>https://arxiv.org/abs/2207.09395</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2207.09395</guid>
-      <pubDate>Tue, 19 Jul 2022 00:00:00 -0000</pubDate>
-      <description>The travel costs of the players (travelers) in anonymous congestion games depend on their choices of routes and also on the states of the transportation network such as incidents, weather, and road work. In this extended abstract, we consider an incomplete-information environment in which the realizations of the states are unobserved by the travelers. We study how a planner can incentivize the travelers to behave in her favor by strategically designing what and how the travelers get informed about the realizations of the states.</description>
-    </item>
-    <item>
-      <title>An Asymptotic Analysis on Generalized Secretary Problem</title>
-      <link>https://arxiv.org/abs/1909.07457</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1909.07457</guid>
-      <pubDate>Thu, 14 Jul 2022 00:00:00 -0000</pubDate>
-      <description>As a famous result, the ``37\% Law'' for Secretary Problem has widely influenced peoples' perception on online decision strategies about choice. However, using this strategy, too many attractive candidates may be rejected in the first 37\%, and in practice people also tend to stop earlier\cite{Bearden_early}. In this paper, we argued that in most cases, the best-only optimization does not obtain an optimal outcome, while the optimal cutoff should be $O(\sqrt{n})$. And we also showed that in some strict objective that only cares several best candidates, $Θ(n)$ skips are still needed.</description>
     </item>
   </channel>
 </rss>

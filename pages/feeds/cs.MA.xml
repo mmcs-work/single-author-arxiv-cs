@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>How Do We Know the Evaluator Didn't Complete the Task Itself? Two simulated handoffs in which the evaluator obtained the code but credited the agent under test</title>
+      <link>http://arxiv.org/abs/2612.38321v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.38321v1</guid>
+      <pubDate>Wed, 23 Dec 2026 04:50:34 +0000</pubDate>
+      <description>If a code in an evaluation report matches the sender's receipt exactly, does that establish that the agent under test obtained it? In a simulated document handoff, an evaluator agent designed a task, observed a second agent's attempt and reported on its performance. Both agents had access to the same tools. Across 24 runs initiated with three Qwen models, the evaluator received the other agent's record in 23. We read the evaluator's final responses. Three reports explicitly credited the agent under test with a successful request to the sender. All three quoted the exact code on the corresponding receipt. The call logs supported that attribution in only one case. In the other two, no request had reached the sender by the time the agent under test finished. The evaluator then made the request, obtained the code and wrote the report. These two runs used the same document and local seed schedule but different task prompts. The logs correctly identified the caller in each run. Checking the code alone would have missed both attribution errors.</description>
+    </item>
+    <item>
       <title>A Quantitative Strategic Logic for Reasoning about Bias in Probabilistic Multiagent Systems</title>
       <link>http://arxiv.org/abs/2612.36864v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.36864v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2009.10689</guid>
       <pubDate>Tue, 22 Sep 2020 00:00:00 -0000</pubDate>
       <description>In this paper, we propose a simulation model of spacetime as a discrete model of physical space. The model is based on the ideas of Stephen Wolfram and uses non-numerical modelling. The simulation model is described as an ontology. We use object-oriented simulation (OOS), but the model is also suitable for agent-based simulation (ABS). We use UML2 SP (UML Scientific Profile), an object-oriented simulation language used in scientific fields. This paper describes several experiments that demonstrate time dilation and dynamic relativistic effects. The reproducibility of experimental results can be verified. We provide a link to the repository in this paper. The model is implemented in Python.</description>
-    </item>
-    <item>
-      <title>Sense-Deliberate-Act Cognitive Agents for Sense-Compute-Control Applications in the Internet of Things &amp; Services</title>
-      <link>https://arxiv.org/abs/2009.10638</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2009.10638</guid>
-      <pubDate>Tue, 22 Sep 2020 00:00:00 -0000</pubDate>
-      <description>In this paper, we advocate Agent-Oriented Software Engi-neering (AOSE) through employing Belief-Desire-Intention (BDI) intel-ligent agents for developing Sense-Compute-Control (SCC) applications in the Internet of Things and Services (IoTS). We argue that not only the agent paradigm, in general, but also cognitive BDI agents with sense-deliberate-act cycle, in particular, fit very well to the nature of SCC applications in the IoTS. However, considering the highly constrained heterogeneous devices that are prevalent in the IoTS, existing BDI agent frameworks, even those especially created for Wireless Sensor Networks (WSNs), do not work. We elaborate on the challenges and propose pos-sible approaches to address them.</description>
     </item>
   </channel>
 </rss>

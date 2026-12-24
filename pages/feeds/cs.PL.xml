@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Program Synthesis from Hidden Test Suites</title>
+      <link>http://arxiv.org/abs/2612.38844v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.38844v1</guid>
+      <pubDate>Wed, 23 Dec 2026 11:09:41 +0000</pubDate>
+      <description>We propose a method for synthesizing programs from hidden test suites, such as the regression suite of a vendor or the tests of a programming contest. Counterexample-guided inductive synthesis (CEGIS) is not suitable for this setting, because every counterexample reveals a hidden test. In our method, the owner of the suite answers each candidate program with a box of hole values, together with a zero-knowledge proof that some hidden test refutes every candidate in the box. We prove that all checked answers are consistent with one suite fixed in advance, and bound the information that they reveal about this suite. We have evaluated our tool, named \tool, on both synthetic and real test suites. On sketches derived from CodeContests, boxes that contain only the candidate solve 184 of 206 runs, and reveal at most 13.3 bits about the hidden suite. Larger boxes reduce the median number of rounds from 51 to 10, at the cost of a larger bound on the revealed information. In both cases, a round takes only milliseconds.</description>
+    </item>
+    <item>
+      <title>Coherence from Cayley: A Solution to the Coherence Problem in Homotopy Type Theory (plus one axiom)</title>
+      <link>http://arxiv.org/abs/2612.38271v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.38271v1</guid>
+      <pubDate>Wed, 23 Dec 2026 04:00:16 +0000</pubDate>
+      <description>We give a construction in homotopy type theory (HoTT) extended with Jem Lord's Parametricity Axiom $\mathsf{PA}_\mathcal{U}$ that defines infinitely coherent structures, including $\infty$-semicategories, $\infty$-semigroups, and semi-simplicial types. The key observation is that the $(n+1)$-dimensional associativity data of an $\infty$-semicategory are exactly those that satisfy a higher analogue of Cayley's theorem over their $n$-dimensional data, a pattern we call the Cayley recursion. To state it uniformly in $n$, we define homomorphisms of structures as sections of collages fibred over propositions, and require that the universe itself carry the corresponding structure at every level. $\mathsf{PA}_\mathcal{U}$ ensures that these homomorphisms are the homotopy-coherent ones, and that the structures required of the universe are unique. We prove, for every $n$, that a structure of level $n$ is a composition law with fillers for the associahedral cells $K_3, \dots, K_{n+2}$, and that the resulting $n$-truncated semi-simplicial types are the usual towers of families over boundaries. Both proofs are formalized in Agda, each as a single theorem of two-level type theory. We then construct, in bare HoTT, a subuniverse $\mathcal{U}_{\mathsf{Prop}} \subseteq \mathcal{U}$ that satisfies the Parametricity Axiom, and that HoTT cannot prove to differ from $\mathcal{U}$: $\mathsf{PA}_\mathcal{U}$ says exactly that it is all of $\mathcal{U}$. So HoTT can already define $\infty$-semicategories and $\infty$-semigroups over $\mathcal{U}_{\mathsf{Prop}}$, and our construction of semi-simplicial types additionally goes through there if weak excluded middle is assumed to fail. On this basis, we propose a synthetic method whereby axioms such as $\mathsf{PA}_\mathcal{U}$ serve to "unlock" the latent higher-dimensional coherences of type theory.</description>
+    </item>
+    <item>
       <title>MarkFuse: Language-Agnostic Synthesis of Fused Kernels from Declarative Markdown Expressions</title>
       <link>http://arxiv.org/abs/2612.37354v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.37354v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1812.04905</guid>
       <pubDate>Fri, 26 Apr 2019 00:00:00 -0000</pubDate>
       <description>The OCaml language comes with a facility for interfacing with C code -- the Foreign Function Interface or FFI. The primitives for working with the OCaml runtime -- and, in particular, with the garbage collector (GC) -- strive for a minimal overhead: they avoid unnecessary work and allow for calls to C code to be very cheap. But they are also hard to use properly. Satisfying the GC invariants leads to counter-intuitive C code and there are hardly any safety checks to warn the developer. In this work, we explore two complementary approaches to mitigate these issues. First, simply adding an indirection to the API manipulating OCaml values let us write safer code amenable to optional runtime tests that assert proper use of the API. Second, a notion of region for tracking lifetimes of OCaml values on C side let us trade some performance for simpler code.</description>
-    </item>
-    <item>
-      <title>Towards a Semantic Measure of the Execution Time in Call-by-Value lambda-Calculus</title>
-      <link>https://arxiv.org/abs/1904.10800</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1904.10800</guid>
-      <pubDate>Tue, 23 Apr 2019 00:00:00 -0000</pubDate>
-      <description>We investigate the possibility of a semantic account of the execution time (i.e. the number of beta-steps leading to the normal form, if any) for the shuffling calculus, an extension of Plotkin's call-by-value lambda-calculus. For this purpose, we use a linear logic based denotational model that can be seen as a non-idempotent intersection type system: relational semantics. Our investigation is inspired by similar ones for linear logic proof-nets and untyped call-by-name lambda-calculus. We first prove a qualitative result: a (possibly open) term is normalizable for weak reduction (which does not reduce under abstractions) if and only if its interpretation is not empty. We then show that the size of type derivations can be used to measure the execution time. Finally, we show that, differently from the case of linear logic and call-by-name lambda-calculus, the quantitative information enclosed in type derivations does not lift to types (i.e. to the interpretation of terms). To get a truly semantic measure of execution time in a call-by-value setting, we conjecture that a refinement of its syntax and operational semantics is needed.</description>
-    </item>
-    <item>
-      <title>Quantitative Expressiveness of Instruction Sequence Classes for Computation on Single Bit Registers</title>
-      <link>https://arxiv.org/abs/1904.08722</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1904.08722</guid>
-      <pubDate>Thu, 18 Apr 2019 00:00:00 -0000</pubDate>
-      <description>The number of instructions of an instruction sequence is taken for its logical SLOC, and is abbreviated with LLOC. A notion of quantitative expressiveness is based on LLOC and in the special case of operation over a family of single bit registers a collection of elementary properties are established. A dedicated notion of interface is developed and is used for stating relevant properties of classes of instruction sequences</description>
     </item>
   </channel>
 </rss>

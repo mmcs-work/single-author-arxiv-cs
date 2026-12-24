@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>From Audio to Editable Code: Bi-Level Neuro-Symbolic Synthesis of Audio DSP Programs</title>
+      <link>http://arxiv.org/abs/2612.38842v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.38842v1</guid>
+      <pubDate>Wed, 23 Dec 2026 11:09:21 +0000</pubDate>
+      <description>Reverse-engineering an unknown audio processor from active paired dry/wet recordings into standalone, real-time, editable digital signal processing (DSP) code couples discrete topology search with sensitive continuous parameters over non-differentiable execution. Fixed-rack optimizers tune only static chains, while multimodal LLMs (MLLMs) stall by listening alone (4.25 dB multi-resolution STFT after 9 rounds on a 4-task subset). We introduce a training-free bi-level neuro-symbolic framework for single-track effects and symbolic-to-audio synths: an outer LLM synthesizes signal graphs from task-agnostic probes and API lookup, while an inner compiled engine fits parameters via derivative-free search over a phase-tolerant spectral-modulation loss, returning residuals and bound flags. Across 228 InvAFx-12 runs (12 stereo effects, including pure-JS black boxes, on four disjoint songs), our method cuts GPT-6.3-Astra audio-only error by 44.0% (4.43 to 2.48 +/- 0.03 dB, p &lt; 0.001), beats 540-eval fixed-rack CMA-ES (p = 0.027) and Coord+ES (p = 0.042) at RTF 0.047, cuts Best-of-3 std 5.0x, lets audio-blind DeepSeek-Flash beat native-audio MLLMs (p = 0.005), and transfers to polyphonic synths (InvSynth-4, 4.77 dB).</description>
+    </item>
+    <item>
       <title>CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing</title>
       <link>http://arxiv.org/abs/2612.36307v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.36307v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1801.06657</guid>
       <pubDate>Sat, 20 Jan 2018 00:00:00 -0000</pubDate>
       <description>It is well known that emotion recognition performance is not ideal. The work of this research is devoted to improving emotion recognition performance by employing a two-stage recognizer that combines and integrates gender recognizer and emotion recognizer into one system. Hidden Markov Models (HMMs) and Suprasegmental Hidden Markov Models (SPHMMs) have been used as classifiers in the two-stage recognizer. This recognizer has been tested on two distinct and separate emotional speech databases. The first database is our collected database and the second one is the Emotional Prosody Speech and Transcripts database. Six basic emotions including the neutral state have been used in each database. Our results show that emotion recognition performance based on the two-stage approach (gender-dependent emotion recognizer) has been significantly improved compared to that based on emotion recognizer without gender information and emotion recognizer with correct gender information by an average of 11% and 5%, respectively. This work shows that the highest emotion identification performance takes place when the classifiers are completely biased towards suprasegmental models and no impact of acoustic models. The results achieved based on the two-stage framework fall within 2.28% of those obtained in subjective assessment by human judges.</description>
-    </item>
-    <item>
-      <title>Binning based algorithm for Pitch Detection in Hindustani Classical Music</title>
-      <link>https://arxiv.org/abs/1801.02155</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1801.02155</guid>
-      <pubDate>Sun, 07 Jan 2018 00:00:00 -0000</pubDate>
-      <description>Speech coding forms a crucial element in speech communications. An important area concerning it lies in feature extraction which can be used for analyzing Hindustani Classical Music. An important feature in this respect is the fundamental frequency often referred to as the pitch. In this work, the terms pitch and its acoustical sensation, the frequency is used interchangeably. There exists numerous pitch detection algorithms which detect the main/ fundamental frequency in a given musical piece, but we have come up with a unique algorithm for pitch detection using the binning method as described in the paper using appropriate bin size. Previous work on this subject throws light on pitch identification for Hindustani Classical Music. Pitch Class Distribution has been employed in this work. It can be used to identify pitches in Hindustani Classical Music which is based on suitable intonations and swaras. It follows a particular ratio pattern which is a tuning for diatonic scale proposed by Ptolemy and confirmed by Zarlino is explored in this paper. We have also given our estimated of these ratios and compared the error with the above. The error produced by varying the bin size in our algorithm is investigated and an estimate for an appropriate bin size is suggested and tested. The binning algorithm thus helps to segregate the important pitches in a given musical piece.</description>
     </item>
   </channel>
 </rss>

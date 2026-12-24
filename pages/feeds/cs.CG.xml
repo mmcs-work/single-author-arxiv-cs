@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Unbiased Direct Transmittance Estimation for Gaussian Process Implicit Surfaces</title>
+      <link>http://arxiv.org/abs/2612.37980v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.37980v1</guid>
+      <pubDate>Tue, 22 Dec 2026 21:58:40 +0000</pubDate>
+      <description>Gaussian process implicit surfaces (GPISes) model uncertain geometry and can represent anything from hard surfaces to participating media. Rendering them requires transmittance, the probability that a ray passes through without hitting the surface, which is an expectation over all realizations of the field. Most existing methods evaluate this expectation at finitely many points along the ray. They either sample realizations at these points, which amounts to a track-length estimator, or compute the probability that the field is positive at all of them. Both are biased, because the field can cross zero and return between two consecutive points. Recent work instead derives an extinction coefficient so that classical unbiased transmittance estimators apply, but this coefficient is itself an approximation and again introduces bias. We present an estimator whose expectation is the transmittance of the continuous ray, for zero-mean fields with a finite expected number of zero crossings. We use the closed-form probability that a ray is clear at its endpoints and midpoint as a control variate, and remove its bias with a single-term randomized debiasing estimator whose terms we choose using the expected number of zero crossings. On short segments, this estimator has far lower variance than a binary test, although each sample can cost several times more. On long segments, the binary test has lower variance. For shadow rays that leave a GPIS hit, we integrate a single Gaussian variable in closed form, which is unbiased for a prescribed launch distribution. We demonstrate our estimators on layered plumes, colored filters and shadows.</description>
+    </item>
+    <item>
       <title>The orthoscheme dissection of a simplex</title>
       <link>http://arxiv.org/abs/2612.32687v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.32687v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1508.03473</guid>
       <pubDate>Fri, 14 Aug 2015 00:00:00 -0000</pubDate>
       <description>The flip graph is the graph whose nodes correspond to non-isomorphic combinatorial triangulations and whose edges connect pairs of triangulations that can be obtained one from the other by flipping a single edge. In this note we show that the diameter of the flip graph is at least $\frac{7n}{3} + Θ(1)$, improving upon the previous $2n + Θ(1)$ lower bound.</description>
-    </item>
-    <item>
-      <title>An Algorithm for Comparing Similarity Between Two Trees</title>
-      <link>https://arxiv.org/abs/1508.03381</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1508.03381</guid>
-      <pubDate>Thu, 13 Aug 2015 00:00:00 -0000</pubDate>
-      <description>An important problem in geometric computing is defining and computing similarity between two geometric shapes, e.g. point sets, curves and surfaces, etc. Important geometric and topological information of many shapes can be captured by defining a tree structure on them (e.g. medial axis and contour trees). Hence, it is natural to study the problem of comparing similarity between trees. We study gapped edit distance between two ordered labeled trees, first proposed by Touzet \cite{Touzet2003}. Given two binary trees $T_{1}$ and $T_{2}$ with $m$ and $n$ nodes. We compute the general gap edit distance in $O(m^{3}n^{2} + m^{2}n^{3})$ time. The computation of this distance in the case of arbitrary trees has shown to be NP-hard \cite{Touzet2003}. We also give an algorithm for computing the complete subtree gap edit distance, which can be applied to comparing contour trees of terrains in $\mathbb{R}^{3}$.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>OpenPDK: Sharing Analog and Digital Circuit Designs in Commercial EDA Flows with an Open-Source PDK Development Kit</title>
+      <link>http://arxiv.org/abs/2612.38515v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.38515v1</guid>
+      <pubDate>Wed, 23 Dec 2026 07:52:25 +0000</pubDate>
+      <description>Publishing analog circuits raises two concerns: redistribution rights and usability without the original process design kit (PDK). Removing a PDK can leave process-specific geometry and unresolved device references. This work introduces OpenPDK, an open-source SDK for building synthetic PDKs for public circuit releases. It covers the creation of OpenAccess libraries, parameterized layouts, models, verification decks and documentation, with a teaching kit plus six planar CMOS variants from 180 nm to 28 nm. All seven are validated in Virtuoso, Spectre and Calibre: 14 layouts pass checks, 63 operating conditions are matched, and the teaching-kit oscillator report is reproducible byte-for-byte from source. The paper also demonstrates mixed-signal capability: the 28 nm kit yields 54 verified standard cells with Liberty timing models. An open-source RV32I core completes synthesis, place-and-route, timing analysis, gate-level simulation and physical verification with no design-rule errors and correct transistor-level comparison. These results prove one synthetic process definition can support both custom analog and automated digital design flows. The synthetic kits support public research subject to IP and tool licenses and do not represent actual foundry processes.</description>
+    </item>
+    <item>
       <title>Conformal Packet Delay Budget Estimation for TSN-5G Networks</title>
       <link>http://arxiv.org/abs/2612.37468v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.37468v1</guid>

@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Random Access to Dense Quotients in Lacunary Exact Division</title>
+      <link>http://arxiv.org/abs/2612.39345v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.39345v1</guid>
+      <pubDate>Wed, 23 Dec 2026 15:28:04 +0000</pubDate>
+      <description>Let $\mathbb{F}$ be a field. We ask when a $t$-sparse univariate polynomial $h \in \mathbb{F}[x]$ can have a factor $g$ of degree $D$ that is arbitrarily dense, with its sparsity independent of $t$, even though the cofactor $f$ in $h = fg$ has low degree $d \ll D$ and is therefore sparse. We use the classical correspondence between rational generating functions and linear recurrences to observe that, on each stretch between consecutive exponents of $h$, the coefficients of $g$ follow a linear recurrence whose characteristic polynomial is the reversal of $f$. This helps to construct an infinite family of sparse univariate polynomials with arbitrarily dense factors, which extends to multivariates via tensoring. We then use the above set up to study exact division in the \emph{lacunary} setting, where exponents are written in binary. Given integer polynomials $h$ in lacunary representation with at most $t$ terms and $f$ of degree at most $d$ given densely, with the promise that $f\mid h$, the quotient $g=h/f$ may have exponentially many terms. We give a deterministic algorithm that computes any arbitrary coefficient of the quotient $g$ in time polynomial in the lacunary input size, and is independent on the number of terms in $g$. This enables \emph{random} (direct) access to obtain arbitrary coefficients of $g$ without long division; and can be extended to compute a batch of coefficients, in parallel. In the preprocessing step, our algorithm builds a data structure that stores $td$ many coefficients of $g$. Thereafter, any $M$ quotient coefficient queries can be answered faster using this data structure compared to answering them individually. For low-degree divisors, we prove $$\|g\|_\infty\le t\,\|h\|_\infty(\mathrm{deg}\,h)^{d-1},$$ whose exponent $d-1$ is tight; it improves a recent height bound of Nahshon and Shpilka.</description>
+    </item>
+    <item>
       <title>Goal Recognition in Incomplete Domain Models: Rationality as Model Evidence</title>
       <link>http://arxiv.org/abs/2612.36082v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.36082v1</guid>

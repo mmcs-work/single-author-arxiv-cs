@@ -5,6 +5,41 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Universal algorithms for the Constraint Satisfaction Problem</title>
+      <link>http://arxiv.org/abs/2612.39321v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.39321v1</guid>
+      <pubDate>Wed, 23 Dec 2026 15:17:00 +0000</pubDate>
+      <description>We show that every tractable CSP over a fixed finite constraint language can be solved by a combination of known universal algorithms. More precisely, we show that $\mathrm{Singl}(\mathrm{AC}+\mathrm{AIP}^{k})$ solves all tractable CSPs on domains of size at most $2k+1$, $\mathrm{Singl}(\mathrm{AIP}^{k})$ solves all Maltsev CSPs on domains of size at most $2k+1$, and $\mathrm{Singl}(\mathrm{AC}+\mathrm{AIP}\text{-}\mathbb Z_{2})$ solves all tractable conservative CSPs, where $\mathrm{Singl}$ stands for the singleton strengthening of an algorithm, $\mathrm{AC}$ for the arc-consistency algorithm, and $\mathrm{AIP}^k$ for the $k$-th level of the affine integer programming hierarchy. Moreover, $\mathrm{AIP}^{k}$ can be replaced by the conjunction of the $k$-th levels of $\mathrm{AIP}\text{-}\mathbb Z_{p}$ over all primes $p$ not greater than the size of the domain. We also observe that, with levels defined on the label cover instance, the cohomological $(k+1)$-consistency algorithm is at least as strong as $\mathrm{Singl}(\mathrm{AC}+\mathrm{AIP}^{k})$ even if the consistency step is omitted. Thus, it also solves all tractable CSPs on domains of size at most $2k+1$. Our results give a new proof of the CSP Dichotomy Conjecture.</description>
+    </item>
+    <item>
+      <title>Undecidability Beyond the Turing Machine: Finite Means, Infinite Evolution, and Observation</title>
+      <link>http://arxiv.org/abs/2612.38560v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.38560v1</guid>
+      <pubDate>Wed, 23 Dec 2026 08:24:37 +0000</pubDate>
+      <description>A finite computation can witness an achievement. What can it tell us about the whole course of a process? We compare three ways of proving undecidability: diagonalization, reduction, and direct proof in the sense of Markov. We concentrate on the first and third because a reduction carries the obstruction from one problem to another. Markov's normal algorithms bring the question into focus even for a Boolean function given by its complete truth table. We adapt his argument to N-simple numbers. We close by returning to halting: a test for nonhalting would let us find the longest halting run among all machines of a given size and construct a machine of that size that runs longer and still halts.</description>
+    </item>
+    <item>
+      <title>Coherence from Cayley: A Solution to the Coherence Problem in Homotopy Type Theory (plus one axiom)</title>
+      <link>http://arxiv.org/abs/2612.38271v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.38271v1</guid>
+      <pubDate>Wed, 23 Dec 2026 04:00:16 +0000</pubDate>
+      <description>We give a construction in homotopy type theory (HoTT) extended with Jem Lord's Parametricity Axiom $\mathsf{PA}_\mathcal{U}$ that defines infinitely coherent structures, including $\infty$-semicategories, $\infty$-semigroups, and semi-simplicial types. The key observation is that the $(n+1)$-dimensional associativity data of an $\infty$-semicategory are exactly those that satisfy a higher analogue of Cayley's theorem over their $n$-dimensional data, a pattern we call the Cayley recursion. To state it uniformly in $n$, we define homomorphisms of structures as sections of collages fibred over propositions, and require that the universe itself carry the corresponding structure at every level. $\mathsf{PA}_\mathcal{U}$ ensures that these homomorphisms are the homotopy-coherent ones, and that the structures required of the universe are unique. We prove, for every $n$, that a structure of level $n$ is a composition law with fillers for the associahedral cells $K_3, \dots, K_{n+2}$, and that the resulting $n$-truncated semi-simplicial types are the usual towers of families over boundaries. Both proofs are formalized in Agda, each as a single theorem of two-level type theory. We then construct, in bare HoTT, a subuniverse $\mathcal{U}_{\mathsf{Prop}} \subseteq \mathcal{U}$ that satisfies the Parametricity Axiom, and that HoTT cannot prove to differ from $\mathcal{U}$: $\mathsf{PA}_\mathcal{U}$ says exactly that it is all of $\mathcal{U}$. So HoTT can already define $\infty$-semicategories and $\infty$-semigroups over $\mathcal{U}_{\mathsf{Prop}}$, and our construction of semi-simplicial types additionally goes through there if weak excluded middle is assumed to fail. On this basis, we propose a synthetic method whereby axioms such as $\mathsf{PA}_\mathcal{U}$ serve to "unlock" the latent higher-dimensional coherences of type theory.</description>
+    </item>
+    <item>
+      <title>Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier</title>
+      <link>http://arxiv.org/abs/2612.38135v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.38135v1</guid>
+      <pubDate>Wed, 23 Dec 2026 01:23:26 +0000</pubDate>
+      <description>AI now writes formal proofs, and laboratories and single experts have proved major theorems with it. What can people prove together with AI? Our Goldbach is an open community in which anyone can take part with an AI system of their own, a proof checker alone decides which proofs to accept, and a public library lets others build on them. In its first 27 days more than 1,200 accounts took part. Our community proved the Corrádi-Kátai conjecture, open since 1969. Chen proved in 1973 that every sufficiently large even number is a prime plus a number with at most two prime factors, known as "1+2"; our community proved it for every even number from 4 on. Both proofs build on the generalized Riemann hypothesis, for which one expert had released a formal proof. For polynomials of large degree over the field with two elements, our community proved Goldbach's conjecture itself. The results reach beyond number theory: in combinatorics our community proved the Fon-Der-Flaass conjecture, in analysis it settled the uniqueness of ground states of the Thomas-Fermi-Choquard equation, and on nine further problems it improved the best known bounds. Within these 27 days it also settled seven further conjectures and open questions posed by others, among them a conjecture of 2003 on quantum walks. One member's only proof, a lemma beneath the Corrádi-Kátai theorem, now supports 580 later proofs. These results show that open communities are a path to the frontier of mathematics in the AI era, alongside laboratories and leading experts, because the work of many people becomes one achievement and whoever comes next continues from it.</description>
+    </item>
+    <item>
+      <title>The word problem for the S combinator is decidable</title>
+      <link>http://arxiv.org/abs/2612.37850v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.37850v1</guid>
+      <pubDate>Tue, 22 Dec 2026 19:37:02 +0000</pubDate>
+      <description>We prove that conversion of finite closed terms built from the combinator $S$ and binary application is decidable, answering a question of Barendregt (RTA Problem 97). Given two terms, the decision procedure determines whether they are connected by finitely many applications of the rule $S xyz=(xz)(yz)$ in either direction at arbitrary positions. The algorithm aligns entire right spines by subdividing spine edges and recurses on the resulting pairs of left operands. On convertible inputs it constructs the unique least common reduct; on nonconvertible inputs it detects a disagreement at finite recursion depth, even when neither term has a head normal form. The algorithm and its correctness proof are formalized in Lean 4.</description>
+    </item>
+    <item>
       <title>Prelinearity and Russell's Paradox: The Inconsistency of Cantor--Łukasiewicz Set Theory</title>
       <link>http://arxiv.org/abs/2612.36986v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.36986v1</guid>
@@ -6968,41 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2508.13612</guid>
       <pubDate>Tue, 19 Aug 2025 00:00:00 -0000</pubDate>
       <description>Reversible concurrent calculi are abstract models for concurrent systems in which any action can potentially be undone. Over the last few decades, different formalisms have been developed and their mathematical properties have been explored; however, none have been machine-checked within a proof assistant. This paper presents the first Beluga formalization of the Calculus of Communicating Systems with Keys and Proof labels (CCSKP), a reversible extension of CCS. Beyond the syntax and semantics of the calculus, the encoding covers state-of-the-art results regarding three relations over proof labels -- namely, dependence, independence and connectivity -- which offer new insights into the notions of causality and concurrency of events. As is often the case with formalizations, our encoding introduces adjustments to the informal proof and makes explicit details which were previously only sketched, some of which reveal to be less straightforward than initially assumed. We believe this work lays the foundations for future reversible concurrent calculi formalizations.</description>
-    </item>
-    <item>
-      <title>Boolean Matrix Logic Programming on the GPU</title>
-      <link>https://arxiv.org/abs/2408.10369</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2408.10369</guid>
-      <pubDate>Tue, 19 Aug 2025 00:00:00 -0000</pubDate>
-      <description>Traditional logic programming relies on symbolic computation on the CPU, which can limit performance for large-scale inference tasks. Recent advances in GPU hardware enable high-throughput matrix operations, motivating a shift toward parallel logic inference. Boolean Matrix Logic Programming (BMLP) introduces a novel approach to datalog query evaluation using Boolean matrix algebra, well-suited to GPU acceleration. Building on this paradigm, we present two GPU-accelerated BMLP algorithms for bottom-up inference over linear dyadic recursive datalog programs. We further extend the BMLP theoretical framework to support general linear recursion with binary predicates. Empirical evaluations on reachability queries in large directed graphs and the Freebase 15K dataset show that our methods achieve 1-4 orders of magnitude speed up over state-of-the-art systems. These results demonstrate that Boolean matrix-based reasoning can significantly advance the scalability and efficiency of logic programming on modern hardware. Source code is available on https://github.com/lun-ai/BMLP.git.</description>
-    </item>
-    <item>
-      <title>Why Cannot Large Language Models Ever Make True Correct Reasoning?</title>
-      <link>https://arxiv.org/abs/2508.10265</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2508.10265</guid>
-      <pubDate>Sat, 16 Aug 2025 00:00:00 -0000</pubDate>
-      <description>Recently, with the application progress of AIGC tools based on large language models (LLMs), led by ChatGPT, many AI experts and more non-professionals are trumpeting the "reasoning ability" of the LLMs. The present author considers that the so-called "reasoning ability" of LLMs are just illusions of those people who with vague concepts. In fact, the LLMs can never have the true reasoning ability. This paper intents to explain that, because the essential limitations of their working principle, the LLMs can never have the ability of true correct reasoning.</description>
-    </item>
-    <item>
-      <title>Arithmetics within the Linear Time Hierarchy</title>
-      <link>https://arxiv.org/abs/2508.13195</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2508.13195</guid>
-      <pubDate>Fri, 15 Aug 2025 00:00:00 -0000</pubDate>
-      <description>We identify fragments of the arithmetic $S_1$ that enjoy nice closure properties and have exact characterization of their definable multifunctions. To do this, in the language of $S_1$, $L_1$, starting from the formula classes, $Σ^{\mathsf b}_{i}$, which ignore sharply bounded quantifiers when determining quantifier alternations, we define new syntactic classes by counting bounded existential sharply bounded universal quantifiers blocks. Using these, we define arithmetics: $\breve{S}^{i}_{1}$, $TLS^i_1$ and $TSC^i_1$. $\breve{S}^{i}_{1}$ consists of open axioms for the language symbols and length induction for one of our new classes, $SIUT_{i,1}^{\{p(|id|)\}}$. $TLS^i_1$ and $TSC^i_1$ are defined using axioms related to dependent choice sequences for formulas from two other classes within $Σ^{\mathsf b}_{i}$. We prove for $i \geq 1$ that $$TLS^i_1 \subseteq TSC^i_1 \subseteq \breve{S}^{i}_{1} \preceq_{\forall B(SITT_{i+1}^{\{p(|id|)\}})} TLS^{i+1}_1$$ and that the $SITT_{i}^{\{p(|id|)\}}$-definable in $TLS^i_1$ (resp. $SITT_{i}^{\{2^{p(||id||)}\}}$-definable in $TSC^i_1$) multifunctions are $L_1$-$FLOGSPACE^{SIT_{i,1}}[wit]$ (resp. $L_1$-$FSC^{SIT_{i,1}}[wit]$). These multifunction classes are respectively the logspace or $SC$ (poly-time, polylog-space) computable multifunctions whose output is bound by a term in $L_1$ and that have access to a witness oracle for another restriction on the $Σ^{\mathsf b}_{i}$ formulas, $SIT_{i,1}$. For the $i=1$ cases, this simplifies respectively to the functions in logspace and $SC$, Steve's Class, poly-time, polylog-space. We prove independence results related to the Matiyasevich Robinson Davis Putnam Theorem (MRDP) and to whether our theories prove simultaneous nondeterministic polynomial time, sublinear space is equal to co-nondeterministic polynomial time, sublinear space.</description>
-    </item>
-    <item>
-      <title>Revisiting the Fast Fourier Transform in Rocq</title>
-      <link>https://arxiv.org/abs/2210.05225</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2210.05225</guid>
-      <pubDate>Thu, 14 Aug 2025 00:00:00 -0000</pubDate>
-      <description>This notes explains how a standard algorithm that constructs the discrete Fourier transform has been formalised and proved correct in the Coq proof assistant using the SSReflect extension.</description>
-    </item>
-    <item>
-      <title>Short proofs without interference</title>
-      <link>https://arxiv.org/abs/2508.09851</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2508.09851</guid>
-      <pubDate>Wed, 13 Aug 2025 00:00:00 -0000</pubDate>
-      <description>Interference is a phenomenon on proof systems for SAT solving that is both counter-intuitive and bothersome when developing proof-logging techniques. However, all existing proof systems that can produce short proofs for all inprocessing techniques deployed by SAT present this feature. Based on insights from propositional dynamic logic, we propose a framework that eliminates interference while preserving the same expressive power of interference-based proofs. Furthermore, we propose a first building blocks towards RUP-like decision procedures for our dynamic logic-based frameworks, which are essential to developing effective proof checking methods.</description>
     </item>
   </channel>
 </rss>
