@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>An Emulator Without Proprietary ROMs: Rebuilding the Firmware of the Commodore 64</title>
+      <link>http://arxiv.org/abs/2612.40406v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40406v1</guid>
+      <pubDate>Thu, 24 Dec 2026 06:23:40 +0000</pubDate>
+      <description>Every emulator needs the firmware of the computer that it imitates. For modern PCs, open-source firmware exists. For old systems, users are left on their own: the firmware is still protected by copyright, so they usually have to find the ROM files themselves. For the Commodore 64, this concerns a BASIC interpreter, the operating system KERNAL, a character set, and the disk operating system (DOS) inside the floppy drive. This paper describes how all four were replaced in an existing emulator, which now runs without any of the original files. BASIC is built from Microsoft's source code of 1978, which was released under the MIT license in 2025. The KERNAL and the DOS are C functions of the emulator. Programs still find the known addresses in ROM, where an opcode that would stop a real processor calls the function. We compare the replacement with the original from outside: the same input has to give the same screen, memory, and disk. All 386 fixed and 6,000 random BASIC lines give the same results, and so do all 1,711 fixed and more than 42,000 random operations of the floppy drive, which avoid known errors of the original. Twenty-eight games and the operating system GEOS run. The code was written by an AI assistant under the author's direction. Its first KERNAL, in assembly language, was discarded, because 35% of the code lay in byte sequences that also occur in the original. The assistant had not read most of these routines during the project, so its training data is a likely source. In the final version, the ROM holds only 400 bytes of code, which call the C functions. For a fair comparison, our own C compiler translated the KERNAL and the DOS into 6502 code. Both fit into their ROMs and pass the tests that apply to them. In the KERNAL, 9% of the code lies in sequences that also occur in the original, in the DOS 4%.</description>
+    </item>
+    <item>
       <title>Program Synthesis from Hidden Test Suites</title>
       <link>http://arxiv.org/abs/2612.38844v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.38844v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1904.09429</guid>
       <pubDate>Mon, 29 Apr 2019 00:00:00 -0000</pubDate>
       <description>An `obfuscation' for encrypted computing is quantified exactly here, leading to an argument that security against polynomial-time attacks has been achieved for user data via the deliberately `chaotic' compilation required for security properties in that environment. Encrypted computing is the emerging science and technology of processors that take encrypted inputs to encrypted outputs via encrypted intermediate values (at nearly conventional speeds). The aim is to make user data in general-purpose computing secure against the operator and operating system as potential adversaries. A stumbling block has always been that memory addresses are data and good encryption means the encrypted value varies randomly, and that makes hitting any target in memory problematic without address decryption, yet decryption anywhere on the memory path would open up many easily exploitable vulnerabilities. This paper `solves (chaotic) compilation' for processors without address decryption, covering all of ANSI C while satisfying the required security properties and opening up the field for the standard software tool-chain and infrastructure. That produces the argument referred to above, which may also hold without encryption.</description>
-    </item>
-    <item>
-      <title>CAMLroot: revisiting the OCaml FFI</title>
-      <link>https://arxiv.org/abs/1812.04905</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1812.04905</guid>
-      <pubDate>Fri, 26 Apr 2019 00:00:00 -0000</pubDate>
-      <description>The OCaml language comes with a facility for interfacing with C code -- the Foreign Function Interface or FFI. The primitives for working with the OCaml runtime -- and, in particular, with the garbage collector (GC) -- strive for a minimal overhead: they avoid unnecessary work and allow for calls to C code to be very cheap. But they are also hard to use properly. Satisfying the GC invariants leads to counter-intuitive C code and there are hardly any safety checks to warn the developer. In this work, we explore two complementary approaches to mitigate these issues. First, simply adding an indirection to the API manipulating OCaml values let us write safer code amenable to optional runtime tests that assert proper use of the API. Second, a notion of region for tracking lifetimes of OCaml values on C side let us trade some performance for simpler code.</description>
     </item>
   </channel>
 </rss>

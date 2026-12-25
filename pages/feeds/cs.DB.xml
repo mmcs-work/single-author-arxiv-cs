@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>CISE: Time Series Anomaly Detection as Constrained Initial State Estimation</title>
+      <link>http://arxiv.org/abs/2612.40863v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40863v1</guid>
+      <pubDate>Thu, 24 Dec 2026 12:05:25 +0000</pubDate>
+      <description>A central problem in time series anomaly detection is how to define an anomaly. Existing methods typically define anomalies as deviations from normal behavioral patterns via trajectory distances, prediction errors, or reconstruction errors; however, normal trajectories often differ substantially across runs, whereas anomalous trajectories may still incur small reconstruction errors. We observe that trajectories of the same system under varying initial states and operating regimes differ in waveform yet obey shared dynamical laws. Based on this observation, we propose CISE (Constrained Initial State Estimation), an unsupervised anomaly detection method that tests whether a single initial state satisfying normal state constraints can simultaneously explain an entire observation window under shared dynamics. Geometrically, we orthogonally decompose the trajectory fitting residual into exterior and interior subspace components measuring departures from shared dynamics and violations of normal state constraints. Local affine approximation of the normal state manifold from finite historical observations reduces estimation to closed-form ridge regression on a CPU without model pretraining or gradient iterations. Under a unified trajectory representation, CISE supports both offline anomaly localization and online detection, achieving strong accuracy and cross-entity generalization across 350 univariate and 180 multivariate time series in TSB-AD.</description>
+    </item>
+    <item>
+      <title>Exact sound edge filtering of directly-follows graphs for process mining: heuristic gaps and the budget-frequency frontier</title>
+      <link>http://arxiv.org/abs/2612.40797v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40797v1</guid>
+      <pubDate>Thu, 24 Dec 2026 11:19:35 +0000</pubDate>
+      <description>Directly-follows graphs (DFGs) are a common first view of an event log in process-mining tools, but on real-life logs they are too dense and need filtering. Sound filtering, unlike a frequency threshold, keeps every activity on a path from start to end. Finding the sound DFG with the fewest edges is NP-hard, yet neither existing heuristics nor this objective has been evaluated with exact optima. This paper solves this problem exactly with a mixed-integer linear program and introduces a fixed-budget variant defining the budget-frequency frontier. On 13 benchmark logs, every instance is solved to proven optimality, the fewest-edges variant within about a second on all but one log and in 69 s on the hardest. The smallest heuristic DFG has 6%-54% more edges than the minimum, while at equal size heuristics retain a median of 10% or 30% less frequency than optimal, depending on the heuristic. Such optima fit the log significantly better but are not systematically more precise. The fewest-edges objective is too strict, as its optimum is a single sequence on 5 logs. Frontier knees provide practical default budgets above this minimum. Optimal edge sets are often not nested, so no frequency-threshold filter is optimal at every budget.</description>
+    </item>
+    <item>
+      <title>Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS</title>
+      <link>http://arxiv.org/abs/2612.40654v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40654v1</guid>
+      <pubDate>Thu, 24 Dec 2026 09:21:32 +0000</pubDate>
+      <description>Large database management systems accumulate faults across query optimization, execution, storage, recovery, and cloud-service boundaries. Synthetic testing provides executable oracles, while production telemetry shows customer exposure, but neither alone connects a suspicious implementation path to a reproducible, prioritized, independently reviewed engineering change. We present Regression Scout, a deployed workflow combining feature-specific telemetry ontologies, code knowledge graphs, incident and retrospective knowledge, parallel bug-hunting agents, independent tester agents, isolated DBMS reproduction, duplicate detection, and a production-evidence gate. The gate permits a defect to be rated High or Critical only when production telemetry shows its symptom or exact trigger, with a narrow exception for code-proven security defects. In an observational deployment on Microsoft SQL Server, 47 runs produced 679 candidate records. Independent testers confirmed 372 defects; 73 candidates were duplicates and 177 remained below the publication threshold. The current evidence policy classified 166 confirmed defects for filing: 127 High and 39 Critical, spanning 68 features in seven engine areas. Of these, 145 had production telemetry evidence and 21 used the security exception. All 97 filed defects executable in an isolated retail SQL Server environment reproduced; 69 depended on cloud services or distributed components and were validated using path-specific tests plus production evidence. Ninety-four percent were latent, pre-existing faults rather than recent regressions. Two case studies show a per-execution vector-search memory leak and a restore-time metadata defect crossing service and storage-engine boundaries.</description>
+    </item>
+    <item>
       <title>From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture</title>
       <link>http://arxiv.org/abs/2612.37956v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.37956v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1304.1995</guid>
       <pubDate>Tue, 09 Apr 2013 00:00:00 -0000</pubDate>
       <description>Image retrieval has been a top topic in the field of both computer vision and machine learning for a long time. Content based image retrieval, which tries to retrieve images from a database visually similar to a query image, has attracted much attention. Two most important issues of image retrieval are the representation and ranking of the images. Recently, bag-of-words based method has shown its power as a representation method. Moreover, nonnegative matrix factorization is also a popular way to represent the data samples. In addition, contextual similarity learning has also been studied and proven to be an effective method for the ranking problem. However, these technologies have never been used together. In this paper, we developed an effective image retrieval system by representing each image using the bag-of-words method as histograms, and then apply the nonnegative matrix factorization to factorize the histograms, and finally learn the ranking score using the contextual similarity learning method. The proposed novel system is evaluated on a large scale image database and the effectiveness is shown.</description>
-    </item>
-    <item>
-      <title>Object-Oriented Translation for Programmable Relational System (DRAFT)</title>
-      <link>https://arxiv.org/abs/1304.2184</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1304.2184</guid>
-      <pubDate>Mon, 08 Apr 2013 00:00:00 -0000</pubDate>
-      <description>The paper introduces the principles of object-oriented translation for target machine which provides executing the sequences of elementary operations on persistent data presented as a set of relations (programmable relational system). The language of this target machine bases on formal operations of relational data model. An approach is given to convert both the description of complex object-oriented data structures and operations on these data, into a description of relational structures and operations on them. The proposed approach makes possible to extend the target relational language with commands allowing data be described as a set of complex persistent objects of different classes. Object views are introduced which allow relational operations be applied to the data of complex objects. It is shown that any operation and method can be executed on any group of the objects without explicit and implicit iterators. Binding of both attributes and methods with their polymorphic implementations are discussed. Classes can be co-used with relations as scalar domains, in referential integrity constraints and in data query operations.</description>
-    </item>
-    <item>
-      <title>On Differentially Private Filtering for Event Streams</title>
-      <link>https://arxiv.org/abs/1304.2313</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1304.2313</guid>
-      <pubDate>Thu, 04 Apr 2013 00:00:00 -0000</pubDate>
-      <description>Rigorous privacy mechanisms that can cope with dynamic data are required to encourage a wider adoption of large-scale monitoring and decision systems relying on end-user information. A promising approach to develop these mechanisms is to specify quantitative privacy requirements at design time rather than as an afterthought, and to rely on signal processing techniques to achieve satisfying trade-offs between privacy and performance specifications. This paper discusses, from the signal processing point of view, an event stream analysis problem introduced in the database and cryptography literature. A discrete-valued input signal describes the occurrence of events contributed by end-users, and a system is supposed to provide some output signal based on this information, while preserving the privacy of the participants. The notion of privacy adopted here is that of event-level differential privacy, which provides strong privacy guarantees and has important operational advantages. Several mechanisms are described to provide differentially private output signals while minimizing the impact on performance. These mechanisms demonstrate the benefits of leveraging system theoretic techniques to provide privacy guarantees for dynamic systems.</description>
-    </item>
-    <item>
-      <title>Incremental Maintenance for Leapfrog Triejoin</title>
-      <link>https://arxiv.org/abs/1303.5313</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1303.5313</guid>
-      <pubDate>Thu, 21 Mar 2013 00:00:00 -0000</pubDate>
-      <description>We present an incremental maintenance algorithm for leapfrog triejoin. The algorithm maintains rules in time proportional (modulo log factors) to the edit distance between leapfrog triejoin traces.</description>
     </item>
   </channel>
 </rss>

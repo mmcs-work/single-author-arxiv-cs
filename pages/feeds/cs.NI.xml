@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Maximum Interference Degree and Maximal Scheduling Under Cumulative Interference</title>
+      <link>http://arxiv.org/abs/2612.40553v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40553v1</guid>
+      <pubDate>Thu, 24 Dec 2026 08:13:49 +0000</pubDate>
+      <description>How long does a greedy distributed maximal scheduling algorithm take to serve a fixed batch? Consider $N\ge2$ equal-power stations in the plane. A station at distance $d$ contributes interference $d^{-γ}$, where $γ&gt;0$. A set is feasible if each member receives less than a common threshold. Minimal infeasible sets form hyperedges. At time zero and after each completion, a priority scan admits each unfinished station whose addition preserves feasibility. Each station adds to its demand the weighted demands of its neighbors, with weight $1/(h-1)$ for a smallest shared edge of size $h$. The largest row sum bounds completion time. Its maximum ratio to the minimum schedule length over nonzero batches is the interference degree. In a star the leaves are feasible together and each conflicts with the hub. We resolve two open problems. First, equal spacing on the circle where one transmitter meets the threshold at the hub always attains the maximum leaf count $r=r(γ)$, which ranges from two to five. Second, the interference degree is unbounded even at fixed $γ$. Its exact maximum over all placements of $N$ stations is $N-1$ for $N\le r+1$ and $(N+r-2)/2$ otherwise. This ratio can be attained when every maximal schedule for the batch is optimal. On any finite hypergraph with $N\ge2$ vertices and feasible singletons, serving a maximal feasible subset of unfinished vertices almost everywhere takes at most $1+\lfloor (N-1)^2/4\rfloor/(N-1)$ times the minimum schedule length. Collinear placements attain equality for odd $N$ at every $γ&gt;0$ and for even $N$ at every $γ\ge2$.</description>
+    </item>
+    <item>
       <title>Payload Growth and Label-Depth Risk in IOAM-Instrumented SR-MPLS VPNs: A Deployment Model for Trace-Option Telemetry</title>
       <link>http://arxiv.org/abs/2612.38441v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.38441v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/0911.5153</guid>
       <pubDate>Wed, 27 Jun 2018 00:00:00 -0000</pubDate>
       <description>Towards employing low complexity transceivers for signal reception in Ultra-Wideband (UWB) systems, Transmitted Reference (TR) and Differential TR (DTR) schemes have attracted researchers attention. In this letter, we introduce an alternative, less complex scheme, called Self Reference (SR) UWB transceiver, which uses a modified replica of the received signal itself as reference pulse, resulting in double data rates compared to TR schemes. Moreover, SR eliminates the need for delay lines at the receiver side, which constitute a major drawback of the conventional TR and DTR schemes, while it also requires no channel estimations, resulting in lower complexity implementations and power savings. The performance of the SR scheme is investigated in high-frequency (HF) channels, showing that it offers a better or comparable performance to that of DTR, depending on the channel conditions.</description>
-    </item>
-    <item>
-      <title>Routing and Forwarding in nTorrent using ndnSIM</title>
-      <link>https://arxiv.org/abs/1807.05061</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1807.05061</guid>
-      <pubDate>Fri, 22 Jun 2018 00:00:00 -0000</pubDate>
-      <description>BitTorrent is a popular communication protocol for peer-to-peer file sharing. It uses a data-centric approach, wherein the data is decentralized and peers request each other for pieces of the file(s). Aspects of this process is similar to the Named Data Networking (NDN) architecture, but is realized completely at the application level on top of TCP/IP networking. nTorrent is a peer-to-peer file sharing application that is based on NDN. The goal of this project is to port the application onto ndnSIM and illustrate the effects of routing and forwarding.</description>
     </item>
   </channel>
 </rss>

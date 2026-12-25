@@ -5,6 +5,48 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>The stability threshold for colouring reconfiguration</title>
+      <link>http://arxiv.org/abs/2612.41364v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.41364v1</guid>
+      <pubDate>Thu, 24 Dec 2026 18:21:11 +0000</pubDate>
+      <description>The stability threshold of a graph $G$ is the least integer $k(G)$ such that the reconfiguration graph of proper $k$-colourings of $G$ has the same diameter for all $k\ge k(G)$. For every $Δ\ge 3$, we show that the largest stability threshold among graphs with maximum degree $Δ$ is precisely $2Δ-1$. This is asymptotically twice the threshold for rapid mixing of Glauber dynamics on proper $k$-colourings.</description>
+    </item>
+    <item>
+      <title>Universal targets for two-edge-coloured and signed planar graphs</title>
+      <link>http://arxiv.org/abs/2612.41257v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.41257v1</guid>
+      <pubDate>Thu, 24 Dec 2026 17:03:00 +0000</pubDate>
+      <description>We improve the upper bound on the chromatic number of two-edge-coloured planar graphs from $80$ to $32$. Our proof is simple. By subdividing each edge once and applying a homomorphism theorem for the signed projective $5$-cube, we show that every signed planar graph admits a homomorphism to a fixed signed complete graph on $16$ vertices, improving the previous bound of $40$. We obtain two corollaries from this construction. The first is the $32$-colour bound for two-edge-coloured planar graphs. The second lowers the upper bound on the inversion diameter of planar graphs from eight to six, matching the known lower bound.</description>
+    </item>
+    <item>
+      <title>Asymptotic Wreath Decompositions</title>
+      <link>http://arxiv.org/abs/2612.40604v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40604v1</guid>
+      <pubDate>Thu, 24 Dec 2026 08:50:53 +0000</pubDate>
+      <description>Given a cyclic order of $n$ vertices and an integer $s$ with $s\mid n$ and $1\le s\le h&lt;n$, the sets of $h$ consecutive vertices starting at every $s$th position form the edges of a (spanning) wreath of stride $s$. The cases $s=1$ and $s=h$ give a tight Hamiltonian cycle and a perfect matching, respectively. For every fixed $h\ge3$ there exists a constant $γ_h&gt;0$ such that the following holds for all sufficiently large $n$. Let $\mathcal G$ be a simple regular $n$-vertex $h$-uniform hypergraph whose complement has at most $γ_h n$ edges containing any given $(h-1)$-set. Then $\mathcal G$ contains pairwise edge-disjoint wreaths of prescribed strides $s_1,\ldots,s_k$ (where $1\le s_i\le h$ and $s_i\mid n$ for each $i$) whose leave (the spanning subhypergraph consisting of uncovered edges) is almost regular, meaning that any two of its vertex degrees differ by at most one, if and only if $\sum_{i=1}^k n/s_i\le |\mathcal G|$, where $|\mathcal G|$ is the number of edges of $\mathcal G$. Moreover, its almost regular degree function can be prescribed. More generally, under the same condition on the complement, we allow the largest and smallest vertex degrees of $\mathcal G$ to differ by at most $β_h n$, where $β_h&gt;0$ depends only on $h$. We characterize packings of prescribed wreaths whose leave has a prescribed almost regular degree function. For complete hypergraphs, our results resolve the conjecture of Kühn and Osthus and establish the conjectures of Baranyai and Katona and of Frankl and Bailey--Stevens for every uniformity and all sufficiently large orders.</description>
+    </item>
+    <item>
+      <title>On the coarse Hadwiger conjecture and Scott's conjecture</title>
+      <link>http://arxiv.org/abs/2612.40211v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40211v1</guid>
+      <pubDate>Thu, 24 Dec 2026 02:51:56 +0000</pubDate>
+      <description>We present proofs, found by GPT-6.3 Astra, of the following two results. 1. For every graph $H$, there is a constant $c_H$ such that for every $d$, the class of graphs that exclude $H$ as a $d$-fat minor has Assouad-Nagata dimension at most $c_H$. This proves the non-uniform version of the coarse Hadwiger conjecture. Our follow-up paper will present the proof of the absolute bound of $2$ using a dimension reduction argument, also found by GPT-6.3 Astra. 2. For every graph $H$, there are a positive integer $ρ$ and a function $f$ with the following property. Every graph $G$ of clique number $ω$ that excludes induced subdivisions of $H$ admits a vertex coloring with at most $f(ω)$ colors in which every monochromatic component is contained in a ball of radius $ρ$ in $G$. This is a relaxation of Scott's conjecture, which asked whether one could take $ρ=0$. Together with known results, this implies that Burling's construction is the only counterexample to Scott's conjecture, in the sense that the chromatic number of a graph $G$ excluding induced subdivisions of $H$ is bounded in terms of the clique number and the maximum $k$ such that $G$ contains the $k$th graph from Burling's construction as an induced subgraph.</description>
+    </item>
+    <item>
+      <title>A $Θ(\log k)$ Worst-Case Gap Between Network Coding and Fractional Routing in Undirected Multiple-Unicast Networks</title>
+      <link>http://arxiv.org/abs/2612.40124v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40124v1</guid>
+      <pubDate>Thu, 24 Dec 2026 00:53:24 +0000</pubDate>
+      <description>In 2004, Li and Li conjectured that network coding cannot outperform fractional routing for multiple unicast in undirected networks. Zhang, Li and Li recently refuted the conjecture, as did Braverman and He independently. Together with an earlier amplification theorem of Braverman, Garg and Schvartzman, these results show that the advantage can exceed any constant. How large can it be for $k$ independent unicast pairs? We show that the worst-case ratio of coding capacity to fractional routing rate is $Θ(\log k)$, matching the classical upper bound from multicommodity flow-cut theory. For every sufficiently large $k$, we construct a simple connected undirected network with shared unit edge capacities and $2k$ distinct terminal leaves. On this network, the cut bound and the zero-error linear coding capacity over $\mathbb{F}_{4096}$ are both one, whereas the maximum common rate of fractional routing is $O(1/\log k)$. A fixed field and linear operations therefore suffice to achieve the largest order of advantage possible even for nonlinear codes. An end-to-end, unconditional formal proof of the main theorem has also been verified in Lean 4 using only the three standard logical axioms.</description>
+    </item>
+    <item>
+      <title>Sampling from an Unknown Uniform Generator</title>
+      <link>http://arxiv.org/abs/2612.39867v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.39867v1</guid>
+      <pubDate>Wed, 23 Dec 2026 19:17:37 +0000</pubDate>
+      <description>We study the fundamental problem of sampling from a target distribution using uniform draws on a finite but unknown set $V$ of size $n$ and independent fair bits. For families with uniformly computable point masses, we show that exact simulation is possible if and only if a size at which an outcome has positive probability yields a computable inverse-polynomial lower bound for that outcome at all larger sizes. We prove sufficiency by constructing a sampler that works for arbitrary countable supports. Beyond the general theory, we present efficient combinatorial algorithms that require only a few uniform samples to generate common distributions such as Bernoulli and Binomial. In particular, we show that despite exact sampling from a binomial distribution with $n$ trials being impossible for any fixed success probability $0&lt;p&lt;1$, for fixed $k$, we can sample a subset of $V$ with independent inclusion probability $k/n$ using at most $(e^2+3)k/2-1+\mathcal{O}(1/n)$ uniform draws in expectation. Our novel and practical sampling methods, along with our analysis, not only provide fundamental insights but also have direct implications for decentralized systems that implement uniform peer-sampling services, where the network size is inherently unknown.</description>
+    </item>
+    <item>
       <title>Inside the Critical Window of Random 2-SAT</title>
       <link>http://arxiv.org/abs/2612.39208v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.39208v1</guid>
@@ -6961,48 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2312.09951</guid>
       <pubDate>Fri, 29 Dec 2023 00:00:00 -0000</pubDate>
       <description>This work discusses the Alon-Tarsi number of line graphs and total graphs. In addition, we also discuss the Alon-Tarsi number of some Erdos-Faber-Lovasz (EFL) graphs.</description>
-    </item>
-    <item>
-      <title>From Grassmannian to Simplicial High-Dimensional Expanders</title>
-      <link>https://arxiv.org/abs/2305.02512</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2305.02512</guid>
-      <pubDate>Tue, 26 Dec 2023 00:00:00 -0000</pubDate>
-      <description>In this paper, we present a new construction of simplicial complexes of subpolynomial degree with arbitrarily good local spectral expansion. Previously, the only known high-dimensional expanders (HDXs) with arbitrarily good expansion and less than polynomial degree were based on one of two constructions, namely Ramanujan complexes and coset complexes. In contrast, our construction is a Cayley complex over the group $\mathbb{F}_2^k$, with Cayley generating set given by a Grassmannian HDX. Our construction is in part motivated by a coding-theoretic interpretation of Grassmannian HDXs that we present, which provides a formal connection between Grassmannian HDXs, simplicial HDXs, and LDPC codes. We apply this interpretation to prove a general characterization of the 1-homology groups over $\mathbb{F}_2$ of Cayley simplicial complexes over $\mathbb{F}_2^k$. Using this result, we construct simplicial complexes on $N$ vertices with arbitrarily good local expansion for which the dimension of the 1-homology group grows as $Ω(\log^2N)$. No prior constructions in the literature have been shown to achieve as large a 1-homology group.</description>
-    </item>
-    <item>
-      <title>Unique Triangulated 1-Planar Graphs</title>
-      <link>https://arxiv.org/abs/2312.15793</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2312.15793</guid>
-      <pubDate>Mon, 25 Dec 2023 00:00:00 -0000</pubDate>
-      <description>It is well-known that every 3-connected planar graph has a unique planar embedding on the sphere. We study the extension to triangulated 1-planar graphs, T1P graphs for short, which admit an embedding in which each edge is crossed at most once and each face is a triangle, and obtain an algorithmic solution by a cubic time recognition algorithm that also counts the number of T1P embeddings. In particular, we show that every triangulated planar graph has a unique T1P embedding, although it may admit many 1-planar embeddings, and that any 6-connected T1P graph has a unique 1-planar embedding, except for full generalized two-stars that admit two or eight 1-planar embeddings. Our algorithm extends, refines, and corrects a previous recognition algorithm by Chen, Grigni and Papadimitiou (``Recognizing Hole-Free 4-Map Graphs in Cubic Time'', Algorithmica 45 (2006)).</description>
-    </item>
-    <item>
-      <title>Embedding 1-Planar Graphs in Ten Pages</title>
-      <link>https://arxiv.org/abs/2312.15786</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2312.15786</guid>
-      <pubDate>Mon, 25 Dec 2023 00:00:00 -0000</pubDate>
-      <description>Every planar graph has a 4-page book embedding and this bound is tight. We show that every 1-planar graph, which is a graph that admits a drawing with at most one crossing per edge, has a 10-page book embedding. In addition, four pages are sometimes necessary and always sufficient if the planar skeleton, obtained from a 1-planar drawing by removing all crossed edges, has a Hamiltonian cycle.</description>
-    </item>
-    <item>
-      <title>A Spigot-Algorithm for Square-Roots: Explained and Extended</title>
-      <link>https://arxiv.org/abs/2312.15338</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2312.15338</guid>
-      <pubDate>Sat, 23 Dec 2023 00:00:00 -0000</pubDate>
-      <description>This work presents and extends a known spigot-algorithm for computing square-roots, digit-by-digit, that is suitable for calculation by hand or an abacus, using only addition and subtraction. We offer an elementary proof of correctness for the original algorithm, then present a corresponding spigot-algorithm for computing cube-roots. Finally, we generalize the algorithm, so as to find $r$-th roots, and show how to optimize the algorithm for any $r$. The resulting algorithms require only integer addition and subtraction.</description>
-    </item>
-    <item>
-      <title>Upward Planarity Testing of Biconnected Outerplanar DAGs Solves Partition</title>
-      <link>https://arxiv.org/abs/2307.13799</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2307.13799</guid>
-      <pubDate>Sat, 23 Dec 2023 00:00:00 -0000</pubDate>
-      <description>We show an $O(n)$-time reduction from the problem of testing whether a multiset of positive integers can be partitioned into two multisets so that the sum of the integers in each multiset is equal to $n/2$ to the problem of testing whether an $n$-vertex biconnected outerplanar DAG admits an upward planar drawing. This constitutes the first barrier to the existence of efficient algorithms for testing the upward planarity of DAGs with no large triconnected minor. We also show a result in the opposite direction. Suppose that partitioning a multiset of positive integers into two multisets so that the sum of the integers in each multiset is $n/2$ can be solved in $f(n)$ time. Let $G$ be an $n$-vertex biconnected outerplanar DAG and $e$ be an edge incident to the outer face of an outerplanar drawing of $G$. Then it can be tested in $O(f(n))$ time whether $G$ admits an upward planar drawing with $e$ on the outer face.</description>
-    </item>
-    <item>
-      <title>Discrete Algebraic sets in Discrete Manifolds</title>
-      <link>https://arxiv.org/abs/2312.14671</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2312.14671</guid>
-      <pubDate>Fri, 22 Dec 2023 00:00:00 -0000</pubDate>
-      <description>A discrete d-manifold is a finite simple graph G=(V,E) where all unit spheres are (d-1)-spheres. A d-sphere is a d-manifold for which one can remove a vertex to make it contractible. A graph is contractible if one can remove a vertex with contractible unit sphere to get a contractible graph. We prove a discrete Morse-Sard theorem: if G=(V,E) is a d-manifold and f:V to R^k an arbitrary map, then for any c not in f(V), a level set { f = c } is always a (d-k)-manifold or empty. While a priori open sets in the simplicial complex of G, they are sub-manifolds in the Barycentric refinement of G. Level sets are orientable if G is orientable. Any complex-valued function psi on a discrete 4-manifold M defines so level surfaces {psi=c} which are except for c in f(V) always 2-manifolds or empty.</description>
     </item>
   </channel>
 </rss>

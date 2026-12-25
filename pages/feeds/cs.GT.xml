@@ -5,6 +5,55 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Settling the Complexity of Computing Approximate Nash Equilibria in Anonymous Games</title>
+      <link>http://arxiv.org/abs/2612.41106v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.41106v1</guid>
+      <pubDate>Thu, 24 Dec 2026 15:18:41 +0000</pubDate>
+      <description>We study the complexity of computing approximate Nash equilibria in anonymous games, where each player's payoff depends only on their own action and the number of other players choosing each action. It is known that an $ε$-approximate Nash equilibrium can be computed in polynomial time when $ε$ is constant (for every constant number of actions), whereas finding one is $\mathsf{PPAD}$-complete when $ε$ is exponentially small in the number of players (even for $5$ actions). A longstanding question is whether this problem admits a fully polynomial-time approximation scheme (FPTAS), which runs in time polynomial in both the input size and $1/ε$. We show that if an FPTAS exists for every constant number of actions, then every problem in $\mathsf{PPAD}$ can be solved in time $O(2^{s^δ})$ for every constant $δ&gt; 0$, where $s$ is the input size.</description>
+    </item>
+    <item>
+      <title>Personal AI Agents in Ride-Hailing Markets: Alignment, Autonomy, and the Price of Anarchy</title>
+      <link>http://arxiv.org/abs/2612.41029v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.41029v1</guid>
+      <pubDate>Thu, 24 Dec 2026 14:12:08 +0000</pubDate>
+      <description>Personal AI agents can accept or reject ride requests for drivers. We study a ride-hailing market in which each order is offered to one idle driver and is lost if rejected, so that rejections reduce the offers other drivers receive. A driver's agent weighs the driver's and the platform's utilities (its alignment) and decides a share of offers without confirmation (its autonomy). With a proportional commission, welfare is single-peaked in alignment, and the agent that maximizes drivers' earnings is not fully loyal, although each driver prefers a loyal one. When agents reject orders that people would accept and are at least as selective as a planner, more autonomy lowers welfare and rider surplus, and adopting an agent pays for each driver but lowers the earnings of the fleet. Under other pay rules, drivers and the platform rank orders differently, and alignment decides which orders are rejected. In New York, where pay follows a regulated per-mile and per-minute rule, fully autonomous driver-aligned agents lose 3--15\% of first-best welfare and cut fleet earnings by 3--7\%; agents that serve the platform's margin for one driver lose 21--40\%, because that margin is negative on 16\% of trips. With a proportional commission, both losses would be about 8\%. If pickups shorten as more drivers are idle, the losses fall slightly. When rejected orders reach other drivers with different pickup times, the loss of driver-aligned agents almost disappears if riders wait.</description>
+    </item>
+    <item>
+      <title>Proportional Cake Cutting in Linear Expected Queries</title>
+      <link>http://arxiv.org/abs/2612.40953v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40953v1</guid>
+      <pubDate>Thu, 24 Dec 2026 13:12:10 +0000</pubDate>
+      <description>In proportional cake cutting, each of $n$ agents must receive at least $1/n$ of her value for the cake. In proportional burnt cake cutting, the whole cake must be assigned and each agent must receive at most $1/n$ of her cost for it. Deterministic protocols need $Θ(n\log n)$ Robertson-Webb queries for either problem. We give randomized protocols for both problems that make $O(n)$ queries in expectation and always return a proportional division consisting of $O(n)$ intervals, so the optimal expected number of queries is $Θ(n)$. This answers a question open since the work of Woeginger and Sgall (2004, 2007) and Edmonds and Pruhs (2006, 2011). This separates randomized protocols returning a possibly disconnected proportional division from both deterministic protocols returning a possibly disconnected proportional division and randomized protocols returning a connected proportional division, as the latter two require $Ω(n\log n)$ queries (in expectation). The deterministic bound for the cake follows from Cseh and Fleiner (2020). The deterministic bound for burnt cake and the connected bound for the cake were proved by Farhadi and Hajiaghayi (2018) and Arndt, Pruhs, and Tran (2026) for restricted families of protocols; we extend them to all Robertson-Webb protocols, and the latter to burnt cake.</description>
+    </item>
+    <item>
+      <title>Computing Fair and Efficient Allocations of Indivisible Chores is PPAD-Complete</title>
+      <link>http://arxiv.org/abs/2612.40895v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40895v1</guid>
+      <pubDate>Thu, 24 Dec 2026 12:29:24 +0000</pubDate>
+      <description>We prove that computing an allocation of indivisible chores that is envy-free up to one chore (EF1) and fractionally Pareto optimal (fPO) is PPAD-complete for additive costs. Hardness holds even when each agent has at most three distinct costs, and it persists when any fixed number of deletions and inverse-polynomial errors in both fairness and efficiency are allowed. On the algorithmic side, we compute in strongly polynomial time allocations that are $3$-approximately EF1 and $2$-approximately fPO, as well as allocations that are $2$-approximately EF1 and $3$-approximately Pareto optimal. With exact fPO, for every integer $k\ge2$ we compute in polynomial time an allocation in which each agent is $k/(k-1)$-approximately EF1 or envy-free up to $k$ chores. Finally, we consider goods with copies, which interpolate between goods and chores. For $n$ agents, computing an EF1 and fPO allocation is PPAD-complete when every good has between $n^α$ and $n-1$ copies, for any fixed $α\in(0,1)$, whereas a $5/4$-approximately EF1 and fPO allocation can be computed in polynomial time.</description>
+    </item>
+    <item>
+      <title>Fully Online Decentralized Learning in Markov $α$-Potential Games with High-Probability Nash Regret and Last-Iterate Guarantees</title>
+      <link>http://arxiv.org/abs/2612.40623v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40623v1</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:29 +0000</pubDate>
+      <description>We study decentralized learning of Nash equilibria (NE) in infinite-horizon discounted Markov games under bandit feedback, focusing on Markov $α$-potential games. We develop an algorithm for a fully online setting in which each player receives a single realized cost sample per time step and updates its policy only at the visited state along a continuing trajectory, without any coordination. In this setting, we address the challenges of online state visitation, drifting occupancy measures, simultaneous policy adaptation, and one-sample estimation through novel stopping-time, coupling, charging, and dynamic-tracking arguments. Our algorithm achieves a high-probability $\widetilde O(T^{-1/5})$ time-averaged Nash-gap (NE-regret) bound, together with residual terms capturing the potential approximation error $α$, estimation-oracle bias $L_{\widehat A}$, and transition sensitivity $δ_P$, thereby accommodating multiple sources of approximation error within a unified finite-time analysis. With a different choice of parameters, we also show that the same algorithm achieves a high-probability $\widetilde O(T^{-1/9})$ last-iterate NE-gap bound with slightly worse residual terms. Crucially, neither bound depends on a distribution-mismatch coefficient, which can scale prohibitively with the size of the state space. To our knowledge, this work provides the first fully online, decentralized learning framework that establishes both finite-time NE-regret and last-iterate NE-gap guarantees for Markov $α$-potential games, thereby closing an important gap in the literature.</description>
+    </item>
+    <item>
+      <title>How Fair Can Auto-Deleveraging Be Without Increasing Risk?</title>
+      <link>http://arxiv.org/abs/2612.40535v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40535v1</guid>
+      <pubDate>Thu, 24 Dec 2026 07:58:34 +0000</pubDate>
+      <description>Perpetual futures let traders go long or short on an asset by posting equity against a position. When the price moves faster than an exchange can liquidate losing positions, the exchange forcibly closes winning positions to cover the losses. This is called auto-deleveraging. The exchange must decide which accounts to cut, by how much, and how fair the cuts are. Campbell et al. showed how to cut positions so as to minimize the exchange's risk. Schlegel and Mamageishvili derived a family of rules from axioms. We ask a related question: given a bound on the risk, what is the fairest way to cut the positions? We show that every rule in the homogeneous axiomatic family with a finite parameter solves a convex optimization problem with one penalty per account. Our formulation adds a risk constraint and minimizes the position-weighted variance of the percentage cuts. At minimum risk, the rule is consistent. If the minimum risk is zero, it is also split-proof. On 10 October 2025, Hyperliquid forcibly closed short positions in 67 markets in a little over a minute. We study the 18 largest, in which 544 million dollars of short positions were closed, and reconstruct the 39,482 short positions in these markets. For the rule of Schlegel and Mamageishvili with theta = -1, the Gini coefficient of the percentage cuts is 0.38. Holding the exchange's risk fixed in each market, we obtain a Gini coefficient of 0.02 on the realized price path, and 0.03 and 0.16 under prices simulated from returns in the month before and the week after the crash. We also audit which positions Hyperliquid actually cut. At comparable leverage, positions on isolated margin were cut on average 37 percentage points more than positions on cross margin.</description>
+    </item>
+    <item>
+      <title>Approximate Equilibria in Multiplayer Blackwell Games</title>
+      <link>http://arxiv.org/abs/2612.40161v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40161v1</guid>
+      <pubDate>Thu, 24 Dec 2026 01:47:22 +0000</pubDate>
+      <description>I prove that every multiplayer stochastic game with finitely many players and actions, countably many public states, perfect monitoring, and bounded Borel payoffs admits a Nash $\varepsilon$-equilibrium in independent behavior strategies for every $\varepsilon&gt;0$. The result covers multiplayer Blackwell games as the one-state case and allows the distribution of the next state to depend on the entire history of play. I construct finite plans that lead with high probability to a subgame that admits an approximate equilibrium. I show how to extend these plans to infinite play so that no player can gain more than $\varepsilon$ even by deviating forever.</description>
+    </item>
+    <item>
       <title>Continuous Best-Response Dynamics in Concave Games</title>
       <link>http://arxiv.org/abs/2612.39751v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.39751v1</guid>
@@ -6954,55 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2209.03186</guid>
       <pubDate>Wed, 07 Sep 2022 00:00:00 -0000</pubDate>
       <description>In this paper, we consider a discrete-time Stackelberg mean field game with a finite number of leaders, a finite number of major followers and an infinite number of minor followers. The leaders and the followers each observe types privately that evolve as conditionally independent controlled Markov processes. The leaders are of "Stackelberg" kind which means they commit to a dynamic policy. We consider two types of followers: major and minor, each with a private type. All the followers best respond to the policies of the Stackelberg leaders and each other. Knowing that the followers would play a mean field game (with major players) based on their policy, each (Stackelberg) leader chooses a policy that maximizes her reward. We refer to the resulting outcome as a Stackelberg mean field equilibrium with multiple leaders (SMFE-ML). In this paper, we provide a master equation of this game that allows one to compute all SMFE-ML. We further extend this notion to the case when there are infinite number of leaders.</description>
-    </item>
-    <item>
-      <title>Strongly Stable Matchings under Matroid Constraints</title>
-      <link>https://arxiv.org/abs/2208.11272</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2208.11272</guid>
-      <pubDate>Wed, 07 Sep 2022 00:00:00 -0000</pubDate>
-      <description>We consider a many-to-one variant of the stable matching problem. More concretely, we consider the variant of the stable matching problem where one side has a matroid constraint. Furthermore, we consider the situation where the preference of each agent may contain ties. In this setting, we consider the problem of checking the existence of a strongly stable matching, and finding a strongly stable matching if a strongly stable matching exists. We propose a polynomial-time algorithm for this problem.</description>
-    </item>
-    <item>
-      <title>Distributed Asynchronous Games With Causal Memory are Undecidable</title>
-      <link>https://arxiv.org/abs/2110.14768</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2110.14768</guid>
-      <pubDate>Wed, 07 Sep 2022 00:00:00 -0000</pubDate>
-      <description>We show the undecidability of the distributed control problem when the plant is an asynchronous automaton, the controllers use causal memory and the goal of the controllers is to put each process in a local accepting state.</description>
-    </item>
-    <item>
-      <title>On Almost-Sure Intention Deception Planning that Exploits Imperfect Observers</title>
-      <link>https://arxiv.org/abs/2209.00573</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2209.00573</guid>
-      <pubDate>Thu, 01 Sep 2022 00:00:00 -0000</pubDate>
-      <description>Intention deception involves computing a strategy which deceives the opponent into a wrong belief about the agent's intention or objective. This paper studies a class of probabilistic planning problems with intention deception and investigates how a defender's limited sensing modality can be exploited by an attacker to achieve its attack objective almost surely (with probability one) while hiding its intention. In particular, we model the attack planning in a stochastic system modeled as a Markov decision process (MDP). The attacker is to reach some target states while avoiding unsafe states in the system and knows that his behavior is monitored by a defender with partial observations. Given partial state observations for the defender, we develop qualitative intention deception planning algorithms that construct attack strategies to play against an action-visible defender and an action-invisible defender, respectively. The synthesized attack strategy not only ensures the attack objective is satisfied almost surely but also deceives the defender into believing that the observed behavior is generated by a normal/legitimate user and thus failing to detect the presence of an attack. We show the proposed algorithms are correct and complete and illustrate the deceptive planning methods with examples.</description>
-    </item>
-    <item>
-      <title>Controlling conditional expectations by zero-determinant strategies</title>
-      <link>https://arxiv.org/abs/2012.10231</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2012.10231</guid>
-      <pubDate>Fri, 26 Aug 2022 00:00:00 -0000</pubDate>
-      <description>Zero-determinant strategies are memory-one strategies in repeated games which unilaterally enforce linear relations between expected payoffs of players. Recently, the concept of zero-determinant strategies was extended to the class of memory-$n$ strategies with $n\geq 1$, which enables more complicated control of payoffs by one player. However, what we can do by memory-$n$ zero-determinant strategies is still not clear. Here, we show that memory-$n$ zero-determinant strategies in repeated games can be used to control conditional expectations of payoffs. Equivalently, they can be used to control expected payoffs in biased ensembles, where a history of action profiles with large value of bias function is more weighted. Controlling conditional expectations of payoffs is useful for strengthening zero-determinant strategies, because players can choose conditions in such a way that only unfavorable action profiles to one player are contained in the conditions. We provide several examples of memory-$n$ zero-determinant strategies in the repeated prisoner's dilemma game. We also explain that a deformed version of zero-determinant strategies is easily extended to the memory-$n$ case.</description>
-    </item>
-    <item>
-      <title>Fair Division of Goods in the Shadow of Market Values</title>
-      <link>https://arxiv.org/abs/1910.01615</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1910.01615</guid>
-      <pubDate>Sat, 20 Aug 2022 00:00:00 -0000</pubDate>
-      <description>Inheritances, divorces or liquidations of companies require common assets to be divided among the entitled parties. Legal methods usually consider the market value of goods, while fair division theory takes into account the parties' preferences expressed as utilities. I combine the two practices to define a procedure that optimally allocates divisible goods with market values to people with easily elicited preferences. Imposing exact equality in the bundles' monetary values may produce unacceptable solutions. I drop the tight requirement and suggest a procedure in which the differences in the monetary values are explained in terms of satisfaction per monetary share as perceived by the agents. A robustness study shows the consequences of misspecification in the model parameters.</description>
-    </item>
-    <item>
-      <title>Semi-Random Impossibilities of Condorcet Criterion</title>
-      <link>https://arxiv.org/abs/2107.06435</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2107.06435</guid>
-      <pubDate>Thu, 18 Aug 2022 00:00:00 -0000</pubDate>
-      <description>The Condorcet criterion (CC) is a classical and well-accepted criterion for voting. Unfortunately, it is incompatible with many other desiderata including participation (Par), half-way monotonicity (HM), Maskin monotonicity (MM), and strategy-proofness (SP). Such incompatibilities are often known as impossibility theorems, and are proved by worst-case analysis. Previous work has investigated the likelihood for these impossibilities to occur under certain models, which are often criticized of being unrealistic. We strengthen previous work by proving the first set of semi-random impossibilities for voting rules to satisfy CC and the more general, group versions of the four desiderata: for any sufficiently large number of voters $n$, any size of the group $1\le B\le \sqrt n$, any voting rule $r$, and under a large class of {\em semi-random} models that include Impartial Culture, the likelihood for $r$ to satisfy CC and Par, CC and HM, CC and MM, or CC and SP is $1-Ω(\frac{B}{\sqrt n})$. This matches existing lower bounds for CC and Par ($B=1$) and CC and SP ($B\le \sqrt n$), showing that many commonly-studied voting rules are already asymptotically optimal in such cases.</description>
-    </item>
-    <item>
-      <title>Energy Games over Totally Ordered Groups</title>
-      <link>https://arxiv.org/abs/2205.04508</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2205.04508</guid>
-      <pubDate>Tue, 16 Aug 2022 00:00:00 -0000</pubDate>
-      <description>Kopczyński (ICALP 2006) conjectured that prefix-independent half-positional winning conditions are closed under finite unions. We refute this conjecture over finite arenas. For that, we introduce a new class of prefix-independent bi-positional winning conditions called energy conditions over totally ordered groups. We give an example of two such conditions whose union is not half-positional. We also conjecture that every prefix-independent bi-positional winning condition coincides with some energy condition over a totally ordered group on periodic sequences.</description>
     </item>
   </channel>
 </rss>

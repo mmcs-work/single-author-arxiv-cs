@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Cross-conformal Gaussian process regression with locally adaptive prediction intervals for reliable data-driven electric motor design</title>
+      <link>http://arxiv.org/abs/2612.41079v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.41079v1</guid>
+      <pubDate>Thu, 24 Dec 2026 14:50:08 +0000</pubDate>
+      <description>Surrogate models replace expensive simulations in electric motor design, making their predictive uncertainty a reliability concern. This work combines Gaussian process (GP) regression with cross-conformal prediction based on the CV+ method, including its jackknife+ specialization, which guarantees distribution-free, finite-sample coverage while using all data for training and calibration. For locally adaptive intervals, nonconformity scores are normalized by either the GP predictive standard deviation or a learned scale function trained on nested cross-validation residuals. The coverage guarantee holds for hyperparameters estimated either independently of the training data, which enables closed-form fold-out expressions but reserves part of the data for tuning, or per fold, which is tractable only for CV+ with few folds. We prove that, for independently estimated hyperparameters and studentized residuals, jackknife+ coincides with full conformal prediction, improving its coverage guarantee. Applied to data-driven modeling and design screening of traction motors, cross-conformal intervals empirically attain the target coverage in both guarantee-preserving settings, whereas GP credible intervals undercover. Given a few hundred training designs and refitted hyperparameters, the learned scale function yields substantially more efficient intervals and improved local coverage. In design screening, it typically reduces either wrong admissions or undecided designs, compared with GP credible intervals and standard-deviation scaling.</description>
+    </item>
+    <item>
+      <title>A System Dynamics Model for Physical Limits on Recursive Self-Improvement in Artificial Intelligence</title>
+      <link>http://arxiv.org/abs/2612.40616v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40616v1</guid>
+      <pubDate>Thu, 24 Dec 2026 08:55:51 +0000</pubDate>
+      <description>A system dynamics model is used to examine whether such a loop could run away and how fast capability could grow. The outcome depends on how much additional research a more capable system produces as computing power increases. Growth stays finite if successive increases in computing power bring smaller research gains. Runaway can occur if these gains stay constant, even when new discoveries become harder to make. Existing data are not sufficient to decide between these cases. With diminishing gains, a period of rapid growth has an estimated probability of 0.014 over 25 years and occurs mainly when investment in hardware rises with capability. Growth in compute agrees with recorded training runs, but the effect of capability on research and investment has never been measured. Such measurements would do the most to reduce the remaining uncertainty.</description>
+    </item>
+    <item>
       <title>Inverting Heat with a Physics-Driven Residual RNN: Bayesian Estimation via RML</title>
       <link>http://arxiv.org/abs/2612.36084v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.36084v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1011.2336</guid>
       <pubDate>Wed, 10 Nov 2010 00:00:00 -0000</pubDate>
       <description>We present a network model in which words over a specific alphabet, called {\it structures}, are associated to each node and undirected edges are added depending on some distance between different structures. It is shown that this model can generate, without the use of preferential attachment or any other heuristic, networks with topological features similar to biological networks: power law degree distribution, clustering coefficient independent from the network size, etc. Specific biological networks ({\it C. Elegans} neural network and {\it E. Coli} protein-protein interaction network) are replicated using this model.</description>
-    </item>
-    <item>
-      <title>Information Analysis of DNA Sequences</title>
-      <link>https://arxiv.org/abs/1010.4205</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1010.4205</guid>
-      <pubDate>Fri, 15 Oct 2010 00:00:00 -0000</pubDate>
-      <description>The problem of differentiating the informational content of coding (exons) and non-coding (introns) regions of a DNA sequence is one of the central problems of genomics. The introns are estimated to be nearly 95% of the DNA and since they do not seem to participate in the process of transcription of amino-acids, they have been termed "junk DNA." Although it is believed that the non-coding regions in genomes have no role in cell growth and evolution, demonstration that these regions carry useful information would tend to falsify this belief. In this paper, we consider entropy as a measure of information by modifying the entropy expression to take into account the varying length of these sequences. Exons are usually much shorter in length than introns; therefore the comparison of the entropy values needs to be normalized. A length correction strategy was employed using randomly generated nucleonic base strings built out of the alphabet of the same size as the exons under question. Our analysis shows that introns carry nearly as much of information as exons, disproving the notion that they do not carry any information. The entropy findings of this paper are likely to be of use in further study of other challenging works like the analysis of symmetry models of the genetic code.</description>
-    </item>
-    <item>
-      <title>Two-Phase Flow Complexity in Heterogeneous Media</title>
-      <link>https://arxiv.org/abs/0909.5583</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/0909.5583</guid>
-      <pubDate>Tue, 31 Aug 2010 00:00:00 -0000</pubDate>
-      <description>In this study, we investigate the appeared complexity of two-phase flow (air/water) in a heterogeneous soil where the supposed porous media is non-deformable media which is under the timedependent gas pressure. After obtaining of governing equations and considering the capillary pressuresaturation and permeability functions, the evolution of the model unknown parameters were obtained. In this way, using COMSOL (FEMLAB) and fluid flow/script Module, the role of heterogeneity in intrinsic permeability was analysed. Also, the evolution of relative permeability of wetting and non-wetting fluid, capillary pressure and other parameters were elicited. In the last part, a complex network approach to analysis of emerged patterns will be employed.</description>
     </item>
   </channel>
 </rss>

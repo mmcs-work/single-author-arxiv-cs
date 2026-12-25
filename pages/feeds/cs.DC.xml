@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Compressed Planning for In-Place Interval Relocation: Unit Write Amplification and Bounded-Scratch Parallelism</title>
+      <link>http://arxiv.org/abs/2612.41375v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.41375v1</guid>
+      <pubDate>Thu, 24 Dec 2026 18:26:32 +0000</pubDate>
+      <description>Relocating overlapping intervals in place requires linear payload movement, but planning a parallel relocation need not incur a corresponding unit-by-unit dependency analysis. Direct traversal performs volume-proportional work and follows sequential dependency chains, whereas conventional pointer jumping exchanges these long chains for repeated parallel accesses to volume-sized metadata. We present a compressed planner for arbitrary lists of contiguous buffer relocations with overlapping source and destination layouts. It retains the minimum logical write amplification of 1.0 attained by classical cycle execution, while constructing an address-executable representation without enumerating individual transfer units. For R input moves of maximum length L, adapting accelerated interval-exchange induction gives a plan of size P = O(R^2 log(1+L)) in O(R log(1+R)+P) time. The plan supports access to any dependency-path position in O(R log(1+L)) time. Virtual edges allow the same representation to describe both open paths and closed cycles. Staging Q boundary values for V moved units gives amplification 1+Q/V. Given scratch and amplification limits, we determine the minimum possible maximum segment length in a one-round boundary-staging model in O(P log(1+C_*)) time, where C_* is the longest real component, and locate individual cut addresses without traversing the preceding edges. A threaded many-core memory model separates the work, span, and memory-transaction costs of the alternative planning methods, showing how compressed preparation removes volume-sized dependency metadata and its repeated accesses without eliminating the necessary payload movement.</description>
+    </item>
+    <item>
+      <title>The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache</title>
+      <link>http://arxiv.org/abs/2612.40502v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40502v1</guid>
+      <pubDate>Thu, 24 Dec 2026 07:40:39 +0000</pubDate>
+      <description>Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in a few hours on one GPU by self-distilled KL healing. Across Qwen3-4B and Llama-3.1-8B-Instruct, our 2 KB token retains 98.8-99.3% of exact bf16 on 8-task LongBench, matches bf16 on 32k RULER needle retrieval, and composes with SnapKV to reach 1 KB/token (144x) with zero accuracy drop. On one 24 GB L4, decoding is faster than FlashDecoding bf16 at matched batch sizes (7.9-9.0x faster than reconstructing K/V per layer) and unlocks 21-32x larger batches: up to 64 concurrent 32k sequences (over 2M cached tokens) and 2.0-5.25x higher peak throughput.</description>
+    </item>
+    <item>
+      <title>Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms</title>
+      <link>http://arxiv.org/abs/2612.40290v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40290v1</guid>
+      <pubDate>Thu, 24 Dec 2026 04:21:23 +0000</pubDate>
+      <description>Matrix multiplication (matmul) is the building block of large language models (LLMs). State-of-the-art matmul libraries implementing the cubic matmul algorithm achieve close to peak throughput of hardware. As matmul is the main bottleneck of training and inference of LLMs, to achieve more performance improvement we need efficient implementations of sub-cubic algorithms that are algorithmically faster than the cubic algorithm. Although state-of-the-art sub-cubic matmul libraries provide faster matmuls than the cubic matmul libraries, a direct integration of sub-cubic libraries in LLMs leaves significant performance on the table. Therefore, we present SubCubic-LLM, the first system for training and inference of LLMs using sub-cubic matmul algorithms. SubCubic-LLM includes the following techniques to improve the runtime performance and accuracy of sub-cubic matmul-based LLMs. First, it provides quantization techniques to reduce the error of a sub-cubic matmul over the cubic matmul for smaller quantization types. Second, it provides new techniques to fuse sub-cubic matmul with later non-linear activations and quantization operations. Third, it optimizes the overlap of sub-cubic matmul with communication operations. Finally, it caches the summation of weights and manages them with the KV cache. We evaluated SubCubic-LLM's runtime performance and accuracy in training and inference on three LLMs. It reduces the training time by up to 12% over PyTorch FSDP and P90 latency for prefill by up to 28% and decode by up to 10% over vLLM on H200 GPUs, with negligible reduction in benchmark accuracy.</description>
+    </item>
+    <item>
       <title>Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations</title>
       <link>http://arxiv.org/abs/2612.38926v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.38926v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2407.02493</guid>
       <pubDate>Thu, 11 Apr 2024 00:00:00 -0000</pubDate>
       <description>The helical coil is ubiquitous in biological and natural systems and often it is the basic form that leads to complex structures. This paper considers the question of its dimensionality in biological information as the helical coil goes through recursive coiling as happens to DNA and RNA molecules in chromatin. It has been shown that the dimensionality of coiled coils is virtually equal to e. Of the three forms of DNA, the dimensionality of the B-form is nearest to the optimal value and this might be the reason why it is most common.</description>
-    </item>
-    <item>
-      <title>Konnektor: Connection Protocol for Ensuring Peer Uniqueness in Decentralized P2P Networks</title>
-      <link>https://arxiv.org/abs/2404.07861</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2404.07861</guid>
-      <pubDate>Thu, 11 Apr 2024 00:00:00 -0000</pubDate>
-      <description>Konnektor is a connection protocol designed to solve the challenge of managing unique peers within distributed peer-to-peer networks. By prioritizing network integrity and efficiency, Konnektor offers a comprehensive solution that safeguards against the spread of duplicate peers while optimizing resource utilization. This paper provides a detailed explanation of the protocol's key components, including peer addressing, connection initialization, detecting peer duplications and mitigation strategies against potential security threats.</description>
-    </item>
-    <item>
-      <title>A Reexamination of the Communication Bandwidth Cost Analysis of A Parallel Recursive Algorithm for Solving Triangular Systems of Linear Equations</title>
-      <link>https://arxiv.org/abs/2407.00871</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2407.00871</guid>
-      <pubDate>Wed, 10 Apr 2024 00:00:00 -0000</pubDate>
-      <description>This paper presents a reexamination of the research paper titled "Communication-Avoiding Parallel Algorithms for \proc{TRSM}" by Wicky et al. We focus on the communication bandwidth cost analysis presented in the original work and identify potential issues that require clarification or revision. The problem at hand is the need to address inconsistencies and miscalculations found in the analysis, particularly in the categorization of costs into three scenarios based on the relationship between matrix dimensions and processor count. Our findings contribute to the ongoing discourse in the field and pave the way for further improvements in this area of research.</description>
-    </item>
-    <item>
-      <title>A Reexamination of the COnfLUX 2.5D LU Factorization Algorithm</title>
-      <link>https://arxiv.org/abs/2404.06713</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2404.06713</guid>
-      <pubDate>Wed, 10 Apr 2024 00:00:00 -0000</pubDate>
-      <description>This article conducts a reexamination of the research conducted by Kwasniewski et al., focusing on their adaptation of the 2.5D LU factorization algorithm with tournament pivoting, known as \func{COnfLUX}. Our reexamination reveals potential concerns regarding the upper bound, empirical investigation methods, and lower bound, despite the original study providing a theoretical foundation and an instantiation of the proposed algorithm. This paper offers a reexamination of these matters, highlighting probable shortcomings in the original investigation. Our observations are intended to enhance the development and comprehension of parallel matrix factorization algorithms.</description>
     </item>
   </channel>
 </rss>

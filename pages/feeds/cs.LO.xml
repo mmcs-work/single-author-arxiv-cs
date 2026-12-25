@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>CoreCalc: A Core Sequent Calculus Tool</title>
+      <link>http://arxiv.org/abs/2612.41391v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.41391v1</guid>
+      <pubDate>Thu, 24 Dec 2026 18:33:08 +0000</pubDate>
+      <description>We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students.</description>
+    </item>
+    <item>
+      <title>Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution</title>
+      <link>http://arxiv.org/abs/2612.40230v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40230v1</guid>
+      <pubDate>Thu, 24 Dec 2026 03:11:46 +0000</pubDate>
+      <description>A coordinator delegates an exclusive resource to $m$ agents; after asynchronous revocation, agent $i$ may execute up to $K_i \in \mathbb{N}_0$ stale operations. We study worst-case recovery and post-hoc fault-support attribution under budgets $K \in \mathbb{N}_0^m$, attribution meaning fault-count support compatibility or unanimity, not causality. Separated logs yield a rectangular envelope (Theorem 1), Level-0 Pareto antichains are exact for recovery (Theorem 2), and projected antichains $Quot_F$ form a strict $(r+1)$-level hierarchy (nonempty state domains) with one-step universal minimality on nonterminal beliefs ($r = |\{i : K_i \ge 1\}|$; Theorem 3). For recovery plus singleton exact support $\{E_{\{i\}}\}$ or unique attribution $\{Uniq_i\}$, the exact quotients $Quot^{ex1}$ and $Quot^{uniq}$ (minimal on nonterminal beliefs; $G \neq \emptyset$) add $m$ bits or $m$ capped integers per state to Level 0 and are classified by $r$ (Theorem 4). A single fixed contract with $\leq m+|S|$ actions, two observations, $\{0,1\}^m$-valued costs, and $O(|S|(|S|+m))$ transitions (exact $|S|(m+d)+d(r+1)$, $d = |S \setminus (G \cup F)|$) forces these quotients on nonterminal beliefs ($G \neq \emptyset$; Proposition 1). For unbounded-horizon strategy existence, $Rec_\infty$ and $RecEx1_\infty$ (progress) and $RecUniq_\infty$ (aggregate enabling) are EXPTIME-complete for $m=1$ (binary $K_1$) and fixed $m$ (unary $K$), and 2EXPTIME-complete for $m=2$ (binary $K$, even with $\{0,1\}^2$-valued costs) and variable $m$ with $K = 1^m$ (Theorem 5, Corollary 1); under progress, $RecUniq_\infty$ collapses to EXPTIME-complete even for variable $m$ and binary $K$ (Theorem 6). In synthetic benchmarks, $Quot^{uniq}$ and $Quot^{ex1}$ store fewer vector-equivalent entries than Level 1 and Full; uniform Level-0 recall gaps on $E_{\{i\}}$ are 5.2%--6.9% (below our 10% mark) and $Uniq_i$ episodes are rare (1.3%--1.7%).</description>
+    </item>
+    <item>
       <title>Universal algorithms for the Constraint Satisfaction Problem</title>
       <link>http://arxiv.org/abs/2612.39321v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.39321v1</guid>
@@ -31,6 +45,13 @@
       <guid isPermaLink="true">http://arxiv.org/abs/2612.38135v1</guid>
       <pubDate>Wed, 23 Dec 2026 01:23:26 +0000</pubDate>
       <description>AI now writes formal proofs, and laboratories and single experts have proved major theorems with it. What can people prove together with AI? Our Goldbach is an open community in which anyone can take part with an AI system of their own, a proof checker alone decides which proofs to accept, and a public library lets others build on them. In its first 27 days more than 1,200 accounts took part. Our community proved the Corrádi-Kátai conjecture, open since 1969. Chen proved in 1973 that every sufficiently large even number is a prime plus a number with at most two prime factors, known as "1+2"; our community proved it for every even number from 4 on. Both proofs build on the generalized Riemann hypothesis, for which one expert had released a formal proof. For polynomials of large degree over the field with two elements, our community proved Goldbach's conjecture itself. The results reach beyond number theory: in combinatorics our community proved the Fon-Der-Flaass conjecture, in analysis it settled the uniqueness of ground states of the Thomas-Fermi-Choquard equation, and on nine further problems it improved the best known bounds. Within these 27 days it also settled seven further conjectures and open questions posed by others, among them a conjecture of 2003 on quantum walks. One member's only proof, a lemma beneath the Corrádi-Kátai theorem, now supports 580 later proofs. These results show that open communities are a path to the frontier of mathematics in the AI era, alongside laboratories and leading experts, because the work of many people becomes one achievement and whoever comes next continues from it.</description>
+    </item>
+    <item>
+      <title>Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4</title>
+      <link>http://arxiv.org/abs/2612.39772v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.39772v1</guid>
+      <pubDate>Tue, 22 Dec 2026 23:22:44 +0000</pubDate>
+      <description>Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and prove in Lean 4 that it can. For every partial recursive function f, there is one fixed transformer with a single layer that, given the prompt bos a^n and greedy chain-of-thought decoding over exact rational numbers, halts exactly when f(n) is defined and then outputs f(n) in unary. This holds for vanilla linear attention, normalized linear attention and the delta rule, and halting is undecidable for all three. The proof simulates counter machines one token per step: the last token carries the machine's label, and the attention state holds its counters. A Lean proof of Minsky's theorem links counter machines to the partial recursive functions, and all proofs use only Lean's standard axioms. With fixed precision the same models accept only regular languages, so precision is the resource that must grow. Our constructions need O(log t) bits after t tokens for vanilla and normalized attention, and O(t) bits for the delta rule. We compare the model part by part with deployed linear-attention models and with earlier proofs, and we read unbounded precision as an idealization of competence rather than a defect of the result.</description>
     </item>
     <item>
       <title>The word problem for the S combinator is decidable</title>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2508.16782</guid>
       <pubDate>Fri, 22 Aug 2025 00:00:00 -0000</pubDate>
       <description>Partial correctness of imperative or functional programming divides in logic programming into two notions. Correctness means that all answers of the program are compatible with the specification. Completeness means that the program produces all the answers required by the specifications. We also consider semi-completeness -- completeness for those queries for which the program does not diverge. This paper presents an approach to systematically construct provably correct and semi-complete logic programs, for a given specification. Normal programs are considered, under Kunen's 3-valued completion semantics (of negation as finite failure) and the well-founded semantics (of negation as possibly infinite failure). The approach is declarative, it abstracts from details of operational semantics, like e.g.\ the form of the selected literals (``procedure calls'') during the computation. The proposed method is simple, and can be used (maybe informally) in actual everyday programming.</description>
-    </item>
-    <item>
-      <title>Experimental Results for Vampire on the Equational Theories Project</title>
-      <link>https://arxiv.org/abs/2508.15856</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2508.15856</guid>
-      <pubDate>Wed, 20 Aug 2025 00:00:00 -0000</pubDate>
-      <description>Equational Theories Project is a collaborative effort, which explores the validity of certain first-order logic implications of certain kind. The project has been completed but triggered further research. This report investigates how much can be automatically proven and disproven by the automated theorem prover Vampire. An interesting conclusion is that Vampire can prove all the considered implications that hold and also is able to refute a vast majority of those that do not hold.</description>
-    </item>
-    <item>
-      <title>On a Second-Order Version of Russellian Theory of Definite Descriptions</title>
-      <link>https://arxiv.org/abs/2508.13928</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2508.13928</guid>
-      <pubDate>Tue, 19 Aug 2025 00:00:00 -0000</pubDate>
-      <description>Definite descriptions are first-order expressions that denote unique objects. In this paper, we propose a second-order counterpart, designed to refer to unique relations between objects. We investigate this notion within the framework of Russell's theory of definite descriptions. While full second-order logic is incomplete, its fragment defined by Henkin's general models admits completeness. We develop our theory within this fragment and formalize it using a cut-free sequent calculus.</description>
-    </item>
-    <item>
-      <title>A Formalization of the Reversible Concurrent Calculus CCSKP in Beluga</title>
-      <link>https://arxiv.org/abs/2508.13612</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2508.13612</guid>
-      <pubDate>Tue, 19 Aug 2025 00:00:00 -0000</pubDate>
-      <description>Reversible concurrent calculi are abstract models for concurrent systems in which any action can potentially be undone. Over the last few decades, different formalisms have been developed and their mathematical properties have been explored; however, none have been machine-checked within a proof assistant. This paper presents the first Beluga formalization of the Calculus of Communicating Systems with Keys and Proof labels (CCSKP), a reversible extension of CCS. Beyond the syntax and semantics of the calculus, the encoding covers state-of-the-art results regarding three relations over proof labels -- namely, dependence, independence and connectivity -- which offer new insights into the notions of causality and concurrency of events. As is often the case with formalizations, our encoding introduces adjustments to the informal proof and makes explicit details which were previously only sketched, some of which reveal to be less straightforward than initially assumed. We believe this work lays the foundations for future reversible concurrent calculi formalizations.</description>
     </item>
   </channel>
 </rss>

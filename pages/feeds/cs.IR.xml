@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Deriving Actionable Insights from Hybrid Enterprise Data: An LLM-Augmented Analytics Framework at Production Scale</title>
+      <link>http://arxiv.org/abs/2612.40372v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40372v1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:46:31 +0000</pubDate>
+      <description>Enterprise conversational data is hybrid: unstructured transcripts arrive attached to structured business metadata, and analysts ask questions that need both. We present a framework that answers such questions by extracting structure offline instead of retrieving text at query time. A batch pipeline applies schema constrained large language model (LLM) analyses to every conversation and stores the outputs as typed columns in a versioned, contract governed dataset. At query time an LLM classifier maps a free-form question to analyses and filters, a data engine computes every statistic exactly, and the LLM narrates the numbers it is given. The framework also routes questions to constrained SQL generation over an enterprise warehouse and to hierarchical email analysis, and includes an adaptive semantic retrieval layer. In a production deployment over 1.59 million business conversations, the classifier selected the correct analysis for 93.9% of 99 real user questions, and 99.2% of 3,595 numeric claims in generated answers were traceable to engine-computed statistics, against 40.7% when the same claims were checked against the prompts of other queries. Median server response time was 56 seconds. The accuracy of the offline extractions and the end-to-end usefulness of answers are not evaluated here; we state what those evaluations require.</description>
+    </item>
+    <item>
+      <title>TENANT: Tenant-specific Evolution of Nomenclature for Accurate Network Triggering in Agentic Enterprise Search</title>
+      <link>http://arxiv.org/abs/2612.39876v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.39876v1</guid>
+      <pubDate>Wed, 23 Dec 2026 19:26:36 +0000</pubDate>
+      <description>Enterprise search intent detection suffers from a "vernacular gap" where static admin-defined metadata fails to capture tenant-specific aliases, and privacy constraints prohibit manually tuned per-tenant models. We propose TENANT (Tenant-specific Evolution of Nomenclature for Accurate Network Triggering), a self-evolving metadata framework. TENANT utilizes diversity-preserving clustering for semantic bootstrapping and a dissatisfaction-driven (DSAT) feedback loop to learn organizational vernacular. The resulting metadata descriptors are ranked using a UCB1-based rule that shares click feedback across descriptors in each routed profile and enforces a 300-token budget per connector. Offline, TENANT improved macro-F1 by 21.54% relative to the production baseline. We ran two sequential four-week, user-randomized A/B tests across five tenants. In the second test, updating profiles rather than keeping the initial LLM extraction fixed increased click-through rate (CTR) by 23.8% and reduced DSAT by 34.4%. Compounding the two phases yields estimated changes of +58.7% in CTR and -50.5% in DSAT relative to production, rather than a direct comparison with the original baseline.</description>
+    </item>
+    <item>
       <title>Title Anchors Help, Tested Co-occurrence Edges Do Not: A Component Analysis of LLM-Free Entity Graphs on Wikipedia Multi-Hop Benchmarks</title>
       <link>http://arxiv.org/abs/2612.36692v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.36692v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2303.06354</guid>
       <pubDate>Sat, 11 Mar 2023 00:00:00 -0000</pubDate>
       <description>Topology is the foundation for many industrial applications ranging from CAD to simulation analysis. Computational topology mostly focuses on structured data such as mesh, however unstructured dataset such as point set remains a virgin land for topology scientists. The significance of point-based topology can never be overemphasized, especially in the area of reverse engineering, geometric modeling and algorithmic analysis. In this paper, we propose a novel approach to compute the Betti number for point set data and illustrate its usefulness in real world examples. To the best of our knowledge, our work is pioneering and first of its kind in the fields of computational topology.</description>
-    </item>
-    <item>
-      <title>Kernel-CF: Collaborative filtering done right with social network analysis and kernel smoothing</title>
-      <link>https://arxiv.org/abs/2303.04561</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2303.04561</guid>
-      <pubDate>Wed, 08 Mar 2023 00:00:00 -0000</pubDate>
-      <description>Collaborative filtering is the simplest but oldest machine learning algorithm in the field of recommender systems. In spite of its long history, it remains a discussion topic in research venues. Usually people use users/items whose similarity scores with the target customer greater than 0 to compute the algorithms. However, this might not be the optimal solution after careful scrutiny. In this paper, we transform the recommender system input data into a 2-D social network, and apply kernel smoothing to compute preferences for unknown values in the user item rating matrix. We unifies the theoretical framework of recommender system and non-parametric statistics and provides an algorithmic procedure with optimal parameter selection method to achieve the goal.</description>
-    </item>
-    <item>
-      <title>Clustering large 3D volumes: A sampling-based approach</title>
-      <link>https://arxiv.org/abs/2303.04188</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2303.04188</guid>
-      <pubDate>Tue, 07 Mar 2023 00:00:00 -0000</pubDate>
-      <description>In many applications of X-ray computed tomography, an unsupervised segmentation of the reconstructed 3D volumes forms an important step in the image processing chain for further investigation of the digitized object. Therefore, the goal is to train a clustering algorithm on the volume, which produces a voxelwise classification by assigning a cluster index to each voxel. However, clustering methods, e.g., K-Means, typically have an asymptotic polynomial runtime with respect to the dataset size, and thus, these techniques are rarely applicable to large volumes. In this work, we introduce a novel clustering technique based on random sampling, which allows for the voxelwise classification of arbitrarily large volumes. The presented method conducts efficient linear passes over the data to extract a representative random sample of a fixed size on which the classifier can be trained. Then, a final linear pass performs the segmentation and assigns a cluster index to each individual voxel. Quantitative and qualitative evaluations show that excellent results can be achieved even with a very small sample size. Consequently, the unsupervised segmentation by means of clustering becomes feasible for arbitrarily large volumes.</description>
     </item>
   </channel>
 </rss>

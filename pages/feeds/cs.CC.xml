@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Settling the Complexity of Computing Approximate Nash Equilibria in Anonymous Games</title>
+      <link>http://arxiv.org/abs/2612.41106v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.41106v1</guid>
+      <pubDate>Thu, 24 Dec 2026 15:18:41 +0000</pubDate>
+      <description>We study the complexity of computing approximate Nash equilibria in anonymous games, where each player's payoff depends only on their own action and the number of other players choosing each action. It is known that an $ε$-approximate Nash equilibrium can be computed in polynomial time when $ε$ is constant (for every constant number of actions), whereas finding one is $\mathsf{PPAD}$-complete when $ε$ is exponentially small in the number of players (even for $5$ actions). A longstanding question is whether this problem admits a fully polynomial-time approximation scheme (FPTAS), which runs in time polynomial in both the input size and $1/ε$. We show that if an FPTAS exists for every constant number of actions, then every problem in $\mathsf{PPAD}$ can be solved in time $O(2^{s^δ})$ for every constant $δ&gt; 0$, where $s$ is the input size.</description>
+    </item>
+    <item>
+      <title>Exact Counting and Quantum Simulation on Grids and Graphs of Polynomial Growth</title>
+      <link>http://arxiv.org/abs/2612.40068v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.40068v1</guid>
+      <pubDate>Wed, 23 Dec 2026 23:12:29 +0000</pubDate>
+      <description>For fixed $d\ge1$ we compute any bit of the number of accepting $T$-step paths of a machine with one work head on $\mathbb Z^d$ and a fixed number of read-only input heads in deterministic space $O((T\log T)^{d/(d+1)})$, given binary $T\ge\max(2,|x|)$. This matches Loui's decision bound on the common model. Each history chooses a unique sparse cut by binary subdivision, certified by logarithmically many additive totals per cut. The bound extends to algebraic integer weights and exact scaled probabilities for terminally measured quantum machines with algebraic amplitudes. A witness of $q\ge2$ qubits adds $O(q\log q)$ space. The same bounds hold for effective graph tapes of ball growth $O(r^d)$ with a doubling metric. Growth alone costs one extra logarithm inside the power. On grids we remove the logarithm under separate restrictions on motion, persistent accesses or prediction errors. Unrestricted removal would give ordinary multitape count bits in $O(t/(\log t)^{d/(d+1)})$ space.</description>
+    </item>
+    <item>
       <title>A Tight Cell-Probe Lower Bound for Dynamic 2D Range Parity</title>
       <link>http://arxiv.org/abs/2612.39761v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.39761v1</guid>
@@ -108,6 +122,13 @@
       <guid isPermaLink="true">http://arxiv.org/abs/2612.38071v1</guid>
       <pubDate>Wed, 23 Dec 2026 00:04:06 +0000</pubDate>
       <description>Can public-key encryption be computed by constant-depth circuits, the class AC0, and still be secure against every constant-depth adversary, with no computational assumption at all? Degwekar, Vaikuntanathan, and Vasudevan (CRYPTO 2016) built pseudorandom generators, secret-key encryption and collision-resistant hash functions in this unconditional AC0 setting, and they asked whether public-key encryption is possible there as well. We answer their question affirmatively, and our schemes are the first public-key primitives of any kind with this unconditional guarantee. Our schemes are perfectly correct and IND-CPA-secure against every nonuniform AC0 adversary, while their key generation, encryption and decryption are all AC0 circuits. In our main scheme, the public key is a tuple of permutations whose product fixes a point, and the secret key is the path of that point through the permutations. This scheme is also lossy and key-private, with pseudorandom ciphertexts, and from its keys we obtain oblivious transfer and secure two-party computation of NC0 functions, again in AC0 and without assumptions. Behind these results lies a new average-case circuit lower bound for the problem of deciding whether a product of $k$ permutations of $w$ points fixes a given point. For every $k=w^{o(1)}$ that tends to infinity, circuits of polynomial size and constant depth tell a uniform tuple whose product fixes the point from a uniform tuple whose product moves it with advantage at most $w^{-Ω(k)}$, and an attack that guesses the secret path shows that this bound is tight up to the constant in the exponent. Moreover, the same argument extends from paths to hosts made of randomly placed disjoint copies of any connected graph of bounded degree, where it hides the parity of random vertex labels on the copy through a given vertex, and this gives a second scheme based on incidence matrices.</description>
+    </item>
+    <item>
+      <title>Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4</title>
+      <link>http://arxiv.org/abs/2612.39772v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.39772v1</guid>
+      <pubDate>Tue, 22 Dec 2026 23:22:44 +0000</pubDate>
+      <description>Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and prove in Lean 4 that it can. For every partial recursive function f, there is one fixed transformer with a single layer that, given the prompt bos a^n and greedy chain-of-thought decoding over exact rational numbers, halts exactly when f(n) is defined and then outputs f(n) in unary. This holds for vanilla linear attention, normalized linear attention and the delta rule, and halting is undecidable for all three. The proof simulates counter machines one token per step: the last token carries the machine's label, and the attention state holds its counters. A Lean proof of Minsky's theorem links counter machines to the partial recursive functions, and all proofs use only Lean's standard axioms. With fixed precision the same models accept only regular languages, so precision is the resource that must grow. Our constructions need O(log t) bits after t tokens for vanilla and normalized attention, and O(t) bits for the delta rule. We compare the model part by part with deployed linear-attention models and with earlier proofs, and we read unbounded precision as an idealization of competence rather than a defect of the result.</description>
     </item>
     <item>
       <title>$\mathsf{MA}^{\mathrm{cc}}$ Round Hierarchy Theorems</title>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2211.12982</guid>
       <pubDate>Sun, 15 Sep 2024 00:00:00 -0000</pubDate>
       <description>We study a new modification of the Arrival problem, which allows for nodes that exhibit random as well as controlled behaviour, in addition to switching nodes. We study the computational complexity of these extensions, building on existing work on Reachability Switching Games. In particular, we show for versions of the arrival problem involving just switching and random nodes it is \PP{}-hard to decide if their value is greater than a half and we give a PSPACE decision algorithm.</description>
-    </item>
-    <item>
-      <title>Undecidability and incompleteness in quantum information theory and operator algebras</title>
-      <link>https://arxiv.org/abs/2409.08342</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2409.08342</guid>
-      <pubDate>Thu, 12 Sep 2024 00:00:00 -0000</pubDate>
-      <description>We survey a number of incompleteness results in operator algebras stemming from the recent undecidability result in quantum complexity theory known as $\operatorname{MIP}^*=\operatorname{RE}$, the most prominent of which is the Gödelian refutation of the Connes Embedding Problem. We also discuss the very recent use of $\operatorname{MIP}^*=\operatorname{RE}$ in refuting the Aldous-Lyons conjecture in probability theory.</description>
-    </item>
-    <item>
-      <title>On Godel's treatment of the undecidable in 1931</title>
-      <link>https://arxiv.org/abs/2403.19665</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2403.19665</guid>
-      <pubDate>Wed, 11 Sep 2024 00:00:00 -0000</pubDate>
-      <description>In this article we discuss the proof in the short unpublished paper appeared in the 3rd volume of Godel's Collected Works entitled "On undecidable sentences" (*1931?), which provides an introduction to Godel's 1931 ideas regarding the incompleteness of arithmetic. We analyze the meaning of the negation of the provability predicate, and how it is meant not to lead to vicious circle. We show how in fact in Godel's entire argument there is an omission regarding the cases of non-provability, which, once taken into consideration again, allow a completely different view of Godel's entire argument of incompleteness. Previous results of the author are applied to show that the definition of a contradiction is included in the argument of *1931?. Furthermore, an examination of the application of substitution in the well-known Godel formula as a violation of uniqueness is also briefly presented, questioning its very derivation.</description>
-    </item>
-    <item>
-      <title>On the Algorithmic Information Between Probabilities</title>
-      <link>https://arxiv.org/abs/2303.07296</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2303.07296</guid>
-      <pubDate>Wed, 11 Sep 2024 00:00:00 -0000</pubDate>
-      <description>We extend algorithmic conservation inequalities to probability measures. The amount of self information of a probability measure cannot increase when submitted to randomized processing. This includes (potentially non-computable) measures over finite sequences, infinite sequences, and $T_0$, second countable topologies. One example is the convolution of signals over real numbers with probability kernels. Thus the smoothing of any signal due We show that given a quantum measurement, for an overwhelming majority of pure states, no meaningful information is produced.</description>
     </item>
   </channel>
 </rss>
