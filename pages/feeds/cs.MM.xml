@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>SSIM-Inspired Compander for Image Coding</title>
+      <link>http://arxiv.org/abs/2612.43028v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.43028v1</guid>
+      <pubDate>Sat, 26 Dec 2026 20:41:38 +0000</pubDate>
+      <description>The design of a compander that makes a quantizer for squared error optimal for another distortion measure is a known problem of quantization theory. We reduce it to practice for image coding. The distortion measure is the SSIM index, and the quantizers are standard image and video codecs that are optimized for PSNR. We show that SSIM meets the assumptions of the theory. The theory gives a lower bound on the rate of any compander, and we prove that no compander for SSIM reaches it. We design one with a small redundancy. Its reconstruction filter recovers the image from the decoded picture alone, and its companding filter is the inverse of the reconstruction filter, computed by iteration. The compander needs no training, no side information and no changes to the codec. With HEVC, VVC and JPEG 2000 encoders on the Kodak images at three resolutions, it reduces the rate at equal SSIM by about 10%, 9% and 7%, from the lowest to the highest resolution.</description>
+    </item>
+    <item>
       <title>Digital Watermarking vs. Image Fingerprinting for Game-Asset Identification: Exact-Version and Family Retrieval</title>
       <link>http://arxiv.org/abs/2612.40312v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.40312v1</guid>

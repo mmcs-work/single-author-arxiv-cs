@@ -5,6 +5,62 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>The list packing number is polynomially bounded by the choice number</title>
+      <link>http://arxiv.org/abs/2612.45165v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.45165v1</guid>
+      <pubDate>Mon, 28 Dec 2026 17:13:39 +0000</pubDate>
+      <description>A list packing of a graph $G$ from lists of size $q$ consists of $q$ proper list colorings in which each vertex receives each color on its list exactly once. Cambie, Cames van Batenburg, Davies, and Kang conjectured that the list packing number of a graph is bounded by a constant multiple of its choice number. We improve the previously known exponential upper bound in terms of the choice number to a polynomial bound. More precisely, if $G$ has choice number $k$, then every $q$-list assignment of $G$ admits a packing whenever $q\ge\max\{k,21\}^{33}$. We make no attempt to optimize the exponent.</description>
+    </item>
+    <item>
+      <title>Altitude of Hypercubes: A Counterexample to the Conjecture and an Improved Upper Bound</title>
+      <link>http://arxiv.org/abs/2612.43876v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.43876v1</guid>
+      <pubDate>Sun, 27 Dec 2026 18:56:01 +0000</pubDate>
+      <description>An edge-ordering of a graph $G= (V,E)$ is a bijection $σ\colon E\to\{1,\dots,|E|\}$. The altitude of a graph $G$, denoted $f(G)$, is the largest $k$ such that every edge-ordering of $G$ contains a path with $k$ edges along which the labels increase. For the $d$-dimensional hypercube $Q_d$, it is known that $\frac{d}{\log d} \le f(Q_d)\le d$; the equality $f(Q_d)=d$ has long been conjectured, and the smallest undecided case, $Q_4$, appears as an open problem of Milans and West. We show that $f(Q_4)=3$ by exhibiting an explicit edge ordering of $Q_4$ with no increasing path of $4$ edges, and by proving a matching lower bound with an elementary argument on increasing trails. We then prove that for a Cartesian product of $G$ and $H$, $f(G\mathbin{\square}H)\le f(G)+f(H)$, and deduce that $f(Q_d)\le\lceil \frac{3d}{4}\rceil$ for every $d$, and, together with a further elementary lower bound, $f(Q_5)=4$. The conjecture therefore fails for every $d\ge 4$, with a gap that grows linearly in $d$. The true order of magnitude of $f(Q_d)$ between $\frac{d}{\log d}$ and $\frac{3d}{4}$ remains open.</description>
+    </item>
+    <item>
+      <title>Superlinear circuit lower bounds for graph three-colorability</title>
+      <link>http://arxiv.org/abs/2612.43459v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.43459v1</guid>
+      <pubDate>Sun, 27 Dec 2026 11:20:45 +0000</pubDate>
+      <description>We prove that for all sufficiently large $N$, deciding three-colorability of a labeled graph on $N$ vertices requires $Ω(n(\log n)^σ)$ gates for some fixed $σ&gt;0$, where $n=\binom{N}{2}$ counts the possible edges. The circuits may be nonuniform and use any binary Boolean gates with unrestricted depth and fan-out. The bound also holds at the full matrix length $n=N^2$. For each sufficiently large $N$ there is a single labeled degree vector on which the bound still holds. We derive these results from OpenAI's list-distinctness theorem and its Boolean circuit consequence. We map a list of $2^w$ words of $2w$ bits to a graph that is three-colorable exactly when two records coincide. For $L=2w\cdot 2^w$ input bits the graph has $O(\sqrt{L})$ vertices. Each bit controls four possible edges, twice in each polarity. A variant uses degree-preserving switches. Lean verifies both graph constructions and the transfer from the element-distinctness circuit inequality.</description>
+    </item>
+    <item>
+      <title>Tic-Tac-Toe of Width $4$ Is a First-Player Win in Every Dimension at Least $3$</title>
+      <link>http://arxiv.org/abs/2612.43364v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.43364v1</guid>
+      <pubDate>Sun, 27 Dec 2026 08:34:29 +0000</pubDate>
+      <description>In $n^d$ tic-tac-toe, two players alternately claim cells of $\{0, \dots, n-1\}^d$, and the first to occupy all $n$ cells of a winning line wins. We prove that for width $n = 4$, the first player wins $4^d$ for every integer $d \ge 4$ via an explicit strategy requiring at most $25$ moves, independent of $d$. Our results hold on $\{0, 1, 2, 3\}^I$ for every index set $I$ with $|I| \ge 4$, finite or infinite. Previously, $4^d$ was known to be a draw for $d \le 2$, a first-player win for $d = 3$ by Patashnik's computer-assisted proof, and a non-constructive first-player win for $d$ at least the Hales-Jewett number $\mathrm{HJ}(4, 2)$, leaving all intermediate dimensions open. Combined with these results, our theorem shows that $4^d$ is a first-player win if and only if $d \ge 3$. First, we prove that any winning strategy on a finite board using forced sequences of threats prevents the second player from creating a counter-threat outside the embedded board, and therefore lifts to higher dimensions. Second, by identifying coordinates on which the opening moves take equal values, we reduce all dimensions $d \ge 4$ simultaneously to $109\,649$ positions in dimension at most $8$. These finite positions are resolved by computer search, checked by an independent verifier, and formally verified together with the main theorem in Lean~4.</description>
+    </item>
+    <item>
+      <title>A four-thirds bound for short trail decompositions of half-integral TSP points</title>
+      <link>http://arxiv.org/abs/2612.42422v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.42422v1</guid>
+      <pubDate>Fri, 25 Dec 2026 23:05:51 +0000</pubDate>
+      <description>We prove that the subtour LP integrality gap for metric TSP instances with an optimal half-integral square point is exactly $4/3$, improving the $10/7$ bound of Boyd and Sebő. In such a point the edges of value $1/2$ form vertex-disjoint four-cycles. More generally, let $x$ be a half-integral subtour LP point. If the edges of the four-regular multigraph $2x$ partition into closed trails of length at most four, there is a distribution over spanning Eulerian tours on the support of $x$ with expected multiplicities exactly $4x/3$. The two copies of an edge of value one may lie on different trails. Given the partition and metric costs $w$, one minimum-weight perfect matching suffices to find a Hamiltonian cycle of cost at most $4(w\cdot x)/3$. The short-trail condition is incomparable with the cycle-cut condition of Jin, Klein and Williamson. For every $s\ge 6$ we give a metric instance on $4s$ vertices whose unique LP optimum is a half-integral square point outside the cycle-cut class with $6s$ positive entries.</description>
+    </item>
+    <item>
+      <title>Inapproximability and hardness of certified domination</title>
+      <link>http://arxiv.org/abs/2612.42334v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.42334v1</guid>
+      <pubDate>Fri, 25 Dec 2026 18:47:19 +0000</pubDate>
+      <description>We say a dominating set $D$ is certified if every vertex in $D$ has either zero or at least two neighbors outside $D$. For a graph $G$, the minimum cardinality of such a set is called its certified domination number. We prove that, for every fixed $0&lt;\varepsilon&lt;1$, the certified domination number cannot be approximated within $(1-\varepsilon)\ln n$ in polynomial time unless $\mathrm{P}=\mathrm{NP}$, even for star-convex bipartite graphs of diameter three and split graphs of diameter two. The same bound holds for classical, connected and total domination on both graph classes. Moreover, we prove that it is NP-hard to distinguish graphs whose certified domination number equals their domination number from those for which the ratio of these numbers is arbitrarily close to two, even for connected star-convex bipartite graphs of radius at most three.</description>
+    </item>
+    <item>
+      <title>Maximum Independent Set in Even-Hole-Free Graphs in Polynomial Time</title>
+      <link>http://arxiv.org/abs/2612.42143v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.42143v1</guid>
+      <pubDate>Fri, 25 Dec 2026 13:41:57 +0000</pubDate>
+      <description>An independent set of a graph is a set of pairwise nonadjacent vertices. Given a graph, Maximum Independent Set asks for an independent set of maximum size. A hole is an induced cycle of length at least four, and a graph is even-hole-free if it contains no hole of even length. The complexity of Maximum Independent Set on even-hole-free graphs has been open for many years, and a quasipolynomial-time algorithm for it is known. We show that Maximum Independent Set can be solved in polynomial time on even-hole-free graphs. More precisely, we give an algorithm that finds a maximum independent set of every $n$-vertex even-hole-free graph in time polynomial in $n$.</description>
+    </item>
+    <item>
+      <title>Ample classes of VC dimension $3$ have unlabeled sample compression schemes of size $3$</title>
+      <link>http://arxiv.org/abs/2612.41877v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.41877v1</guid>
+      <pubDate>Fri, 25 Dec 2026 07:28:54 +0000</pubDate>
+      <description>We prove that every ample (lopsided, shattering-extremal) concept class $C\subseteq\{0,1\}^X$ of VC dimension at most $3$ on a finite ground set $X$ admits a representation map, and hence a proper unlabeled sample compression scheme of size $3$. We grow a subset $V\subseteq C$ one concept at a time, by adding a neighbor in a new direction or completing a square of $C$; each new concept completes the shattering of at most one set of size at most $2$ and becomes the root of that set. This construction of roots for sets of size at most $2$ works in every VC dimension. We also show, for every integer $d\ge1$ and every ample class of VC dimension at most $d$, that any clash-free choice of roots for all shattered sets of size less than $d$ extends uniquely to a representation map. Consequently, for $d\ge4$, only the roots of shattered sets of sizes $3,\dots,d-1$ remain to be constructed, compatibly with those of the smaller sets. The proof of the main theorem has been formally verified in Lean 4.</description>
+    </item>
+    <item>
       <title>The stability threshold for colouring reconfiguration</title>
       <link>http://arxiv.org/abs/2612.41364v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.41364v1</guid>
@@ -6947,62 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2401.03861</guid>
       <pubDate>Mon, 08 Jan 2024 00:00:00 -0000</pubDate>
       <description>Congestion games offer a primary model in the study of pure Nash equilibria in non-cooperative games, and a number of generalized models have been proposed in the literature. One line of generalization includes weighted congestion games, in which the cost of a resource is a function of the total weight of the players choosing that resource. Another line includes congestion games with mixed costs, in which the cost imposed on a player is a convex combination of the total cost and the maximum cost of the resources in her strategy. This model is further generalized to that of congestion games with complementarities. For the above models, the existence of a pure Nash equilibrium is proved under some assumptions, including that the strategy space of each player is the base family of a matroid and that the cost functions have a certain kind of monotonicity. In this paper, we deal with common generalizations of these two lines, namely weighted matroid congestion games with complementarities, and its further generalization. Our main technical contribution is a proof of the existence of pure Nash equilibria in these generalized models under a simplified assumption on the monotonicity, which provide a common extension of the previous results. We also present some extensions on the existence of pure Nash equilibria in player-specific and weighted matroid congestion games with mixed costs.</description>
-    </item>
-    <item>
-      <title>Stable Marriage with One-Sided Preference</title>
-      <link>https://arxiv.org/abs/2401.03231</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.03231</guid>
-      <pubDate>Sat, 06 Jan 2024 00:00:00 -0000</pubDate>
-      <description>Many countries around the world, including Korea, use the school choice lottery system. However, this method has a problem in that many students are assigned to less-preferred schools based on the lottery results. In addition, the task of finding a good assignment with ties often has a time complexity of NP, making it a very difficult problem to improve the quality of the assignment. In this paper, we prove that the problem of finding a stable matching that maximizes the student-oriented preference utility in a two-sided market with one-sided preference can be solved in polynomial time, and we verify through experiments that the quality of assignment is improved. The main contributions of this paper are as follows. We found that stable student-oriented allocation in a two-sided market with one-sided preferences is the same as stable allocation in a two-sided market with symmetric preferences. In addition, we defined a method to quantify the quality of allocation from a preference utilitarian perspective. Based on the above two, it was proven that the problem of finding a stable match that maximizes the preference utility in a two-sided market with homogeneous preferences can be reduced to an allocation problem. In this paper, through an experiment, we quantitatively verified that optimal student assignment assigns more students to schools of higher preference, even in situations where many students are assigned to schools of low preference using the existing assignment method.</description>
-    </item>
-    <item>
-      <title>A Note on the Complexity of Graph Recoloring</title>
-      <link>https://arxiv.org/abs/2401.03011</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.03011</guid>
-      <pubDate>Fri, 05 Jan 2024 00:00:00 -0000</pubDate>
-      <description>We say that a graph is $k$-mixing if it is possible to transform any $k$-coloring into any other via a sequence of single vertex recolorings keeping a proper coloring all along. Cereceda, van den Heuvel and Johnson proved that deciding if a graph is $3$-mixing is co-NP-complete and left open the case $k \ge 4$. We prove that for every $k \ge 4$, $k$-mixing is co-NP-hard.</description>
-    </item>
-    <item>
-      <title>A note on the Independent domination polynomial of zero divisor graph of rings</title>
-      <link>https://arxiv.org/abs/2401.02559</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.02559</guid>
-      <pubDate>Thu, 04 Jan 2024 00:00:00 -0000</pubDate>
-      <description>In this note we consider the independent domination polynomial problem along with their unimodal and log-concave properties which were earlier studied by Gürsoy, Ülker and Gürsoy (Soft Comp. 2022). We show that the independent domination polynomial of zero divisor graphs of $\mathbb{Z}_{n}$ for $n\in \{ pq, p^{2}q, pqr, p^α\}$ where $p,q,r$ are primes with $2&lt;p&lt;q&lt;r$ are not unimodal thereby contradicting the main result of Gürsoy, Ülker and Gürsoy \cite{gursoy}. Besides the authors show that the zero of the independent domination polynomial of these graphs have only real zero and used concept of Newton's inequalities to establish the log-concave property for the afore said polynomials. We show that these polynomials have complex zeros and the technique of Newton's inequalities are not applicable. Finally, by definition of log-concave, we prove that these polynomials are log-concave and fix the flaws in Theorem 10 of Gürsoy, Ülker and Gürsoy \cite{gursoy}.</description>
-    </item>
-    <item>
-      <title>A polynomial kernel for vertex deletion into bipartite permutation graphs</title>
-      <link>https://arxiv.org/abs/2111.14005</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2111.14005</guid>
-      <pubDate>Tue, 02 Jan 2024 00:00:00 -0000</pubDate>
-      <description>A permutation graph can be defined as an intersection graph of segments whose endpoints lie on two parallel lines $\ell_1$ and $\ell_2$, one on each. A bipartite permutation graph is a permutation graph which is bipartite. In the the bipartite permutation vertex deletion problem we ask for a given $n$-vertex graph, whether we can remove at most $k$ vertices to obtain a bipartite permutation graph. This problem is NP-complete but it does admit an FPT algorithm parameterized by $k$. In this paper we study the kernelization of this problem and show that it admits a polynomial kernel with $O(k^{62})$ vertices.</description>
-    </item>
-    <item>
-      <title>Graph Theory</title>
-      <link>https://arxiv.org/abs/1102.1087</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1102.1087</guid>
-      <pubDate>Mon, 01 Jan 2024 00:00:00 -0000</pubDate>
-      <description>This is a replacement paper. There are 6 chapters. The first two chapters are introductory. The third chapter is on extremal graph theory. The fourth chapter is about algebra in graph theory. The fifth chapter is focused on algorithms. The third section of the fifth chapter deals with computable time. The sixth chapter has sections on probability and enumeration.</description>
-    </item>
-    <item>
-      <title>A binomial random multigraph</title>
-      <link>https://arxiv.org/abs/2401.00543</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.00543</guid>
-      <pubDate>Sun, 31 Dec 2023 00:00:00 -0000</pubDate>
-      <description>Fix a positive integer $n$, a real number $p\in (0,1]$, and a (perhaps random) hypergraph $\mathcal{H}$ on $[n]$. We introduce and investigate the following random multigraph model, which we denote $\mathbb{G}(n,p\, ; \,\mathcal{H})$: begin with an empty graph on $n$ vertices, which are labelled by the set $[n]$. For every $H\in \mathcal{H}$ choose, independently from previous choices, a doubleton from $H$, say $D = \{i,j\} \subset H$, uniformly at random and then introduce an edge between the vertices $i$ and $j$ in the graph with probability $p$, where each edge is introduced independently of all other edges.</description>
-    </item>
-    <item>
-      <title>Bounds on the minimum distance of locally recoverable codes</title>
-      <link>https://arxiv.org/abs/2401.00418</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.00418</guid>
-      <pubDate>Sun, 31 Dec 2023 00:00:00 -0000</pubDate>
-      <description>We consider locally recoverable codes (LRCs) and aim to determine the smallest possible length $n=n_q(k,d,r)$ of a linear $[n,k,d]_q$-code with locality $r$. For $k\le 7$ we exactly determine all values of $n_2(k,d,2)$ and for $k\le 6$ we exactly determine all values of $n_2(k,d,1)$. For the ternary field we also state a few numerical results. As a general result we prove that $n_q(k,d,r)$ equals the Griesmer bound if the minimum Hamming distance $d$ is sufficiently large and all other parameters are fixed.</description>
-    </item>
-    <item>
-      <title>On the Alon-Tarsi Number of Some Line and Total graphs</title>
-      <link>https://arxiv.org/abs/2312.09951</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2312.09951</guid>
-      <pubDate>Fri, 29 Dec 2023 00:00:00 -0000</pubDate>
-      <description>This work discusses the Alon-Tarsi number of line graphs and total graphs. In addition, we also discuss the Alon-Tarsi number of some Erdos-Faber-Lovasz (EFL) graphs.</description>
     </item>
   </channel>
 </rss>

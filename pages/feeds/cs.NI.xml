@@ -5,6 +5,69 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>A Theory of Collective Communications</title>
+      <link>http://arxiv.org/abs/2612.45381v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.45381v1</guid>
+      <pubDate>Mon, 28 Dec 2026 18:58:18 +0000</pubDate>
+      <description>Collectives are core primitives for constructing distributed systems such as distributed machine learning systems. The importance of collectives has motivated a large number of studies, resulting in advances in both effective scheduling algorithms such as ring-based algorithms and high-performance implementation frameworks such as NCCL. In particular, the recent forests-based approaches apply graph-theory advances such as tree packing to establish optimal collective bandwidth for AllGather, making advances to handle increasingly larger and more heterogeneous network topologies. Motivated by this promising direction, we derive and prove maximal bandwidth characterization for the AllGatherV, AllReduce, and Scan collectives, providing a complete set of results covering all commonly used collectives. In the theoretical foundations, we not only extend the previous AllGather bound to AllGatherV, but additionally establish, complete, realizable bandwidth-optimal bounds on AllReduce and Scan. In the design framework, we introduce merge-copy graphs on collective design to reach bandwidth optimality, and show that using only graph-theoretic spanning trees has systematic gaps. In algorithmic design, we construct substantially more efficient collective generation algorithms. For example, we reduce the complexity of bandwidth-optimal AllGather generation algorithms from the state-of-the-art $O(N^8)$ to $O(Nm^{1+o(1)})$, where $N$ and $m$ are the number of nodes and edges in the network; for $N$ = 256 GPUs, we show a practical runtime speedup of 2800x+. We also develop an $O(m^{3+o(1)})$ algorithm for AllReduce with forward-only switches, and an $O(m^{4+o(1)})$ algorithm for Scan.</description>
+    </item>
+    <item>
+      <title>Hold-Up and Freshness-for-Access Contracts for Selfish Age-of-Information Relaying</title>
+      <link>http://arxiv.org/abs/2612.45242v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.45242v1</guid>
+      <pubDate>Mon, 28 Dec 2026 17:48:31 +0000</pubDate>
+      <description>A sensing relay that minimizes its own age of information (AoI) forwards a source's updates only when it pays. A natural payment-free incentive is a sink minimizing network AoI given the policies. Such a sink compensates weak relaying with more polling, which a relay the source depends on exploits by throttling (hold-up). With Rayleigh fading and a blocked direct link, we prove that as forwarding vanishes, the sink polls the relay as much as allowed while the source's AoI diverges, and test the relay's gain by comparing a closed-form AoI with the optimum's. Numerically, hold-up starts at moderate indispensability and can leave the source worse off than no relay. A forwarding rival bounds the source's AoI; in computations with two and three relays, throttling returns abruptly as rivals weaken. We propose freshness-for-access contracts: the sink commits to an allocation while the nodes' AoIs meet targets. For any number of relays, targets equal to the network optimum's AoIs make that optimum an equilibrium whenever every node prefers it to source-only operation; numerically, contracts pay off only where some relay is indispensable. All AoIs are computed exactly.</description>
+    </item>
+    <item>
+      <title>Selective Wireless Energy Transfer With Nonlinear Rectifier Memory</title>
+      <link>http://arxiv.org/abs/2612.44587v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.44587v1</guid>
+      <pubDate>Mon, 28 Dec 2026 10:07:49 +0000</pubDate>
+      <description>With a common radio-frequency (RF) excitation, receivers with identical static responses but different response times can deliver different load powers when the order and duration of the transmitted power levels change, even though the fraction of time spent at each level remains fixed. We derive exact periodic powers and switching limits for asymmetric dynamics, and characterize spectral selectivity, peak-feasible waveform synthesis, and joint load-power optimization for symmetric dynamics. Under mean and peak power constraints without a bandwidth restriction, we derive exact individual power bounds for binary excitation and for arbitrary profiles in specified two-rate and prescribed-voltage diode models. For two otherwise identical contractive rectifiers, nested duty-cycle envelopes characterize the exact asymptotic binary power-gap limits as the response-time ratio tends to infinity. We further establish conditions for exact joint optima and a convergent block-based optimization method for finite response-time ratios. For a carrier-averaged nonlinear diode, second-order spectral analysis identifies the voltage threshold for reversal under prescribed terminal voltage. We prove that sufficiently small nonconstant modulation about a static resistance match favors the faster of two otherwise identical receivers, with a uniform selectivity coefficient above 0.56 within the no-breakdown regime at positive operating amplitudes. At equal available RF power, the faster receiver delivers 30% more load power in a matched example. With local threshold calibration and feasible hold power, common activation and reset schedules enable class selection for the evaluated fixed-link gains spanning 20 dB, including reference and response-time uncertainty. These results characterize selectivity through waveform timing without spatial beamforming or explicit address signaling.</description>
+    </item>
+    <item>
+      <title>umt: Allocation-Aware RDMA Transport and Zero-Staging Characterization for Unified-Memory Accelerator SoCs</title>
+      <link>http://arxiv.org/abs/2612.44428v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.44428v1</guid>
+      <pubDate>Mon, 28 Dec 2026 07:53:54 +0000</pubDate>
+      <description>Unified-memory accelerator systems place compute and I/O behind one physical memory pool, yet network transports for distributed AI still assume discrete-memory servers. Because every network transfer must cross memory registration, the local memory bus, and the network interface, we audit those assumptions along three axes on a unified-memory testbed. First, allocation type replaces physical location as the network accessibility boundary. Second, concurrent transfers compete directly with compute for shared memory bandwidth and capacity. Third, endpoint network engines cap throughput well below link capacity. Guided by these three findings, we design and open-source umt (https://github.com/li-ch/umt), a lean userspace RDMA transport operating under fixed resource budgets. umt supports framed collectives alongside one-sided cache transfers with explicit GPU-ready completion. Because unified memory lets the GPU write directly into network-registered allocations, umt eliminates intermediate staging copies and lifts end-to-end transfer throughput by 28% over staged pipelining. In disaggregated LLM serving, umt reduces mean time to first token by 9.2% over kernel TCP on the staged path. Finally, our prototype placing the serving KV cache directly in registered host memory confirms functional feasibility while exposing a 3.5 to 3.7% decode latency penalty, highlighting an open systems tradeoff between copy elimination and real attention latency.</description>
+    </item>
+    <item>
+      <title>Secrecy-Optimal Charging for Nonlinear Energy-Harvesting Uplinks: Power Distributions, Waveform Design, and Clipping</title>
+      <link>http://arxiv.org/abs/2612.44290v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.44290v1</guid>
+      <pubDate>Mon, 28 Dec 2026 05:46:18 +0000</pubDate>
+      <description>A radio-frequency beacon powers a confidential uplink transmitter and a cooperative jammer. Stronger jamming can reduce secrecy by degrading the intended receiver's rate more than the eavesdropper's. With fixed energy utilization, we optimize the common charging-power distribution under mean and peak constraints, which determines both uplink powers. For continuous memoryless rectifiers, a one-dimensional search and at most three charging-power levels suffice for global optimality. With perfect instantaneous eavesdropper channel state information (CSI), we derive polynomial-root solutions for affine 4th-order, affine 6th-order, and piecewise rectifiers. We characterize diode load power, feasible moments, and the minimum peak under source saturation. For independent Rayleigh eavesdropper links with statistical CSI, we derive exact secrecy outage probability (SOP) and an average secrecy rate (ASR) benchmark involving exponential integrals. With aged CSI, we derive conditional SOP, polynomial-root solutions for an aged jammer link alone on piecewise-affine boundaries, and a series with a truncation bound for two aged links. Without eavesdropper CSI or statistics, we maximize the intended receiver rate under jamming and reception constraints without guaranteeing secrecy. Fejér and Jackson smoothing with spectral factorization construct asymptotically optimal finite-tone waveforms satisfying mean and peak constraints. A weighted circular-shift Zadoff-Chu basis spans the unrestricted multisine space. For Lipschitz rectifiers and known gains, the distribution-optimality gap and optimal clipping advantage have O(1/N) upper bounds for N unrestricted tones. In the sensitivity-and-saturation example, distribution optimization reduces SOP from 15.52% with optimized Gaussian clipping to 9.87%. With perfect CSI, 63-tone Jackson synthesis achieves an ASR within 0.27% of the grid-optimized benchmark.</description>
+    </item>
+    <item>
+      <title>When Does Phishing Return? Sharp Bounds After Domain Clearance</title>
+      <link>http://arxiv.org/abs/2612.43024v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.43024v1</guid>
+      <pubDate>Sat, 26 Dec 2026 20:23:12 +0000</pubDate>
+      <description>A second phishing report can reflect uninterrupted activity, delayed reporting, or a genuine return after clearance. Even with evidence of clearance, an imprecise action date and gaps in monitoring can obscure the time of recurrence. We study the first positive scheduled assessment after a documented clean state in a fixed cohort of domains. We construct the exact set of feasible return times for each domain and use finite selection bounds to obtain sharp limits on recurrence within any time window. We give a matching test for entire recurrence curves and extend the window bounds to remediation batches with a common uncertain action date. We analyze 1,542 timestamped captures from 20 series in a public phishing measurement archive. Of eight series with a recorded HTTP 4xx response, two show HTTP 200 in the next 12 hours. Sampling the nearest capture at each scheduled hour retains this transition in only one series. This comparison demonstrates a loss of information from sampling. The archive does not establish clearance or renewed phishing content. Separately, exhaustive checks agree with our construction on 7,938 synthetic histories. In a six-domain example, only 28 of 42 histograms satisfying the cumulative bounds are jointly feasible.</description>
+    </item>
+    <item>
+      <title>Beyond Hybrid TLS: Fail-Closed Post-Quantum Tunnels to Web Sites from an Unmodified Browser</title>
+      <link>http://arxiv.org/abs/2612.42945v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.42945v1</guid>
+      <pubDate>Sat, 26 Dec 2026 17:26:10 +0000</pubDate>
+      <description>Hybrid post-quantum key exchange has become common on the web, but the rest of the web's trust model is unchanged: a middlebox with a locally installed root can end TLS unnoticed, traffic keys live as long as their connection, and a server without post-quantum support quietly gets a classical connection. We present pqn://, which delivers individual web sites through a post-quantum tunnel that fails closed, from an unmodified browser. An extension and a local program open a pinned WebTransport connection that offers only X25519MLKEM768, run the pqIK pattern of Post-Quantum Noise over X-Wing inside it, and key an unmodified BoringTun tunnel with the result; keys change every 95 to 110 s. Both ends' TLS exporters are sealed into the exchange, so an interceptor whose certificate the visitor was made to accept is caught before one byte of the page moves, and both ends learn of it: the server tells the visitor, sealed under its pinned key, which certificate it has and where the connection came from, and the visitor tells the server, sealed, what it had been given, so that the server's log names the cause. Two Tamarin models prove secrecy, authentication, hybrid security and the authenticity of both reports for one exchange, and, across consecutive epochs with retries, that there are never two keys for one epoch, that abandoned attempts never commit and that a stolen site key cannot take over a running session. Opening a site takes 6.1 round trips against 3.0 for HTTPS; at 150 ms, post-quantum cryptography accounts for about 0.9 ms of the 455.7 ms difference. A download over a 100 Mbit/s link reaches 87 Mbit/s against 95 Mbit/s, and none of 3,435 rotations broke a connection.</description>
+    </item>
+    <item>
+      <title>Techno-Economic Digital Twins for 6G Investment Under Cross-Domain Uncertainty</title>
+      <link>http://arxiv.org/abs/2612.42593v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.42593v1</guid>
+      <pubDate>Sat, 26 Dec 2026 07:13:54 +0000</pubDate>
+      <description>Network digital twins are increasingly used to evaluate sixth-generation (6G) network decisions before deployment. A key challenge is uncertainty in the twin: errors in technical models can change the selected investment decision and consequently affect operator earnings. Existing studies typically model uncertainty within individual technical domains and rarely quantify its economic impact. This article presents a techno-economic framework that jointly models uncertainty in the radio, traffic, device, and customer domains, quantifies its impact on operator earnings, and evaluates two responses to uncertainty: robust planning and additional measurements of the existing network. Numerical evaluation of a 6G deployment in a dense urban area over 60 scenarios compares all approaches with the best investment plan found for each scenario. Planning that ignores uncertainty achieves only 28%-67% of the gain of this plan, depending on the degree of uncertainty, with radio-map uncertainty causing the largest share of the loss. Robust planning increases this range to 39%-79%, measuring existing sites before network planning to 62%-78%, and combining the two approaches to 77%-85%, compared with 90% for perfect knowledge under the same computational budget. The results indicate that network measurements should be prioritized when the measurement cost is lower than their value of information.</description>
+    </item>
+    <item>
+      <title>OpenWiRAN: Bringing Wi-Fi Access Points under the Control of a Standard O-RAN Near-RT RIC</title>
+      <link>http://arxiv.org/abs/2612.41804v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.41804v1</guid>
+      <pubDate>Fri, 25 Dec 2026 05:51:16 +0000</pubDate>
+      <description>Open RAN has made cellular access networks programmable through open interfaces and third-party control applications, yet Wi-Fi, the dominant indoor access technology, is still managed by closed, vendor-specific controllers that sit outside this ecosystem. As a result, operators of converged venues run two disjoint control stacks, and xApps can neither observe nor act on the Wi-Fi network. This paper presents OpenWiRAN, a platform that exposes commodity Wi-Fi Access Points (APs) as E2 nodes of an unmodified O-RAN Near-Real-Time RAN Intelligent Controller (Near-RT RIC). OpenWiRAN comprises a lightweight E2 agent running on the AP, a Wi-Fi service model that maps per-station, per-radio and per-AP measurements onto E2SM-KPM and defines control actions for channel, transmit power, client steering and admission, and an SDK for building Wi-Fi-aware xApps. We evaluate OpenWiRAN on a testbed with an OpenWrt One AP and five Wi-Fi stations. The platform delivers telemetry with reporting periods down to 100 ms using at most 7.0% of the AP CPU, and executes control actions within 30.6 ms (95th percentile). Two xApps built on OpenWiRAN show its practical value: load-aware band steering raises Jain's fairness index from 0.77 to 0.97, and interference-aware channel selection recovers 93% of the throughput lost to a co-channel interferer.</description>
+    </item>
+    <item>
       <title>Maximum Interference Degree and Maximal Scheduling Under Cumulative Interference</title>
       <link>http://arxiv.org/abs/2612.40553v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.40553v1</guid>
@@ -6940,69 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1807.09338</guid>
       <pubDate>Tue, 24 Jul 2018 00:00:00 -0000</pubDate>
       <description>The 3rd Generation Partnership Project (3GPP) defines the first specifications for cellular-based vehicle-to-everything (C-V2X) communications in Release 14. C-V2X extends LTE's device-to-device communication modes by adding two new modes of operation for vehicular systems in coverage and out of coverage of an LTE base station, or eNB. The vehicle-to-vehicle (V2V) communication mode does not rely on the cellular infrastructure and the C-V2X devices employ a distributed and sensing-based semi-persistent scheduling to schedule their packet transmissions. As a promising alternative to dedicated short range communications, the security aspects of C-V2X need to be carefully designed and evaluated to ensure the availability and integrity of the service and data. This paper discusses possible threat scenarios, reviews the 3GPP specifications and finds that, despite the safety-critical nature of C-V2X, only few mechanisms and procedures have be specified to secure the system. We discuss emerging technologies and provide research directions to improve C-V2X system security and reliability and ensure their widespread adoption in civilian and mission-critical communication contexts.</description>
-    </item>
-    <item>
-      <title>Can Blockchain Protect Internet-of-Things?</title>
-      <link>https://arxiv.org/abs/1807.06357</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1807.06357</guid>
-      <pubDate>Sun, 22 Jul 2018 00:00:00 -0000</pubDate>
-      <description>In the Internet-of-Things, the number of connected devices is expected to be extremely huge, i.e., more than a couple of ten billion. It is however well-known that the security for the Internet-of-Things is still open problem. In particular, it is difficult to certify the identification of connected devices and to prevent the illegal spoofing. It is because the conventional security technologies have advanced for mainly protecting logical network and not for physical network like the Internet-of-Things. In order to protect the Internet-of-Things with advanced security technologies, we propose a new concept (datachain layer) which is a well-designed combination of physical chip identification and blockchain. With a proposed solution of the physical chip identification, the physical addresses of connected devices are uniquely connected to the logical addresses to be protected by blockchain.</description>
-    </item>
-    <item>
-      <title>User Manual for the Apple CoreCapture Framework</title>
-      <link>https://arxiv.org/abs/1808.07353</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1808.07353</guid>
-      <pubDate>Tue, 17 Jul 2018 00:00:00 -0000</pubDate>
-      <description>CoreCapture is Apple's primary logging and tracing framework for IEEE 802.11 on iOS and macOS. It allows users and developers to create comprehensive debug output for analysis by Apple. In this manual, we provide an overview into the concepts, show in detail how CoreCapture logs can be created on iOS and macOS, and introduce the first CoreCapture dissector for Wireshark.</description>
-    </item>
-    <item>
-      <title>Distributed Cache Enabled V2X Networks: Proposals, Research Trends and Challenging Issues</title>
-      <link>https://arxiv.org/abs/1803.06059</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1803.06059</guid>
-      <pubDate>Tue, 17 Jul 2018 00:00:00 -0000</pubDate>
-      <description>Nowadays, the internet of vehicles (IoV) has been evolved into the stage of vehicle to everything (V2X). However, the majority of existing work focuses on the motor-vehicles. In contrast, the sharing bicycle system is vastly and rapidly deployed as a feasible internet of things (IoT) application scene for the last mile problem (e.g., from station to home/office). Moreover, the internet access of current V2X is relied on the back-haul to roadside unit (RSU) connections. In this paper, other than prior work, we propose a versatile V2X system with a distributed framework and heterogeneous caching method. All the vehicles and devices on-the-road (motor-vehicle, non-motor-vehicle, pedestrian, etc.) are comprehensively included in the proposed networks. We further introduce a heterogeneous cache method for effective wireless transmission while utilizing the massive connected devices. The potential research trends on achieving high speed transmission, deep programming dedicated network slicing are highlighted as well as the big data, machine learning (ML), fog computing based image recognition and reconstruction, to provide some insights for future studies. Finally, the challenging issues, i.e., urban street canyon path loss and channel models, ultra reliable communication and low latency requirements, are discussed.</description>
-    </item>
-    <item>
-      <title>Emergent Democracy</title>
-      <link>https://arxiv.org/abs/1807.06953</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1807.06953</guid>
-      <pubDate>Sat, 14 Jul 2018 00:00:00 -0000</pubDate>
-      <description>This essay argues that a new form of democracy - an "Emergent Democracy" - will develop as a result of the use of Internet communication tools and platforms such as blogs. The essay explores a variety of tools available and explores the history of democracy, modern experiments with democracy and how these tools might support democracy. The essay also explores concerns as these new tools emerge. These issues include concerns such as privacy and the societally negative use of these tools by corporations, totalitarian regimes and terrorists.</description>
-    </item>
-    <item>
-      <title>Rentable Internet of Things Infrastructure for Sensing as a Service (S2aaS)</title>
-      <link>https://arxiv.org/abs/1807.09680</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1807.09680</guid>
-      <pubDate>Fri, 13 Jul 2018 00:00:00 -0000</pubDate>
-      <description>Sensing as a Service (S2aaS) model [1] [2] is inspired by the traditional Everything as a service (XaaS) approaches [3]. It aims to better utilize the existing Internet of Things (IoT) infrastructure. S2aaS vision aims to create 'rentable infrastructure' where interested parties can gather IoT data by paying a fee for the infrastructure owners.</description>
-    </item>
-    <item>
-      <title>Approximation Algorithms for Probabilistic Graphs</title>
-      <link>https://arxiv.org/abs/1807.01191</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1807.01191</guid>
-      <pubDate>Sat, 07 Jul 2018 00:00:00 -0000</pubDate>
-      <description>We study the k-median and k-center problems in probabilistic graphs. We analyze the hardness of these problems, and propose several algorithms with improved approximation ratios compared with the existing proposals.</description>
-    </item>
-    <item>
-      <title>Distributed super point cardinality estimation under sliding time window for high speed network</title>
-      <link>https://arxiv.org/abs/1807.01527</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1807.01527</guid>
-      <pubDate>Wed, 04 Jul 2018 00:00:00 -0000</pubDate>
-      <description>Super point is a special kind of host whose cardinality, the number of contacting hosts in a certain period, is bigger than a threshold. Super point cardinality estimation plays important roles in network field. This paper proposes a super point cardinality estimation algorithm under sliding time window. To maintain the state of previous hosts with few updating operations, a novel counter, asynchronous time stamp (AT), is proposed. For a sliding time window containing k time slices, AT only needs to be updated every k time slices at the cost of 1 more bit than a previous state-of-art counter which requires $log_2(k+1)$ bits but updates every time slice. Fewer updating operations mean that more AT could be contained to acquire higher accuracy in real-time. This paper also devises a novel reversible hash function scheme to restore super point from a pool of AT. Experiments on several real-world network traffic illustrate that the algorithm proposed in this paper could detect super points and estimate their cardinalities under sliding time window in real time.</description>
-    </item>
-    <item>
-      <title>A Fluid-Flow Interpretation of SCED Scheduling</title>
-      <link>https://arxiv.org/abs/1804.08040</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1804.08040</guid>
-      <pubDate>Fri, 29 Jun 2018 00:00:00 -0000</pubDate>
-      <description>We show that a fluid-flow interpretation of Service Curve Earliest Deadline First (SCED) scheduling simplifies deadline derivations for this scheduler. By exploiting the recently reported isomorphism between min-plus and max-plus network calculus, and expressing deadlines in a max-plus algebra, deadline computations no longer require pseudo-inverse computations. SCED deadlines are provided for general convex or concave piecewise linear service curves.</description>
-    </item>
-    <item>
-      <title>Self-Reference Ultra-Wideband Systems</title>
-      <link>https://arxiv.org/abs/0911.5153</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/0911.5153</guid>
-      <pubDate>Wed, 27 Jun 2018 00:00:00 -0000</pubDate>
-      <description>Towards employing low complexity transceivers for signal reception in Ultra-Wideband (UWB) systems, Transmitted Reference (TR) and Differential TR (DTR) schemes have attracted researchers attention. In this letter, we introduce an alternative, less complex scheme, called Self Reference (SR) UWB transceiver, which uses a modified replica of the received signal itself as reference pulse, resulting in double data rates compared to TR schemes. Moreover, SR eliminates the need for delay lines at the receiver side, which constitute a major drawback of the conventional TR and DTR schemes, while it also requires no channel estimations, resulting in lower complexity implementations and power savings. The performance of the SR scheme is investigated in high-frequency (HF) channels, showing that it offers a better or comparable performance to that of DTR, depending on the channel conditions.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>ASPEN: Verified-Latency Speech Enhancement from Zero to Eight Milliseconds</title>
+      <link>http://arxiv.org/abs/2612.44109v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.44109v1</guid>
+      <pubDate>Mon, 28 Dec 2026 02:09:59 +0000</pubDate>
+      <description>Hearing aids and hear-through earbuds must enhance speech within a few milliseconds, yet the frame-based enhancers we compare run at 20ms or more. With one window for analysis and synthesis, a shorter delay means coarser frequency resolution. We present ASPEN, a family of enhancers built on weighted overlap-add with asymmetric windows, in which a long analysis window fixes the frequency resolution and the synthesis window alone sets the latency. One front end serves separately trained models at 0, 3.875 and 7.875ms, with a 15.875ms model as an upper reference. Every latency is verified by perturbing future input and requiring bit-exact earlier output, a test we also apply to published baselines. On VoiceBank-DEMAND a 1.40M parameter model at 7.875ms leads both 32ms baselines on every metric, though three longer latency streaming baselines keep a PESQ lead. At an equal training budget a 438k model at 3.875ms scores above a 0ms model 20 times its size. Out of domain, an 8.85M model at 7.875ms leads every baseline on PESQ-WB and SI-SDR on DNS2020 without reverberation, and on SI-SDR on EARS-WHAM. In fixed point, two band-shared models at 7.875ms complete each frame within its period on an Alif Ensemble E8 microcontroller.</description>
+    </item>
+    <item>
+      <title>PMA: Tool-Augmented Programmatic Music Production with a General-Purpose LLM Agent</title>
+      <link>http://arxiv.org/abs/2612.41971v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.41971v1</guid>
+      <pubDate>Fri, 25 Dec 2026 09:05:33 +0000</pubDate>
+      <description>Can a general-purpose large language model (LLM) agent, without music-specific fine-tuning or rendered-audio feedback, turn a short text brief into a mixed instrumental track and an editable music project? We present the Programmatic Music Agent (PMA), which couples an off-the-shelf LLM with 24 music-production tools exposed through the Model Context Protocol, an editable symbolic project representation, and a deterministic renderer. The agent composes, arranges, selects and designs sounds, applies effects, configures routing and automation, and mixes. To our knowledge, PMA is the first general-purpose LLM agent to autonomously complete the full instrumental production chain and deliver both a mixed stereo track and a fully editable project. We compare PMA with three text-to-music systems and one text-to-MIDI baseline on 20 briefs spanning five styles. PMA ranks second by mean score on its four core metrics: SongEval Musicality, AudioBox Content Enjoyment, AudioBox Production Quality, and CLAP similarity. It significantly outperforms ACE-Step 1.5 XL with a 4B language model on Musicality (3.00 vs. 2.71) and Production Quality (8.00 vs. 7.79). Against the strongest baseline, ACE Music V1, we detect no significant difference in Production Quality or CLAP similarity, but PMA scores lower on Musicality and Content Enjoyment. PMA also passes the most heuristic structural checks (14 of 23). These results suggest that tool-augmented general-purpose agents are a viable, inspectable route to instrumental music production.</description>
+    </item>
+    <item>
       <title>Human vs. AI: Do Automated Audio Aesthetic Scores By Meta Audiobox Overlap with Human Perceived Music Complexity? A Study of Popular Drum Patterns</title>
       <link>http://arxiv.org/abs/2612.41032v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.41032v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1802.08370</guid>
       <pubDate>Fri, 23 Feb 2018 00:00:00 -0000</pubDate>
       <description>Various sources have reported the WaveNet deep learning architecture being able to generate high-quality speech, but to our knowledge there haven't been studies on the interpretation or visualization of trained WaveNets. This study investigates the possibility that WaveNet understands speech by unsupervisedly learning an acoustically meaningful latent representation of the speech signals in its receptive field; we also attempt to interpret the mechanism by which the feature extraction is performed. Suggested by singular value decomposition and linear regression analysis on the activations and known acoustic features (e.g. F0), the key findings are (1) activations in the higher layers are highly correlated with spectral features; (2) WaveNet explicitly performs pitch extraction despite being trained to directly predict the next audio sample and (3) for the said feature analysis to take place, the latent signal representation is converted back and forth between baseband and wideband components.</description>
-    </item>
-    <item>
-      <title>Sounderfeit: Cloning a Physical Model with Conditional Adversarial Autoencoders</title>
-      <link>https://arxiv.org/abs/1802.08008</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1802.08008</guid>
-      <pubDate>Thu, 22 Feb 2018 00:00:00 -0000</pubDate>
-      <description>An adversarial autoencoder conditioned on known parameters of a physical modeling bowed string synthesizer is evaluated for use in parameter estimation and resynthesis tasks. Latent dimensions are provided to capture variance not explained by the conditional parameters. Results are compared with and without the adversarial training, and a system capable of "copying" a given parameter-signal bidirectional relationship is examined. A real-time synthesis system built on a generative, conditioned and regularized neural network is presented, allowing to construct engaging sound synthesizers based purely on recorded data.</description>
-    </item>
-    <item>
-      <title>Linear Regression for Speaker Verification</title>
-      <link>https://arxiv.org/abs/1802.04113</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1802.04113</guid>
-      <pubDate>Mon, 12 Feb 2018 00:00:00 -0000</pubDate>
-      <description>This paper presents a linear regression based back-end for speaker verification. Linear regression is a simple linear model that minimizes the mean squared estimation error between the target and its estimate with a closed form solution, where the target is defined as the ground-truth indicator vectors of utterances. We use the linear regression model to learn speaker models from a front-end, and verify the similarity of two speaker models by a cosine similarity scoring classifier. To evaluate the effectiveness of the linear regression model, we construct three speaker verification systems that use the Gaussian mixture model and identity-vector (GMM/i-vector) front-end, deep neural network and i-vector (DNN/i-vector) front-end, and deep vector (d-vector) front-end as their front-ends, respectively. Our empirical comparison results on the NIST speaker recognition evaluation data sets show that the proposed method outperforms within-class covariance normalization, linear discriminant analysis, and probabilistic linear discriminant analysis, given any of the three front-ends.</description>
     </item>
   </channel>
 </rss>

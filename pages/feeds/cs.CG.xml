@@ -5,6 +5,62 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Bend Minimization for Orthogonally Convex Drawings of Biconnected Planar Graphs</title>
+      <link>http://arxiv.org/abs/2612.45271v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.45271v1</guid>
+      <pubDate>Mon, 28 Dec 2026 18:02:05 +0000</pubDate>
+      <description>In an orthogonal drawing, every edge is a chain of horizontal and vertical segments. A bend is a change of direction along an edge. A polygon is orthogonally convex if its intersection with every horizontal or vertical line is empty or connected. We minimize the total number of bends in orthogonal drawings of biconnected planar graphs of maximum degree four. We require every internal face and the polygon enclosed by the outer boundary to be orthogonally convex. For a fixed embedding, a single minimum-cost flow in a planar network of linear size yields a bend-minimum representation or detects infeasibility. For $n$ vertices this takes deterministic time $n^{1+o(1)}$ or randomized expected time $\widetilde O(n)$. When the embedding can be chosen, we obtain an $O(n)$-time algorithm for series-parallel graphs and a deterministic $n^{5+o(1)}$-time algorithm for simple planar graphs.</description>
+    </item>
+    <item>
+      <title>A crossing lemma with constant 2/27</title>
+      <link>http://arxiv.org/abs/2612.44886v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.44886v1</guid>
+      <pubDate>Mon, 28 Dec 2026 14:07:56 +0000</pubDate>
+      <description>We prove that every graph with $n$ vertices and $e\ge3n$ edges has crossing number at least $e(e-3n)(2e-3n)/(27n^2)$. So the crossing lemma $\mathrm{cr}(G)\ge c e^3/n^2$ holds with every constant $c&lt;2/27=1/13.5$ if $e/n$ is sufficiently large, for example with $c=1/24$ for $e\ge9.2 n$. The best earlier constants were $1/27.3$ and, in a recent preprint, $1/26.42$. It is known that the constant cannot be larger than $8/(9π^2)\approx1/11.1$. The bound follows from the inequality $\mathrm{cr}(G)\ge\binom{r}{2}(e-(r+1)n+\binom{r+2}{2})$ for all integers $r$ with $1\le r&lt;n$. This inequality contains both Euler's bound $e-3n+6$ and the Harary-Hill conjecture. An analogous inequality for bipartite graphs contains the Zarankiewicz conjecture, and it shows that every bipartite graph with $N$ vertices and $e$ edges has at least $(e-2N)(2e-N)^2/(27N^2)$ crossings. So for bipartite graphs every constant below $4/27$ is possible; the best earlier constants were $1/16.5$ and, in a recent preprint, $1/15.723$. As an application, we get a short proof of Albertson's conjecture for all chromatic numbers that are at least $18$. The smaller cases were known, and a recent preprint contains a different proof for all cases. This conjecture says that every graph has at least as many crossings as the complete graph with the same chromatic number. The proof of the inequalities is short. It uses a topological lemma and other ideas from OpenAI's recent proofs of the Harary-Hill and Zarankiewicz conjectures. All theorems and corollaries are proved formally in Lean 4, building on OpenAI's formal proofs. The author directed the work, and a large language model developed most of the arguments and wrote the new parts of the formal proof; see the disclosure at the end of the paper.</description>
+    </item>
+    <item>
+      <title>The k-page crossing number of the complete graph</title>
+      <link>http://arxiv.org/abs/2612.44632v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.44632v1</guid>
+      <pubDate>Mon, 28 Dec 2026 10:49:21 +0000</pubDate>
+      <description>In a $k$-page drawing of a graph, all vertices lie on a line and every edge lies in one of $k$ half-planes bounded by this line. We determine the minimum number $ν_k(K_n)$ of crossings in such a drawing of the complete graph: for all $k$ and $n$, $ν_k(K_n)=\frac12\sum_{j=1}^{\lfloor n/k\rfloor}(j-1)(n-1-j)(n-kj)$. This value was conjectured by de Klerk, Pasechnik and Salazar, and implicitly already by Blažek and Koman in 1964. Before, it was known only for $k\le2$, $n\le3k$ and some small $n$. The proof is short and elementary: we prove a sharp lower bound for the number of crossings on a single page in which the weight of an edge depends only on the number of vertices between its ends, and we add it over the $k$ pages. For $n&gt;2k$ we also describe all optimal drawings of $K_n$. If $k$ divides $n$, the optimal drawing is essentially unique. If not, there are several essentially different ones for $n\ge7$. We determine their number, exactly for two and three pages, and up to a constant factor for every fixed $k$. The inequality for one page also gives a crossing lemma for $k$-page drawings of arbitrary graphs. Its leading constant is best possible up to a factor of at most $1+\frac1{2k}$. We show that the best constant lies between $0.08$ and $0.093$ for two pages. For one page it lies between $0.24$ and $0.25$, below the conjectured value $1/3$, and for interval graphs it is $1/4$. For complete bipartite graphs and $k\ge4$ we show that the known drawings are asymptotically optimal up to a factor of at most $\frac85$. For large $q$ we also improve the upper bounds for the number of edges of outer $q$-planar and two-layer $q$-planar graphs, and in the second case the new constant is best possible. All theorems and propositions are proved formally in Lean 4. The author directed the work, and a large language model developed most of the arguments and wrote the formal proof.</description>
+    </item>
+    <item>
+      <title>Improved Upper and Lower Bounds for the Euclidean Steiner Ratio in High Dimensions</title>
+      <link>http://arxiv.org/abs/2612.43987v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.43987v1</guid>
+      <pubDate>Sun, 27 Dec 2026 21:54:13 +0000</pubDate>
+      <description>The Euclidean Steiner ratio $ρ_d$ is the infimum, over finite point sets in $\mathbb{R}^d$, of the length of a Steiner minimal tree divided by the length of a minimum spanning tree. As $d\to\infty$ it is governed by the Chung--Gilbert constant $C=\sqrt3/(4-\sqrt2)=0.669835\ldots$. We study how fast $ρ_d$ approaches this constant and prove polynomial bounds on both sides, $C+2^{-27}(d+1)^{-3}\leρ_d\le C+4d^{-5/4}$ for all $d\ge2$. The lower bound holds without any assumption on the number of points or their distances; in particular $ρ_d&gt;C$ in every fixed dimension. The upper bound packs many regular simplices into nearly the same space. With an affine-plane packing we improve its leading constant to $\limsup_{d\to\infty}d^{5/4}(ρ_d-C)\le C/2$. The proof of the lower bound combines a force method of Bardamov with a stability argument, the rank of Gram matrices, and an energy inequality.</description>
+    </item>
+    <item>
+      <title>Sharp bounds for piercing $d$-intervals</title>
+      <link>http://arxiv.org/abs/2612.43965v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.43965v1</guid>
+      <pubDate>Sun, 27 Dec 2026 21:03:38 +0000</pubDate>
+      <description>For every fixed $r\ge 2$, we give a simple construction of a finite family of $d$-intervals on the line in which every $r$ members have a common point, yet $Ω_r(d^{r/(r-1)})$ points are needed to pierce the family. This bound is tight up to a constant factor depending only on $r$. For $r=3$, the resulting bound of $Θ(d^{3/2})$ answers a question of Matoušek from 2001. For $r=2$, the bound of $Θ(d^2)$ answers questions of Alon and Tardos from 1998.</description>
+    </item>
+    <item>
+      <title>Weak $\varepsilon$-nets in the plane: an $O(\varepsilon^{-3/2})$ upper bound and an $Ω\bigl(\varepsilon^{-1}\log^4\frac1\varepsilon\big/(\log\log\frac1\varepsilon)^3\bigr)$ lower bound</title>
+      <link>http://arxiv.org/abs/2612.43878v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.43878v1</guid>
+      <pubDate>Sun, 27 Dec 2026 18:59:31 +0000</pubDate>
+      <description>For a finite planar set $P$, a weak $\varepsilon$-net is a finite set of points anywhere in the plane that hits every convex set containing more than $\varepsilon|P|$ points of $P$. For $0&lt;\varepsilon\le1$ we show that $O(\varepsilon^{-3/2})$ points suffice. This removes the factor $\varepsilon^{-γ}$ from Rubin's bound $O(\varepsilon^{-3/2-γ})$ for every fixed $γ&gt;0$. As $\varepsilon\to0^+$, the worst-case minimum net size is $Ω\bigl(\varepsilon^{-1}\log^4(1/\varepsilon)/(\log\log(1/\varepsilon))^3\bigr)$. The best previous planar order known to us, due to Keller, is $\varepsilon^{-1}\log^2(1/\varepsilon)/(\log\log(1/\varepsilon))^{1/2}$. For each integer $k\ge1$, write $\varepsilon_k$ for the least $\varepsilon$ at which $k$ points suffice for every $P$. Our explicit bounds include $\varepsilon_k\le100\,(\ln k)^{5/3}k^{-2/3}$ for $k\ge2$, $k\,\varepsilon_k\ge\frac3{4\ln2}\log_2(1/\varepsilon_k)$ for every $k$, and $\varepsilon_k&gt;4/(k+5)$ for $k\ge22$. The threshold claims in Table 6 are proved in Lean 4.</description>
+    </item>
+    <item>
+      <title>Small weak $\varepsilon$-nets in the plane: the exact constant for three points is $1/2$, and tighter bounds for more</title>
+      <link>http://arxiv.org/abs/2612.43873v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.43873v1</guid>
+      <pubDate>Sun, 27 Dec 2026 18:55:05 +0000</pubDate>
+      <description>For each positive integer $k$, let $\varepsilon_k$ be the least real number such that for every finite set $P$ in the plane, some set of at most $k$ points of the plane meets every convex set containing more than $\varepsilon_k|P|$ points of $P$. We prove that $\varepsilon_3=1/2$, which closes the interval $[5/11,8/15]$ of Mustafa and Ray. We also prove $4/9\le\varepsilon_4\le6/13$ and $2/5\le\varepsilon_5\le5/12$, where the best previous intervals were $[2/7,1/2]$ and $[20/79,10/21]$, and we give lower bounds for $6\le k\le9$. Together with published recurrences, the new upper bounds for three, four and five points improve the upper bounds for most $k\le20$. The value $\varepsilon_3=1/2$ implies that three candidates suffice for a Condorcet-winning set in every planar Euclidean election, and that three points secure at least half of the voters against any single opposing point in the Euclidean one-round discrete Voronoi game. Table 5 gives the precise Lean 4 statements verified for Theorems 1 and 2 and the election result.</description>
+    </item>
+    <item>
+      <title>Finding largest convex and empty convex subsets in near-quadratic time</title>
+      <link>http://arxiv.org/abs/2612.43442v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.43442v1</guid>
+      <pubDate>Sun, 27 Dec 2026 10:42:26 +0000</pubDate>
+      <description>Given $n$ points in the plane, we find a largest subset in convex position in $O(n^2\log^2 n)$ time, even when some points are collinear. For points in general position we find a largest empty convex subset in $O(n^2\log n)$ time, requiring the hull's interior to contain no input point. Both algorithms are deterministic on an exact real RAM. The ordinary algorithm uses unit-cost arithmetic on integers of up to $O(n^2\log^2 n)$ bits. For polynomially bounded integer coordinates on a word RAM with $O(\log n)$-bit words, we give an $O(n^{7/3}\log^{5/3}n)$ algorithm for the ordinary problem and retain the $O(n^2\log n)$ bound for the empty problem. Both problems previously had cubic worst-case time bounds. We build convex polygons by extending chains. For the ordinary problem, a vertex and a supporting line through it specify where to start a search. We show that fewer starts suffice as the chains grow longer. On the real RAM we test many starts in one angular sweep by packing path counts into an integer. For the empty problem, we group chains that end at the same vertex and admit the same extensions, and process the extensions once per group.</description>
+    </item>
+    <item>
       <title>The Exact Minimum Distance of the Two-Dimensional Sobol' Sequence</title>
       <link>http://arxiv.org/abs/2612.40175v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.40175v1</guid>
@@ -6947,62 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1509.03447</guid>
       <pubDate>Fri, 11 Sep 2015 00:00:00 -0000</pubDate>
       <description>We establish a one-to-one correspondence between 1-planar graphs and general and hole-free 4-map graphs and show that 1-planar graphs can be recognized in polynomial time if they are crossing-augmented, fully triangulated, and maximal 1-planar, respectively, with a polynomial of degree 120, 3, and 5, respectively.</description>
-    </item>
-    <item>
-      <title>Area and Perimeter of the Convex Hull of Stochastic Points</title>
-      <link>https://arxiv.org/abs/1412.5153</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1412.5153</guid>
-      <pubDate>Wed, 09 Sep 2015 00:00:00 -0000</pubDate>
-      <description>Given a set $P$ of $n$ points in the plane, we study the computation of the probability distribution function of both the area and perimeter of the convex hull of a random subset $S$ of $P$. The random subset $S$ is formed by drawing each point $p$ of $P$ independently with a given rational probability $π_p$. For both measures of the convex hull, we show that it is \#P-hard to compute the probability that the measure is at least a given bound $w$. For $\varepsilon\in(0,1)$, we provide an algorithm that runs in $O(n^{6}/\varepsilon)$ time and returns a value that is between the probability that the area is at least $w$, and the probability that the area is at least $(1-\varepsilon)w$. For the perimeter, we show a similar algorithm running in $O(n^{6}/\varepsilon)$ time. Finally, given $\varepsilon,δ\in(0,1)$ and for any measure, we show an $O(n\log n+ (n/\varepsilon^2)\log(1/δ))$-time Monte Carlo algorithm that returns a value that, with probability of success at least $1-δ$, differs at most $\varepsilon$ from the probability that the measure is at least $w$.</description>
-    </item>
-    <item>
-      <title>On Flat Polyhedra deriving from Alexandrov's Theorem</title>
-      <link>https://arxiv.org/abs/1007.2016</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1007.2016</guid>
-      <pubDate>Wed, 09 Sep 2015 00:00:00 -0000</pubDate>
-      <description>We show that there is a straightforward algorithm to determine if the polyhedron guaranteed to exist by Alexandrov's gluing theorem is a degenerate flat polyhedron, and to reconstruct it from the gluing instructions. The algorithm runs in O(n^3) time for polygons whose gluings are specified by n labels.</description>
-    </item>
-    <item>
-      <title>Flips and Spanners</title>
-      <link>https://arxiv.org/abs/1509.02563</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1509.02563</guid>
-      <pubDate>Tue, 08 Sep 2015 00:00:00 -0000</pubDate>
-      <description>In this thesis, we study two different graph problems. The first problem revolves around geometric spanners. Here, we have a set of points in the plane and we want to connect them with straight line segments, such that there is a path between each pair of points that does not make a large detour. If we achieve this, the resulting graph is called a spanner. We focus our attention on $Θ$-graphs, which are constructed by connecting each point with its nearest neighbour in a fixed number of cones. Although this construction is very straight-forward, it has proven challenging to fully determine the properties of the resulting graphs. We show that if the construction uses 5 cones, the resulting graphs are still spanners. This was the only number of cones for which this question remained unanswered. We also present a routing strategy on the half-$Θ_6$-graph, a variant of the graph with 6 cones. We show that our routing strategy finds a path whose length is at most a constant factor from the straight-line distance between the endpoints. Moreover, we show that this routing strategy is optimal. In the second part, we turn our attention to flips in triangulations. A flip is a simple operation that transforms one triangulation into another. It turns out that with enough flips, we can transform any triangulation into any other. But how many flips is enough? We present an improved upper bound of $5.2n - 33.6$ on the maximum flip distance between any pair of triangulations with n vertices. Along the way, we prove matching lower bounds on each step in the current algorithm, including a tight bound of $(3n - 9)/5$ flips needed to make a triangulation 4-connected. In addition, we prove tight $Θ(n \log n)$ bounds on the number of flips required in several settings where the edges have unique labels.</description>
-    </item>
-    <item>
-      <title>The Utility of Untangling</title>
-      <link>https://arxiv.org/abs/1506.04092</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1506.04092</guid>
-      <pubDate>Fri, 04 Sep 2015 00:00:00 -0000</pubDate>
-      <description>In this note we show how techniques developed for untangling planar graphs by Bose et al. [Discrete &amp; Computational Geometry 42(4): 570-585 (2009)] and Goaoc et al. [Discrete &amp; Com- putational Geometry 42(4): 542-569 (2009)] imply new results about some recent graph drawing models. These include column planarity, universal point subsets, and partial simultaneous geometric embeddings (with or without mappings). Some of these results answer open problems posed in previous papers.</description>
-    </item>
-    <item>
-      <title>Deconstructing Bataknese Gorga Computationally</title>
-      <link>https://arxiv.org/abs/1510.01140</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1510.01140</guid>
-      <pubDate>Mon, 24 Aug 2015 00:00:00 -0000</pubDate>
-      <description>The carved and painted decorations in traditional Batak houses and buildings, gorga, are the source of their exoticism. There are no identical patterns of the ornaments within Batak houses and the drawings are closely related to the way ancient Batak capture the dynamicity of the growing 'tree of life', one of central things within their cosmology and mythology. The survey of ornaments of Batak houses and buildings in Northern Sumatera Indonesia has made us possible to observe the complex pattern. The fractal dimensions of the geometrical shapes in gorga are calculated and they are conjectured into 1.5-1.6, between the dimensional of a line and a plane. The way gorga is drawn is captured by using some modification to the turtle geometry of L-System model, a popular model to model the dynamics of growing plants. The result is a proposal to see Bataknese gorga as one of traditional heritage that may enrich the studies to the generative art.</description>
-    </item>
-    <item>
-      <title>A Sard theorem for graph theory</title>
-      <link>https://arxiv.org/abs/1508.05657</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1508.05657</guid>
-      <pubDate>Sun, 23 Aug 2015 00:00:00 -0000</pubDate>
-      <description>The zero locus of a function f on a graph G is defined as the graph with vertex set consisting of all complete subgraphs of G, on which f changes sign and where x,y are connected if one is contained in the other. For d-graphs, finite simple graphs for which every unit sphere is a d-sphere, the zero locus of (f-c) is a (d-1)-graph for all c different from the range of f. If this Sard lemma is inductively applied to an ordered list functions f_1,...,f_k in which the functions are extended on the level surfaces, the set of critical values (c_1,...,c_k) for which F-c=0 is not a (d-k)-graph is a finite set. This discrete Sard result allows to construct explicit graphs triangulating a given algebraic set. We also look at a second setup: for a function F from the vertex set to R^k, we give conditions for which the simultaneous discrete algebraic set { F=c } defined as the set of simplices of dimension in {k, k+1,...,n} on which all f_i change sign, is a (d-k)-graph in the barycentric refinement of G. This maximal rank condition is adapted from the continuum and the graph { F=c } is a (n-k)-graph. While now, the critical values can have positive measure, we are closer to calculus: for k=2 for example, extrema of functions f under a constraint {g=c} happen at points, where the gradients of f and g are parallel D f = L D g, the Lagrange equations on the discrete network. As for an application, we illustrate eigenfunctions of geometric graphs and especially the second eigenvector of 3-spheres, which by Courant-Fiedler has exactly two nodal regions. The separating nodal surface of the second eigenfunction f_2 belonging to the smallest nonzero eigenvalue always appears to be a 2-sphere in experiments if G is a 3-sphere.</description>
-    </item>
-    <item>
-      <title>gScan: Accelerating Graham Scan on the GPU</title>
-      <link>https://arxiv.org/abs/1508.05931</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1508.05931</guid>
-      <pubDate>Sat, 22 Aug 2015 00:00:00 -0000</pubDate>
-      <description>This paper presents a fast implementation of the Graham scan on the GPU. The proposed algorithm is composed of two stages: (1) two rounds of preprocessing performed on the GPU and (2) the finalization of finding the convex hull on the CPU. We first discard the interior points that locate inside a quadrilateral formed by four extreme points, sort the remaining points according to the angles, and then divide them into the left and the right regions. For each region, we perform a second round of filtering using the proposed preprocessing approach to discard the interior points in further. We finally obtain the expected convex hull by calculating the convex hull of the remaining points on the CPU. We directly employ the parallel sorting, reduction, and partitioning provided by the library Thrust for better efficiency and simplicity. Experimental results show that our implementation achieves 6x ~ 7x speedups over the Qhull implementation for 20M points.</description>
-    </item>
-    <item>
-      <title>CudaChain: A Practical GPU-accelerated 2D Convex Hull Algorithm</title>
-      <link>https://arxiv.org/abs/1508.05488</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1508.05488</guid>
-      <pubDate>Sat, 22 Aug 2015 00:00:00 -0000</pubDate>
-      <description>This paper presents a practical GPU-accelerated convex hull algorithm and a novel Sorting-based Preprocessing Approach (SPA) for planar point sets. The proposed algorithm consists of two stages: (1) two rounds of preprocessing performed on the GPU and (2) the finalization of calculating the expected convex hull on the CPU. We first discard the interior points that locate inside a quadrilateral formed by four extreme points, and then distribute the remaining points into several (typically four) sub regions. For each subset of points, we first sort them in parallel, then perform the second round of discarding using SPA, and finally form a simple chain for the current remaining points. A simple polygon can be easily generated by directly connecting all the chains in sub regions. We at last obtain the expected convex hull of the input points by calculating the convex hull of the simple polygon. We use the library Thrust to realize the parallel sorting, reduction, and partitioning for better efficiency and simplicity. Experimental results show that our algorithm achieves 5x ~ 6x speedups over the Qhull implementation for 20M points. Thus, this algorithm is competitive in practical applications for its simplicity and satisfied efficiency.</description>
     </item>
   </channel>
 </rss>

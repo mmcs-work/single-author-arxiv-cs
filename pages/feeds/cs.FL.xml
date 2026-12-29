@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Extremal Fixed Points for Rabin, Streett, and $Δ^0_3$ Games</title>
+      <link>http://arxiv.org/abs/2612.41637v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.41637v1</guid>
+      <pubDate>Fri, 25 Dec 2026 01:20:58 +0000</pubDate>
+      <description>The nonemptiness construction of Emerson and Jutla for pairs tree automata admits an explicit scalar modal $μ$-calculus presentation. For $k$ Rabin pairs, we give a formula on the original arena of size $2^{O(k\log(k+1))}$ and fixed-point nesting depth at most $2k+1$. We construct strategies for both players directly; Boolean duality then gives a Streett formula and recovers the deterministic $(mk)^{O(k)}$ nonemptiness bound for both acceptance conditions on automata with $m$ states. The same domain and stopping parameters support a recursion along countable Hausdorff difference ranks over $F_σ$ sets. At a limit, closed pieces on which a lower payoff agrees with the limit payoff determine the opponent's switching strategy. This yields positive well-founded infinitary formulas and determinacy for all $Δ^0_3$ payoffs on countable game trees, without invoking Borel determinacy or Martin's covering construction. We relate these formulas to the established characterization of Bradfield, Duparc, and Quickert. The computational bounds and pointclass characterizations are attributed to the earlier work; the emphasis is on the explicit parameterized formulas and their strategy proofs.</description>
+    </item>
+    <item>
       <title>The Exact State Complexity of Complementing Two-Way Deterministic Finite Automata</title>
       <link>http://arxiv.org/abs/2612.39593v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.39593v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1401.1448</guid>
       <pubDate>Wed, 08 Feb 2017 00:00:00 -0000</pubDate>
       <description>Regular cost functions have been introduced recently as an extension to the notion of regular languages with counting capabilities, which retains strong closure, equivalence, and decidability properties. The specificity of cost functions is that exact values are not considered, but only estimated. In this paper, we define an extension of Linear Temporal Logic (LTL) over finite words to describe cost functions. We give an explicit translation from this new logic to two dual form of cost automata, and we show that the natural decision problems for this logic are PSPACE-complete, as it is the case in the classical setting. We then algebraically characterize the expressive power of this logic, using a new syntactic congruence for cost functions introduced in this paper.</description>
-    </item>
-    <item>
-      <title>A new lower bound for reset threshold of synchronizing automata with sink state</title>
-      <link>https://arxiv.org/abs/1701.07954</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1701.07954</guid>
-      <pubDate>Fri, 27 Jan 2017 00:00:00 -0000</pubDate>
-      <description>We present a new series of examples of binary slowly synchronizing automata with sink state. The reset threshold of the $n$-state automaton in this series is $\frac{n^2}{4}+2n-9$. This improves on the previously known lower bound for the maximum reset threshold of binary synchronizing $n$-state automata with sink state.</description>
     </item>
   </channel>
 </rss>

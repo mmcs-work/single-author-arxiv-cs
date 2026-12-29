@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Mini Runtime: Mechanisms and Implementation of an Independent NVIDIA GPU User-Mode Runtime</title>
+      <link>http://arxiv.org/abs/2612.44301v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.44301v1</guid>
+      <pubDate>Mon, 28 Dec 2026 05:57:54 +0000</pubDate>
+      <description>NVIDIA's closed-source CUDA libraries provide high-level APIs for memory allocation, data transfers, streams and events. The public open-gpu-kernel-modules and open-gpu-doc projects describe parts of the NVIDIA Resource Manager (RM) interface and GPU command formats. They leave open how a user-mode runtime can use these interfaces to set up a channel and submit GPU work. We combine public kernel driver source, hardware documentation and experiments on NVIDIA Ampere and Blackwell GPUs to develop an end-to-end model of channel submission. The model describes dependencies between RM objects, the relationship between RM handles and CPU and GPU virtual addresses, and how the GPFIFO queue and doorbell interact. It also covers engine binding, synchronization and data transfers. We validate the model with Mini Runtime, an independent implementation that uses the public RM ioctl ABI of nvidia.ko without relying on closed-source CUDA libraries. On an RTX 3060 (Ampere), Mini Runtime initializes resources, submits channel commands, synchronizes through semaphores and transfers data using Inline DMA and the Copy Engine. On an RTX 5060 (Blackwell), it runs a simple unmodified CUDA program by loading a cubin, constructing a QMD 5.0 descriptor, launching a kernel and reading back the result. The result matches that obtained with libcuda. These experiments demonstrate that the public RM interface suffices to implement this submission path on the hardware and driver versions tested. Source code is available at https://github.com/DeepGPU/minirt.</description>
+    </item>
+    <item>
       <title>Bare-Metal Unikraft on the Raspberry Pi 5: A Comparison with Linux and KVM</title>
       <link>http://arxiv.org/abs/2612.36329v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.36329v1</guid>

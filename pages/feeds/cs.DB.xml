@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Engram: Verified Shared Memory and Cost-Accounted Reuse for AI Agents</title>
+      <link>http://arxiv.org/abs/2612.41935v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.41935v1</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:04 +0000</pubDate>
+      <description>Engram is a shared memory, finding-matching, and verification layer for tool-using AI agents. It stores bounded topic memories, verified query lessons, cause-indexed plans and findings, commit and test coverage, and provenance. For a candidate finding, Engram returns existing, new, or needs review, while current evidence, native duplicate search, and human review remain authoritative. Every reuse and prevented decision is recorded together with Engram's own retrieval, reread, and context-carry cost. We evaluate a deployment used by SQL Server engineering agents. The frozen store contains 21,150 active memory items and 467 plan templates. A golden replay answered three historical investigations correctly while blocking all seven misleading draft actions. On 73 historical duplicates and 377 distinct findings, a validated learned matcher flagged 41 duplicates with the correct item listed, merged none, and sent 138 distinct findings to review. A separate plan replay found a cause-compatible template for 212 of 365 eligible bugs (58.1%). Across 33 cost-complete live runs, Engram recorded 18,916.4 estimated credits of avoided work and cost 6,223.8 measured credits, yielding 12,692.6 net credits, or 2.2% of the counterfactual cost. Only nine runs were individually net-positive. A controlled first-time two-agent run reached 11.5% net savings. These results show that shared agent memory helps when reuse is specific, verifiable, and valuable enough to repay retrieval and review cost.</description>
+    </item>
+    <item>
       <title>CISE: Time Series Anomaly Detection as Constrained Initial State Estimation</title>
       <link>http://arxiv.org/abs/2612.40863v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.40863v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1208.3307</guid>
       <pubDate>Sun, 21 Apr 2013 00:00:00 -0000</pubDate>
       <description>A problem of impedance mismatch between applications written in OO languages and relational DB is not a problem of discrepancy between object-oriented and relational approaches themselves. Its real causes can be found in usual implementation of the OO approach. Direct comparison of the two approaches cannot be used as a base for the conclusion that they are discrepant or mismatched. Experimental proof of absence of contradiction between object-oriented paradigm and relational data model is also presented</description>
-    </item>
-    <item>
-      <title>Image Retrieval using Histogram Factorization and Contextual Similarity Learning</title>
-      <link>https://arxiv.org/abs/1304.1995</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1304.1995</guid>
-      <pubDate>Tue, 09 Apr 2013 00:00:00 -0000</pubDate>
-      <description>Image retrieval has been a top topic in the field of both computer vision and machine learning for a long time. Content based image retrieval, which tries to retrieve images from a database visually similar to a query image, has attracted much attention. Two most important issues of image retrieval are the representation and ranking of the images. Recently, bag-of-words based method has shown its power as a representation method. Moreover, nonnegative matrix factorization is also a popular way to represent the data samples. In addition, contextual similarity learning has also been studied and proven to be an effective method for the ranking problem. However, these technologies have never been used together. In this paper, we developed an effective image retrieval system by representing each image using the bag-of-words method as histograms, and then apply the nonnegative matrix factorization to factorize the histograms, and finally learn the ranking score using the contextual similarity learning method. The proposed novel system is evaluated on a large scale image database and the effectiveness is shown.</description>
     </item>
   </channel>
 </rss>
