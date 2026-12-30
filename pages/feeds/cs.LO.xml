@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>A Mechanized Theory of Modularity</title>
+      <link>http://arxiv.org/abs/2612.47100v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.47100v1</guid>
+      <pubDate>Tue, 29 Dec 2026 18:16:30 +0000</pubDate>
+      <description>Modularity is key to organizing code, providing abstraction, and enabling reuse. All proof assistants provide modularity features in some form, but often only in the front end, and foundational studies of type theories typically exclude these features from their cores. We present McTTMod, an end-to-end verified proof assistant implemented in Rocq, with three modularity features in its core: Agda-style parameterized modules with aliases, universe polymorphism with first-class cumulative levels, and records with companion modules. Using normalization by evaluation over an untyped domain model, we prove that McTTMod enjoys normalization, decidability of type checking, and consistency. We thereby show that the interactions among these modularity features do not jeopardize these properties.</description>
+    </item>
+    <item>
+      <title>Zero-Reachability in a Family of Sign-Dependent Second-Order Integer Recurrences: Arithmetic Criteria and Decidable Classes</title>
+      <link>http://arxiv.org/abs/2612.45947v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.45947v1</guid>
+      <pubDate>Tue, 29 Dec 2026 04:59:34 +0000</pubDate>
+      <description>We consider the problem of zero reachability for a class of second order integer recurrences where the coefficients depend on the sign according to two positive integers $k$ and $m$. We present a polynomial bit time procedure (using integer power test) for the case $k\le m$. We give a necessary and sufficient condition expressed in terms of integer arithmetic for the presence of a non-zero periodic direction (return word $B(BA)^p$ for some $p$ computed by an integer recurrence) and a stopping criterion using quadratic bound, determinant divisibility and modulo properties which can be applied without looking for a periodic direction. Combining these results with existing methods for finding periodic directions and invariant regions we get decidability for all prime values of m except possibly for $(k,m)=(6,3)$ and $(9,5)$. This covers all cases except those lying inside a hard zone. Inside this hard zone we performed exhaustive computations by means of exact arithmetic for 19,074 of the 20,058 pairs $(k,m)$ such that $1\le k,m\le 1000$. The general problem is still open.</description>
+    </item>
+    <item>
+      <title>Hyperresolution for Product Logic with Truth Constants</title>
+      <link>http://arxiv.org/abs/2612.45876v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.45876v1</guid>
+      <pubDate>Tue, 29 Dec 2026 03:52:05 +0000</pubDate>
+      <description>Product logic belongs to the basic fuzzy logics with continuous $t$-norms, employing the product $t$-norm on the unit interval $[0,1]$. In the paper, we generalise the well-known hyperresolution principle to first-order Product logic with explicit partial truth. We propose a hyperresolution calculus in an expansion of Product logic by a countable set of intermediate truth constants and the equality, $=$, strict order, $&lt;$, projection, $Δ$, operators. We shall investigate the deduction problem of a formula from a countable theory in this expansion. Our approach is based on translation of a formula to an equivalent satisfiable finite order clausal theory, consisting of order clauses. An order clause is a finite set of order literals of the form $\varepsilon_1\diamond \varepsilon_2$ where $\varepsilon_i$ is either the truth constant $0$, false, or the truth constant $1$, true, or a conjunction of powers of atoms or intermediate truth constants or quantified atoms, and $\diamond$ is a connective $=$, equality, or $&lt;$, strict order. $=$ and $&lt;$ are interpreted by the equality and standard strict linear order on $[0,1]$, respectively. We shall investigate the canonical standard completeness, where the semantics of Product logic is given by the standard $\bfΠ$-algebra, and truth constants are interpreted by 'themselves'. The hyperresolution calculus is refutation sound and complete for a countable order clausal theory under a certain infinitary consistency condition ${\mathcal ICC}$.</description>
+    </item>
+    <item>
       <title>Typed interpreters, proof length, and a metric on programs</title>
       <link>http://arxiv.org/abs/2612.45334v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.45334v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2509.16228</guid>
       <pubDate>Fri, 12 Sep 2025 00:00:00 -0000</pubDate>
       <description>Multiparty session types (MPST) are a robust typing framework that ensures safe and deadlock-free communication within distributed protocols. As these protocols grow in complexity, compositional modelling becomes increasingly important to scalably verify their behaviour. Therefore, we propose using a refinement-based subtyping approach to facilitate the modularity needed for compositional verification. Subtyping in classic MPST systems inherently represents a notion of refinement: A larger type may be safely substituted by a smaller, refined type. The aim of this thesis is to significantly extend this concept and discover just how flexible and expressive subtyping relations can be. We present a probabilistic extension for MPST, the probabilistic mixed choice multiparty session pi-calculus, with a novel, flexible subtyping system which allows one channel (the interface) to be substituted by several channels (the refinement). Our subtyping is remarkably expressive; any selection of well-typed channels as the refinement has a corresponding interface in a single channel type. To facilitate this generality, we base our system on a powerful variant of MPST, mixed choice multiparty session types (MCMP), which offers greater flexibility in communication choices. We establish soundness of the probabilistic mixed choice multiparty session system through several key results. In particular, we prove subject reduction, error-freedom and deadlock-freedom, ensuring that well-typed processes are well-behaved. This work demonstrates subtyping to possess great previously untapped potential for stepwise refinement and compositional verification. The presented framework enables highly expressive, compositional, and verifiable modelling of probabilistic distributed communication.</description>
-    </item>
-    <item>
-      <title>Un cadre paraconsistant pour l'{é}valuation de similarit{é} dans les bases de connaissances</title>
-      <link>https://arxiv.org/abs/2509.08433</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2509.08433</guid>
-      <pubDate>Wed, 10 Sep 2025 00:00:00 -0000</pubDate>
-      <description>This article proposes a paraconsistent framework for evaluating similarity in knowledge bases. Unlike classical approaches, this framework explicitly integrates contradictions, enabling a more robust and interpretable similarity measure. A new measure $ S^* $ is introduced, which penalizes inconsistencies while rewarding shared properties. Paraconsistent super-categories $ Ξ_K^* $ are defined to hierarchically organize knowledge entities. The model also includes a contradiction extractor $ E $ and a repair mechanism, ensuring consistency in the evaluations. Theoretical results guarantee reflexivity, symmetry, and boundedness of $ S^* $. This approach offers a promising solution for managing conflicting knowledge, with perspectives in multi-agent systems.</description>
-    </item>
-    <item>
-      <title>Homological Invariants of Higher-Order Equational Theories</title>
-      <link>https://arxiv.org/abs/2505.10149</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2505.10149</guid>
-      <pubDate>Wed, 10 Sep 2025 00:00:00 -0000</pubDate>
-      <description>Many first-order equational theories, such as the theory of groups or boolean algebras, can be presented by a smaller set of axioms than the original one. Recent studies showed that a homological approach to equational theories gives us inequalities to obtain lower bounds on the number of axioms. In this paper, we extend this result to higher-order equational theories. More precisely, we consider simply typed lambda calculus with product and unit types and study sets of equations between lambda terms. Then, we define homology groups of the given equational theory and show that a lower bound on the number of equations can be computed from the homology groups.</description>
-    </item>
-    <item>
-      <title>Partializations of Markov categories</title>
-      <link>https://arxiv.org/abs/2509.05094</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2509.05094</guid>
-      <pubDate>Fri, 05 Sep 2025 00:00:00 -0000</pubDate>
-      <description>The present work develops a construction of a CD category of partial kernels from a particular type of Markov category called a partializable Markov category. These are a generalization of earlier models of categories of partial morphisms such as p-categories, dominical categories, restriction categories, etc. to a non-deterministic/non-cartesian setting. Here all morphisms are quasi-total, with a natural poset enrichment corresponding to one morphism being a restriction of the other. Furthermore, various properties important to categorical probability are preserved, such as positivity, representability, conditionals, Kolmogorov products, and splittings of idempotents. We additionally discuss an alternative notion of Kolmogorov product suitable for partial maps, as well as partial algebras for probability monads. The primary example is that of the partialization of the category of standard Borel spaces and Markov kernels. Other examples include variants where the distributions are finitely supported, or where one considers multivalued maps instead.</description>
     </item>
   </channel>
 </rss>

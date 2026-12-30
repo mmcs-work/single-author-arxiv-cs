@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Stability at the free-space limit of FDTD schemes for the wave equation on arbitrary staircased domains</title>
+      <link>http://arxiv.org/abs/2612.47179v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.47179v1</guid>
+      <pubDate>Tue, 29 Dec 2026 18:57:01 +0000</pubDate>
+      <description>Finite-difference time-domain (FDTD) schemes are widely used to simulate room acoustics. Their time step is limited by a stability condition, which in free space follows from von Neumann analysis. For bounded domains such as rooms, stability up to the free-space limit has been proven only for a few schemes. For the face-centered cubic scheme and the commonly used interpolated schemes, the proven limit is 18% to 24% lower, although simulations at the free-space limit show no sign of instability. We prove that with one-sided boundary closures, any two-step (leapfrog) FDTD scheme with non-negative stencil coefficients that is stable in free space is also stable on a staircased domain of arbitrary shape. The result holds for rigid walls and for passive, frequency-dependent impedance walls integrated with the trapezoidal rule. The proof embeds the domain in a periodic one and uses standard eigenvalue inequalities for symmetric matrices. The free-space limit can thus be used for any geometry, without computing eigenvalues. Numerical examples illustrate stability at the free-space limit, and show that it can be lost with centered closures or with negative coefficients.</description>
+    </item>
+    <item>
       <title>ASPEN: Verified-Latency Speech Enhancement from Zero to Eight Milliseconds</title>
       <link>http://arxiv.org/abs/2612.44109v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.44109v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1802.09697</guid>
       <pubDate>Tue, 27 Feb 2018 00:00:00 -0000</pubDate>
       <description>Music genre classification is one example of content-based analysis of music signals. Traditionally, human-engineered features were used to automatize this task and 61% accuracy has been achieved in the 10-genre classification. However, it's still below the 70% accuracy that humans could achieve in the same task. Here, we propose a new method that combines knowledge of human perception study in music genre classification and the neurophysiology of the auditory system. The method works by training a simple convolutional neural network (CNN) to classify a short segment of the music signal. Then, the genre of a music is determined by splitting it into short segments and then combining CNN's predictions from all short segments. After training, this method achieves human-level (70%) accuracy and the filters learned in the CNN resemble the spectrotemporal receptive field (STRF) in the auditory system.</description>
-    </item>
-    <item>
-      <title>Do WaveNets Dream of Acoustic Waves?</title>
-      <link>https://arxiv.org/abs/1802.08370</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1802.08370</guid>
-      <pubDate>Fri, 23 Feb 2018 00:00:00 -0000</pubDate>
-      <description>Various sources have reported the WaveNet deep learning architecture being able to generate high-quality speech, but to our knowledge there haven't been studies on the interpretation or visualization of trained WaveNets. This study investigates the possibility that WaveNet understands speech by unsupervisedly learning an acoustically meaningful latent representation of the speech signals in its receptive field; we also attempt to interpret the mechanism by which the feature extraction is performed. Suggested by singular value decomposition and linear regression analysis on the activations and known acoustic features (e.g. F0), the key findings are (1) activations in the higher layers are highly correlated with spectral features; (2) WaveNet explicitly performs pitch extraction despite being trained to directly predict the next audio sample and (3) for the said feature analysis to take place, the latent signal representation is converted back and forth between baseband and wideband components.</description>
     </item>
   </channel>
 </rss>

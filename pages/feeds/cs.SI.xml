@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Tensorial block models are typically overparameterized for bipartite networks</title>
+      <link>http://arxiv.org/abs/2612.46471v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.46471v1</guid>
+      <pubDate>Tue, 29 Dec 2026 12:06:09 +0000</pubDate>
+      <description>Bipartite networks---such as authors and papers, or people and events---are increasingly reinterpreted as hypergraphs and modeled with tensorial stochastic block models (SBMs), where the probability of a hyperedge depends on the groups of its members. We construct a nonparametric Bayesian formulation of this model, with nested priors, and compare it by description length with the bipartite SBM, which also clusters the hyperedges. We show that the tensorial model is a special case of the bipartite one, competitive only when hyperedges far outnumber their possible group compositions, or repeat them rigidly. In 593 empirical networks, it yields the shorter description only for a minority, even when both choices of hyperedges are considered. Models mixing both tensors and clustered factor nodes tie with those without tensors, but tensors then describe only 9% of the edges, with compression differences typically below one percent. We conclude that tensorial models are typically overparameterized, and that the simpler bipartite SBM is arguably preferable.</description>
+    </item>
+    <item>
+      <title>A Unified Framework for Node, Edge, Directed and Spatial Network Dismantling</title>
+      <link>http://arxiv.org/abs/2612.46288v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.46288v1</guid>
+      <pubDate>Tue, 29 Dec 2026 09:32:48 +0000</pubDate>
+      <description>Which method dismantles a network best? The answer depends on what "dismantling" means. Over two decades the problem has split into variants that cut vertices or edges, break directed reachability, remove spatial regions or collapse k-cores, each with its own objective and way of scoring a removal. Comparisons, however, have converged on one common denominator: vertex removal on undirected graphs scored by the largest connected component (LCC). Their conclusions also depend on how faithfully each method is implemented. We present network-dismantling, a unified Python framework in which the objective is a module in its own right. Every experiment is composed of a selector, a removal operator and evaluators, so 57 methods from 44 papers across 14 objective families share one interface and can be scored under any compatible objective. Each implementation is checked against the numbers reported in its paper, and 324 of 336 measurements are matched within one-sided tolerances. On 37 networks from a recent review, deterministic methods agree with the reference results to a median deviation of at most 0.1%. Using the framework, we show that conclusions change with the objective. A method designed for the 2-core ranks near the bottom by LCC but at the top on its own objective. On 14 directed networks, scoring the symmetrized graph, as undirected benchmarks do, inverts the ranking of directed methods. For edge removal, the LCC and cycle-rank rankings are anti-correlated. Even small implementation differences reorder per-network rankings, and a single mismatched size threshold can double the apparent difference between two implementations of the same method. A comparison of dismantling methods is only as meaningful as the objective it measures and the implementations it runs.</description>
+    </item>
+    <item>
       <title>Influence Minimization Made Simple</title>
       <link>http://arxiv.org/abs/2612.45067v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.45067v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2012.08019</guid>
       <pubDate>Tue, 15 Dec 2020 00:00:00 -0000</pubDate>
       <description>Graph analytics can lead to better quantitative understanding and control of complex networks, but traditional methods suffer from high computational cost and excessive memory requirements associated with the high-dimensionality and heterogeneous characteristics of industrial size networks. Graph embedding techniques can be effective in converting high-dimensional sparse graphs into low-dimensional, dense and continuous vector spaces, preserving maximally the graph structure properties. Another type of emerging graph embedding employs Gaussian distribution-based graph embedding with important uncertainty estimation. The main goal of graph embedding methods is to pack every node's properties into a vector with a smaller dimension, hence, node similarity in the original complex irregular spaces can be easily quantified in the embedded vector spaces using standard metrics. The generated nonlinear and highly informative graph embeddings in the latent space can be conveniently used to address different downstream graph analytics tasks (e.g., node classification, link prediction, community detection, visualization, etc.). In this Review, we present some fundamental concepts in graph analytics and graph embedding methods, focusing in particular on random walk-based and neural network-based methods. We also discuss the emerging deep learning-based dynamic graph embedding methods. We highlight the distinct advantages of graph embedding methods in four diverse applications, and present implementation details and references to open-source software as well as available databases in the Appendix for the interested readers to start their exploration into graph analytics.</description>
-    </item>
-    <item>
-      <title>A Simple Mathematical Model of Politics (I)</title>
-      <link>https://arxiv.org/abs/2012.07661</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2012.07661</guid>
-      <pubDate>Mon, 14 Dec 2020 00:00:00 -0000</pubDate>
-      <description>Politics is everywhere. In this paper, I propose a simple model to demonstrate political behavior in human society.</description>
-    </item>
-    <item>
-      <title>Evaluation and Comparison of Diffusion Models with Motif Features</title>
-      <link>https://arxiv.org/abs/2012.06816</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2012.06816</guid>
-      <pubDate>Sat, 12 Dec 2020 00:00:00 -0000</pubDate>
-      <description>Diffusion models simulate the propagation of influence in networks. The design and evaluation of diffusion models has been subjective and empirical. When being applied to a network represented by a graph, the diffusion model generates a sequence of edges on which the influence flows, such sequence forms a temporal network. In most scenarios, the statistical properties or the characteristics of a network are inferred by analyzing the temporal networks generated by diffusion models. To analyze real temporal networks, the motif has been proposed as a reliable feature. However, it is unclear how the network topology and the diffusion model affect the motif feature of a generated temporal network. In this paper, we adopt the motif feature to evaluate the temporal graph generated by a diffusion model, thence the diffusion model itself. Two benchmarks for quantitively evaluating diffusion models with motif, stability and separability, are proposed and measured on numerous diffusion models. One motif-based metric is proposed to measure the similarity between diffusion models. The experiments suggest that the motif of a generated temporal network is dominated by the diffusion model, while the network topology is almost ignored. This result indicates that more practical and reliable diffusion models have to be designed with delicacy in order to capture the propagation patterns of real temporal networks.</description>
     </item>
   </channel>
 </rss>

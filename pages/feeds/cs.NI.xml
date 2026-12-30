@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>ENS-LLM-IDS: Ensembles of Large Language Models for Network Intrusion Detection</title>
+      <link>http://arxiv.org/abs/2612.45647v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.45647v1</guid>
+      <pubDate>Mon, 28 Dec 2026 23:05:24 +0000</pubDate>
+      <description>Network attacks continue to grow in number and complexity, which calls for accurate and adaptable intrusion detection. Large language models (LLMs) can classify network flows from a short prompt and need little or no training data. However, the performance of a single LLM varies strongly with the model, the prompting mode and the chosen examples. In this work, we study whether ensemble learning can overcome this limitation. We therefore develop ENS-LLM-IDS, a framework that combines the decisions of several LLMs without retraining them. ENS-LLM-IDS uses five open-weight LLMs, namely Qwen2.5, Gemma4, Llama3.3, Qwen3.8 and Phi4, in zero-shot, few-shot and retrieval modes. It covers more than 20 ways of combining them, including voting, bagging, boosting, stacking and hybrids with classical models. We evaluate these methods on two public datasets, 5G-NIDD and IDS2025. The experiments show that stacking helps most when the single models are weak. For example, it raises zero-shot accuracy on 5G-NIDD from 0.513 to 0.834. In retrieval mode, no LLM-only ensemble is significantly better than the best single LLM. A random forest trained on the same labelled flows is also stronger than stacked LLMs in zero-shot and few-shot modes. The LLMs add value on attack types that are absent from all labelled data. Combining them with a random forest raises mean recall on such attacks from 0.55 to 0.69 on 5G-NIDD, with a false positive rate of 0.07. We release our source code to support further research.</description>
+    </item>
+    <item>
       <title>A Theory of Collective Communications</title>
       <link>http://arxiv.org/abs/2612.45381v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.45381v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1808.00348</guid>
       <pubDate>Thu, 09 Aug 2018 00:00:00 -0000</pubDate>
       <description>The current internet architecture is inefficient in fulfilling the demands of newly emerging internet applications. To address this issue, several over-the-top (OTT) application-level solutions have been employed, making the overall architecture very complex. Information-centric-networking (ICN) architecture has emerged as a promising alternative solution. The ICN architecture decouples the content from the host at the network level and supports the temporary storage of content in an in-network cache. Fundamentally, the ICN can be considered a multisource, multicast content-delivery solution. Because of the benefits of network coding in multicasting scenarios and proven benefits in distributed storage networks, the network coding is apt for the ICN architecture. In this study, we propose a solvable linear network-coding scheme for the ICN architecture. We also propose a practical implementation of the network-coding scheme for the ICN, particularly for the content-centric network (CCN) architecture, which is termed the coded CCN (CCCN). The performance results show that the network-coding scheme improves the performance of the CCN and significantly reduces the network traffic and average download delay.</description>
-    </item>
-    <item>
-      <title>C-V2X Security Requirements and Procedures: Survey and Research Directions</title>
-      <link>https://arxiv.org/abs/1807.09338</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1807.09338</guid>
-      <pubDate>Tue, 24 Jul 2018 00:00:00 -0000</pubDate>
-      <description>The 3rd Generation Partnership Project (3GPP) defines the first specifications for cellular-based vehicle-to-everything (C-V2X) communications in Release 14. C-V2X extends LTE's device-to-device communication modes by adding two new modes of operation for vehicular systems in coverage and out of coverage of an LTE base station, or eNB. The vehicle-to-vehicle (V2V) communication mode does not rely on the cellular infrastructure and the C-V2X devices employ a distributed and sensing-based semi-persistent scheduling to schedule their packet transmissions. As a promising alternative to dedicated short range communications, the security aspects of C-V2X need to be carefully designed and evaluated to ensure the availability and integrity of the service and data. This paper discusses possible threat scenarios, reviews the 3GPP specifications and finds that, despite the safety-critical nature of C-V2X, only few mechanisms and procedures have be specified to secure the system. We discuss emerging technologies and provide research directions to improve C-V2X system security and reliability and ensure their widespread adoption in civilian and mission-critical communication contexts.</description>
     </item>
   </channel>
 </rss>

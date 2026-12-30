@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Before or After the Last Recurrent Update? Supervised Answer Interfaces on a Permutation Task</title>
+      <link>http://arxiv.org/abs/2612.46838v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.46838v1</guid>
+      <pubDate>Tue, 29 Dec 2026 15:52:00 +0000</pubDate>
+      <description>We study whether an intermediate answer can support terminal prediction when an additional recurrent transition performs poorly. We freeze recurrent multilayer perceptrons trained to execute three operations on ten-bit strings and fit separate fourth-answer decoders. When both decoders receive the same final operation demonstration and have the same architecture, decoding from the third instead of fourth state improves mean accuracy by 26-39 percentage points on two held-out sequence groups in two partitions. An initial equal-access test and a fresh crossed-seed confirmation both miss their prespecified replication criterion. A second comparison supplies the final demonstration alongside a ten-dimensional representation of the third state. The original task-supervised readout outperforms equal-dimensional principal-component and random projections by at least five points on both sequence groups in seven of eight seeds in each partition. A fresh affine probe fitted with the original prefix targets recovers the readout's downstream accuracy to within one point in all eight seeds per partition. Continuous and signed predictions perform similarly. The results establish a conditional benefit of task-supervised intermediate interfaces for separately trained terminal decoding on a single synthetic task, not a general rule for removing recurrent layers or preserving state for subsequent computation.</description>
+    </item>
+    <item>
+      <title>Learning Coordinate Systems in Finite-Field Neural Networks: Sample Complexity, Representation and Arithmetic Limitations</title>
+      <link>http://arxiv.org/abs/2612.45490v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.45490v1</guid>
+      <pubDate>Mon, 28 Dec 2026 19:48:57 +0000</pubDate>
+      <description>A classifier can recover the right projections and still misclassify inputs. We isolate the effects of projection choice, threshold fitting and modular aggregation on six synthetic tasks over prime fields. Our procedure ranks projection magnitudes by absolute correlation with the labels, fits a threshold on the same examples and embeds the classifier in a network with hidden widths $(5,5,3)$. For modular XOR and a magnitude comparison, we require the procedure to recover both directions up to sign and order and to classify every input correctly. Under uniform sampling without replacement and noiseless labels, we prove matching bounds for this procedure with its specified tie rule. The worst-case label budget at confidence $1-δ$ is of order $\min\{q^d,d\log q+q\log(1/δ)\}$ for primes $q\ge5$, $d\ge2$ and $0&lt;δ\le1/2$. For $d=2$ and $q\in\{127,251,257,509\}$, the certified lower bound on joint success at 1,024 labels exceeds 97.1% for each fixed invertible map and task. At 128 labels, mean XOR test accuracy was 99.41%, yet only 79 of 128 classifiers were exact on the full domain. At 1,024 labels, all 128 were exact. In separate XOR experiments with a common random dense update basis, aligning the initial weights improved mean full-domain accuracy under local search by 20.71 percentage points. At $q=5,d=8$, a wider classifier recovered all axes on 16 maps per task with 2,000 labels and attained the full-domain limits of its modular readout, 77.07% for the $\ell_1$ ball and 72.66% for the $\ell_2$ ball. Exhaustive screening examines $(q^d-1)/2$ candidates, so its cost grows exponentially with $d$ at fixed $q$.</description>
+    </item>
+    <item>
+      <title>A Living Bibliography of Learning Classifier Systems</title>
+      <link>http://arxiv.org/abs/2612.45482v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.45482v1</guid>
+      <pubDate>Mon, 28 Dec 2026 19:35:43 +0000</pubDate>
+      <description>The most extensive earlier bibliography of learning classifier systems (LCSs) covers publications up to 2014. Subsequent reviews have largely concentrated on particular research topics or short periods. We present a living bibliography of LCSs intended to cover the field from its origins to the present day. The 25 earlier bibliographies and reviews that we examined list 1,209 distinct LCS-related publications. Bibliographic databases were also searched, citations were followed and authors' publication lists were checked. The search strategy, eligibility criteria and record selection process are reported following adapted PRISMA guidelines. The resulting collection comprises 3,144 records, of which 1,935 do not appear in any of these earlier lists. The bibliography is publicly available on GitHub, with downloadable files, and is updated as new publications and errors are identified.</description>
+    </item>
+    <item>
       <title>RACO-DAM: Hybrid Stochastic-Metaheuristic CO2 Well Placement and Injection Optimisation, Johansen Formation</title>
       <link>http://arxiv.org/abs/2612.45243v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.45243v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2008.08073</guid>
       <pubDate>Fri, 25 Mar 2022 00:00:00 -0000</pubDate>
       <description>Subjective Experience (SE) is part of the ancient mind-body problem, which continues to be one of deepest mysteries of science. Despite major advances in many fields, there is still no plausible causal link between SE and its realization in the body. The core issue is the incompatibility of objective (3rd person) public science with subjective (1st person) private experience. Any scientific approach to SE assumes that it arose from extended evolutionary processes and that examining evolutionary history should help us understand it. While the core mystery remains, converging evidence from theoretical, experimental, and computational studies yields strong constraints on SE and some suggestions for further research. All animals confront many of the same fitness challenges. They all need some kind of internal model to relate their life goals and actionable sensed information to action. We understand the evolution of the bodily aspects of human perception and emotion, but not the SE. The first evolutionary evidence for SE appears in vertebrates and much of its neural substrate and simulation mechanism is preserved in mammals and humans. People exhibit the same phenomena, but there are remaining mysteries of everyday experience that are demonstrably incompatible with current neuroscience. In spite of this limitation, there is considerable progress on understanding the role of SE in the success of prostheses.</description>
-    </item>
-    <item>
-      <title>Quantum Neural Networks -- Computational Field Theory and Dynamics</title>
-      <link>https://arxiv.org/abs/2203.10292</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2203.10292</guid>
-      <pubDate>Sat, 19 Mar 2022 00:00:00 -0000</pubDate>
-      <description>To address Quantum Artificial Neural Networks as quantum dynamical computing systems, a formalization of quantum artificial neural networks as dynamical systems is developed, expanding the concept of unitary map to the neural computation setting and introducing a quantum computing field theory on the network. The formalism is illustrated in a simulation of a quantum recurrent neural network and the resulting field dynamics is researched upon, showing emergent neural waves with excitation and relaxation cycles at the level of the quantum neural activity field, as well as edge of chaos signatures, with the local neurons operating as far-from-equilibrium open quantum systems, exhibiting entropy fluctuations with complex dynamics including complex quasiperiodic patterns and power law signatures. The implications for quantum computer science, quantum complexity research, quantum technologies and neuroscience are also addressed.</description>
-    </item>
-    <item>
-      <title>Multi Expression Programming for solving classification problems</title>
-      <link>https://arxiv.org/abs/2203.13202</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2203.13202</guid>
-      <pubDate>Wed, 16 Mar 2022 00:00:00 -0000</pubDate>
-      <description>Multi Expression Programming (MEP) is a Genetic Programming variant which encodes multiple solutions in a single chromosome. This paper introduces and deeply describes several strategies for solving binary and multi-class classification problems within the \textit{multi solutions per chromosome} paradigm of MEP. Extensive experiments on various classification problems are performed. MEP shows similar or better performances than other methods used for comparison (namely Artificial Neural Networks and Linear Genetic Programming).</description>
-    </item>
-    <item>
-      <title>Confidence Threshold Neural Diving</title>
-      <link>https://arxiv.org/abs/2202.07506</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2202.07506</guid>
-      <pubDate>Tue, 15 Mar 2022 00:00:00 -0000</pubDate>
-      <description>Finding a better feasible solution in a shorter time is an integral part of solving Mixed Integer Programs. We present a post-hoc method based on Neural Diving to build heuristics more flexibly. We hypothesize that variables with higher confidence scores are more definite to be included in the optimal solution. For our hypothesis, we provide empirical evidence that confidence threshold technique produces partial solutions leading to final solutions with better primal objective values. Our method won 2nd place in the primal task on the NeurIPS 2021 ML4CO competition. Also, our method shows the best score among other learning-based methods in the competition.</description>
     </item>
   </channel>
 </rss>

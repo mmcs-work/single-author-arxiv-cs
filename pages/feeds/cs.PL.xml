@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>A Mechanized Theory of Modularity</title>
+      <link>http://arxiv.org/abs/2612.47100v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.47100v1</guid>
+      <pubDate>Tue, 29 Dec 2026 18:16:30 +0000</pubDate>
+      <description>Modularity is key to organizing code, providing abstraction, and enabling reuse. All proof assistants provide modularity features in some form, but often only in the front end, and foundational studies of type theories typically exclude these features from their cores. We present McTTMod, an end-to-end verified proof assistant implemented in Rocq, with three modularity features in its core: Agda-style parameterized modules with aliases, universe polymorphism with first-class cumulative levels, and records with companion modules. Using normalization by evaluation over an untyped domain model, we prove that McTTMod enjoys normalization, decidability of type checking, and consistency. We thereby show that the interactions among these modularity features do not jeopardize these properties.</description>
+    </item>
+    <item>
       <title>Design of a Sound Static Analyzer with an AI Agent</title>
       <link>http://arxiv.org/abs/2612.44039v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.44039v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1905.01469</guid>
       <pubDate>Sat, 04 May 2019 00:00:00 -0000</pubDate>
       <description>The paper is devoted to showing how to systematically design a programming language in 'reverse order', i.e. from denotations to syntax. This construction is developed in an algebraic framework consisting of three many-sorted algebras: of denotations, of an abstract syntax and of a concrete syntax. These algebras are constructed in such a way that there is a unique homomorphism from concrete syntax to denotations, which constitutes the denotational semantics of the language. Besides its algebraic framework, the model is set-theoretic, i.e. the denotational domains are just sets, rather than Scott's reflexive domains. The method is illustrated by a layer-by-layer development of a virtual language Lingua: an applicative layer, an imperative layer (with recursive procedures) and an SQL layer where Lingua is regarded as an API (Application Programming Interface) for an SQL engine. The latter is given a denotational semantics as well. The langue is equipped with a strong typing mechanism which covers basic types (numbers, Booleans, etc.), lists, arrays, record and their arbitrary combinations plus SQL-like types: rows, tables and databases. The model of types includes SQL integrity constraints.</description>
-    </item>
-    <item>
-      <title>Next-Paradigm Programming Languages: What Will They Look Like and What Changes Will They Bring?</title>
-      <link>https://arxiv.org/abs/1905.00402</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1905.00402</guid>
-      <pubDate>Wed, 01 May 2019 00:00:00 -0000</pubDate>
-      <description>The dream of programming language design is to bring about orders-of-magnitude productivity improvements in software development tasks. Designers can endlessly debate on how this dream can be realized and on how close we are to its realization. Instead, I would like to focus on a question with an answer that can be, surprisingly, clearer: what will be the common principles behind next-paradigm, high-productivity programming languages, and how will they change everyday program development? Based on my decade-plus experience of heavy-duty development in declarative languages, I speculate that certain tenets of high-productivity languages are inevitable. These include, for instance, enormous variations in performance (including automatic transformations that change the asymptotic complexity of algorithms); a radical change in a programmer's workflow, elevating testing from a near-menial task to an act of deep understanding; a change in the need for formal proofs; and more.</description>
     </item>
   </channel>
 </rss>

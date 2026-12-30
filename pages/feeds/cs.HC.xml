@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>LogicalCompose: From a Graph of Ideas to an Article</title>
+      <link>http://arxiv.org/abs/2612.46978v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.46978v1</guid>
+      <pubDate>Tue, 29 Dec 2026 17:14:05 +0000</pubDate>
+      <description>Problem: The ideas of a scientific article form a network of logical dependencies and looser relations, whereas the finished text is strictly linear. As the text is drafted and rearranged, conventional editors do nothing to ensure that its linear order respects those dependencies. Program: LogicalCompose is a LaTeX editor in which the author represents this network as a directed graph and writes the prose of each idea. Solid arrows encode binding precedence constraints, whereas dotted arrows indicate non-binding conceptual relations. The graph and the linear text remain synchronized, and any edit that would place an idea before a prerequisite is rejected. Results: Across 40,000 randomized operations on synthetic articles, the precedence invariant was never violated and no valid operation was erroneously rejected. No user study has yet been conducted, so we make no claim regarding writing effectiveness. This article was authored in LogicalCompose, which generated its LaTeX source; both the software and the full conceptual graph and dependency structure of this manuscript (its native .lcp project file) are publicly available at https://github.com/mfalda/LogicalCompose.</description>
+    </item>
+    <item>
       <title>Is AI the new calculator? Gains with the tool and learning without it</title>
       <link>http://arxiv.org/abs/2612.45142v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.45142v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2505.02443</guid>
       <pubDate>Mon, 05 May 2025 00:00:00 -0000</pubDate>
       <description>Driven by the global shift towards online learning prompted by the COVID 19 pandemic, Artificial Intelligence has emerged as a pivotal player in the field of education. Intelligent Tutoring Systems offer a new method of personalized teaching, replacing the limitations of traditional teaching methods. However, concerns arise about the ability of AI tutors to address skill development and engagement during the learning process. In this paper, I will conduct a quasi experiment with paired sample t test on 34 students pre and post use of AI tutors in language learning platforms like Santa and Duolingo to examine the relationship between students engagement, academic performance, and students satisfaction during a personalized language learning experience.</description>
-    </item>
-    <item>
-      <title>Speculative Evolution Through 3D Cellular Automata</title>
-      <link>https://arxiv.org/abs/2505.01692</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2505.01692</guid>
-      <pubDate>Sat, 03 May 2025 00:00:00 -0000</pubDate>
-      <description>This project explores speculative evolution through a 3D implementation of Conway's Game of Life, using procedural simulation to generate unfamiliar extraterrestrial organic forms. By applying a volumetric optimized workflow, the raw cellular structures are smoothed into unified, bone-like geometries that resemble hypothetical non-terrestrial morphologies. The resulting forms, strange yet organic, are 3D printed as fossil-like artifacts, presenting a tangible representation of generative structures. This process situates the work at the intersection of artificial life, evolutionary modeling, and digital fabrication, illustrating how simple rules can simulate complex biological emergence and challenge conventional notions of organic form.</description>
     </item>
   </channel>
 </rss>

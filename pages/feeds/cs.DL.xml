@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>PatentSim: Improving Global Prior-Art Retrieval with Citation-Informed Embeddings</title>
+      <link>http://arxiv.org/abs/2612.46361v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.46361v1</guid>
+      <pubDate>Tue, 29 Dec 2026 10:38:28 +0000</pubDate>
+      <description>PatentSim, a general-purpose 8-billion-parameter embedding model adapted with examiner X and Y citations, outperforms dedicated patent encoders on held-out prior-art retrieval and the public PaECTER index across the global archive of 74.2 million English patent families. Adaptation uses LoRA on English titles and abstracts. On a held-out benchmark of 500,000 families, compact 1,024-dimensional PatentSim vectors find a cited family within the top 22 results for 90% of queries; the strongest patent encoder needs 47. In the global archive, PatentSim places a cited family in the top 20 for 41.5% of queries, against 32.2% for the public PaECTER index and 19.9% for untuned BM25. On the independent DAPFAM benchmark, it ranks cited families higher than all external baselines, although PatEmbed-large recovers more of them within the top 500. Benchmark, code, and adapter weights are openly released.</description>
+    </item>
+    <item>
+      <title>A Living Bibliography of Learning Classifier Systems</title>
+      <link>http://arxiv.org/abs/2612.45482v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.45482v1</guid>
+      <pubDate>Mon, 28 Dec 2026 19:35:43 +0000</pubDate>
+      <description>The most extensive earlier bibliography of learning classifier systems (LCSs) covers publications up to 2014. Subsequent reviews have largely concentrated on particular research topics or short periods. We present a living bibliography of LCSs intended to cover the field from its origins to the present day. The 25 earlier bibliographies and reviews that we examined list 1,209 distinct LCS-related publications. Bibliographic databases were also searched, citations were followed and authors' publication lists were checked. The search strategy, eligibility criteria and record selection process are reported following adapted PRISMA guidelines. The resulting collection comprises 3,144 records, of which 1,935 do not appear in any of these earlier lists. The bibliography is publicly available on GitHub, with downloadable files, and is updated as new publications and errors are identified.</description>
+    </item>
+    <item>
       <title>Field normalization in research evaluation: Reflections on linear and nonlinear methods</title>
       <link>http://arxiv.org/abs/2612.42480v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.42480v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1301.7192</guid>
       <pubDate>Wed, 30 Jan 2013 00:00:00 -0000</pubDate>
       <description>Fractional scoring has been proposed to avoid inconsistencies in the attribution of publications to percentile rank classes. Uncertainties and ambiguities in the evaluation of percentile ranks can be demonstrated most easily with small datasets. But for larger datasets an often large number of papers with the same citation count leads to the same uncertainties and ambiguities which can be avoided by fractional scoring. This is demonstrated for four different empirical datasets with several thousand publications each which are assigned to 6 percentile rank classes. Only by utilizing fractional scoring the total score of all papers exactly reproduces the theoretical value in each case.</description>
-    </item>
-    <item>
-      <title>PDF articles metadata harvester</title>
-      <link>https://arxiv.org/abs/1301.6591</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1301.6591</guid>
-      <pubDate>Mon, 28 Jan 2013 00:00:00 -0000</pubDate>
-      <description>Scientific journals are very important in recording the finding from researchers around the world. The recent media to disseminate scientific journals is PDF. On scheme to find the scientific journals over the internet is via metadata. Metadata stores information about article summary. Embedding metadata into PDF of scientific article will grant the consistency of metadata readness. Harvesting the metadata from scientific journal is very interesting field at the moment. This paper will discuss about scientific journal metadata harvesters involving XMP.</description>
-    </item>
-    <item>
-      <title>Association between quality of clinical practice guidelines and citations given to their references</title>
-      <link>https://arxiv.org/abs/1301.5782</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1301.5782</guid>
-      <pubDate>Thu, 24 Jan 2013 00:00:00 -0000</pubDate>
-      <description>It has been suggested that bibliometric analysis of different document types may reveal new aspects of research performance. In medical research a number of study types play different roles in the research process and it has been shown, that the evidence-level of study types is associated with varying citation rates. This study focuses on clinical practice guidelines, which are supposed to gather the highest evidence on a given topic to give the best possible recommendation for practitioners. The quality of clinical practice guidelines, measured using the AGREE score, is compared to the citations given to the references used in these guidelines, as it is hypothesised, that better guidelines are based on higher cited references. AGREE scores are gathered from reviews of clinical practice guidelines on a number of diseases and treatments. Their references are collected from Web of Science and citation counts are normalised using the item-oriented z-score and the PPtop-10% indicators. A positive correlation between both citation indicators and the AGREE score of clinical practice guidelines is found. Some potential confounding factors are identified. While confounding cannot be excluded, results indicate low likelihood for the identified confounders. The results provide a new perspective to and application of citation analysis.</description>
     </item>
   </channel>
 </rss>

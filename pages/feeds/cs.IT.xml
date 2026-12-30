@@ -5,6 +5,62 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Optimal Sampling for Matrix Completion</title>
+      <link>http://arxiv.org/abs/2612.47139v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.47139v1</guid>
+      <pubDate>Tue, 29 Dec 2026 18:38:27 +0000</pubDate>
+      <description>How many observations are needed for exact matrix completion when the sampling law can be designed in advance? We compare independent draws, independent entry inclusion, and jointly chosen random sampling patterns. All positions are chosen before any entry values are seen. For a real $n\times m$ matrix of known rank $r$, put $L=\max\{n,m\}$ and $D=n+m$. With exact leverage scores and error at most $1/10$, a product law and ordinary nuclear-norm minimization attain the optimal $Θ(rL\log D)$ i.i.d. draws, counting repetitions. The converse covers every score-based i.i.d. law and randomized decoder. For $r\ge2$, we improve earlier $O(rL\log^2 D)$ guarantees for independent inclusion to the optimal $Θ(\min\{nm,rL\log D\})$ expected entries. For $r\ge2$, arbitrary randomized masks cost $Θ(\min\{nm,rL\log r\})$. We prove the lower bound even for an expected budget. We also determine how expected and fixed budgets separate as success becomes rare and identify the exact Bernoulli exponent for Borel decoders.</description>
+    </item>
+    <item>
+      <title>On the Quenched Free Entropy of Gaussian Random Matrices</title>
+      <link>http://arxiv.org/abs/2612.46872v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.46872v1</guid>
+      <pubDate>Tue, 29 Dec 2026 16:13:37 +0000</pubDate>
+      <description>We derive differential inequalities for the quenched free entropy of any real symmetric random matrix $X$ that follows the Gaussian series model or, equivalently, has centered jointly Gaussian entries. These differential inequalities yield an upper bound for the quenched free entropy, which also imply upper bounds for the means of the largest eigenvalue and spectral norm of $X$. The main component in our results are certain deterministic functions that depend on the (unfolded) covariance matrix of $X$. These functions implicitly quantify the commutativity of the matrix coefficients in the Gaussian series representation of $X$ and have a closed-form uniform upper bound in terms of the specified matrix coefficients. In particular, our results imply the classic non-commutative Khintchine inequality for the spectral norm of $X$.</description>
+    </item>
+    <item>
+      <title>Error Exponents for Classical-Quantum Channels via the Cost-Constrained Petz-Augustin Capacity</title>
+      <link>http://arxiv.org/abs/2612.46661v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.46661v1</guid>
+      <pubDate>Tue, 29 Dec 2026 14:17:16 +0000</pubDate>
+      <description>We derive both random-coding and sphere-packing bounds for memoryless classical-quantum channels under average and maximal input cost constraints. The optimality conditions for the cost-constrained Petz-Augustin capacity identify the exponential tilt used in random coding and bound the divergence of each codeword from an auxiliary state in the converse. For a range of rates below capacity, the two bounds coincide, establishing the exact reliability function under both cost constraints and show that relaxing a maximal to an average cost constraint yields no improvement in the error exponent.</description>
+    </item>
+    <item>
+      <title>A cubic analogue of Niho exponents: decimations of $m$-sequences with four-valued cross-correlation for every prime</title>
+      <link>http://arxiv.org/abs/2612.46413v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.46413v1</guid>
+      <pubDate>Tue, 29 Dec 2026 11:19:52 +0000</pubDate>
+      <description>Let $q=p^e$ with $p$ prime and $e\ge1$, and let $r\ge 3$ be odd. Set $Q=q^r$ and $N=Q^3-1$. For $1\le i&lt;3r$ with $\gcd(i,3r)=1$ and $j\in\{1,2\}$, let $d$ be the unique residue modulo $N$ satisfying $d(q^i+1)\equiv q^iQ^j+1\pmod N$ and $d\equiv1\pmod{q-1}$. We determine the cross-correlation distribution of a $p$-ary $m$-sequence of period $N$ and its $d$-decimation. The cross-correlation takes exactly four values if $rj\not\equiv i\pmod 3$ and $q\not\equiv2\pmod 3$, and five otherwise. For fixed $(q,r)$ with $q\not\equiv2\pmod 3$, the four-valued decimations in this construction form $\varphi(3r)/2$ equivalence classes. None of these classes contains a decimation from the infinite four-valued families listed by Helleseth and Li. For every prime $p$ and every odd $m\ge3$, we obtain at least $m-1$ such classes over $\mathbb{F}_{p^{6m}}$. This gives new infinite families in every prime characteristic and answers Open Problem 5 in their survey. For $r=3$ the decimations are of Kasami type. For $q=3$ the four-valued distribution coincides with that of a known ternary family. Our cubic analogue of Niho's reduction expresses the Weil sum in terms of the number of absolute points of a sesquilinear form on $\mathbb{F}_Q^3$. For non-degenerate forms, we give a short proof of Kestenband's theorem on the sizes of $σ$-conics.</description>
+    </item>
+    <item>
+      <title>Dual-Purpose Pilots for Blind Space-Time Nulling of Wideband Jammers in MIMO-OFDM</title>
+      <link>http://arxiv.org/abs/2612.46124v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.46124v1</guid>
+      <pubDate>Tue, 29 Dec 2026 07:37:35 +0000</pubDate>
+      <description>Mitigation via subspace hiding (MASH) protects a multi-antenna base station from jammers by embedding user signals in a secret temporal subspace. Designed for flat fading, MASH applied per OFDM subcarrier is vulnerable to wideband jammers that need not use OFDM or obey the cyclic prefix (CP), potentially exhausting spatial degrees of freedom. It also incurs an overhead of at least one OFDM symbol per jammer antenna plus one per user. Here, the secret embedding is retained, but the jammer is nulled before CP removal via a short space-time convolutional filter. Dubbed convolutional MASH (C- MASH), the scheme requires only a few OFDM symbols of pilot overhead in total, as pilots both reveal the jammer and enable user channel estimation. Without channel knowledge, the pilots are canceled and the filter is blindly identified. It is proved that if the jammer is active at one sample position per OFDM symbol, one overhead symbol per jammer antenna is necessary and sufficient; at more positions, fewer can suffice. The CP must cover the user channels and filter, not the jammer channel. Simulations under strong CP-violating jamming show C-MASH outperforming even genie-aided per-subcarrier detection and approaching jammer-free performance with far more antennas than the jammer.</description>
+    </item>
+    <item>
+      <title>The minimum density of binary covering codes</title>
+      <link>http://arxiv.org/abs/2612.45940v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.45940v1</guid>
+      <pubDate>Tue, 29 Dec 2026 04:53:17 +0000</pubDate>
+      <description>Let $K(n,R)$ denote the minimum size of a binary code of length $n$ and covering radius at most $R$. We give a transfer argument showing that, for every fixed integer $R\ge1$, $$μ(R)=\lim_{n\to\infty}\frac{K(n,R)V(n,R)}{2^n}=1,$$ where $V(n,R)$ is the volume of a Hamming ball of radius $R$ in $\{0,1\}^n$.</description>
+    </item>
+    <item>
+      <title>List decoding binary LDPC codes up to capacity in subexponential time</title>
+      <link>http://arxiv.org/abs/2612.45669v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.45669v1</guid>
+      <pubDate>Mon, 28 Dec 2026 23:32:10 +0000</pubDate>
+      <description>We show that Gallager's LDPC codes can be list decoded up to capacity in $2^{O(n/\sqrt{\log n})}$ time. In fact, any binary code whose parity checks have at most $(\log n)^{O(1)}$ ones can be list decoded in $(L+1)\cdot 2^{O(n(\log\log n)^2/\sqrt{\log n})}$ time, where $L$ is the list size. To the best of our knowledge, this is the first algorithm to list decode any binary code up to capacity in $2^{o(n)}$ time. Our algorithm reduces list decoding to finding the number of common zeros of $O(n)$ sparse polynomials of degree two in $O(n)$ variables over $\mathbb{F}_2$, which can be found in subexponential time with the counting techniques developed in OpenAI's recent proof that the Exponential Time Hypothesis is false. For codes with sparse parity checks or sparse generators and rate less than $1-h_2(p)$, where $p&lt;1/2$ is a constant, we can also determine in $2^{o(n)}$ time whether a word is within distance $pn$ of the code. Thus, we show subexponential time algorithms for syndrome decoding of LDPC codes and for learning sparse parities with constant noise.</description>
+    </item>
+    <item>
+      <title>A Modulo-$Δ$ Entropy Power Inequality with Shannon's EPI as Its Large-Period Limit</title>
+      <link>http://arxiv.org/abs/2612.45513v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.45513v1</guid>
+      <pubDate>Mon, 28 Dec 2026 20:13:33 +0000</pubDate>
+      <description>Let $X$ and $Y$ be independent random variables with densities on an interval of length $Δ$ and finite differential entropies $h_1,h_2$. We bound the entropy of their sum modulo $Δ$ using only $Δ,h_1,h_2$. We stop the heat flow on the circle at a finite time and bound the spatial moments of the rearranged inputs in terms of the unknown output entropy. Solving for that entropy gives a lower bound independent of the real-line entropy power inequality (EPI). Both the bound and the infimum of the attainable output entropies converge from below to Shannon's expression as $m=\logΔ-\max(h_1,h_2)$ tends to infinity, uniformly in the entropy difference. Letting the period grow and then removing a support restriction gives a proof of Shannon's scalar EPI without moment assumptions. We next use this corollary to bound the entropy lost in a wrap. Solving one scalar equation gives a bound at least as strong as the heat bound and within $((1+\log m)/m)^2$ nats of Shannon's expression for $m\ge 1$. For equal entropies a separate argument bounds the gap to the infimum by $\log(1+4e^{-m})$ nats. The main results are formalized in Lean.</description>
+    </item>
+    <item>
       <title>Rate-Invariant Precoding: Chebyshev-Flat Per-Antenna Power for Energy-Efficient Massive MIMO at Zero Rate Cost</title>
       <link>http://arxiv.org/abs/2612.45147v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.45147v1</guid>
@@ -87,6 +143,13 @@
       <guid isPermaLink="true">http://arxiv.org/abs/2612.43157v1</guid>
       <pubDate>Sun, 27 Dec 2026 03:20:27 +0000</pubDate>
       <description>We present a new data compression paradigm, where an autonomous coding agent synthesizes a self-contained decompressor program directly from the input file. Across 50 files including the complete Canterbury and Silesia corpora, real-world science, systems, and media, and new late-2026 files, our method beats a strong oracle that selects the best of 18 general-purpose and domain-specific state-of-the-art compressors per file (including paq8px, cmix, lzma, zstd, nncp, cjxl, and JARVIS3) under fixed resource limits on 42 / 49 real files (42 / 45 on files &gt;= 25 KB), reducing aggregate compressed size by 23.7% (corpus: 253.9 MB, oracle: 39.0 MB, ours: 29.7 MB), mean per-file compression rate by 22.0% (1.99 bpb to 1.55 bpb), and decoding 5.1x faster overall than the oracle. On the complete 212 MB official Silesia Corpus, our system wins 11 / 12 files and compresses the corpus under 1 bit per byte (0.826 bpb) to 21.89 MB, compared to 27.94 MB (1.055 bpb) for the oracle (-21.6%, 4.7x faster overall decode) and 27.33 MB (1.032 bpb) for the best published unbounded open-source per-file results (19.9% smaller). Gains hold on 14 unseen late-2026 files (12 / 14 wins, -35.0% aggregate, 5.0x faster overall decode). These results show that autonomous coding agents open a new path toward Kolmogorov-inspired compression on real-world data.</description>
+    </item>
+    <item>
+      <title>Generalized Entropic Rogers--Shephard Inequalities</title>
+      <link>http://arxiv.org/abs/2612.43022v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.43022v1</guid>
+      <pubDate>Sat, 26 Dec 2026 20:21:56 +0000</pubDate>
+      <description>We establish sharp Rényi entropy bounds for linear images of independent copies of a log-concave random vector when the coefficient matrix has a one-dimensional kernel generated by a nonnegative vector. This gives an entropic counterpart of the weighted higher-order Rogers--Shephard inequality for every order $p\in[1,\infty]$, including the higher-order, unbalanced, and classical cases. Using the log-Brunn--Minkowski inequality, we also obtain an entropic lifting of the $B$-property, at integer orders $p\geq2$ and at $p=\infty$, under symmetry when $p\ne2$. Moreover, we give a geometric proof of the higher-dimensional form of the Shannon entropy conjecture of Madiman and Kontoyiannis. Our framework uses Ball's bodies to reduce the problem to uniform distributions on convex bodies. In the discrete setting, we use majorization to prove the sharp analogue for integer-valued log-concave random variables.</description>
     </item>
     <item>
       <title>The I-Ching table as an extremal Latin square: dimension, minimum weight and hulls of binary codes</title>
@@ -6940,69 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2603.27432</guid>
       <pubDate>Sat, 28 Mar 2026 00:00:00 -0000</pubDate>
       <description>LayerNorm and RMSNorm impose fundamentally different geometric constraints on their outputs - and this difference has a precise, quantifiable consequence for model complexity. We prove that LayerNorm's mean-centering step, by confining data to a linear hyperplane (through the origin), reduces the Local Learning Coefficient (LLC) of the subsequent weight matrix by exactly $m/2$ (where $m$ is its output dimension); RMSNorm's projection onto a sphere preserves the LLC entirely. This reduction is structurally guaranteed before any training begins, determined by data manifold geometry alone. The underlying condition is a geometric threshold: for the codimension-one manifolds we study, the LLC drop is binary -- any non-zero curvature, regardless of sign or magnitude, is sufficient to preserve the LLC, while only affinely flat manifolds cause the drop. At finite sample sizes this threshold acquires a smooth crossover whose width depends on how much of the data distribution actually experiences the curvature, not merely on whether curvature exists somewhere. We verify both predictions experimentally with controlled single-layer scaling experiments using the wrLLC framework. We further show that Softmax simplex data introduces a "smuggled bias" that activates the same $m/2$ LLC drop when paired with an explicit downstream bias, proved via the affine symmetry extension of the main theorem and confirmed empirically.</description>
-    </item>
-    <item>
-      <title>Algorithms of self-synchronizing single-deletion-correcting codes</title>
-      <link>https://arxiv.org/abs/2603.27271</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2603.27271</guid>
-      <pubDate>Sat, 28 Mar 2026 00:00:00 -0000</pubDate>
-      <description>This study explores the self-synchronization problem in DNA coding, specifically addressing single-deletion errors without using delimiters between codewords. We aim to identify the beginning of each codeword without using delimiters, enhancing the transmission efficiency. The motivation arises from the inefficiency of adding meaningless symbols as delimiters, decreasing the information rate. In addition, the historical context in biology, specifically Francis Crick's proposal of ``codes without commas'' for DNA sequences, inspires this investigation. We introduce a novel approach for correcting single-deletion errors in continuous transmissions without delimiters, distinguishing the beginning and end of each codeword. This approach is based on the properties of {\it complementary information set codes}, which is used to present an algorithm for {\it single-deletion correcting codes} with self-synchronizing capability. Accordingly, we present encoding and decoding algorithms for self-synchronizing single-deletion correcting DNA codes with concrete examples.</description>
-    </item>
-    <item>
-      <title>Forecastability as an Information-Theoretic Limit on Prediction</title>
-      <link>https://arxiv.org/abs/2603.27074</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2603.27074</guid>
-      <pubDate>Sat, 28 Mar 2026 00:00:00 -0000</pubDate>
-      <description>Forecasting is usually framed as a problem of model choice. This paper starts earlier, asking how much predictive information is available at each horizon. Under logarithmic loss, the answer is exact: the mutual information between the future observation and the declared information set equals the maximum achievable reduction in expected loss. This paper develops the consequences of that identity. Forecastability, defined as this mutual information evaluated across horizons, forms a profile whose shape reflects the dependence structure of the process and need not be monotone. Three structural properties are derived: compression of the information set can only reduce forecastability; the gap between the profile under a finite lag window and the full history gives an exact truncation error budget; and for processes with periodic dependence, the profile inherits the periodicity. Predictive loss decomposes into an irreducible component fixed by the information structure and an approximation component attributable to the method; their ratio defines the exploitation ratio, a normalised diagnostic for method adequacy. The exact equality is specific to log loss, but when forecastability is near zero, classical inequalities imply that no method under any loss can materially improve on the unconditional baseline. The framework provides a theoretical foundation for assessing, prior to any modelling, whether the declared information set contains sufficient predictive information at the horizon of interest.</description>
-    </item>
-    <item>
-      <title>USAM: A Unified Safety-Age metric for Timeliness in Heterogeneous IoT Systems</title>
-      <link>https://arxiv.org/abs/2603.26628</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2603.26628</guid>
-      <pubDate>Fri, 27 Mar 2026 00:00:00 -0000</pubDate>
-      <description>Massive Internet-of-Things (IoT) deployments must simultaneously support monitoring, control, and safety-critical communication over shared wireless infrastructure. Classical timeliness metrics, such as Age of Information and its variants, quantify the freshness of received updates but do not account for deterministic safety timing requirements that arise in cyber-physical systems. Consequently, freshness-oriented metrics may indicate satisfactory performance even when worst-case timing guarantees required by functional safety standards are violated. This paper introduces the Unified Safety--Age Metric (USAM), a safety-aware timeliness metric that integrates information freshness, deadline reliability, and deterministic response-time feasibility into a single architecture-aware performance measure. We consider heterogeneous IoT traffic served by a gateway with intermittent receiver readiness and analyze system behavior in the ultra-sparse regime typical of massive machine-type communications. The analysis shows that, as device activity decreases, queueing delays become negligible and system timeliness becomes dominated by infrastructure readiness and deterministic response-time constraints. In this regime, feasibility is determined primarily by the receiver duty cycle rather than by average traffic load. Numerical results illustrate the safety-blindness of classical freshness metrics and demonstrate that USAM explicitly captures the feasibility boundary imposed by heterogeneous traffic requirements. The proposed framework provides a foundation for analyzing safety-aware communication architectures in large-scale IoT systems.</description>
-    </item>
-    <item>
-      <title>Curved representational Bregman divergences and their applications</title>
-      <link>https://arxiv.org/abs/2504.05654</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2504.05654</guid>
-      <pubDate>Fri, 27 Mar 2026 00:00:00 -0000</pubDate>
-      <description>By analogy to the terminology of curved exponential families in statistics, we define curved Bregman divergences as Bregman divergences restricted to non-affine parameter subspaces and sub-dimensional Bregman divergences when the restrictions are affine. A common example of curved Bregman divergence is the cosine dissimilarity between normalized vectors: a curved squared Euclidean divergence. We prove that the barycenter of a finite weighted set of parameters under a curved Bregman divergence amounts to the right Bregman projection onto the non-affine subspace of the barycenter with respect to the full Bregman divergence, and interpret a generalization of the weighted Bregman centroid of $n$ parameters as a $n$-fold sub-dimensional Bregman divergence. We demonstrate the significance of curved Bregman divergences with several examples: (1) symmetrized Bregman divergences, (2) pointwise symmetrized Bregman divergences, and (3) the Kullback-Leibler divergence between circular complex normal distributions. We explain how to reparameterize sub-dimensional Bregman divergences on simplicial sub-dimensional domains. We then consider monotonic embeddings to define representational curved Bregman divergences and show that the $α$-divergences are representational curved Bregman divergences with respect to $α$-embeddings of the probability simplex into the positive measure cone. As an application, we report an efficient method to calculate the intersection of a finite set of $α$-divergence spheres. As an application, we report an efficient method to calculate the intersection of a finite set of $α$-divergence spheres.</description>
-    </item>
-    <item>
-      <title>An $Ω( (\log n / \log \log n)^2 )$ Cell-Probe Lower Bound for Dynamic Boolean Data Structures</title>
-      <link>https://arxiv.org/abs/2603.25914</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2603.25914</guid>
-      <pubDate>Thu, 26 Mar 2026 00:00:00 -0000</pubDate>
-      <description>We resolve the long-standing open problem of Boolean dynamic data structure hardness, proving an unconditional lower bound of $Ω((\log n / \log\log n)^2)$ for the Multiphase Problem of Patrascu [STOC 2010] (instantiated with Inner Product over $\mathbb{F}_2$). This matches the celebrated barrier for weighted problems established by Larsen [STOC 2012] and closes the gap left by the $Ω(\log^{1.5} n)$ Boolean bound of Larsen, Weinstein, and Yu [STOC 2018]. The previous barrier was methodological: all prior works relied on ``one-way'' communication games, where the inability to verify query simulations necessitated complex machinery (such as the Peak-to-Average Lemma) that hit a hard ceiling at $\log^{1.5} n$. Our key contribution is conceptual: We introduce a 2.5-round Multiphase Communication Game that augments the standard one-way model with a verification round, where Bob confirms the consistency of Alice's simulation against the actual memory. This simple, qualitative change allows us to bypass technical barriers and obtain the optimal bound directly. As a consequence, our analysis naturally extends to other hard Boolean functions, offering a general recipe for translating discrepancy lower bounds into $Ω((\log n / \log\log n)^2)$ dynamic Boolean data structure lower bounds. We also argue that this result likely represents the structural ceiling of the Chronogram framework initiated by Fredman and Saks [STOC 1989]: any $ω(\log^2 n)$ lower bound would require either fundamentally new techniques or major circuit complexity breakthroughs.</description>
-    </item>
-    <item>
-      <title>A Linear-Size Block-Partition Fibonacci Encoding for Gödel Numbering</title>
-      <link>https://arxiv.org/abs/2603.25307</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2603.25307</guid>
-      <pubDate>Thu, 26 Mar 2026 00:00:00 -0000</pubDate>
-      <description>We construct an encoding of finite strings over a fixed finite alphabet as natural numbers, based on a block partition of the Fibonacci sequence. Each position in the string selects one Fibonacci number from a dedicated block, with unused indices between blocks guaranteeing non-adjacency. The encoded number is the sum of the selected Fibonacci numbers, and Zeckendorf's theorem guarantees that this sum uniquely determines the selection. The encoding is injective, the string length is recoverable from the code, and the worst-case digit count of the encoded number grows as $Θ(m)$ for strings of length $m$, matching the information-theoretic lower bound up to a constant factor. We also prove that the natural right-nested use of Rosko's (2025) binary carryless pairing for sequence encoding has worst-case $Θ(2^m)$ digit growth, an exponential blowup that the block-partition construction avoids entirely.</description>
-    </item>
-    <item>
-      <title>Intrinsic Sequentiality in P: Causal Limits of Parallel Computation</title>
-      <link>https://arxiv.org/abs/2603.08471</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2603.08471</guid>
-      <pubDate>Thu, 26 Mar 2026 00:00:00 -0000</pubDate>
-      <description>We study a polynomial-time decision problem in which each input encodes a depth-$N$ causal execution in which a single non-duplicable token must traverse an ordered sequence of steps, revealing at most $O(1)$ bits of routing information at each step. The uncertainty in the problem lies in identifying the delivery path through the relay network rather than in the final accept/reject outcome, which is defined solely by completion of the prescribed execution. A deterministic Turing machine executes the process in $Θ(N)$ time. Using information-theoretic tools - specifically cut-set bounds for relay channels and Fano's inequality - we prove that any execution respecting the causal constraints requires $Ω(N)$ units of causal time, thereby ruling out asymptotic parallel speedup. We further show that no classical $\mathbf{NC}$ circuit family can implement the process when circuit depth is interpreted as realizable parallel time. This identifies a class of polynomial-time problems with intrinsic causal structure and highlights a gap between logical parallelism and causal executability.</description>
-    </item>
-    <item>
-      <title>A Thermodynamic Structure of Asymptotic Inference</title>
-      <link>https://arxiv.org/abs/2602.22605</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2602.22605</guid>
-      <pubDate>Wed, 25 Mar 2026 00:00:00 -0000</pubDate>
-      <description>A thermodynamic framework for asymptotic inference is developed in which sample size and parameter variance define a state space. Within this description, Shannon information plays the role of entropy, and an integrating factor organizes its variation into a first-law-type balance equation. The framework supports a cyclic inequality analogous to a reversed second law, derived for the estimation of the mean. A non-trivial third-law-type result emerges as a lower bound on entropy set by representation noise. Optimal inference paths, global bounds on information gain, and a natural Carnot-like information efficiency follow from this structure, with efficiency fundamentally limited by a noise floor. Finally, de Bruijn's identity and the I-MMSE relation in the Gaussian-limit case appear as coordinate projections of the same underlying thermodynamic structure. This framework suggests that ensemble physics and inferential physics constitute shadow processes evolving in opposite directions within a unified thermodynamic description.</description>
-    </item>
-    <item>
-      <title>Nonlinear Heisenberg-Robertson-Schrodinger Uncertainty Principle</title>
-      <link>https://arxiv.org/abs/2403.17946</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2403.17946</guid>
-      <pubDate>Wed, 25 Mar 2026 00:00:00 -0000</pubDate>
-      <description>We derive an uncertainty principle for Lipschitz maps acting on subsets of Banach spaces. We show that this nonlinear uncertainty principle reduces to the Heisenberg-Robertson-Schrodinger uncertainty principle for linear operators acting on Hilbert spaces.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,48 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Evaluation Targets, Source Composition, and Candidate Limits in FEVER Retrieval</title>
+      <link>http://arxiv.org/abs/2612.46836v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.46836v1</guid>
+      <pubDate>Tue, 29 Dec 2026 15:49:21 +0000</pubDate>
+      <description>When a retrieval system misses evidence, how often can a better ranking help? We evaluate BM25 and MiniLM on FEVER, counting a claim as a success if the top five text windows cover every sentence in at least one annotated evidence set. Across 109,810 training claims with evidence, MiniLM succeeds on 2,478 more claims than BM25. Its advantage comes entirely from the largest group of claims linked by shared pages or repeated text. MiniLM leads by 2,784 claims in that group, while BM25 leads by 306 elsewhere. Combining the two top-50 lists by reciprocal rank fusion yields 9,418 new successes but loses 3,478 relative to BM25. We derive the range of weights for which every window retrieved by both systems outranks every window retrieved by only one. Within this range, 1,972 of the losses are unavoidable. On 13,332 development claims with evidence, reranking the first 50 fused candidates with a cross-encoder raises the number of successes from 5,705 to 7,924. Of the 5,408 remaining failures, at most 718 can be corrected by reranking the same 50 candidates. Restoring discarded candidates could resolve another 547. For the remaining 4,143, even the best five windows from the combined lists cannot supply a complete evidence set.</description>
+    </item>
+    <item>
+      <title>The Surface-Similarity Bias in Mind and Machine: A Two-Stage Test of Analogical Retrieval in Criminal Intelligence Reports</title>
+      <link>http://arxiv.org/abs/2612.46721v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.46721v1</guid>
+      <pubDate>Tue, 29 Dec 2026 14:44:53 +0000</pubDate>
+      <description>Vast intelligence archives make analogical recall a hard problem for both humans and machines. Humans tend to retrieve cases by superficial features instead of relational structures like modus operandi (MO). This paper presents a two-stage pipeline, modeled on MAC/FAC, over a synthetic criminal intelligence corpus, and tests whether machines perpetuate that human bias and whether LLMs can recover structural matches. Embedding search retrieves 20 candidates, and a local LLM re-ranks them by shared MO steps. Each of 10 target reports has planted surface and structural matches, so ranks are checked against known answers. At stage 1, surface matches outranked structural ones in all 10 targets, and 2 structural matches never reached the LLM. Stage 2 placed 7 of the remaining 8 in the top 7 shown to the analyst; embedding search alone would have placed only 3 of 10 there. An analogy lost at retrieval cannot be rescued later; therefore, tools that retrieve cases by embedding search, including retrieval-augmented generation (RAG) systems, should not rely solely on this technique.</description>
+    </item>
+    <item>
+      <title>CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval</title>
+      <link>http://arxiv.org/abs/2612.46667v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.46667v1</guid>
+      <pubDate>Tue, 29 Dec 2026 14:21:36 +0000</pubDate>
+      <description>Industry codes miss most economically comparable companies: in US SEC filings, 66.5% of board-selected compensation peers and 56.4% of M&amp;A fairness-opinion peers cross four-digit SIC boundaries. We introduce CompanySim, an open-weight 8B embedding model for comparable-company retrieval trained solely on public data: compensation peers, short and long company descriptions in English and German, and industry classifications. Fine-tuning on industry codes alone triggers what we call the Taxonomy Trap: classification rises, but cross-industry peer retrieval, German-English transfer, and market alignment fall below the base model. Joint training across all signals avoids this trade-off. On held-out US firms, CompanySim lifts compensation-peer NDCG@10 from 21.9% to 35.5% and beats Hoberg-Phillips ETNIC-3 and OpenAI's text-embedding-3-large on audited M&amp;A peers, factor-adjusted return comovement, institutional co-holdings, and cross-sectional EV/Sales explanatory power. These retrospective market gains persist when peer labels are restricted to pre-2021 filings. Outside static public-filing networks, CompanySim generalizes to peer recovery and return comovement for post-2020 US IPOs and to German-language descriptions of private equity portfolio companies.</description>
+    </item>
+    <item>
+      <title>PatentSim: Improving Global Prior-Art Retrieval with Citation-Informed Embeddings</title>
+      <link>http://arxiv.org/abs/2612.46361v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.46361v1</guid>
+      <pubDate>Tue, 29 Dec 2026 10:38:28 +0000</pubDate>
+      <description>PatentSim, a general-purpose 8-billion-parameter embedding model adapted with examiner X and Y citations, outperforms dedicated patent encoders on held-out prior-art retrieval and the public PaECTER index across the global archive of 74.2 million English patent families. Adaptation uses LoRA on English titles and abstracts. On a held-out benchmark of 500,000 families, compact 1,024-dimensional PatentSim vectors find a cited family within the top 22 results for 90% of queries; the strongest patent encoder needs 47. In the global archive, PatentSim places a cited family in the top 20 for 41.5% of queries, against 32.2% for the public PaECTER index and 19.9% for untuned BM25. On the independent DAPFAM benchmark, it ranks cited families higher than all external baselines, although PatEmbed-large recovers more of them within the top 500. Benchmark, code, and adapter weights are openly released.</description>
+    </item>
+    <item>
+      <title>LIMUNE: Likelihood-Integrated Multi-Scale Neighbour Embedding for Local and Global Structure</title>
+      <link>http://arxiv.org/abs/2612.45805v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.45805v1</guid>
+      <pubDate>Tue, 29 Dec 2026 02:42:54 +0000</pubDate>
+      <description>Two-dimensional embeddings of high-dimensional data traditionally prioritise either local neighbourhood preservation (t-SNE, UMAP) or macro-scale metric fidelity (MDS, Isomap). Recent hybrid methods (DREAMS, AnchorMap, MERIDIAN) combine a t-SNE core with global regularisers or multi-phase schedules, leaving the local-versus-global trade-off implicit rather than governed by one stationary objective. We introduce LIMUNE, which minimises a unified objective coupling two per-pair log-likelihoods via one scalar $λ$: (i) the Kullback-Leibler divergence from an adaptive multi-scale neighbour distribution to a Student-$t$ embedding kernel, eliminating single-perplexity tuning, and (ii) a monotone rank-copula distance loss over a symmetric $K_{\mathrm{glob}}$-regular random pair graph (with profile-Gaussian and log-normal special cases), eliminating the $N/L$ degree imbalance and radial hub drift of bipartite landmark graphs in $O(N)$ time. Target distances (ambient, geodesic, diffusion) are selected via an intrinsic Gauss-developability screen or held-out local fit. We derive the exact gradient, scale-identifiability direction and curvature, pair a parameter-free $C^1$ repulsion homotopy with a Jacobi preconditioner, and provide damped-Newton conditional MAP placement with split-conformal and Mondrian novelty $p$-values. Across 16 methods (five seeds) on 71 development and 32 disjoint held-out datasets, LIMUNE ranks first on all-scale $R_{\mathrm{NX}}$ AUC on both suites and on all-pairs global Spearman across all 103 sets, controls novelty FDR at $\le 0.049$ at nominal $q=0.10$ across 6/6 atlases (vs. 0.11-0.56 for uncalibrated heuristics), cuts out-of-sample refit drift by 19.4%, and scales to $10^7$ points on one 24 GB GPU via fused Triton CUDA kernels. Code and archive: https://github.com/osolari/LIMUNE and https://doi.org/10.5281/zenodo.25730245.</description>
+    </item>
+    <item>
+      <title>TitleBridge: Recovering Missing Documents for Two-Hop Retrieval with Title Mentions</title>
+      <link>http://arxiv.org/abs/2612.45681v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.45681v1</guid>
+      <pubDate>Mon, 28 Dec 2026 23:53:14 +0000</pubDate>
+      <description>A retrieved passage often names a second document that never appears in the question. In collections with canonical page titles, exact title mentions can recover that missing evidence without extra training, generative models, named entity recognizers, or graph propagation. TitleBridge scans the top three results of a hybrid retriever for complete page titles, reranks candidates using bidirectional mentions, and reserves up to two of the ten output slots for linked pages. Across 2,363 multi-document MuSiQue questions, TitleBridge improves complete document retrieval at ten over an in-pool title reranker by 5.80 percentage points (95% group bootstrap interval [3.86, 8.07]), while complete supporting-paragraph coverage rises from 17.22% to 23.15%. Gains concentrate on the 1,199 two-hop questions, where full document coverage rises from 39.95% for the hybrid retriever to 53.21%, with little effect at three or four hops. On 492 held-out HotpotQA questions, complete document retrieval improves from 86.38% for the in-pool reranker to 92.68%. At ten results on MuSiQue, overall document coverage is comparable to lexical query expansion and a title-anchored graph walk; TitleBridge takes 2.63 ms of median post-processing versus 134.14 ms for the walk, while the walk retrieves more complete two-hop sets when only five results are returned.</description>
+    </item>
+    <item>
       <title>Auditing RAG and Agent-Memory Evaluations with Measured Error Rates</title>
       <link>http://arxiv.org/abs/2612.43880v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.43880v1</guid>
@@ -6961,48 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2304.09084</guid>
       <pubDate>Mon, 17 Apr 2023 00:00:00 -0000</pubDate>
       <description>Nowadays there are more and more items available online, this makes it hard for users to find items that they like. Recommender systems aim to find the item who best suits the user, using his historical interactions. Depending on the context, these interactions may be more or less sensitive and collecting them brings an important problem concerning the users' privacy. Federated systems have shown that it is possible to make accurate and efficient recommendations without storing users' personal information. However, these systems use instantaneous feedback from the user. In this report, we propose DRIFT, a federated architecture for recommender systems, using implicit feedback. Our learning model is based on a recent algorithm for recommendation with implicit feedbacks SAROS. We aim to make recommendations as precise as SAROS, without compromising the users' privacy. In this report we show that thanks to our experiments, but also thanks to a theoretical analysis on the convergence. We have shown also that the computation time has a linear complexity with respect to the number of interactions made. Finally, we have shown that our algorithm is secure, and participants in our federated system cannot guess the interactions made by the user, except DOs that have the item involved in the interaction.</description>
-    </item>
-    <item>
-      <title>tmn at SemEval-2023 Task 9: Multilingual Tweet Intimacy Detection using XLM-T, Google Translate, and Ensemble Learning</title>
-      <link>https://arxiv.org/abs/2304.04054</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2304.04054</guid>
-      <pubDate>Sat, 08 Apr 2023 00:00:00 -0000</pubDate>
-      <description>The paper describes a transformer-based system designed for SemEval-2023 Task 9: Multilingual Tweet Intimacy Analysis. The purpose of the task was to predict the intimacy of tweets in a range from 1 (not intimate at all) to 5 (very intimate). The official training set for the competition consisted of tweets in six languages (English, Spanish, Italian, Portuguese, French, and Chinese). The test set included the given six languages as well as external data with four languages not presented in the training set (Hindi, Arabic, Dutch, and Korean). We presented a solution based on an ensemble of XLM-T, a multilingual RoBERTa model adapted to the Twitter domain. To improve the performance of unseen languages, each tweet was supplemented by its English translation. We explored the effectiveness of translated data for the languages seen in fine-tuning compared to unseen languages and estimated strategies for using translated data in transformer-based models. Our solution ranked 4th on the leaderboard while achieving an overall Pearson's r of 0.599 over the test set. The proposed system improves up to 0.088 Pearson's r over a score averaged across all 45 submissions.</description>
-    </item>
-    <item>
-      <title>An Intrinsic Framework of Information Retrieval Evaluation Measures</title>
-      <link>https://arxiv.org/abs/2304.00615</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2304.00615</guid>
-      <pubDate>Sun, 02 Apr 2023 00:00:00 -0000</pubDate>
-      <description>Information retrieval (IR) evaluation measures are cornerstones for determining the suitability and task performance efficiency of retrieval systems. Their metric and scale properties enable to compare one system against another to establish differences or similarities. Based on the representational theory of measurement, this paper determines these properties by exploiting the information contained in a retrieval measure itself. It establishes the intrinsic framework of a retrieval measure, which is the common scenario when the domain set is not explicitly specified. A method to determine the metric and scale properties of any retrieval measure is provided, requiring knowledge of only some of its attained values. The method establishes three main categories of retrieval measures according to their intrinsic properties. Some common user-oriented and system-oriented evaluation measures are classified according to the presented taxonomy.</description>
-    </item>
-    <item>
-      <title>Task Oriented Conversational Modelling With Subjective Knowledge</title>
-      <link>https://arxiv.org/abs/2303.17695</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2303.17695</guid>
-      <pubDate>Thu, 30 Mar 2023 00:00:00 -0000</pubDate>
-      <description>Existing conversational models are handled by a database(DB) and API based systems. However, very often users' questions require information that cannot be handled by such systems. Nonetheless, answers to these questions are available in the form of customer reviews and FAQs. DSTC-11 proposes a three stage pipeline consisting of knowledge seeking turn detection, knowledge selection and response generation to create a conversational model grounded on this subjective knowledge. In this paper, we focus on improving the knowledge selection module to enhance the overall system performance. In particular, we propose entity retrieval methods which result in an accurate and faster knowledge search. Our proposed Named Entity Recognition (NER) based entity retrieval method results in 7X faster search compared to the baseline model. Additionally, we also explore a potential keyword extraction method which can improve the accuracy of knowledge selection. Preliminary results show a 4 \% improvement in exact match score on knowledge selection task. The code is available https://github.com/raja-kumar/knowledge-grounded-TODS</description>
-    </item>
-    <item>
-      <title>A comment to "A General Theory of IR Evaluation Measures"</title>
-      <link>https://arxiv.org/abs/2303.16061</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2303.16061</guid>
-      <pubDate>Tue, 28 Mar 2023 00:00:00 -0000</pubDate>
-      <description>The paper "A General Theory of IR Evaluation Measures" develops a formal framework to determine whether IR evaluation measures are interval scales. This comment shows some limitations about its conclusions.</description>
-    </item>
-    <item>
-      <title>Evolution of the Online Rating Platform Data Structures and its Implications for Recommender Systems</title>
-      <link>https://arxiv.org/abs/2303.14419</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2303.14419</guid>
-      <pubDate>Sat, 25 Mar 2023 00:00:00 -0000</pubDate>
-      <description>Online rating platform represents the new trend of online cultural and commercial goods consumption. The user rating data on such platforms are foods for recommender system algorithms. Understanding the evolution pattern and its underlying mechanism is the key to understand the structures of input data for recommender systems. Prior research on input data analysis for recommender systems is quite limited, with a notable exception in 2018 [6]. In this paper, we take advantage of Poisson Process to analyze the evolution mechanism of the input data structures. We discover that homogeneous Poisson Process could not capture the mechanism of user rating behavior on online rating platforms, and inhomogeneous Poisson Process is compatible with the formation process.</description>
-    </item>
-    <item>
-      <title>Analysis and Visualization of the Parameter Space of Matrix Factorization-based Recommender Systems</title>
-      <link>https://arxiv.org/abs/2303.14417</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2303.14417</guid>
-      <pubDate>Sat, 25 Mar 2023 00:00:00 -0000</pubDate>
-      <description>Recommender system is the most successful commercial technology in the past decade. Technical mammoth such as Temu, TikTok and Amazon utilize the technology to generate enormous revenues each year. Although there have been enough research literature on accuracy enhancement of the technology, explainable AI is still a new idea to the field. In 2022, the author of this paper provides a geometric interpretation of the matrix factorization-based methods and uses geometric approximation to solve the recommendation problem. We continue the research in this direction in this paper, and visualize the inner structure of the parameter space of matrix factorization technologies. We show that the parameters of matrix factorization methods are distributed within a hyper-ball. After further analysis, we prove that the distribution of the parameters is not multivariate normal.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Square-triangle tilings, Knutson-Tao puzzles and a generalized saturation theorem</title>
+      <link>http://arxiv.org/abs/2612.45863v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.45863v1</guid>
+      <pubDate>Tue, 29 Dec 2026 03:35:20 +0000</pubDate>
+      <description>We decide in polynomial time whether a simple polygon can be tiled by unit squares and unit equilateral triangles. We construct a tiling if one exists. We allow rotations and measure the perimeter in unary. Our proof relates tileability to the problem of extending boundary labels in Knutson-Tao puzzles on simply connected regions. We reduce both problems to linear programming by generalizing the Knutson-Tao saturation theorem to hives on triangulated disks. As a byproduct, we prove that counting square-triangle tilings is #P-complete, even for tileable polygons.</description>
+    </item>
+    <item>
       <title>The list packing number is polynomially bounded by the choice number</title>
       <link>http://arxiv.org/abs/2612.45165v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.45165v1</guid>
@@ -6996,13 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2401.03880</guid>
       <pubDate>Mon, 08 Jan 2024 00:00:00 -0000</pubDate>
       <description>Many real world optimization problems are formulated as mixed-variable optimization problems (MVOPs) which involve both continuous and discrete variables. MVOPs including dimensional variables are characterized by a variable-size search space. Depending on the values of dimensional variables, the number and type of the variables of the problem can vary dynamically. MVOPs and variable-size MVOPs (VMVOPs) are difficult to solve and raise a number of scientific challenges in the design of metaheuristics. Standard metaheuristics have been first designed to address continuous or discrete optimization problems, and are not able to tackle (V)MVOPs in an efficient way. The development of metaheuristics for solving such problems has attracted the attention of many researchers and is increasingly popular. However, to our knowledge there is no well established taxonomy and comprehensive survey for handling this important family of optimization problems. This paper presents a unified taxonomy for metaheuristic solutions for solving (V)MVOPs in an attempt to provide a common terminology and classification mechanisms. It provides a general mathematical formulation and concepts of (V)MVOPs, and identifies the various solving methodologies than can be applied in metaheuristics. The advantages, the weaknesses and the limitations of the presented methodologies are discussed. The proposed taxonomy also allows to identify some open research issues which needs further in-depth investigations.</description>
-    </item>
-    <item>
-      <title>Pure Nash Equilibria in Weighted Congestion Games with Complementarities and Beyond</title>
-      <link>https://arxiv.org/abs/2401.03861</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.03861</guid>
-      <pubDate>Mon, 08 Jan 2024 00:00:00 -0000</pubDate>
-      <description>Congestion games offer a primary model in the study of pure Nash equilibria in non-cooperative games, and a number of generalized models have been proposed in the literature. One line of generalization includes weighted congestion games, in which the cost of a resource is a function of the total weight of the players choosing that resource. Another line includes congestion games with mixed costs, in which the cost imposed on a player is a convex combination of the total cost and the maximum cost of the resources in her strategy. This model is further generalized to that of congestion games with complementarities. For the above models, the existence of a pure Nash equilibrium is proved under some assumptions, including that the strategy space of each player is the base family of a matroid and that the cost functions have a certain kind of monotonicity. In this paper, we deal with common generalizations of these two lines, namely weighted matroid congestion games with complementarities, and its further generalization. Our main technical contribution is a proof of the existence of pure Nash equilibria in these generalized models under a simplified assumption on the monotonicity, which provide a common extension of the previous results. We also present some extensions on the existence of pure Nash equilibria in player-specific and weighted matroid congestion games with mixed costs.</description>
     </item>
   </channel>
 </rss>
