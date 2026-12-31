@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Separating Detection and Dissemination Agents for V2X Misbehavior Alerts Without a Roadside Unit</title>
+      <link>http://arxiv.org/abs/2612.48833v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.48833v1</guid>
+      <pubDate>Wed, 30 Dec 2026 16:45:56 +0000</pubDate>
+      <description>When no roadside unit is in reach, connected vehicles that detect misbehavior have to warn each other directly over V2V, and each receiver must decide whether to relay the warning. An in-vehicle design can give detection and forwarding to one integrated agent or to two separate agents, and the choice determines what the forwarding decision can see. This paper measures how much that matters. Using the VeReMi NextGen benchmark (low-density highway, 15 attacks), we replay the dataset's own beacon receptions to propagate alerts and compare flooding, two separate agents in which the dissemination agent sees only the detector's reports, and one integrated agent that also sees the raw evidence behind them. Attackers behave honestly, drop, forge or tamper with alerts. With the rule-based CaTCH detector, flooding carries more false accusations than true ones; with a learned detector the order reverses. Using that learned detector, the separate dissemination agent reaches 67 percent fewer vehicles with mistaken accusations than flooding and retains 89 percent of true-alert reach. The integrated agent improves these figures to 80 and 92 percent on the test split, but its advantage does not hold on the validation split. Both designs bring the reach of forged alerts to within 1 percent of the minimum set by the forger's own broadcast. About half of the forged alerts that still arrive contradict the receiver's own observations, which suggests a check at the receiver as the next step.</description>
+    </item>
+    <item>
+      <title>Online Fair Division of Mixed Manna with Predictions</title>
+      <link>http://arxiv.org/abs/2612.48210v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.48210v1</guid>
+      <pubDate>Wed, 30 Dec 2026 10:55:46 +0000</pubDate>
+      <description>In many applications, from content moderation to data labeling, items must be allocated as they arrive and may be goods for some agents but chores for others. We study which predictions allow online algorithms to allocate such mixed manna fairly, and what can be guaranteed if the predictions are wrong. We show that each agent's net value, i.e., her total value of goods minus her total cost of chores, suffices for proportionality up to one item (PROP1) and, for two agents, envy-freeness up to one item (EF1). However, if the arrivals can react to earlier decisions, any algorithm that is fair when the predicted net values are correct may leave some agent with almost none of her proportional share when they are wrong, even if all items are tiny. In contrast, given predictions of both totals, there is an algorithm that guarantees PROP1 on goods and on chores separately, up to an arbitrarily small amount, if the predictions are correct, and leaves each agent at most $\tilde O(\sqrt T)$ short of her proportional share on $T$ items with values in $[-1,1]$, however wrong they are. Finally, even if both totals are known, combining this separate fairness with fairness on all items together comes at a price: exactly half an item for two agents with identical valuations, and almost an entire item for many agents.</description>
+    </item>
+    <item>
       <title>Almost Tight Bounds for the Price of Stability of Some Simple Fractional Hedonic Games</title>
       <link>http://arxiv.org/abs/2612.44645v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.44645v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2102.10540</guid>
       <pubDate>Sun, 21 Feb 2021 00:00:00 -0000</pubDate>
       <description>In this paper, we explore and compare multiple algorithms for solving the complex strategy game of Terra Mystica, hereafter abbreviated as TM. Previous work in the area of super-human game-play using AI has proven effective, with recent break-through for generic algorithms in games such as Go, Chess, and Shogi \cite{AlphaZero}. We directly apply these breakthroughs to a novel state-representation of TM with the goal of creating an AI that will rival human players. Specifically, we present the initial results of applying AlphaZero to this state-representation and analyze the strategies developed. A brief analysis is presented. We call this modified algorithm with our novel state-representation AlphaTM. In the end, we discuss the success and shortcomings of this method by comparing against multiple baselines and typical human scores. All code used for this paper is available at on \href{https://github.com/kandluis/terrazero}{GitHub}.</description>
-    </item>
-    <item>
-      <title>Computing Nash Equilibria in Multiplayer DAG-Structured Stochastic Games with Persistent Imperfect Information</title>
-      <link>https://arxiv.org/abs/2010.13860</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2010.13860</guid>
-      <pubDate>Thu, 18 Feb 2021 00:00:00 -0000</pubDate>
-      <description>Many important real-world settings contain multiple players interacting over an unknown duration with probabilistic state transitions, and are naturally modeled as stochastic games. Prior research on algorithms for stochastic games has focused on two-player zero-sum games, games with perfect information, and games with imperfect-information that is local and does not extend between game states. We present an algorithm for approximating Nash equilibrium in multiplayer general-sum stochastic games with persistent imperfect information that extends throughout game play. We experiment on a 4-player imperfect-information naval strategic planning scenario. Using a new procedure, we are able to demonstrate that our algorithm computes a strategy that closely approximates Nash equilibrium in this game.</description>
-    </item>
-    <item>
-      <title>Strong coupling between scales in a multi-scalar model of urban dynamics</title>
-      <link>https://arxiv.org/abs/2101.12725</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2101.12725</guid>
-      <pubDate>Fri, 29 Jan 2021 00:00:00 -0000</pubDate>
-      <description>Urban evolution processes occur at different scales, with intricate interactions between levels and relatively distinct type of processes. To what extent actual urban dynamics include an actual strong coupling between scales, in the sense of both top-down and bottom-up feedbacks, remains an open issue with important practical implications for the sustainable management of territories. We introduce in this paper a multi-scalar simulation model of urban growth, coupling a system of cities interaction model at the macroscopic scale with morphogenesis models for the evolution of urban form at the scale of metropolitan areas. Strong coupling between scales is achieved through an update of model parameters at each scale depending on trajectories at the other scale. The model is applied and explored on synthetic systems of cities. Simulation results show a non-trivial effect of the strong coupling. As a consequence, an optimal action on policy parameters such as containing urban sprawl is shifted. We also run a multi-objective optimization algorithm on the model, showing showing that compromise between scales are captured. Our approach opens new research directions towards more operational urban dynamics models including a strong feedback between scales.</description>
     </item>
   </channel>
 </rss>

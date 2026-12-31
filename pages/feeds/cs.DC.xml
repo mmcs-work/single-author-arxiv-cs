@@ -5,6 +5,34 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Boosting FP64 Linear Algebra on Intel Xeon with AMX via the Ozaki-II Scheme</title>
+      <link>http://arxiv.org/abs/2612.49098v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49098v1</guid>
+      <pubDate>Wed, 30 Dec 2026 18:46:11 +0000</pubDate>
+      <description>Dense linear algebra on Intel Xeon processors has long relied on AVX-512 for double-precision (FP64) arithmetic. A dual-socket server with two 32-core Xeon Gold 6548Y+ processors peaks at 5.12 TFLOPS at the base clock, of which oneMKL sustains 4.05 TFLOPS at order 16k. Since Sapphire Rapids, each core also carries Intel Advanced Matrix Extensions (AMX), which run INT8 products at 64x the FP64 rate but offer no native FP64 support. The Ozaki-II scheme can bridge this gap: it decomposes an FP64 product into s exact INT8 products modulo coprime integers, which AMX can compute directly, and recovers the result via the Chinese Remainder Theorem (CRT), for an ideal speedup of 4x at s = 16. In practice, however, scaling, modular reduction, CRT reconstruction, and data movement weigh heavily beside Xeon's strong FP64 units. We present Intel-AMX-Ozaki-FP64, a highly optimized open-source library built around a fused in-core loop, hand-written in assembly, that runs Barrett modular reduction on the AVX-512 units while AMX multiplies. Because the reduction then costs so little, we can repeat it throughout a product and keep intermediate results in INT8, which, together with cache-aware blocking, improves cache locality, so AMX waits less for data. On two sockets (64 cores) at order 16k, real DGEMM reaches 12.99 TFLOPS at s = 16 (3.21x oneMKL) and complex ZGEMM with the 2M algorithm reaches 22.86 TFLOPS at s = 18 (5.05x), matching or exceeding oneMKL accuracy on well-scaled inputs. LU and Cholesky solvers built on these products sustain 8.47 and 8.57 TFLOPS in full precision at order 64k (3.75x and 3.09x oneMKL). On well-conditioned systems, factoring in BF16 on AMX and refining in FP64 raises this to 23.97 and 31.55 TFLOPS (10.52x and 11.36x). With less than half the workspace memory, matrix products still keep at least 95% of their throughput.</description>
+    </item>
+    <item>
+      <title>Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes</title>
+      <link>http://arxiv.org/abs/2612.48625v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.48625v1</guid>
+      <pubDate>Wed, 30 Dec 2026 15:18:46 +0000</pubDate>
+      <description>How fast can GPU simulators generate training data for robot policies and physical world models? We measure seconds of validated trajectories committed to disk per GPU-hour. Across rigid, soft-body, and cloth workloads on eight NVIDIA A800 GPUs, we find that tuned cloth simulation outpaces storage and that cloning parallel environments masks this bottleneck. Randomizing initial poses reduces lossless compression ratios from 7.07x to 1.13x on cloth and from 14.75x to 1.07x on a small Incremental Potential Contact (IPC) scene. Switching solvers costs 15-30 s per scene rebuild, making frequent work stealing expensive. We present HetOpt, which combines per-solver data contracts and standalone verification with targeted solver optimizations, asynchronous persistence, and affinity-aware scheduling. In 100-step cloth runs, HetOpt achieves 1.79x the durable throughput of a tuned native baseline (2.97x the default). Over 60 s, asynchronous persistence sustains 2.00x the throughput of synchronous writes on cloth and 1.324x on rigid bodies. When demand shifts in a 180 s mixed workload, HetOpt improves durable throughput by 19.0% and the quota cycle rate by 10.5% over static proportional allocation.</description>
+    </item>
+    <item>
+      <title>Closed-Loop Routing and Reuse-Value KV Cache Management for Disaggregated Agentic LLM Serving</title>
+      <link>http://arxiv.org/abs/2612.48021v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.48021v1</guid>
+      <pubDate>Wed, 30 Dec 2026 08:49:40 +0000</pubDate>
+      <description>Multi-turn agentic workloads send long, prefix-reusable prompts separated by heavy-tailed tool execution delays. In prefill-decode (PD) disaggregated clusters with distributed DRAM and SSD key-value (KV) cache pools, routing and retention are coupled: routing determines where KV state is produced and fetched, while retention determines future prefix accessibility. Optimizing them separately causes hotspot queueing under session affinity, excessive cross-node transfers under load balancing, or premature demotion of active sessions under recency-based eviction. We jointly optimize prefill routing and tiered KV retention to maximize sustainable throughput under a tail time-to-first-token (TTFT) service-level objective (SLO). Both decisions share a structural TTFT cost model accounting for queueing backlog, wait-load overlap, multi-channel link contention, recomputation fallback, and online quantile calibration. We combine single-authority soft-holder residency and hazard-conditioned expected-savings-per-token retention with two routing policies: deadline-bounded minimum-work routing (DB-MinWork) and Erlang-C congestion-priced routing (CP-Route). Discrete-event simulations of 3- and 8-instance prefill pools using synthetic workloads and real Claude Code sessions from AgentX show that our closed-loop policies improve sustainable throughput by 1.33x-1.82x over least-loaded shared-pool dispatch, 1.49x-2.50x over sticky local caching, and 1.12x-1.26x over greedy minimum-TTFT routing. Ablations show that token hit rate (92-94%) poorly predicts tiered-pool capacity, reuse-value retention drives most throughput gains, DB-MinWork reduces cross-node KV reads by 41-54% versus CP-Route (44-60% versus minimum-TTFT), and online quality monitoring with LRU fallback protects against degraded revisit metadata.</description>
+    </item>
+    <item>
+      <title>Parallel Exact All-Pairs Shortest Paths</title>
+      <link>http://arxiv.org/abs/2612.47483v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.47483v1</guid>
+      <pubDate>Tue, 29 Dec 2026 23:43:34 +0000</pubDate>
+      <description>We give a deterministic CREW PRAM algorithm for exact all-pairs shortest paths that works for both directed and undirected graphs, with real (possibly negative) edge weights. On a graph with $n$ vertices and $m$ edges, it uses $O(nm\log^3 n)$ work and $O(\log^3 n)$ depth. It detects negative cycles and otherwise returns all pairwise distances and a shortest-path tree from every vertex. This answers a question of Manoharan and Ramachandran~\cite{MR25} by reducing the depth for all-pairs shortest paths below $n^{1/3}$ while retaining $\tilde{O}(nm)$ work. In particular, we compute transitive closure in polylogarithmic time with $O(nm)$ processors, meeting a goal set by Ullman and Yannakakis~\cite{UY} in 1991. For directed graphs, our work bound for constructing one shortest-path tree per source is optimal up to polylogarithmic factors in the path-comparison model.</description>
+    </item>
+    <item>
       <title>Task-Based double-precision linear algebra on Tenstorrent Blackhole</title>
       <link>http://arxiv.org/abs/2612.47031v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.47031v1</guid>
@@ -6975,34 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2406.02082</guid>
       <pubDate>Tue, 04 Jun 2024 00:00:00 -0000</pubDate>
       <description>The paper demonstrates how a 2-dimensional recurrence problem can be reduced to a mono-dimensional recurrence problem where the Kogge and Stone algorithm is applicable, with the computation time - excluding the reduction step - becoming proportional to $log_2(2n-1)$.</description>
-    </item>
-    <item>
-      <title>A Surprisingly Simple Method for Distributed Euclidean-Minimum Spanning Tree / Single Linkage Dendrogram Construction from High Dimensional Embeddings via Distance Decomposition</title>
-      <link>https://arxiv.org/abs/2406.01739</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2406.01739</guid>
-      <pubDate>Mon, 03 Jun 2024 00:00:00 -0000</pubDate>
-      <description>We introduce a decomposition method for the distributed calculation of exact Euclidean Minimum Spanning Trees in high dimensions (where sub-quadratic algorithms are not effective), or more generalized geometric-minimum spanning trees of complete graphs, where for each vertex $v\in V$ in the graph $G=(V,E)$ is represented by a vector in $\vec{v}\in \mathbb{R}^n$, and each for any edge, the the weight of the edge in the graph is given by a symmetric binary `distance' function between the representative vectors $w(\{x,y\}) = d(\vec{x},\vec{y})$. This is motivated by the task of clustering high dimensional embeddings produced by neural networks, where low-dimensional algorithms are ineffective; such geometric-minimum spanning trees find applications as a subroutine in the construction of single linkage dendrograms, as the two structures can be converted between each other efficiently.</description>
-    </item>
-    <item>
-      <title>A GPU-ready pseudo-spectral method for direct numerical simulations of multiphase turbulence</title>
-      <link>https://arxiv.org/abs/2406.01322</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2406.01322</guid>
-      <pubDate>Mon, 03 Jun 2024 00:00:00 -0000</pubDate>
-      <description>In this work, we detail the GPU-porting of an in-house pseudo-spectral solver tailored towards large-scale simulations of interface-resolved simulation of drop- and bubble-laden turbulent flows. The code relies on direct numerical simulation of the Navier-Stokes equations, used to describe the flow field, coupled with a phase-field method, used to describe the shape, deformation, and topological changes of the interface of the drops or bubbles. The governing equations -Navier-Stokes and Cahn-Hilliard equations-are solved using a pseudo-spectral method that relies on transforming the variables in the wavenumber space. The code targets large-scale simulations of drop- and bubble-laden turbulent flows and relies on a multilevel parallelism. The first level of parallelism relies on the message-passing interface (MPI) and is used on multi-core architectures in CPU-based infrastructures. A second level of parallelism relies on OpenACC directives and cuFFT libraries and is used to accelerate the code execution when GPU-based infrastructures are targeted. The resulting multiphase flow solver can be efficiently executed in heterogeneous computing infrastructures and exhibits a remarkable speed-up when GPUs are employed. Thanks to the modular structure of the code and the use of a directive-based strategy to offload code execution on GPUs, only minor code modifications are required when targeting different computing architectures. This improves code maintenance, version control and the implementation of additional modules or governing equations.</description>
-    </item>
-    <item>
-      <title>Decomposable Submodular Maximization in Federated Setting</title>
-      <link>https://arxiv.org/abs/2402.00138</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2402.00138</guid>
-      <pubDate>Mon, 03 Jun 2024 00:00:00 -0000</pubDate>
-      <description>Submodular functions, as well as the sub-class of decomposable submodular functions, and their optimization appear in a wide range of applications in machine learning, recommendation systems, and welfare maximization. However, optimization of decomposable submodular functions with millions of component functions is computationally prohibitive. Furthermore, the component functions may be private (they might represent user preference function, for example) and cannot be widely shared. To address these issues, we propose a {\em federated optimization} setting for decomposable submodular optimization. In this setting, clients have their own preference functions, and a weighted sum of these preferences needs to be maximized. We implement the popular {\em continuous greedy} algorithm in this setting where clients take parallel small local steps towards the local solution and then the local changes are aggregated at a central server. To address the large number of clients, the aggregation is performed only on a subsampled set. Further, the aggregation is performed only intermittently between stretches of parallel local steps, which reduces communication cost significantly. We show that our federated algorithm is guaranteed to provide a good approximate solution, even in the presence of above cost-cutting measures. Finally, we show how the federated setting can be incorporated in solving fundamental discrete submodular optimization problems such as Maximum Coverage and Facility Location.</description>
-    </item>
-    <item>
-      <title>Some New Approaches to MPI Implementations</title>
-      <link>https://arxiv.org/abs/2405.19731</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2405.19731</guid>
-      <pubDate>Thu, 30 May 2024 00:00:00 -0000</pubDate>
-      <description>This paper provides some new approaches to MPI implementations to improve MPI performance. These approaches include dynamically composable libraries, reducing average layer numbers of MPI libraries, and a single entity of MPI-network, MPI-protocol, and MPI.</description>
     </item>
   </channel>
 </rss>

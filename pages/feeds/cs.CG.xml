@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Bivariate Splines with Two Meeting Totally Interior Edges: A homological presentation and an exact Hilbert-function criterion</title>
+      <link>http://arxiv.org/abs/2612.48648v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.48648v1</guid>
+      <pubDate>Wed, 30 Dec 2026 15:29:56 +0000</pubDate>
+      <description>We study a planar triangulated disk with exactly two totally interior edges meeting at one interior vertex. The Billera-Schenck-Stillman (BSS) complex converts the dimension problem for bivariate splines into the computation of a graded first homology module with finite-dimensional degree pieces. For one totally interior edge, DiPasquale and Yuan identify this module with a quotient by the sum of two colon ideals and obtain an explicit Hilbert-function formula. With two meeting edges, local syzygies at the common vertex can involve both edge generators. Because every other interior edge has at most one interior endpoint, a direct cokernel reduction gives the two-generator presentation of the correction module. Hence the dimension is the Schumaker lower bound plus the Hilbert function of the resulting quotient. Under an explicit syzygetic separation condition the module splits and the two one-edge contributions add. In the coupled case an exact Macaulay-matrix rank, equivalently a determinantal condition, computes the correction. Rational examples and a reproducible exact smoothing-cofactor benchmark illustrate the criteria. The presentation is unconditional for the stated two-edge incidence pattern and is not asserted for triangulations with additional totally interior edges.</description>
+    </item>
+    <item>
+      <title>The Optimal Dispersion Constant of the Unit Square</title>
+      <link>http://arxiv.org/abs/2612.48008v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.48008v1</guid>
+      <pubDate>Wed, 30 Dec 2026 08:38:17 +0000</pubDate>
+      <description>Let $\operatorname{disp}(N)$ be the infimum, over all sets of $N$ points of the unit square, of the area of the largest open axis-parallel box in the square that contains none of the points. We show that $N\operatorname{disp}(N)$ tends to $\varphi^3/\sqrt{5}=1.894427\ldots$ as $N\to\infty$, where $\varphi=(1+\sqrt{5})/2$, and that the sets of $N$ points that axis-parallel squares cut out of a golden-ratio lattice, scaled to the unit square, attain this limit. The upper bound is due to Kritzinger and Wiart, who conjectured that it is optimal. In the whole plane the lower bound means that a set whose empty axis-parallel boxes all have area at most $A$ has asymptotically at least $\varphi^3/(\sqrt{5}A)$ points per unit area. For a lattice this says that the supremum of the areas of its empty boxes is at least $\varphi^3/\sqrt{5}$ times its covolume, a theorem of Lachmann and Wiart; we also prove the analogous inequality for finite unions of translates of a lattice.</description>
+    </item>
+    <item>
+      <title>Topological Root Isolation on Spherical Polygons for Exact Circular, Elliptical, and Oblique Cylinder Reconstruction</title>
+      <link>http://arxiv.org/abs/2612.47388v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.47388v1</guid>
+      <pubDate>Tue, 29 Dec 2026 21:35:14 +0000</pubDate>
+      <description>Fitting cylindrical surfaces to three-dimensional point sets is a fundamental problem in computational geometry, computer-aided reverse engineering, and solid modeling. Because the unknown axis orientation introduces non-linearity into the surface constraints, existing approaches rely on iterative nonlinear optimization, high-degree polynomial solvers that obscure the underlying geometric structure and incur high computational cost, or geometric heuristics that are valid only in special cases. In this study, we formulate a unified, solely geometric and topological framework for exact minimal and multi-point reconstruction of circular, elliptical, and oblique cylinders. For a minimal five-point set, we first establish a necessary and sufficient convex hull test for silhouette admissibility, which confines all candidate cylinder axes to six interior-disjoint antipodal pairs of convex spherical polygons covering part of the unit sphere. For right circular cylinders, we further show that each feasible spherical region may contain zero, one, or multiple real cylinder solutions, which are detected and isolated through boundary contour integration (Brouwer degree) coupled with adaptive spatial partitioning. Incorporating additional points beyond the minimal set via spherical polygon intersection prunes spurious branches and monotonically contracts the feasible axis search space while always retaining the true axis. Furthermore, because silhouette convexity is invariant under invertible planar affine transformations, the convex hull admissibility criterion and multi-point spherical polygon intersection extend directly to right elliptical cylinders and, by cross-sectional geometric duality, to oblique circular and elliptical cylinders. Finally, we analyze the geometric conditioning and perturbation sensitivity of sampled point sets under slight coordinate noise.</description>
+    </item>
+    <item>
       <title>Maximum Rectilinear and Pseudolinear Crossing Numbers: Complexity, Separation, and Coordinate Bounds</title>
       <link>http://arxiv.org/abs/2612.47140v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.47140v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1510.03152</guid>
       <pubDate>Mon, 12 Oct 2015 00:00:00 -0000</pubDate>
       <description>We define treetopes, a generalization of the three-dimensional roofless polyhedra (Halin graphs) to arbitrary dimensions. Like roofless polyhedra, treetopes have a designated base facet such that every face of dimension greater than one intersects the base in more than one point. We prove an equivalent characterization of the 4-treetopes using the concept of clustered planarity from graph drawing, and we use this characterization to recognize the graphs of 4-treetopes in polynomial time. This result provides one of the first classes of 4-polytopes, other than pyramids and stacked polytopes, that can be recognized efficiently from their graphs.</description>
-    </item>
-    <item>
-      <title>Recognition of collapsible complexes is NP-complete</title>
-      <link>https://arxiv.org/abs/1211.6254</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1211.6254</guid>
-      <pubDate>Wed, 07 Oct 2015 00:00:00 -0000</pubDate>
-      <description>We prove that it is NP-complete to decide whether a given (3-dimensional) simplicial complex is collapsible. This work extends a result of Malgouyres and Francés showing that it is NP-complete to decide whether a given simplicial complex collapses to a 1-complex.</description>
-    </item>
-    <item>
-      <title>External Memory Three-Sided Range Reporting and Top-$k$ Queries with Sublogarithmic Updates</title>
-      <link>https://arxiv.org/abs/1509.08240</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1509.08240</guid>
-      <pubDate>Mon, 28 Sep 2015 00:00:00 -0000</pubDate>
-      <description>An external memory data structure is presented for maintaining a dynamic set of $N$ two-dimensional points under the insertion and deletion of points, and supporting 3-sided range reporting queries and top-$k$ queries, where top-$k$ queries report the $k$~points with highest $y$-value within a given $x$-range. For any constant $0&lt;\varepsilon\leq \frac{1}{2}$, a data structure is constructed that supports updates in amortized $O(\frac{1}{\varepsilon B^{1-\varepsilon}}\log_B N)$ IOs and queries in amortized $O(\frac{1}{\varepsilon}\log_B N+K/B)$ IOs, where $B$ is the external memory block size, and $K$ is the size of the output to the query (for top-$k$ queries $K$ is the minimum of $k$ and the number of points in the query interval). The data structure uses linear space. The update bound is a significant factor $B^{1-\varepsilon}$ improvement over the previous best update bounds for the two query problems, while staying within the same query and space bounds.</description>
-    </item>
-    <item>
-      <title>An Optimal Algorithm for Tiling the Plane with a Translated Polyomino</title>
-      <link>https://arxiv.org/abs/1504.07883</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1504.07883</guid>
-      <pubDate>Tue, 22 Sep 2015 00:00:00 -0000</pubDate>
-      <description>We give a $O(n)$-time algorithm for determining whether translations of a polyomino with $n$ edges can tile the plane. The algorithm is also a $O(n)$-time algorithm for enumerating all such tilings that are also regular, and we prove that at most $Θ(n)$ such tilings exist.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>A Proof Search based Decision Procedure for Pseudo-transitive and Pseudo-dense Modal Logics</title>
+      <link>http://arxiv.org/abs/2612.48662v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.48662v1</guid>
+      <pubDate>Wed, 30 Dec 2026 15:33:16 +0000</pubDate>
+      <description>We consider the classical modal logics that are obtained from $\mathsf K$ by adding the axiom saying that $\Box^mA$ implies $\Box^nA$. Such an axiom is called pseudo-transitive for $m&lt;n$, and pseudo-dense for $m&gt;n$. For both cases we present a proof search algorithm using a one-sided labelled sequent calculus. We show that the proof search always terminates, and we either obtain a proof of the given formula or a finite countermodel for it. For the pseudo-transitive logics, the proof search introduces a form of unsound loops that can be wrong. In such a case we eventually get stuck, and learn a small provable sequent that the algorithm has to avoid from then on. By Kruskal's Theorem, this can happen only finitely often. For the pseudo-dense logics, nothing has to be learned, and a bound on the modal depth is enough for termination. We also discuss what happens if several of these axioms are present at the same time.</description>
+    </item>
+    <item>
+      <title>An Epistemic Logic of Reality, Illusion, and Self-Knowledge Inspired by Advaita Vedanta in Hindu Philosophy</title>
+      <link>http://arxiv.org/abs/2612.47808v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.47808v1</guid>
+      <pubDate>Wed, 30 Dec 2026 05:44:41 +0000</pubDate>
+      <description>This paper is a contribution to philomatics, which combines philosophy and mathematics. In particular, we propose an epistemic logic inspired by Advaita Vedanta in Hindu philosophy to investigate the relationship between reality, illusion, and self-knowledge. We introduce a hierarchical ontology using ontological ranks and a dependence relation. Under the proposed axioms, we prove the existence and uniqueness of ultimate reality (Brahman) and the identity of the true Self (Atman) of every individual with Brahman. We develop a possible-world semantics with two modes of cognition to distinguish between conceptual acceptance and direct realization. Using this framework, we provide a mathematical characterization of Maya and liberation (Moksa). We introduce an epistemic revision rule, prove the stability of liberation under truthful revisions, and derive necessary and sufficient conditions for its attainability in finite models. Moreover, we show that finding the minimum number of epistemic revisions required for liberation is an instance of the minimum set cover problem. We investigate the expressive power of the proposed logical languages and prove that the identity of the true Self is inexpressible in the language of ontological ranks and dependence relations over the proposed class of possible ontologies. Consequently, even complete knowledge of the ontological structure of reality may be insufficient for self-realization. Finally, we characterize the attainability of liberation in terms of epistemic distinguishability and establish conditions under which ontological knowledge becomes sufficient for self-realization.</description>
+    </item>
+    <item>
       <title>A Mechanized Theory of Modularity</title>
       <link>http://arxiv.org/abs/2612.47100v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.47100v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2403.04641</guid>
       <pubDate>Tue, 16 Sep 2025 00:00:00 -0000</pubDate>
       <description>Belnap-Dunn logic, also knows as the logic of First-Degree Entailment, is a logic that can serve as the underlying logic of theories that are inconsistent or incomplete. For various reasons, different expansions of Belnap-Dunn logic with non-classical connectives have been studied. This paper investigates the question whether those expansions are interdefinable with an expansion whose connectives include only classical connectives. Surprisingly, this relevant question is not addressed anywhere in the published studies. The notion of interdefinability of logics used is based on a general notion of definability of a connective in a logic that seems to have been forgotten. Attention is also paid to the extent to which the expansion whose connectives include only classical connectives is related to the version of classical logic with the same connectives.</description>
-    </item>
-    <item>
-      <title>A classical-logic view on a paraconsistent logic</title>
-      <link>https://arxiv.org/abs/2008.07292</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2008.07292</guid>
-      <pubDate>Tue, 16 Sep 2025 00:00:00 -0000</pubDate>
-      <description>This paper is concerned with the paraconsistent first-order logic LPQ$^{\supset,\mathsf{F}}$, Priest's LPQ enriched with an implication connective and a falsity constant. A sequent-style natural deduction proof system for this logic is presented and, for this proof system, both a model-theoretic justification and a logical justification by means of an embedding into first-order classical logic is given. The given embedding provides in addition a classical-logic explanation of this paraconsistent logic. As a further matter, its use in decidability issues concerning this paraconsistent logic is discussed. The major properties of LPQ$^{\supset,\mathsf{F}}$ concerning its logical consequence relation and its logical equivalence relation are also treated. The paper emphasizes how closely LPQ$^{\supset,\mathsf{F}}$ is related to classical logic.</description>
-    </item>
-    <item>
-      <title>Compositional Interface Refinement Through Subtyping in Probabilistic Session Types</title>
-      <link>https://arxiv.org/abs/2509.16228</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2509.16228</guid>
-      <pubDate>Fri, 12 Sep 2025 00:00:00 -0000</pubDate>
-      <description>Multiparty session types (MPST) are a robust typing framework that ensures safe and deadlock-free communication within distributed protocols. As these protocols grow in complexity, compositional modelling becomes increasingly important to scalably verify their behaviour. Therefore, we propose using a refinement-based subtyping approach to facilitate the modularity needed for compositional verification. Subtyping in classic MPST systems inherently represents a notion of refinement: A larger type may be safely substituted by a smaller, refined type. The aim of this thesis is to significantly extend this concept and discover just how flexible and expressive subtyping relations can be. We present a probabilistic extension for MPST, the probabilistic mixed choice multiparty session pi-calculus, with a novel, flexible subtyping system which allows one channel (the interface) to be substituted by several channels (the refinement). Our subtyping is remarkably expressive; any selection of well-typed channels as the refinement has a corresponding interface in a single channel type. To facilitate this generality, we base our system on a powerful variant of MPST, mixed choice multiparty session types (MCMP), which offers greater flexibility in communication choices. We establish soundness of the probabilistic mixed choice multiparty session system through several key results. In particular, we prove subject reduction, error-freedom and deadlock-freedom, ensuring that well-typed processes are well-behaved. This work demonstrates subtyping to possess great previously untapped potential for stepwise refinement and compositional verification. The presented framework enables highly expressive, compositional, and verifiable modelling of probabilistic distributed communication.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Boosting FP64 Linear Algebra on Intel Xeon with AMX via the Ozaki-II Scheme</title>
+      <link>http://arxiv.org/abs/2612.49098v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49098v1</guid>
+      <pubDate>Wed, 30 Dec 2026 18:46:11 +0000</pubDate>
+      <description>Dense linear algebra on Intel Xeon processors has long relied on AVX-512 for double-precision (FP64) arithmetic. A dual-socket server with two 32-core Xeon Gold 6548Y+ processors peaks at 5.12 TFLOPS at the base clock, of which oneMKL sustains 4.05 TFLOPS at order 16k. Since Sapphire Rapids, each core also carries Intel Advanced Matrix Extensions (AMX), which run INT8 products at 64x the FP64 rate but offer no native FP64 support. The Ozaki-II scheme can bridge this gap: it decomposes an FP64 product into s exact INT8 products modulo coprime integers, which AMX can compute directly, and recovers the result via the Chinese Remainder Theorem (CRT), for an ideal speedup of 4x at s = 16. In practice, however, scaling, modular reduction, CRT reconstruction, and data movement weigh heavily beside Xeon's strong FP64 units. We present Intel-AMX-Ozaki-FP64, a highly optimized open-source library built around a fused in-core loop, hand-written in assembly, that runs Barrett modular reduction on the AVX-512 units while AMX multiplies. Because the reduction then costs so little, we can repeat it throughout a product and keep intermediate results in INT8, which, together with cache-aware blocking, improves cache locality, so AMX waits less for data. On two sockets (64 cores) at order 16k, real DGEMM reaches 12.99 TFLOPS at s = 16 (3.21x oneMKL) and complex ZGEMM with the 2M algorithm reaches 22.86 TFLOPS at s = 18 (5.05x), matching or exceeding oneMKL accuracy on well-scaled inputs. LU and Cholesky solvers built on these products sustain 8.47 and 8.57 TFLOPS in full precision at order 64k (3.75x and 3.09x oneMKL). On well-conditioned systems, factoring in BF16 on AMX and refining in FP64 raises this to 23.97 and 31.55 TFLOPS (10.52x and 11.36x). With less than half the workspace memory, matrix products still keep at least 95% of their throughput.</description>
+    </item>
+    <item>
       <title>Beyond presolve: recognizing and reformulating location, packing and trim loss models</title>
       <link>http://arxiv.org/abs/2612.44668v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.44668v1</guid>
