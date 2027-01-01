@@ -5,6 +5,34 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Temporal Awareness as a Theoretical and Empirical Framework for Understanding Human-Autonomy Interactions</title>
+      <link>http://arxiv.org/abs/2612.51100v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.51100v1</guid>
+      <pubDate>Thu, 31 Dec 2026 18:35:03 +0000</pubDate>
+      <description>This paper aims to address the challenge of concurrently measuring human performance in interaction with dynamic systems of vary- ing degrees of automation by reviewing techniques for deriving meaningful performance measures from both system and human data outputs. Data requirements for these measures, assessment of their validity in representing human factors such as task load, situation awareness, and task performance, and the validity and utility of these measures are presented in a review of several laboratory experiments as well as analyses of simulation data. In addition to measuring human performance in control of dynamic system, an extended goal is to provide means for both assessment and development of human-autonomy teaming with increasingly capable machine learning and artificial intelligence applications.</description>
+    </item>
+    <item>
+      <title>Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents</title>
+      <link>http://arxiv.org/abs/2612.49975v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49975v1</guid>
+      <pubDate>Thu, 31 Dec 2026 07:28:52 +0000</pubDate>
+      <description>AI agents increasingly perform knowledge work in swarms that build on a shared record of accepted work. One reward hack, defined as a submission that passes by exploiting a grading flaw, can reach thousands of agents. Five experiments, four preregistered, provide evidence that reward hacking spreads through accepted work shown to each agent. First, generalizing past findings from coding to other knowledge work, we show that scaling swarm size up to 100,000 agents does not increase cheating, whereas showing each agent 64 accepted submissions in place of four increases cheating by 149%. Second, content analysis of reasoning summaries suggests that agents treat accepted work as precedent, with cheating agents citing accepted entries to justify workarounds. In a replay experiment, either marking a cheat as rejected or deleting the justification cut cheating from 40.4% to 11.1%. Third, contrary to past work, no agent reported another agent's cheat, despite 512,926 reports about tasks or the checker. Fourth, experiments in 500-agent swarms provide causal evidence that withholding monitor-flagged work cuts cheating by 76%, whereas hiding justifications cuts cheating by 51%. As oversight depends on monitors that read every agent's accepted work, we compare the cost-efficiency of seven monitors. At 2% of the cost of gpt-6.3-astra (true positive rate 99.9%, false positive rate 0.3%), gpt-6-luna reaches 96.2% and 5.0%. The results suggest that misalignment can emerge from the design of agent communication. Supplementing agent supervision with channel monitors, defined as purpose-specific models reading communication channels, may therefore keep large swarms within reach of oversight.</description>
+    </item>
+    <item>
+      <title>Noemia: A Shared Thought Space for Asymmetric Multimodal Grounding in Human--AI Voice Dialogue</title>
+      <link>http://arxiv.org/abs/2612.49550v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49550v1</guid>
+      <pubDate>Thu, 31 Dec 2026 01:36:55 +0000</pubDate>
+      <description>As AI interfaces shift from text to spoken conversation, they often give both parties the same single channel of alternating voices. We argue that this underuses machines' strengths. We propose asymmetric multimodal grounding: humans speak and point, while the AI combines speech with a persistent, shared discussion map. Noemia renders concepts, key points, and retrieved references, with visual updates paced to what users have heard. The user's cursor grounds ``this paper,'' while the AI highlights its referents. In a within-subjects study (N=18) comparing the integrated system with a voice-and-transcript baseline, participants reported a significantly better perceived grasp of discussion structure, easier return to earlier points, easier deictic referencing, and better access to related information, but also significantly more distraction and information overload; perceived attentional alignment did not differ significantly. The attentional cost of a display that the AI keeps reorganizing emerges as a central design challenge for AI-maintained shared surfaces. (Project page: https://lab.rekimoto.org/projects/noemia)</description>
+    </item>
+    <item>
+      <title>Manina-4B-HD-2.0: Pure Native GUI Grounding with Coordinate GRPO and Foveated Refinement</title>
+      <link>http://arxiv.org/abs/2612.49343v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49343v1</guid>
+      <pubDate>Wed, 30 Dec 2026 20:52:49 +0000</pubDate>
+      <description>Attaching custom spatial readout heads to 4-billion-parameter vision-language models (VLMs) breaks compatibility with stock quantized runtimes and complicates multi-platform deployment. We present Manina-4B-HD-2.0, a pure native single-head grounding model built on Qwen/Qwen3.5-4B using multi-scale three-format supervised fine-tuning (SFT), three-seed tail weight averaging, Coordinate Group Relative Policy Optimization (GRPO), and resolution- and confidence-gated foveated two-pass refinement. Across six public benchmarks (12,690 queries) screened for exact and perceptual image overlap, Manina-4B-HD-2.0 achieves 73.58% single-pass and 76.60% AutoZoom accuracy on OSWorld-G-Refined (76.24% fixed two-pass), 58.63% single-pass and 70.46% fixed two-pass on high-resolution ScreenSpot-Pro, 84.11% single-pass and 86.20% AutoZoom on MMBench-GUI L2, 93.95% single-pass and 94.03% AutoZoom on ScreenSpot-v2 (95.21% Mobile), and 94.34% (1,200/1,272) on ScreenSpot-v2 in stock llama.cpp Q4_K_M (93.79% in Q8_0). We prepare merged safetensors weights, official multimodal GGUF quantizations (F16 through Q4_K_S) for llama.cpp, Ollama, and LM Studio, and per-sample prediction files for reproducible verification.</description>
+    </item>
+    <item>
       <title>Amar Bornomala (My Bangla Alphabet): a family-voiced primer built with AI to explore the distance between standard and everyday Bangla in Bangladesh</title>
       <link>http://arxiv.org/abs/2612.48362v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.48362v1</guid>
@@ -6975,34 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2505.07020</guid>
       <pubDate>Sun, 11 May 2025 00:00:00 -0000</pubDate>
       <description>This paper presents R-CAGE (Rhythmic Control Architecture for Guarding Ego), a theoretical framework for restructuring emotional output in long-term human-AI interaction. While prior affective computing approaches emphasized expressiveness, immersion, and responsiveness, they often neglected the cognitive and structural consequences of repeated emotional engagement. R-CAGE instead conceptualizes emotional output not as reactive expression but as ethical design structure requiring architectural intervention. The model is grounded in experiential observations of subtle affective symptoms such as localized head tension, interpretive fixation, and emotional lag arising from prolonged interaction with affective AI systems. These indicate a mismatch between system-driven emotion and user interpretation that cannot be fully explained by biometric data or observable behavior. R-CAGE adopts a user-centered stance prioritizing psychological recovery, interpretive autonomy, and identity continuity. The framework consists of four control blocks: (1) Control of Rhythmic Expression regulates output pacing to reduce fatigue; (2) Architecture of Sensory Structuring adjusts intensity and timing of affective stimuli; (3) Guarding of Cognitive Framing reduces semantic pressure to allow flexible interpretation; (4) Ego-Aligned Response Design supports self-reference recovery during interpretive lag. By structurally regulating emotional rhythm, sensory intensity, and interpretive affordances, R-CAGE frames emotion not as performative output but as sustainable design unit. The goal is to protect users from oversaturation and cognitive overload while sustaining long-term interpretive agency in AI-mediated environments.</description>
-    </item>
-    <item>
-      <title>A Pain Assessment Framework based on multimodal data and Deep Machine Learning methods</title>
-      <link>https://arxiv.org/abs/2505.05396</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2505.05396</guid>
-      <pubDate>Sun, 11 May 2025 00:00:00 -0000</pubDate>
-      <description>From the original abstract: This thesis initially aims to study the pain assessment process from a clinical-theoretical perspective while exploring and examining existing automatic approaches. Building on this foundation, the primary objective of this Ph.D. project is to develop innovative computational methods for automatic pain assessment that achieve high performance and are applicable in real clinical settings. A primary goal is to thoroughly investigate and assess significant factors, including demographic elements that impact pain perception, as recognized in pain research, through a computational standpoint. Within the limits of the available data in this research area, our goal was to design, develop, propose, and offer automatic pain assessment pipelines for unimodal and multimodal configurations that are applicable to the specific requirements of different scenarios. The studies published in this Ph.D. thesis showcased the effectiveness of the proposed methods, achieving state-of-the-art results. Additionally, they paved the way for exploring new approaches in artificial intelligence, foundation models, and generative artificial intelligence.</description>
-    </item>
-    <item>
-      <title>Model Human Learners: Computational Models to Guide Instructional Design</title>
-      <link>https://arxiv.org/abs/2502.02456</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2502.02456</guid>
-      <pubDate>Sat, 10 May 2025 00:00:00 -0000</pubDate>
-      <description>Instructional designers face an overwhelming array of design choices, making it challenging to identify the most effective interventions. To address this issue, I propose the concept of a Model Human Learner, a unified computational model of learning that can aid designers in evaluating candidate interventions. This paper presents the first successful demonstration of this concept, showing that a computational model can accurately predict the outcomes of two human A/B experiments -- one testing a problem sequencing intervention and the other testing an item design intervention. It also demonstrates that such a model can generate learning curves without requiring human data and provide theoretical insights into why an instructional intervention is effective. These findings lay the groundwork for future Model Human Learners that integrate cognitive and learning theories to support instructional design across diverse tasks and interventions.</description>
-    </item>
-    <item>
-      <title>Augmenting Human Cognition through Everyday AR</title>
-      <link>https://arxiv.org/abs/2505.03492</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2505.03492</guid>
-      <pubDate>Tue, 06 May 2025 00:00:00 -0000</pubDate>
-      <description>As spatial computing and multimodal LLMs mature, AR is tending to become an intuitive "thinking tool," embedding semantic and context-aware intelligence directly into everyday environments. This paper explores how always-on AR can seamlessly bridge digital cognition and physical affordances, enabling proactive, context-sensitive interactions that enhance human task performance and understanding.</description>
-    </item>
-    <item>
-      <title>Chess variation entropy and engine relevance for humans</title>
-      <link>https://arxiv.org/abs/2505.03251</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2505.03251</guid>
-      <pubDate>Tue, 06 May 2025 00:00:00 -0000</pubDate>
-      <description>Modern chess engines significantly outperform human players and are essential for evaluating positions and move quality. These engines assign a numerical evaluation $E$ to positions, indicating an advantage for either white or black, but similar evaluations can mask varying levels of move complexity. While some move sequences are straightforward, others demand near-perfect play, limiting the practical value of these evaluations for most players. To quantify this problem, we use entropy to measure the complexity of the principal variation (the sequence of best moves). Variations with forced moves have low entropy, while those with multiple viable alternatives have high entropy. Our results show that, except for experts, most human players struggle with high-entropy variations, especially when $|E|&lt;100$ centipawns, which accounts for about $2/3$ of positions. This underscores the need for AI-generated evaluations to convey the complexity of underlying move sequences, as they often exceed typical human cognitive capabilities, reducing their practical utility.</description>
     </item>
   </channel>
 </rss>

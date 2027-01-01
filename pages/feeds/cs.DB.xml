@@ -5,6 +5,34 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>How declarative is your query language?</title>
+      <link>http://arxiv.org/abs/2612.50641v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50641v1</guid>
+      <pubDate>Thu, 31 Dec 2026 15:00:03 +0000</pubDate>
+      <description>Is relational algebra declarative? A standard database textbook calls it conceptually procedural and essentially declarative in the same paragraph. What changes from one sentence to the next is the question. We define three meanings of declarativity and trace it through the database literature. (1) Answer declarativity concerns whether a query directly characterizes each candidate answer. (2) Evaluation declarativity concerns how much freedom the implementation has in obtaining the result. (3) The level of abstraction determines how much detail the query author can leave implicit. The distinction matters for a recent claim that bag semantics cannot be declarative. An optimizer may choose among many plans that produce exactly the same bag (2). But can a query specify how often a tuple qualifies as directly as classical relational calculus specifies whether it qualifies (1)? We show that it can. For the logical fragment of Abstract Relational Calculus, we extend Tarski's recursive definition of satisfaction to count how often a formula holds under an assignment. We prove that the count is positive exactly when the formula holds under the same assignment on the database with duplicates removed. Thus, at every step, the answer to how often also tells us whether.</description>
+    </item>
+    <item>
+      <title>Maximum Synthesis of Conjunctive Queries by Example-Guided Branch and Bound</title>
+      <link>http://arxiv.org/abs/2612.50075v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50075v1</guid>
+      <pubDate>Thu, 31 Dec 2026 08:52:29 +0000</pubDate>
+      <description>Example-guided synthesis (EGS) finds a relational query that derives every positive example and no negative one. A single wrong label can make that impossible, and the search then ends without a query. We extend EGS, for single conjunctive queries, to the maximum synthesis problem: given hard constraints and a set of soft examples, return a query that meets every hard constraint and satisfies as many soft examples as possible. The extension, MaxEGS, replaces the priority function and the first-solution stopping rule of EGS with a branch and bound. Adding an atom to a conjunctive query can only shrink its output, so the number of soft examples that a partial query derives bounds the score of every query below it. MaxEGS returns a query of maximum score in its bounded search space, and it needs no error threshold from the user. On 156 instances, 150 of them built from EGS benchmark targets, an OCaml prototype solves 147 within 8 seconds. A threshold-relaxation baseline solves 85, and subset enumeration solves 82 of the 146 it attempts. On 75 targets with clean labels, the solver time of MaxEGS is a median 10.3x lower than that of EGS.</description>
+    </item>
+    <item>
+      <title>ZeroCDC: One-to-Many Database Replication Without a Change Log</title>
+      <link>http://arxiv.org/abs/2612.49671v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49671v1</guid>
+      <pubDate>Thu, 31 Dec 2026 03:19:17 +0000</pubDate>
+      <description>Keeping derived copies in sinks such as a search index or data warehouse synchronized with a primary database is a common problem in data infrastructure. With log access, change data capture (CDC) tails the transaction log to propagate live changes. Because logs have limited retention, tailing captures only recent changes, so populating a new sink or repairing a drifted one also requires copying existing rows. Some primaries withhold log access and allow only read-only queries. Other sources expose no change log at all. Querying the source observes current state rather than intermediate changes, which suffices when sinks serve the latest values. Still, two problems arise. If live writes and separate backfill or repair jobs update a sink independently, they can race and overwrite newer data. If an overdue retry or direct edit modifies a sink while the source stays unchanged, inspecting only the source sees no change and leaves that sink stale. ZeroCDC replicates current state from one source to many sinks using read-only primary-key queries. One local hub reads the source in chunks and shares scans across sinks to populate new and update existing ones. The hub can also receive optional key-only hints from applications and read those rows back from the source. To prevent write races, the hub is the sole writer per sink, routing backfills, updates and repairs in one durable queue. To catch drift that source queries miss, a read-only audit compares primary rows, the hub's per-sink fingerprints and live sink rows. In-place repair then rewrites only rows that disagree and can also remove orphan rows. We implement ZeroCDC in Rust, formally verify safety and convergence in Lean 4 and TLA+ and evaluate primary read load and drift repair in local containers.</description>
+    </item>
+    <item>
+      <title>Missing Lineage Edges in Analytics DAGs: Severity, Path Redundancy, and Betweenness</title>
+      <link>http://arxiv.org/abs/2612.49466v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49466v1</guid>
+      <pubDate>Wed, 30 Dec 2026 23:11:33 +0000</pubDate>
+      <description>Analytics tools use lineage metadata to answer upstream and downstream impact questions. A missing dependency can hide impacts several transformations away. We study one narrow version of this problem: the nonlocal impact of a missing model-to-model lineage edge, modeled by deleting one true edge from a lineage DAG. We define an endpoint-corrected severity measure based on lost reachability, validate it against an independent exact oracle on 1,848 DW-Bench edits and an independent closure-based recomputation on every eligible Spider edge with zero mismatches, and evaluate 467 eligible edges from 30 statically resolvable Spider 2.0-DBT projects. In the 10 projects with model-only depth of at least three, severity is unevenly distributed, with a lower median Gini coefficient than the matched layered-DAG null benchmark. For unnormalized directed edge betweenness $EB(e)$ and lost reachability $L(e)$, we show $0 \leq EB(e) - L(e) \leq M(e)$, where $M(e)$ counts reachable pairs with multiple paths and at least one path through $e$. Across the 10 deeper projects, path multiplicity is strongly associated with the ranking gap between endpoint-corrected severity and betweenness (Spearman $ρ= 0.95$, two-sided permutation $p &lt; 0.001$). The association remains strong ($ρ= 0.93$) after excluding the two graphs with the fewest edges. For practitioners, path multiplicity can help identify projects where betweenness-based verification priorities warrant a check against exact severity.</description>
+    </item>
+    <item>
       <title>Zeta: One Log, Many Consumers -- A Database Family Built for AI Agents</title>
       <link>http://arxiv.org/abs/2612.45476v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.45476v1</guid>
@@ -6975,34 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1202.2591</guid>
       <pubDate>Mon, 13 May 2013 00:00:00 -0000</pubDate>
       <description>Previous work has demonstrated that categories are useful and expressive models for databases. In the present paper we build on that model, showing that certain queries and constraints correspond to lifting problems, as found in modern approaches to algebraic topology. In our formulation, each so-called SPARQL graph pattern query corresponds to a category-theoretic lifting problem, whereby the set of solutions to the query is precisely the set of lifts. We interpret constraints within the same formalism and then investigate some basic properties of queries and constraints. In particular, to any database $π$ we can associate a certain derived database $\Qry(π)$ of queries on $π$. As an application, we explain how giving users access to certain parts of $\Qry(π)$, rather than direct access to $π$, improves ones ability to manage the impact of schema evolution.</description>
-    </item>
-    <item>
-      <title>Optimization of stochastic database cracking</title>
-      <link>https://arxiv.org/abs/1305.1713</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1305.1713</guid>
-      <pubDate>Wed, 08 May 2013 00:00:00 -0000</pubDate>
-      <description>Variant Stochastic cracking is a significantly more resilient approach to adaptive indexing. It showed [1]that Stochastic cracking uses each query as a hint on how to reorganize data, but not blindly so; it gains resilience and avoids performance bottlenecks by deliberately applying certain arbitrary choices in its decision making. Therefore bring, adaptive indexing forward to a mature formulation that confers the workload-robustness that previous approaches lacked. Original cracking relies on the randomness of the workloads to converge well. [2][3] However, where the workload is non-random, cracking needs to introduce randomness on its own. Stochastic Cracking clearly improves over original cracking by being robust in workload changes while maintaining all original cracking features when it comes to adaptation. But looking at both types of cracking, it conveyed an incomplete picture as at some point of time it is must to know whether the workload is random or sequential. In this paper our focus is on optimization of variant stochastic cracking, that could be achieved in two ways either by reducing the initialization cost to make stochastic cracking even more transparent to the user, especially for queries that initiate a workload change and hence incur a higher cost or by combining the strengths of the various stochastic cracking algorithms via a dynamic component that decides which algorithm to choose for a query on the fly. The efforts have been put in to make an algorithm that reduces the initialization cost by using the main notion of both cracking, while considering the requirements of adaptive indexing [2].</description>
-    </item>
-    <item>
-      <title>The operad of wiring diagrams: formalizing a graphical language for databases, recursion, and plug-and-play circuits</title>
-      <link>https://arxiv.org/abs/1305.0297</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1305.0297</guid>
-      <pubDate>Wed, 01 May 2013 00:00:00 -0000</pubDate>
-      <description>Wiring diagrams, as seen in digital circuits, can be nested hierarchically and thus have an aspect of self-similarity. We show that wiring diagrams form the morphisms of an operad $\mcT$, capturing this self-similarity. We discuss the algebra $\Rel$ of mathematical relations on $\mcT$, and in so doing use wiring diagrams as a graphical language with which to structure queries on relational databases. We give the example of circuit diagrams as a special case. We move on to show how plug-and-play devices and also recursion can be formulated in the operadic framework as well. Throughout we include many examples and figures.</description>
-    </item>
-    <item>
-      <title>Monoidify! Monoids as a Design Principle for Efficient MapReduce Algorithms</title>
-      <link>https://arxiv.org/abs/1304.7544</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1304.7544</guid>
-      <pubDate>Mon, 29 Apr 2013 00:00:00 -0000</pubDate>
-      <description>It is well known that since the sort/shuffle stage in MapReduce is costly, local aggregation is one important principle to designing efficient algorithms. This short paper represents an attempt to more clearly articulate this design principle in terms of monoids, which generalizes the use of combiners and the in-mapper combining pattern.</description>
-    </item>
-    <item>
-      <title>A Novel approach for Hybrid Database</title>
-      <link>https://arxiv.org/abs/1304.7096</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1304.7096</guid>
-      <pubDate>Fri, 26 Apr 2013 00:00:00 -0000</pubDate>
-      <description>In the current world of economic crises, the cost control is one of the chief concerns for all types of industries, especially for the small venders. The small vendors are suppose to minimize their budget on Information Technology by reducing the initial investment in hardware and costly database servers like ORACLE, SQL Server, SYBASE, etc. for the purpose of data processing and storing. In other divisions, the electronic devices manufacturing companies want to increase the demand and reduce the manufacturing cost by introducing the low cost technologies. The new small devices like ipods, iphones, palm top etc. are now-a-days used as data computation and storing tools. For both the cases mentioned above, instead of going for the costly database servers which additionally requires extra hardware as well as the extra expenses in training and handling, the flat file may be considered as a candidate due to its easy handling nature, fast accessing, and of course free of cost. But the main hurdle is the security aspects which are not up to the optimum level. In this paper, we propose a methodology that combines all the merit of the flat file and with the help of a novel steganographic technique we can maintain the utmost security fence. The new proposed methodology will undoubtedly be highly beneficial for small vendors as well as for the above said electronic devices manufacturer</description>
     </item>
   </channel>
 </rss>

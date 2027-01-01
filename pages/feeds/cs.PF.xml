@@ -5,6 +5,13 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Çevik: A Faster ChampSim with Byte-for-Byte Identical Output</title>
+      <link>http://arxiv.org/abs/2612.50289v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50289v1</guid>
+      <pubDate>Thu, 31 Dec 2026 11:41:43 +0000</pubDate>
+      <description>Computer architects evaluate new ideas on cycle-level simulators, and the speed of the simulator limits how many programs and configurations a study can cover. Most ways of making a simulator faster change its results. The alternative is to run the same model faster. Many techniques for this purpose are known, but simulators adopt them together with a new model, so their contribution at identical output is not known. This paper answers the question for ChampSim, a widely used trace-driven simulator of out-of-order processors. We first build a tuned version of ChampSim that contains the simple improvements we find, and use it as the baseline. We then rebuild the simulator in five steps and measure the speed after each step. We call the result Çevik. Its text and statistics files are byte-for-byte identical to those of the original in all our tests. In a sweep of 12 configurations over nine memory-intensive and compute-intensive traces, Çevik is 2.26 times as fast as the tuned baseline on average. Three steps give most of the gain: one ring buffer for all instructions, load and store queues that are searched only where needed, and sleeping units. We measure these three steps in all six orders. In each of them, the two steps inside the core provide more than half of the saved run time on average over the traces, and sleeping between 22% and 38%. We also describe a small contract that lets prefetchers, replacement policies and branch predictors that use the documented interfaces run unchanged.</description>
+    </item>
+    <item>
       <title>Boosting FP64 Linear Algebra on Intel Xeon with AMX via the Ozaki-II Scheme</title>
       <link>http://arxiv.org/abs/2612.49098v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.49098v1</guid>

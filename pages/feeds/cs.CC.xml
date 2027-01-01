@@ -5,6 +5,83 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Counting Connected and Acyclic Sets in Subexponential Time via Ring CSPs</title>
+      <link>http://arxiv.org/abs/2612.51118v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.51118v1</guid>
+      <pubDate>Thu, 31 Dec 2026 18:41:29 +0000</pubDate>
+      <description>We count the vertex sets of a graph with $n$ vertices that induce connected subgraphs, by size and by total cost for polynomially bounded integer vertex costs, in time $2^{O(n(\log\log n)^2/\sqrt{\log n})}$, independently of the number of edges. More generally, for a Ring CSP whose Boolean variables sit on the vertices, we compute the partition function, the sum over all assignments of the product of the constraint values, by the number of components of the subgraph induced by the vertices whose variable is set to $1$. This counts node-weighted Steiner trees and connected dominating sets, among others. For a directed graph with $n$ vertices, Stanley's reciprocity theorem lets order polynomials evaluated at $-1$ detect acyclic and strongly connected subgraphs: in the same time and for every number of arcs, we count the directed feedback vertex sets and the vertex sets inducing strongly connected subgraphs, by size and cost. Constraints on many variables in Tandon's construction let us add any polynomial number of constraints with values $0$ and $1$ on at most $d$ vertices each, for a fixed $d\ge3$, in a time that is still $2^{o(n)}$. Counting edges as well, we compute the Tutte polynomial of graphs with parallel edges and count feedback arc sets and multicuts in time subexponential in the number of vertices plus edges. All algorithms are deterministic, use polynomial space and build on our adaptation to Ring CSPs of a theorem of Tandon, for integer variables and constraints that compare them.</description>
+    </item>
+    <item>
+      <title>The Exact Detour Formula for Hidden Permutations with Two Controls</title>
+      <link>http://arxiv.org/abs/2612.51045v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.51045v1</guid>
+      <pubDate>Thu, 31 Dec 2026 18:10:12 +0000</pubDate>
+      <description>A hidden permutation tensor stores a permutation at its control sites and a word and its permuted copy at its two data sites. We compute the asymptotic logarithmic price over every field for every ordinary normalized tensor spectral point and fixed alphabet size $D\ge 2$. After subtracting the price of the permutation label and dividing by $n\ln D$, the limit is a capacity over families of controlled matrices of unrestricted rank. For two controls at positive distance, in any compatible spectral realization containing a geodesic segment between them, the limit is the minimum sum of distances from the two data sites to a single point on that segment. This gives the two-control case of Chessa's detour conjecture in such a realization, with no common-projection or flatness assumption. The minimum can be strictly larger than the sum of the two separate distances to the segment. For finitely many data lines sharing one permutation, the excess prices add. For two controls convergence is uniform at each fixed alphabet size.</description>
+    </item>
+    <item>
+      <title>A Single-Copy Gap for Tensor Support Functionals on the Boundary</title>
+      <link>http://arxiv.org/abs/2612.51019v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.51019v1</guid>
+      <pubDate>Thu, 31 Dec 2026 18:01:56 +0000</pubDate>
+      <description>Alman, Li, and Pratt asked whether Strassen's upper and lower support functionals agree on the boundary of the weight simplex. We give a counterexample to Conjecture 8.14 of arXiv:2604.01386v2. One integer array of format $3\times 8\times 3$ gives a counterexample over every algebraically closed field, and the same formulas hold over arbitrary fields. At weights $(ρ,1-ρ,0)$ its upper value is $3^ρ8^{1-ρ}$ and its lower value is $2^ρ5^{1-ρ}+3^{1-ρ}$. The gap is strict for every $0&lt;ρ&lt;1$. By Proposition 8.15 of the same paper, regularization closes the gap over algebraically closed fields. We characterize single-copy equality for a fixed tensor and determine the sharp lower-functional bound in rectangular formats. Every tensor with at most two slices satisfies equality. With three or more slices, we give a divisibility criterion for a generic gap over algebraically closed fields. In the square semistable case, a perfect matching exists for every prescribed order of the slices.</description>
+    </item>
+    <item>
+      <title>Yet Another Proof that Reed-Muller Codes Achieve Capacity</title>
+      <link>http://arxiv.org/abs/2612.50946v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50946v1</guid>
+      <pubDate>Thu, 31 Dec 2026 17:23:42 +0000</pubDate>
+      <description>A self-contained analysis is given for nested symmetric codes on binary memoryless symmetric channels. For Reed-Muller (RM) codes, it establishes vanishing block error probability up to capacity without using Fourier analysis, hypercontractivity, list decoding, or bounds on the weight enumerator. Like previous work, the idea is to combine many weak estimates of a target bit. The difference is better control of the dependence between these estimates. Each estimate is defined by puncturing the code down to a subset of indices containing the target bit and computing the target's extrinsic probability given channel observations of all other bits in the subset. Finner's inequality, which is an improved version of Hölder's inequality, then proves that combining all of these estimates results in a bit-error probability for the target that is much smaller than in previous approaches. For RM codes, one can choose the subsets to be affine subspaces of the binary index space that contain the target coordinate. In addition, this argument extends to camellia codes and to generalized Reed-Muller codes over non-binary fields on symmetric non-binary channels.</description>
+    </item>
+    <item>
+      <title>Sorting $X+Y$ in Expected Quadratic Time on a Word RAM</title>
+      <link>http://arxiv.org/abs/2612.50869v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50869v1</guid>
+      <pubDate>Thu, 31 Dec 2026 16:49:58 +0000</pubDate>
+      <description>We give a Las Vegas algorithm that sorts the $n^2$ indexed pairwise sums of two lists of $n$ real numbers in expected $O(n^2)$ time on every input. Ties are broken by indices. Real tests compare sums of a bounded number of input entries. All other operations use $O(\log n)$-bit words. This improves Zamir's $O(n^2\log\log n)$ expected bound in the same model. Chen and Yin obtain quadratic time with unit-cost addition on registers of polynomial bit length. We predict the order with two arrays of $O(n\log n)$-bit integers. To sort their sums we enclose each sample rank in an interval. Only intervals crossing a bucket boundary need further search. A final scan sets aside disjoint inverted pairs. Sorting the records set aside and merging restores the true order. For any target comparator, if deleting $D$ records makes the predicted and target orders agree, the expected total cost given the arrays is $O(n^2+D\log n)$. No deletion set is supplied.</description>
+    </item>
+    <item>
+      <title>A superpolynomial lower bound for read-r branching programs solving tree evaluation</title>
+      <link>http://arxiv.org/abs/2612.50671v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50671v1</guid>
+      <pubDate>Thu, 31 Dec 2026 15:14:37 +0000</pubDate>
+      <description>We prove that every syntactic read-$r$ branching program solving the tree evaluation problem (TEP) with alphabet size $k$ and height $h$ requires size at least $k^{Ω_r(h)}$. In fact, the lower bound holds even for nondeterministic branching programs making at most $rn$ leaf queries on every path, where $n=2^h$ is the number of leaves, with no restriction on queries to internal nodes. We first give an alternative proof of the read-once branching program lower bound and then generalize its proof strategy to read-$r$ branching programs. Both proofs begin by fixing the internal matrices of TEP so that the resulting function is a quadratic function of the leaf variables, with coefficients determined by the tree structure. We then establish certain combinatorial properties of the tree induced by the query order of the branching program. These properties imply high rank of the cross-coefficient matrix of the quadratic function, which in turn yields the desired branching program size lower bounds. The generalization to repeated reads requires substantially new arguments, particularly a combinatorial lemma relating the order of queries to the structure of the underlying binary tree.</description>
+    </item>
+    <item>
+      <title>Online two-tape simulation of multitape Turing machines in $Θ(T\log T/\log\log T)$ time</title>
+      <link>http://arxiv.org/abs/2612.50605v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50605v1</guid>
+      <pubDate>Thu, 31 Dec 2026 14:39:00 +0000</pubDate>
+      <description>We show that the optimal online time for simulating $k$ tapes on $p$ tapes is $Θ(T\log T/\log\log T)$ for every fixed $k&gt;p\ge2$. This improves the $O(T\log T)$ upper bound of Hennie and Stearns (1966) and the $Ω(T(\log T)^{1/(p+1)})$ lower bound of Paul for $p+1$ tapes on $p$. Aanderaa had earlier ruled out real-time reduction by one tape. The upper bound is attained with two tapes, using linear space and with no knowledge of the horizon. The simulator predicts head displacements across blocks and charges failed predictions to orthogonal components of the motion. For the lower bound, balanced changes in pop rates make the positions in $p+1$ binary pushdown stores uncertain at every scale. The lower bound holds even if on every fixed input each reply tuple need only be correct with probability $1/2+γ$ for a fixed $γ&gt;0$. For the union of deterministic time classes over all finite tape counts, the upper bound gives $\mathsf{DTIME}(f)\subsetneq\mathsf{DTIME}(g)$ for arbitrary $f(n)\ge n$ and time-constructible $g$ with $f\log f/\log\log f=o(g)$. The upper and lower bounds and the deterministic time hierarchy are formally verified in Lean.</description>
+    </item>
+    <item>
+      <title>Time-Memory Lower Bounds in a Generalized Model of Function Inversion</title>
+      <link>http://arxiv.org/abs/2612.50195v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50195v1</guid>
+      <pubDate>Thu, 31 Dec 2026 10:23:54 +0000</pubDate>
+      <description>We study time-memory tradeoffs for inverting functions $f\colon[N]\to[N]$ with preprocessing, where $M$ is the advice length in bits and $T$ the number of online queries. For random functions, Hellman's tables (1980) and Oechslin's rainbow tables (2003) both achieve $TM^2=\widetilde{O}(N^2)$. Although the two schemes rely on similar chain-based techniques, the precise relationship between them is not immediately apparent. Barkan, Biham, and Shamir (BBS, 2006) introduced a unified model that captures both schemes as special cases, along with a broad class of other chain-based algorithms. For random functions, they established a matching lower bound of $TM^2=\widetildeΩ(N^2)$ on the worst-case online time for every algorithm captured by their model. As we show, however, several natural schemes fall outside the BBS model, notably the Fiat-Naor construction (1991), whose chains may bypass certain images. We generalize the BBS model to capture the Fiat-Naor construction, along with a broader class of chain-based algorithms. We then show that, under explicit assumptions on the online phase, the BBS lower bound continues to hold even in this generalized model. A central ingredient of our proof is a connection between collisions in chain-based algorithms and those in a balls-and-bins process.</description>
+    </item>
+    <item>
+      <title>ælla: A double date for Alice and Bob. Deterministic protocol size is not multiplicative</title>
+      <link>http://arxiv.org/abs/2612.49535v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49535v1</guid>
+      <pubDate>Thu, 31 Dec 2026 01:12:49 +0000</pubDate>
+      <description>We give counterexamples to multiplicativity of deterministic protocol size, among them a table $F$ on three bits per player with $L(F)=14$ and $L(F^{\times 2}) \le 192 &lt; 196$. We name such tables ælla and show that no Boolean one uses fewer bits. Two copies are cheaper solved together than apart: love is strictly submultiplicative.</description>
+    </item>
+    <item>
+      <title>Fast Algorithms for Approximating Quantum Partition Functions</title>
+      <link>http://arxiv.org/abs/2612.49441v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49441v1</guid>
+      <pubDate>Wed, 30 Dec 2026 22:47:59 +0000</pubDate>
+      <description>We establish a fast algorithm for approximating partition functions of quantum spin systems at high temperature. In particular, we obtain a fully polynomial randomised approximation scheme whose runtime after linear-time preprocessing is quadratic in both the number of qubits and the inverse of the approximation error. Our approach is based on importance sampling of the cluster expansion of abstract polymer models via the tree-graph identity of Penrose. The resulting estimator is unbiased, and requires neither a truncation of the cluster expansion nor the computation of Ursell functions. For quantum spin systems, we represent the partition function as a polymer model whose polymers are sequences of Pauli interactions. We apply our algorithm to (1) Pauli spin systems, (2) general quantum spin systems, and (3) geometric spin systems with decaying interactions. For fixed locality, our condition on the inverse temperature is optimal up to a constant factor under complexity-theoretic assumptions.</description>
+    </item>
+    <item>
+      <title>Provably Superpolynomial Quantum Speedup for Noisy Hidden Shift via Partial Trace Pauli Filtering</title>
+      <link>http://arxiv.org/abs/2612.49354v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49354v1</guid>
+      <pubDate>Wed, 30 Dec 2026 21:06:08 +0000</pubDate>
+      <description>We solve the noisy hidden shift problem at a constant noise rate with a superpolynomial quantum speedup. This resolves an open problem of [Montanaro, Algorithmica 2017]. In this problem, $g$ is a cyclic shift of a uniformly random binary string $f$ of length $2^n$, with each bit flipped independently with probability $p \le θ$ for a constant noise threshold $θ&lt; 1/2$. Classical algorithms need $Ω(2^{n/2})$ queries and time, and at constant noise the best previous quantum algorithms use $\tilde{O}(2^{n/2})$. Our algorithm recovers the shift with probability $1-o(1)$ using $2^{O(\sqrt{n})}$ quantum queries and $2^{O(n/\log n)}$ total time, a speedup larger than any polynomial. The algorithm is based on a new quantum algorithmic primitive, partial trace Pauli filtering (PTPF), built on the non-diagonal density matrix encoding (NDME) technique in [Shang et al., Phys. Rev. Lett. 2025]. PTPF encodes information with the Pauli operators $I$ and $X$ in an off-diagonal block of a density matrix and filters it by a partial trace, which keeps $I$ and removes $X$ without postselection. The rest is classically decoding the solution from the measurement samples, using a method that we call the pairing sieve. With $n^{1+o(1)}$ queries the time is $2^{O(n/\log\log n)}$, and with $O(n)$ queries it is $\tilde{O}(2^n)$. The algorithm extends to functions $f,g$ with real values in $[-1,1]$. Using $2^{O(\sqrt{n})}$ queries and $2^{O(n/\log n)}$ time, it lists all shifts of absolute correlation at least $a$ and none below $a/2$, for $a \ge 1/\mathrm{poly}(n)$ under a polynomial bound on the sum of fourth powers of the correlations.</description>
+    </item>
+    <item>
       <title>Doubly Exponential Quantum Channel Discrimination with One Qubit of Memory</title>
       <link>http://arxiv.org/abs/2612.49008v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.49008v1</guid>
@@ -6926,83 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2411.16963</guid>
       <pubDate>Mon, 25 Nov 2024 00:00:00 -0000</pubDate>
       <description>Combinatorial optimization can be described as the problem of finding a feasible subset that maximizes a objective function. The paper discusses combinatorial optimization problems, where for each dimension the set of feasible subsets is fixed. It is demonstrated that in some cases fixing the structure makes the problem easier, whereas in general the problem remains NP-complete.</description>
-    </item>
-    <item>
-      <title>Depth-first search for tensor rank and border rank over finite fields</title>
-      <link>https://arxiv.org/abs/2411.14676</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2411.14676</guid>
-      <pubDate>Fri, 22 Nov 2024 00:00:00 -0000</pubDate>
-      <description>We present an $O^*\left(|\mathbb{F}|^{(R-n_*)\left(\sum_d n_d\right)+n_*}\right)$-time algorithm for determining whether a tensor of shape $n_0\times\dots\times n_{D-1}$ over a finite field $\mathbb{F}$ has rank $\le R$, where $n_*:=\max_d n_d$; we assume without loss of generality that $\forall d:n_d\le R$. We also extend this problem to its border rank analog, i.e., determining tensor rank over rings of the form $\mathbb{F}[x]/(x^H)$, and give an $O^*\left(|\mathbb{F}|^{H\sum_{1\le r\le R} \sum_d \min(r,n_d)}\right)$-time algorithm. Both of our algorithms use polynomial space.</description>
-    </item>
-    <item>
-      <title>The Chromatic Number of Kneser Hypergraphs via Consensus Division</title>
-      <link>https://arxiv.org/abs/2311.09016</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2311.09016</guid>
-      <pubDate>Fri, 22 Nov 2024 00:00:00 -0000</pubDate>
-      <description>We show that the Consensus Division theorem implies lower bounds on the chromatic number of Kneser hypergraphs, offering a novel proof for a result of Alon, Frankl, and Lovász (Trans. Amer. Math. Soc., 1986) and for its generalization by Kř\'ıž (Trans. Amer. Math. Soc., 1992). Our approach is applied to study the computational complexity of the total search problem Kneser$^p$, which given a succinct representation of a coloring of a $p$-uniform Kneser hypergraph with fewer colors than its chromatic number, asks to find a monochromatic hyperedge. We prove that for every prime $p$, the Kneser$^p$ problem with an extended access to the input coloring is efficiently reducible to a quite weak approximation of the Consensus Division problem with $p$ shares. In particular, for $p=2$, the problem is efficiently reducible to any non-trivial approximation of the Consensus Halving problem on normalized monotone functions. We further show that for every prime $p$, the Kneser$^p$ problem lies in the complexity class $\mathsf{PPA}$-$p$. As an application, we establish limitations on the complexity of the Kneser$^p$ problem, restricted to colorings with a bounded number of colors.</description>
-    </item>
-    <item>
-      <title>A Note On The Natural Range Of Unambiguous-SAT</title>
-      <link>https://arxiv.org/abs/2306.14779</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2306.14779</guid>
-      <pubDate>Fri, 22 Nov 2024 00:00:00 -0000</pubDate>
-      <description>We discuss the natural range of the Unambiguous-SAT problem with respect to the number of clauses. We prove that for a given Boolean formula in precise conjunctive normal form with n variables, there exist functions f(n) and g(n) such that if the number of clauses is greater than f(n) then the formula does not have a satisfying truth assignment and if the number of clauses is greater than g(n) then the formula either has a unique satisfying truth assignment or no satisfying truth assignment. The interval between functions f(n) and g(n) is the natural range of the Unambiguous-SAT problem. We also provide several counting rules and an algorithm that determine the unsatisfiability of some formulas in polynomial time.</description>
-    </item>
-    <item>
-      <title>A Fixed-Parameter Algorithm for the Kneser Problem</title>
-      <link>https://arxiv.org/abs/2204.06761</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2204.06761</guid>
-      <pubDate>Fri, 22 Nov 2024 00:00:00 -0000</pubDate>
-      <description>The Kneser graph $K(n,k)$ is defined for integers $n$ and $k$ with $n \geq 2k$ as the graph whose vertices are all the $k$-subsets of $\{1,2,\ldots,n\}$ where two such sets are adjacent if they are disjoint. A classical result of Lovász asserts that the chromatic number of $K(n,k)$ is $n-2k+2$. In the computational Kneser problem, we are given an oracle access to a coloring of the vertices of $K(n,k)$ with $n-2k+1$ colors, and the goal is to find a monochromatic edge. We present a randomized algorithm for the Kneser problem with running time $n^{O(1)} \cdot k^{O(k)}$. This shows that the problem is fixed-parameter tractable with respect to the parameter $k$. The analysis involves structural results on intersecting families and on induced subgraphs of Kneser graphs. We also study the Agreeable-Set problem of assigning a small subset of a set of $m$ items to a group of $\ell$ agents, so that all agents value the subset at least as much as its complement. As an application of our algorithm for the Kneser problem, we obtain a randomized polynomial-time algorithm for the Agreeable-Set problem for instances that satisfy $\ell \geq m - O(\frac{\log m}{\log \log m})$. We further show that the Agreeable-Set problem is at least as hard as a variant of the Kneser problem with an extended access to the input coloring.</description>
-    </item>
-    <item>
-      <title>Switching Graph Matrix Norm Bounds: from i.i.d. to Random Regular Graphs</title>
-      <link>https://arxiv.org/abs/2411.14314</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2411.14314</guid>
-      <pubDate>Thu, 21 Nov 2024 00:00:00 -0000</pubDate>
-      <description>In this work, we give novel spectral norm bounds for graph matrix on inputs being random regular graphs. Graph matrix is a family of random matrices with entries given by polynomial functions of the underlying input. These matrices have been known to be the backbone for the analysis of various average-case algorithms and hardness. Previous investigations of such matrices are largely restricted to the \Erdos-\Renyi model, and tight matrix norm bounds on regular graphs are only known for specific examples. We unite these two lines of investigations, and give the first result departing from the \Erdos-\Renyi setting in the full generality of graph matrices. We believe our norm bound result would enable a simple transfer of spectral analysis for average-case algorithms and hardness between these two distributions of random graphs. As an application of our spectral norm bounds, we show that higher-degree Sum-of-Squares lower bounds for the independent set problem on \Erdos-\Renyi random graphs can be switched into lower bounds on random $d$-regular graphs. Our result is the first to address the general open question of analyzing higher-degree Sum-of-Squares on random regular graphs.</description>
-    </item>
-    <item>
-      <title>Bounded degree QBF and positional games</title>
-      <link>https://arxiv.org/abs/2411.10093</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2411.10093</guid>
-      <pubDate>Mon, 18 Nov 2024 00:00:00 -0000</pubDate>
-      <description>The study of SAT and its variants has provided numerous NP-complete problems, from which most NP-hardness results were derived. Due to the NP-hardness of SAT, adding constraints to either specify a more precise NP-complete problem or to obtain a tractable one helps better understand the complexity class of several problems. In 1984, Tovey proved that bounded-degree SAT is also NP-complete, thereby providing a tool for performing NP-hardness reductions even with bounded parameters, when the size of the reduction gadget is a function of the variable degree. In this work, we initiate a similar study for QBF, the quantified version of SAT. We prove that, like SAT, the truth value of a maximum degree two quantified formula is polynomial-time computable. However, surprisingly, while the truth value of a 3-regular 3-SAT formula can be decided in polynomial time, it is PSPACE-complete for a 3-regular QBF formula. A direct consequence of these results is that Avoider-Enforcer and Client-Waiter positional games are PSPACE-complete when restricted to bounded-degree hypergraphs. To complete the study, we also show that Maker-Breaker and Maker-Maker positional games are PSPACE-complete for bounded-degree hypergraphs.</description>
-    </item>
-    <item>
-      <title>Semi-Classical Subspaces, The No Synchronization Law, and More</title>
-      <link>https://arxiv.org/abs/2407.18201</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2407.18201</guid>
-      <pubDate>Wed, 13 Nov 2024 00:00:00 -0000</pubDate>
-      <description>This paper looks at the intersection of algorithmic information theory and physics, namely quantum mechanics, thermodynamics, and black holes. We discuss theorems which characterize the barrier between the quantum world and the classical realm. The notion of a ``semi-classical subspace'' is introduced. Partial signals and partial information cloning can be obtained on quantum states in semi-classical subspaces. The No Synchronization Law is detailed, which says separate and isolated physical systems evolving over time cannot have algorithmic thermodynamic entropies that are in synch. We look at future work involving the Kolmogorov complexity of black holes.</description>
-    </item>
-    <item>
-      <title>Toward Separating QMA from QCMA with a Classical Oracle</title>
-      <link>https://arxiv.org/abs/2411.01718</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2411.01718</guid>
-      <pubDate>Mon, 04 Nov 2024 00:00:00 -0000</pubDate>
-      <description>QMA is the class of languages that can be decided by an efficient quantum verifier given a quantum witness, whereas QCMA is the class of such languages where the efficient quantum verifier only is given a classical witness. A challenging fundamental goal in quantum query complexity is to find a classical oracle separation for these classes. In this work, we offer a new approach towards proving such a separation that is qualitatively different than prior work, and show that our approach is sound assuming a natural statistical conjecture which may have other applications to quantum query complexity lower bounds.</description>
-    </item>
-    <item>
-      <title>An Algorithm for a Variation of the Shortest Common Superstring Problem</title>
-      <link>https://arxiv.org/abs/2410.23900</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2410.23900</guid>
-      <pubDate>Sun, 03 Nov 2024 00:00:00 -0000</pubDate>
-      <description>This study develops an algorithm to solve a variation of the Shortest Common Superstring (SCS) problem. There are two modifications to the base SCS problem. First, one string in the set S is allowed to have up to K mistakes, defined as not matching the SCS in at most K positions. Second, no string in S can be a substring of another in S. The algorithm proposed for the problem is exact.</description>
-    </item>
-    <item>
-      <title>Local Quantum Search Algorithm for Random $k$-SAT with $Ω(n^{1+ε})$ Clauses</title>
-      <link>https://arxiv.org/abs/2403.03237</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2403.03237</guid>
-      <pubDate>Sun, 03 Nov 2024 00:00:00 -0000</pubDate>
-      <description>The random k-SAT instances undergo a "phase transition" from being generally satisfiable to unsatisfiable as the clause number m passes a critical threshold, $r_k n$. This causes a drastic reduction in the number of satisfying assignments, shifting the problem from being generally solvable on classical computers to typically insolvable. Beyond this threshold, it is challenging to comprehend the computational complexity of random k-SAT. In quantum computing, Grover's search still yields exponential time requirements due to the neglect of structural information. Leveraging the structure inherent in search problems, we propose the k-local quantum search algorithm, which extends quantum search to structured scenarios. Grover's search, by contrast, addresses the unstructured case where k=n. Given that the search algorithm necessitates the presence of a target, we specifically focus on the problem of searching the interpretation of satisfiable instances of k-SAT, denoted as max-k-SSAT. If this problem is solvable in polynomial time, then k-SAT can also be solved within the same complexity. We demonstrate that, for small $k \ge 3$, any small $ε&gt;0$ and sufficiently large n: $\cdot$ k-local quantum search achieves general efficiency on random instances of max-k-SSAT with $m=Ω(n^{2+δ+ε})$ using $\mathcal{O}(n)$ iterations, and $\cdot$ k-local adiabatic quantum search enhances the bound to $m=Ω(n^{1+δ+ε})$ within an evolution time of $\mathcal{O}(n^2)$. In both cases, the circuit complexity of each iteration is $\mathcal{O}(n^k)$, and the efficiency is assured with overwhelming probability $1 - \mathcal{O}(\mathrm{erfc}(n^{δ/2}))$. By modifying this algorithm capable of solving all instances of max-k-SSAT, we further prove that max-k-SSAT is polynomial on average when $m=Ω(n^{2+ε})$ based on the average-case complexity theory.</description>
-    </item>
-    <item>
-      <title>Towards Geometry-Preserving Reductions Between Constraint Satisfaction Problems (and other problems in NP)</title>
-      <link>https://arxiv.org/abs/2411.10453</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2411.10453</guid>
-      <pubDate>Thu, 31 Oct 2024 00:00:00 -0000</pubDate>
-      <description>Motivated by phase transitions in combinatorial optimization problems, we define two kinds of geometry-preserving reductions between constraint satisfaction problems and other NP-search problems. We give a couple of examples and counterexamples for these reductions.</description>
     </item>
   </channel>
 </rss>

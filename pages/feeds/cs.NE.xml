@@ -5,6 +5,34 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans</title>
+      <link>http://arxiv.org/abs/2612.50854v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50854v1</guid>
+      <pubDate>Thu, 31 Dec 2026 16:41:02 +0000</pubDate>
+      <description>The roundworm C. elegans has 302 neurons and a published wiring map. We ask how much inborn behavior a simulated worm gets from that map. We wired a 302-neuron network from the adult connectome, put it in a two-dimensional body on a simulated plate, and scored it on 20 inborn abilities against marks that we set ourselves. In this model the wiring alone gives almost none of the behavior: the worm gets almost nowhere and meets 1 or 2 of the 15 marks we tested. With 42 connections that we added by hand, which we call lines and which supply 79 to 95% of the drive to the five command cell types, 15 abilities meet their marks on at least 17 of 20 fresh random seeds. The measures averaged over the seeds meet 17 marks. A single seed meets 15 to 17, and 6 seeds meet all 17. These scores belong to a fixed mix of eight closely related parameter sets: one of them, the weakest, did clearly worse alone. The lines do much of this by themselves. With every mapped connection between neurons set to zero, 10 of the 17 abilities still pass on at least four of five seeds, among them most answers to a single stimulus. Four of the ten need no net forward movement. What this worm loses is forward crawling, and with it its speed, proper back-ups, turns and reaching food by smell. Those take the wiring and the lines together. Even with both, the worm crawls about twice as fast as a real one, and signals do not spread through the model as they do in recordings of real worm brains. That agreement is lost as soon as the map is run as a network of our simple neurons, before any line is added. We report a worm that behaves on a simulated plate, not a faithful brain, and make no claim about wiring in general.</description>
+    </item>
+    <item>
+      <title>ReflexNN: A Neural Architecture for Editable Memory and Procedural Control</title>
+      <link>http://arxiv.org/abs/2612.50852v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50852v1</guid>
+      <pubDate>Thu, 31 Dec 2026 16:40:30 +0000</pubDate>
+      <description>A correction to one memory can change the next instruction and, through it, an entire computation. We propose ReflexNN, a neural architecture that makes this dependence explicit. A sparse recurrent network retrieves symbols and their successors. A threshold network learned from demonstrations decides when to query memory, commit a result, or call another procedure. We characterize when a teacher can correct an association by changing only weights leaving its active units while preserving every other registered response. We then give a sufficient condition for preserving a complete execution. Across eight synthetic worlds, refining three control regions per world retains all 480 old tasks and solves 469 of 480 new ones. Overwriting the same regions retains 192. A separate capacity study finds that the fraction of sources admitting protected writes falls from 100% at eight symbols to 51.2% at 32. Direct evaluation of the learned rules reproduces the operation sequences. Jaccard cue matching eliminates the remaining failures.</description>
+    </item>
+    <item>
+      <title>The Language Model Proposes, the Swarm Refines: Automated Design of Optimization Algorithms</title>
+      <link>http://arxiv.org/abs/2612.50818v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50818v1</guid>
+      <pubDate>Thu, 31 Dec 2026 16:23:44 +0000</pubDate>
+      <description>Language models can write optimization algorithms, but in the usual loop every change costs a call. We present SwarmRefine, which separates writing from refining: the model only proposes algorithms, and a swarm of agents---programs with no language model, one per core---refines them without another call. The agents repair what does not run, test promising algorithms more and search their parameter values, first apart, then together. On the BBOB functions in 5 dimensions, with the same model and number of calls, its final algorithms score higher than LLaMEA's: by 22% with 72 agents, and by 12% with only 3, in about the same processor hours. With 72, they also score significantly above LLaMEA-HPO's. Ablations on the same answers of the model show what the swarm adds: the final score is higher with it than without it in every run, and significantly lower if the 72 agents never work together. It also refines algorithms that were not written for it: from those of each LLaMEA run, it returns one that scores higher than the run's final one. These results show that writing an algorithm and this kind of refining can be decoupled, with a gain in the final score.</description>
+    </item>
+    <item>
+      <title>Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA</title>
+      <link>http://arxiv.org/abs/2612.49238v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49238v1</guid>
+      <pubDate>Wed, 30 Dec 2026 19:20:01 +0000</pubDate>
+      <description>Can compact latent prediction, learned motor reflexes and episodic planning be decoupled without sacrificing zero-shot transfer? We study this question with OS-JEPA, a modular agent trained in MiniGrid exclusively in empty rooms, with no demonstrations, no hand-coded navigation rules and no test-time weight updates, and find that its reference controller never needs the predictor at control time. A reward-free world model pairs a patch encoder with a gated local predictor (60,680 weights on RGB images). A simplified anticipatory classifier system (ACS2-ego) learns 27 to 35 readable egocentric rules by trial and error in a small empty room, then freezes them. An episodic graph assigns adjacent subgoals to these frozen reflexes and triggers a generic interaction primitive without object labels. On five fresh seeds, evaluated with success criteria fixed in advance, the agent solves 100% of test episodes on all eight non-FourRooms tasks and reaches 64.0% (symbolic) and 66.8% (RGB) on FourRooms, whereas a PPO baseline and a frozen LeJEPA (SIGReg) + PPO baseline trained on the same empty room remain at 0.0% on all DoorKey and Unlock tasks. The only active neural module is the 7,760-weight RGB encoder. Ablations show that a one-step predictor prior degrades control, whereas a softly localised egocentric state removes classifier fragility. Accurate latent prediction and effective control are therefore distinct properties: on safe worlds without costly contact, frozen reflexes and episodic memory suffice, and prediction should matter in risky worlds or imagined rollouts. Full-grid observations, grid-specific engineering and non-matched baseline budgets define the scope of these results.</description>
+    </item>
+    <item>
       <title>StreamDNA: Zero-Retrain Scaling, Activity-Normalized Plasticity, and Event-Driven Metabolic Digital Phylogeny from a 1-KB Two-Cell Genome</title>
       <link>http://arxiv.org/abs/2612.47639v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.47639v1</guid>
@@ -6975,34 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2204.05312</guid>
       <pubDate>Mon, 11 Apr 2022 00:00:00 -0000</pubDate>
       <description>The human nervous system utilizes synaptic plasticity to solve optimization problems. Previous studies have tried to add the plasticity factor to the training process of artificial neural networks, but most of those models require complex external control over the network or complex novel rules. In this manuscript, a novel nature-inspired optimization algorithm is introduced that imitates biological neural plasticity. Furthermore, the model is tested on three datasets and the results are compared with gradient descent optimization.</description>
-    </item>
-    <item>
-      <title>Monotone Improvement of Information-Geometric Optimization Algorithms with a Surrogate Function</title>
-      <link>https://arxiv.org/abs/2204.02638</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2204.02638</guid>
-      <pubDate>Wed, 06 Apr 2022 00:00:00 -0000</pubDate>
-      <description>A surrogate function is often employed to reduce the number of objective function evaluations for optimization. However, the effect of using a surrogate model in evolutionary approaches has not been theoretically investigated. This paper theoretically analyzes the information-geometric optimization framework using a surrogate function. The value of the expected objective function under the candidate sampling distribution is used as the measure of progress of the algorithm. We assume that the surrogate function is maintained so that the population version of the Kendall's rank correlation coefficient between the surrogate function and the objective function under the candidate sampling distribution is greater than or equal to a predefined threshold. We prove that information-geometric optimization using such a surrogate function leads to a monotonic decrease in the expected objective function value if the threshold is sufficiently close to one. The acceptable threshold value is analyzed for the case of the information-geometric optimization instantiated with Gaussian distributions, i.e., the rank-$μ$ update CMA-ES, on a convex quadratic objective function. As an alternative to the Kendall's rank correlation coefficient, we investigate the use of the Pearson correlation coefficient between the weights assigned to candidate solutions based on the objective function and the surrogate function.</description>
-    </item>
-    <item>
-      <title>Failed Disruption Propagation in Integer Genetic Programming</title>
-      <link>https://arxiv.org/abs/2204.13997</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2204.13997</guid>
-      <pubDate>Mon, 04 Apr 2022 00:00:00 -0000</pubDate>
-      <description>We inject a random value into the evaluation of highly evolved deep integer GP trees 9743720 times and find 99.7percent Suggesting crossover and mutation's impact are dissipated and seldom propagate outside the program. Indeed only errors near the root node have impact and disruption falls exponentially with depth at between exp(-depth/3) and exp(-depth/5) for recursive Fibonacci GP trees, allowing five to seven levels of nesting between the runtime perturbation and an optimal test oracle for it to detect most errors. Information theory explains this locally flat fitness landscape is due to FDP. Overflow is not important and instead, integer GP, like deep symbolic regression floating point GP and software in general, is not fragile, is robust, is not chaotic and suffers little from Lorenz' butterfly. Keywords: genetic algorithms, genetic programming, SBSE, information loss, information funnels, entropy, evolvability, mutational robustness, optimal test oracle placement, neutral networks, software robustness, correctness attraction, diversity, software testing, theory of bloat, introns</description>
-    </item>
-    <item>
-      <title>AdaSmooth: An Adaptive Learning Rate Method based on Effective Ratio</title>
-      <link>https://arxiv.org/abs/2204.00825</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2204.00825</guid>
-      <pubDate>Sat, 02 Apr 2022 00:00:00 -0000</pubDate>
-      <description>It is well known that we need to choose the hyper-parameters in Momentum, AdaGrad, AdaDelta, and other alternative stochastic optimizers. While in many cases, the hyper-parameters are tuned tediously based on experience becoming more of an art than science. We present a novel per-dimension learning rate method for gradient descent called AdaSmooth. The method is insensitive to hyper-parameters thus it requires no manual tuning of the hyper-parameters like Momentum, AdaGrad, and AdaDelta methods. We show promising results compared to other methods on different convolutional neural networks, multi-layer perceptron, and alternative machine learning tasks. Empirical results demonstrate that AdaSmooth works well in practice and compares favorably to other stochastic optimization methods in neural networks.</description>
-    </item>
-    <item>
-      <title>New hard benchmark functions for global optimization</title>
-      <link>https://arxiv.org/abs/2202.04606</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2202.04606</guid>
-      <pubDate>Wed, 30 Mar 2022 00:00:00 -0000</pubDate>
-      <description>In this paper, we present some new unimodal, multimodal, and noise test functions to assess the performance of global optimization algorithms. All the test functions are multidimensional problems. The 2-dimension landscape of the proposed functions has been graphically presented in 3D space to show their geometry, however these functions are more complicated in dimensions greater than 3. To show the hardness of these functions, we have made an experimental study with some powerful algorithms such as CEC competition winners: LSHADE, MadDe, and LSHADE-SPACMA algorithms. Besides the novel algorithm, Tangent search algorithm (TSA) and its modified Tangent search algorithm (mTSA) were also used in the experimental study. The results found demonstrate the hardness of the proposed functions. The code sources of the proposed test functions are available on Matlab Exchange website. https://www.mathworks.com/matlabcentral/fileexchange/106450-new-hard-benchmark-functions-for-global-optimization?s_tid=srchtitle</description>
     </item>
   </channel>
 </rss>

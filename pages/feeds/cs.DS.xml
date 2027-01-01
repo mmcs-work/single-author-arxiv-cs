@@ -5,6 +5,111 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>The Glauber dynamics mixes rapidly on $(Δ+2)$-colorings</title>
+      <link>http://arxiv.org/abs/2612.51126v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.51126v1</guid>
+      <pubDate>Thu, 31 Dec 2026 18:44:08 +0000</pubDate>
+      <description>We prove Jerrum's conjecture for the single-site heat-bath Glauber dynamics on proper vertex colorings. For every finite simple graph on $n$ vertices of maximum degree at most $Δ&gt;0$ and every integer $q \ge Δ+ 2$, the relaxation time is at most $CnΔ^C$ for an absolute constant $C &gt; 0$, yielding polynomial mixing with an absolute exponent. Conversely, for all $q \ge Δ+ 2$ and $n \ge 8q^3/(q-Δ)^2$, there exist bipartite graphs on $n$ vertices of maximum degree at most $Δ$ whose relaxation and mixing times are at least $cnq/(q-Δ)$. In particular, for every sufficiently large $n$, we obtain examples with $q = Δ+ 2$ for which both times are $Ω(n^{4/3})$. To prove the upper bound, we first establish a spectral gap for an auxiliary chain, the \emph{tree dynamics}. This allows a quick finish to the proof in the $Δ=O(1)$ regime. For larger $Δ$, we first prove a color-availability lower bound. We bound the energy that can come from low-availability vertices via local recolorings. Then, the contribution from the high-availability vertices can be controlled by comparison with the tree dynamics again. The lower bound is from a bipartite construction.</description>
+    </item>
+    <item>
+      <title>Counting Connected and Acyclic Sets in Subexponential Time via Ring CSPs</title>
+      <link>http://arxiv.org/abs/2612.51118v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.51118v1</guid>
+      <pubDate>Thu, 31 Dec 2026 18:41:29 +0000</pubDate>
+      <description>We count the vertex sets of a graph with $n$ vertices that induce connected subgraphs, by size and by total cost for polynomially bounded integer vertex costs, in time $2^{O(n(\log\log n)^2/\sqrt{\log n})}$, independently of the number of edges. More generally, for a Ring CSP whose Boolean variables sit on the vertices, we compute the partition function, the sum over all assignments of the product of the constraint values, by the number of components of the subgraph induced by the vertices whose variable is set to $1$. This counts node-weighted Steiner trees and connected dominating sets, among others. For a directed graph with $n$ vertices, Stanley's reciprocity theorem lets order polynomials evaluated at $-1$ detect acyclic and strongly connected subgraphs: in the same time and for every number of arcs, we count the directed feedback vertex sets and the vertex sets inducing strongly connected subgraphs, by size and cost. Constraints on many variables in Tandon's construction let us add any polynomial number of constraints with values $0$ and $1$ on at most $d$ vertices each, for a fixed $d\ge3$, in a time that is still $2^{o(n)}$. Counting edges as well, we compute the Tutte polynomial of graphs with parallel edges and count feedback arc sets and multicuts in time subexponential in the number of vertices plus edges. All algorithms are deterministic, use polynomial space and build on our adaptation to Ring CSPs of a theorem of Tandon, for integer variables and constraints that compare them.</description>
+    </item>
+    <item>
+      <title>Better Perpetual Scheduling: 5/4-Approximate Bamboo Garden Trimming and 15/4-Approximate Polyamorous Scheduling</title>
+      <link>http://arxiv.org/abs/2612.50921v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50921v1</guid>
+      <pubDate>Thu, 31 Dec 2026 17:10:39 +0000</pubDate>
+      <description>We give a polynomial-time $\frac54$-approximation algorithm for Bamboo Garden Trimming and a polynomial-time $\frac{15}4$-approximation for Polyamorous Scheduling, its generalization from stars to arbitrary multigraphs. The second algorithm is greedy, and its schedules have heat at most $\frac{15}4\,G^*$, where $G^*$ is the largest sum of growth rates at a vertex. In the decision version, every instance of local density at most $\frac4{15}\approx0.267$ is feasible, and, by a computer-assisted proof, every instance of local density at most $0.2796$. Both approximation guarantees and the bound $\frac4{15}$ are formally verified in Lean.</description>
+    </item>
+    <item>
+      <title>Sorting $X+Y$ in Expected Quadratic Time on a Word RAM</title>
+      <link>http://arxiv.org/abs/2612.50869v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50869v1</guid>
+      <pubDate>Thu, 31 Dec 2026 16:49:58 +0000</pubDate>
+      <description>We give a Las Vegas algorithm that sorts the $n^2$ indexed pairwise sums of two lists of $n$ real numbers in expected $O(n^2)$ time on every input. Ties are broken by indices. Real tests compare sums of a bounded number of input entries. All other operations use $O(\log n)$-bit words. This improves Zamir's $O(n^2\log\log n)$ expected bound in the same model. Chen and Yin obtain quadratic time with unit-cost addition on registers of polynomial bit length. We predict the order with two arrays of $O(n\log n)$-bit integers. To sort their sums we enclose each sample rank in an interval. Only intervals crossing a bucket boundary need further search. A final scan sets aside disjoint inverted pairs. Sorting the records set aside and merging restores the true order. For any target comparator, if deleting $D$ records makes the predicted and target orders agree, the expected total cost given the arrays is $O(n^2+D\log n)$. No deletion set is supplied.</description>
+    </item>
+    <item>
+      <title>Pinwheel density for large minimum periods and Bamboo Garden Trimming</title>
+      <link>http://arxiv.org/abs/2612.50834v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50834v1</guid>
+      <pubDate>Thu, 31 Dec 2026 16:32:28 +0000</pubDate>
+      <description>A pinwheel schedule assigns one task to each day. A task of integer period $p$ must occur in every block of $p$ days. The density is the sum of the reciprocal periods. For every fixed $C&gt;0$ and all sufficiently large integers $m$, some instances with minimum period $m$ and density below $1-C/m$ admit no schedule. Let $P_m$ be the infimum of the densities of infeasible instances with integer periods at least $m$. For lists of integer periods $p_i\in[m,2m]$ of density at most one, let $J(m)$ be the least integer $j\ge0$ such that replacing each $p_i$ by $p_i+j$ guarantees a schedule. We prove $\frac{\log m}{(\log\log\log m)^2}\ll J(m)\asymp m(1-P_m)\ll(\log m)^3$. The comparison also holds for the real-period density threshold. For the lower bound we count visits in overlapping windows. For the upper bound we vary the phases of periodic visits. In discrete Bamboo Garden Trimming we cut one bamboo per day to minimize the greatest height reached before cutting. For positive rational growth rates summing to one, each at most $1/m$, the supremum of the optimal height is $1+Θ(J(m)/m)$. For rational inputs we give a deterministic polynomial-time algorithm with approximation ratio $1+O(x\log^3(2/x))=1+o(\sqrt x)$ as the largest share $x$ of total growth tends to zero.</description>
+    </item>
+    <item>
+      <title>A Simple Walk for Matrix Spencer</title>
+      <link>http://arxiv.org/abs/2612.50742v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50742v1</guid>
+      <pubDate>Thu, 31 Dec 2026 15:47:22 +0000</pubDate>
+      <description>We present a simple polynomial-time algorithm for the Matrix Spencer problem, found by Astra 6.3 and communicated here by the author. Given symmetric matrices $A_1,\dots,A_n\in\mathbb{R}^{d\times d}$ with $\|A_i\|\le 1$, it finds signs $y_i\in\{\pm1\}$ such that $\|\sum_i y_iA_i\|=O(\sqrt{n\log(2+d/n)})$. The algorithm is a walk on fractional colorings, and its analysis only uses basic calculus and linear algebra.</description>
+    </item>
+    <item>
+      <title>A Simple Walk for Algorithmic Kadison--Singer</title>
+      <link>http://arxiv.org/abs/2612.50729v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50729v1</guid>
+      <pubDate>Thu, 31 Dec 2026 15:43:10 +0000</pubDate>
+      <description>We present a simple deterministic polynomial-time algorithm for the Kadison--Singer problem, found by Astra 6.3. Given vectors $v_1,\dots,v_n$ with $\sum_i v_iv_i^*=I$ and $\|v_i\|^2\le\varepsilon$, it finds signs $y_i\in\{\pm1\}$ such that $\|\sum_i y_iv_iv_i^*\|&lt;5\sqrt{\varepsilon}$. More generally, it gives a bound of $5\sqrt{\varepsilon\log_2(2r)}$ for matrices of rank $r$. The algorithm is a walk on fractional colorings, and its analysis only uses basic calculus and a trace argument.</description>
+    </item>
+    <item>
+      <title>Online two-tape simulation of multitape Turing machines in $Θ(T\log T/\log\log T)$ time</title>
+      <link>http://arxiv.org/abs/2612.50605v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50605v1</guid>
+      <pubDate>Thu, 31 Dec 2026 14:39:00 +0000</pubDate>
+      <description>We show that the optimal online time for simulating $k$ tapes on $p$ tapes is $Θ(T\log T/\log\log T)$ for every fixed $k&gt;p\ge2$. This improves the $O(T\log T)$ upper bound of Hennie and Stearns (1966) and the $Ω(T(\log T)^{1/(p+1)})$ lower bound of Paul for $p+1$ tapes on $p$. Aanderaa had earlier ruled out real-time reduction by one tape. The upper bound is attained with two tapes, using linear space and with no knowledge of the horizon. The simulator predicts head displacements across blocks and charges failed predictions to orthogonal components of the motion. For the lower bound, balanced changes in pop rates make the positions in $p+1$ binary pushdown stores uncertain at every scale. The lower bound holds even if on every fixed input each reply tuple need only be correct with probability $1/2+γ$ for a fixed $γ&gt;0$. For the union of deterministic time classes over all finite tape counts, the upper bound gives $\mathsf{DTIME}(f)\subsetneq\mathsf{DTIME}(g)$ for arbitrary $f(n)\ge n$ and time-constructible $g$ with $f\log f/\log\log f=o(g)$. The upper and lower bounds and the deterministic time hierarchy are formally verified in Lean.</description>
+    </item>
+    <item>
+      <title>An $O(N)$ bit-parallel algorithm for the unrestricted Damerau-Levenshtein distance</title>
+      <link>http://arxiv.org/abs/2612.50296v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50296v1</guid>
+      <pubDate>Thu, 31 Dec 2026 11:43:49 +0000</pubDate>
+      <description>A bit-parallel algorithm for computing the unrestricted Damerau-Levenshtein edit distance that runs in $O(N)$ time for a query string of length $M \leq W$, where $W$ is the processor word width and $N$ is the unbounded length of the database string. The algorithm improves on the state-of-the-art $O(M \cdot N)$ time complexity by exploiting 64-bit CPU word-level parallelism to process all $M$ pattern positions simultaneously. The paper provides a proof of correctness through four lemmas establishing when transpositions need to be considered, and benchmarks demonstrating speedups of up to 65.7$\times$ over the reference $O(M \cdot N)$ implementation on an Intel Core Ultra 7 258V processor.</description>
+    </item>
+    <item>
+      <title>Maximal Clique Enumeration with Delay Depending Only on the Degeneracy</title>
+      <link>http://arxiv.org/abs/2612.50245v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50245v1</guid>
+      <pubDate>Thu, 31 Dec 2026 11:03:21 +0000</pubDate>
+      <description>The \emph{degeneracy} $k$ of a graph is the smallest integer such that every subgraph contains a vertex of degree at most $k$. Manoussakis~\cite{Man19} gave an algorithm that enumerates all maximal cliques by cutting the graph into $n$ induced subgraphs of at most $k+1$ vertices each and scanning them in turn, and whose enumeration time depends on $k$ alone. He asked whether its \emph{delay}, the time between two consecutive outputs, is polynomial, and conjectured that it is $O(αq)$, where $α$ is the number of maximal cliques and $q$ the maximum clique size. We answer both questions. The conjecture is correct, and tight up to the cost of one call to the inner enumerator: for every $k \ge 2$ we construct connected $k$-degenerate graphs, together with a degeneracy ordering, on which $Θ(αq)$ consecutive subgraphs of the scan produce nothing. The obstruction is nonetheless removable. We prove two inequalities which hold at every point of the execution and not only at its end: at any moment, the time spent so far is at most a function of $k$ times the number of cliques already output. An algorithm with that property can hold its cliques in a queue and release them at a steady pace without ever running out, by a method of Uno~\cite{Uno03}, and doing so gives delay $\mathrm{poly}(k)$. The queue costs $O(αq)$ space, which the algorithm already spends. To our knowledge this is the first maximal clique enumeration algorithm whose delay is bounded in the degeneracy alone.</description>
+    </item>
+    <item>
+      <title>Sharp Binary Search with Distributional Predictions</title>
+      <link>http://arxiv.org/abs/2612.49837v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49837v1</guid>
+      <pubDate>Thu, 31 Dec 2026 05:43:46 +0000</pubDate>
+      <description>We revisit the classical problem of binary search in the learning-augmented setting: the hidden index is drawn from an unknown distribution $p$, and the algorithm is given a predicted distribution $\hat{p}$. Prior work by Dinitz et al. (NeurIPS 2024) gives an asymptotically tight algorithm that finds the index using $O(H(p) + \log η)$ queries in expectation, where $H(p)$ is the Shannon entropy of $p$ and $η$ is the earth mover's distance between $p$ and $\hat{p}$. We go one step further and determine the optimal worst-case query complexity including the leading constant. We give an algorithm that uses at most $H(p) + \log η+ 2\log\log η+ 4$ queries in expectation on every instance with $η\ge 4$. We also construct a family of hard instances such that every algorithm needs at least $H(p) + \log η$ queries in expectation on at least one of them. Unlike the algorithm of Dinitz et al., which alternates between two search procedures in phases of doubling length, our algorithm is very simple: it reweighs the predicted distribution once, and then repeatedly queries the weighted median. The key idea is to reweigh by convolving the prediction with heavy-tailed noise, decaying as $1/(d \log^2 d)$ at distance $d$, which makes the search robust to prediction errors of every magnitude at once. The results and the writing were produced in collaboration with Claude (Anthropic).</description>
+    </item>
+    <item>
+      <title>Tight Bounds for Grid-Regular Decompositions of Matrices and Matrix Products</title>
+      <link>http://arxiv.org/abs/2612.49751v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49751v1</guid>
+      <pubDate>Thu, 31 Dec 2026 04:19:25 +0000</pubDate>
+      <description>Grid regularity decompositions separate a binary matrix, or a pair of binary matrices, into sparse and regular pieces. How many pieces are necessary if the decomposition may be chosen arbitrarily? We determine the base-two logarithm of the worst-case minimum list length up to constant factors, for error $1/160$ and even grid order $d\ge 640$. For one matrix, with sparsity threshold $2^{-t}$ and total area at most $t+2$ times the input area, the answer is $Θ(dt)$ for $8\le t\le d$. For products, we fix the grid order and the sparsity threshold $2^{-d}$ and vary the multiplier $Λ\ge 128$ in the density-weighted volume bound of Cui, Liu and Woodruff. The answer is $Θ(d(1+\max\{0,d-2\log_2Λ\}))$. Thus even an exponential increase in the budget can leave the exponent quadratic. The product lower bound applies to every admissible list whose total path count is at least that of the input. Pieces may overlap, delete edges and count some paths repeatedly while omitting others. We bound their capacity using finite-field incidences. The matching upper bound partitions the paths by grouping middle vertices at a density threshold that depends on the remaining recursion depth. We also quantify the effects of input size and a direct budget on sparse scans.</description>
+    </item>
+    <item>
+      <title>Improved bounds on selecting the $i$-th largest of $n$ elements for $n \le 32$</title>
+      <link>http://arxiv.org/abs/2612.49678v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49678v1</guid>
+      <pubDate>Thu, 31 Dec 2026 03:22:47 +0000</pubDate>
+      <description>Let $V_i(n)$ be the number of comparisons needed, in the worst case, to find the $i$-th largest of $n$ distinct elements. Of the 210 cells with $n \le 32$ and $3 \le i \le \lceil n/2 \rceil$, 58 were already known exactly, and we improve a bound in 149 of the others. In 27 cells we now prove the exact value. Of the other improved cells, 116 have tighter upper and lower bounds, 3 a tighter upper bound only and 3 a tighter lower bound only. For the median the upper bound falls by 8 to 13 comparisons for $n$ from 20 to 30, and from 88 to 65 at $n = 32$. Every improved upper bound comes from a strategy found by a search program. Each strategy is checked by a short verifier in Python, printed in this paper, or by a transliteration of it into Rust when the strategy is too large for Python. Some lower bounds come from an exhaustive search that writes a refutation, checked by a second short verifier. The rest come from rules that relate neighboring cells, among them a rule of Schönhage's that Knuth states without proof, which we prove. We also explain why a conjecture of the 1996 paper by Gasarch, Kelly and Pugh, that it is never wrong to compare two elements that have not been compared with anything, is false, and give a weaker form that has no known counterexample. If the weaker form is true, our exhaustive search gives one more lower bound, $V_5(25) \ge 38$, and with it two more exact values; these are not counted above.</description>
+    </item>
+    <item>
+      <title>Fast Algorithms for Approximating Quantum Partition Functions</title>
+      <link>http://arxiv.org/abs/2612.49441v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49441v1</guid>
+      <pubDate>Wed, 30 Dec 2026 22:47:59 +0000</pubDate>
+      <description>We establish a fast algorithm for approximating partition functions of quantum spin systems at high temperature. In particular, we obtain a fully polynomial randomised approximation scheme whose runtime after linear-time preprocessing is quadratic in both the number of qubits and the inverse of the approximation error. Our approach is based on importance sampling of the cluster expansion of abstract polymer models via the tree-graph identity of Penrose. The resulting estimator is unbiased, and requires neither a truncation of the cluster expansion nor the computation of Ursell functions. For quantum spin systems, we represent the partition function as a polymer model whose polymers are sequences of Pauli interactions. We apply our algorithm to (1) Pauli spin systems, (2) general quantum spin systems, and (3) geometric spin systems with decaying interactions. For fixed locality, our condition on the inverse temperature is optimal up to a constant factor under complexity-theoretic assumptions.</description>
+    </item>
+    <item>
+      <title>Weighted TSP in Polynomial Space Below the Divide-and-Conquer Bound</title>
+      <link>http://arxiv.org/abs/2612.49398v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49398v1</guid>
+      <pubDate>Wed, 30 Dec 2026 22:01:34 +0000</pubDate>
+      <description>We study the traveling salesman problem on $k$ cities with arbitrary weights, given as signed integers in binary. In polynomial space, balanced divide and conquer takes time $O^*(4^k)$ classically and $O^*(2^k)$ quantumly without qRAM. We give polynomial-space algorithms below both bounds: randomized classical time $O^*(4^{ak})\subseteq O^*(3.974570^k)$ and quantum time $O^*(2^{ak})\subseteq O^*(1.993633^k)$ without qRAM, where $a=0.995399213$. They reject every infeasible instance and return an optimal tour with probability at least $1-2^{-e}$; the quantum bound counts gates and classical circuit generation. The results are unconditional. Of the subexponential algorithms for weighted TSP announced in December 2026, none is shown to combine polynomial space with polynomial dependence on the bit length of the weights, and several rest on recently claimed, unreviewed subexponential-time algorithms for satisfiability; ours depend on no such claim. The improvement is small: the exponent is multiplied by $a$, a decrease of less than half a percent, and the hidden polynomial has very large degree. The method fixes a tie-broken optimal assignment of cities to intervals of the tour whose restriction to any set of intervals is again optimal. Solutions of random overlapping subproblems then either predict which cities lie on the larger side of an unbalanced cut, or raise the probability of recovering part of that side, at less than the cost of guessing.</description>
+    </item>
+    <item>
       <title>Optimal Time-Space Tradeoffs for Dynamic Dictionaries and the Limits of Randomization</title>
       <link>http://arxiv.org/abs/2612.49104v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.49104v1</guid>
@@ -6898,111 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2510.22060</guid>
       <pubDate>Mon, 16 Mar 2026 00:00:00 -0000</pubDate>
       <description>The pinwheel problem is a real-time scheduling problem that asks, given $n$ tasks with periods $a_i \in \mathbb{N}$, whether it is possible to infinitely schedule the tasks, one per time unit, such that every task $i$ is scheduled in every interval of $a_i$ units. We study a corresponding version of this packing problem in the covering setting, stylized as the discretized point patrolling problem in the literature. Specifically, given $n$ tasks with periods $a_i$, the problem asks whether it is possible to assign each day to a task such that every task $i$ is scheduled at \textit{most} once every $a_i$ days. The density of an instance in either case is defined as the sum of the inverses of task periods. Recently, the long-standing $5/6$ density bound conjecture in the packing setting was resolved affirmatively. The resolution means any instance with density at least $5/6$ is schedulable. A corresponding conjecture was made in the covering setting and renewed multiple times in more recent work. We resolve this conjecture affirmatively by proving that every discretized point patrolling instance with density at least $\sum_{i = 0}^{\infty} 1/(2^i + 1) \approx 1.264$ is schedulable. This significantly improves upon the current best-known density bound of 1.546 and is, in fact, optimal. We also study the bamboo garden trimming problem, an optimization variant of the pinwheel problem. Specifically, given $n$ growth rates with values $h_i \in \mathbb{N}$, the objective is to minimize the maximum height of a bamboo garden with the corresponding growth rates, where we are allowed to trim one bamboo tree to height zero per time step. We achieve an efficient $9/7$-approximation algorithm for this problem, improving on the current best known approximation factor of $4/3$.</description>
-    </item>
-    <item>
-      <title>Better approximation guarantee for Asymmetric TSP</title>
-      <link>https://arxiv.org/abs/2603.14334</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2603.14334</guid>
-      <pubDate>Sun, 15 Mar 2026 00:00:00 -0000</pubDate>
-      <description>We improve the approximation ratio for the Asymmetric TSP to less than 15. We also obtain improved ratios for the special case of unweighted digraphs and the generalization where we ask for a minimum-cost tour with given (distinct) endpoints. Moreover, we prove better upper bounds on the integrality ratios of the natural LP relaxations.</description>
-    </item>
-    <item>
-      <title>Dynamic direct (ranked) access of MSO query evaluation over SLP-compressed strings</title>
-      <link>https://arxiv.org/abs/2603.13058</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2603.13058</guid>
-      <pubDate>Fri, 13 Mar 2026 00:00:00 -0000</pubDate>
-      <description>We present an algorithm that, given an index $t$, produces the $t$-th (lexicographically ordered) answer of an MSO query over a string. The algorithm requires linear-time preprocessing, and builds a data structure that answers each of these calls in logarithmic time. We then show how to extend this algorithm for a string that is compressed by a straight-line program (SLP), also with linear-time preprocessing in the (compressed encoding of the) string, and maintaining direct access in logtime of the original string. Lastly, we extend the algorithm by allowing complex edits on the SLP after the direct-access data structure has been processsed, which are translated into the data structure in logtime. We do this by adapting a document editing framework introduced by Schmid and Schweikardt (PODS 2022). This work improves on a recent result of dynamic direct access of MSO queries over strings (Bourhis et. al., ICDT 2025) by a log-factor on the access procedure, and by extending the results to SLPs.</description>
-    </item>
-    <item>
-      <title>ExpanderGraph-128: A Novel Graph-Theoretic Block Cipher with Formal Security Analysis and Hardware Implementation</title>
-      <link>https://arxiv.org/abs/2603.12637</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2603.12637</guid>
-      <pubDate>Fri, 13 Mar 2026 00:00:00 -0000</pubDate>
-      <description>Lightweight block cipher design has largely focused on incremental optimization of established paradigms such as substitution--permutation networks, Feistel structures, and ARX constructions, where security derives from the algebraic complexity of individual components. We propose a different approach based on \emph{expander-graph interaction networks}, where diffusion and security arise from sparse structural connectivity rather than component sophistication. We present \textbf{ExpanderGraph-128 (EGC128)}, a 128-bit block cipher constructed as a 20-round balanced Feistel network. Each round applies a 64-bit nonlinear transformation governed by a 3-regular expander graph whose vertices execute identical 4-input Boolean functions on local neighborhoods. Security analysis combines MILP-based differential bounds, proven optimal through 10 rounds via SCIP, establishing 147.3-bit differential security and conservatively extrapolating to 413 bits for the full cipher. Linear analysis provides MILP bounds of $\geq 2^{145}$, while related-key evaluation shows no free rounds for any nonzero key difference. Additional tests confirm rapid algebraic degree growth and the absence of invariant affine subspaces. Implementation results demonstrate practical efficiency. FPGA synthesis on Xilinx Artix-7 achieves 261~Mbps at 100~MHz using only 380 LUTs, while ARM Cortex-M4F software requires 25.8~KB Flash and 1.66~ms per encryption. These results show that expander-graph-driven diffusion provides a promising design methodology for lightweight cryptography.</description>
-    </item>
-    <item>
-      <title>Coloring Hardness on Low Twin-Width Graphs</title>
-      <link>https://arxiv.org/abs/2512.23680</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.23680</guid>
-      <pubDate>Fri, 13 Mar 2026 00:00:00 -0000</pubDate>
-      <description>As the class $\mathcal T_4$ of graphs of twin-width at most 4 contains every finite subgraph of the infinite grid and every graph obtained by subdividing each edge of an $n$-vertex graph at least $2 \log n$ times, most NP-hard graph problems, like Max Independent Set, Dominating Set, Hamiltonian Cycle, remain so on $\mathcal T_4$. However, Min Coloring and k-Coloring are easy on both families because they are 2-colorable and 3-colorable, respectively. We show that Min Coloring is NP-hard on the class $\mathcal T_3$ of graphs of twin-width at most 3. This is the first hardness result on $\mathcal T_3$ for a problem that is easy on cographs (twin-width 0), on trees (whose twin-width is at most 2), and on unit circular-arc graphs (whose twin-width is at most 3). We also show that for every $k \geqslant 3$, k-Coloring is NP-hard on $\mathcal T_4$. We finally make two observations: (1) there are currently very few problems known to be in P on $\mathcal T_d$ (graphs of twin-width at most $d$) and NP-hard on $\mathcal T_{d+1}$ for some nonnegative integer $d$, and (2) unlike $\mathcal T_4$, which contains every graph as an induced minor, the class $\mathcal T_3$ excludes a fixed planar graph as an induced minor; thus it may be viewed as a special case (or potential counterexample) for conjectures about classes excluding a (planar) induced minor. These observations are accompanied by several open questions.</description>
-    </item>
-    <item>
-      <title>On the Complexity of the Two-Stage Majoritarian Rule</title>
-      <link>https://arxiv.org/abs/2301.04009</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2301.04009</guid>
-      <pubDate>Fri, 13 Mar 2026 00:00:00 -0000</pubDate>
-      <description>Sequential voting rules have played a crucial role in shaping decisions within parliamentary and legislative frameworks. After observing that the existing sequential rules fail several fundamental axioms, Horan and Sprumont [2022] proposed a sequential rule named two-stage majoritarian rule (TSMR). This paper examines this rule by investigating the complexity of {\sc{Agenda Control}}, {\sc{Coalition Manipulation}}, {\sc{Possible Winner}}, {\sc{Necessary Winner}}, and eight standard election control problems. Our study offers a comprehensive insight into the complexity landscape of these problems.</description>
-    </item>
-    <item>
-      <title>Time, Message and Memory-Optimal Distributed Minimum Spanning Tree and Partwise Aggregation</title>
-      <link>https://arxiv.org/abs/2603.12156</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2603.12156</guid>
-      <pubDate>Thu, 12 Mar 2026 00:00:00 -0000</pubDate>
-      <description>Memory-(in)efficiency is a crucial consideration that oftentimes prevents deployment of state-of-the-art distributed algorithms in real-life modern networks. In the context of the MST problem, roughly speaking, there are three types of algorithms. The algorithm of Gallager-Humblet-Spira and its versions are memory- and message- efficient, but their running time is at least linear in the number of vertices $n$, even when the unweighted diameter $D$ is much smaller than $n$. The algorithm of Garay-Kutten-Peleg and its versions are time-efficient, but not message- or memory-efficient. The more recent algorithms of are time- and message-efficient, but are not memory-efficient. As a result, GHS-type algorithms are much more prominent in real-life applications than time-efficient ones. In this paper we develop a deterministic time-, message- and memory-efficient algorithm for the MST problem. It is also applicable to the more general partwise aggregation problem. We believe that our techniques will be useful for devising memory-efficient versions for many other distributed problems.</description>
-    </item>
-    <item>
-      <title>Huffman-Bucket Sketch: A Simple $O(m)$ Algorithm for Cardinality Estimation</title>
-      <link>https://arxiv.org/abs/2603.10930</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2603.10930</guid>
-      <pubDate>Wed, 11 Mar 2026 00:00:00 -0000</pubDate>
-      <description>We introduce the Huffman-Bucket Sketch (HBS), a simple, mergeable data structure that losslessly compresses a HyperLogLog (HLL) sketch with $m$ registers to optimal space $O(m+\log n)$ bits, with amortized constant-time updates, acting as a drop-in replacement for HLL that retains mergeability and substantially reduces memory requirements. We partition registers into small buckets and encode their values with a global Huffman codebook derived from the strongly concentrated HLL rank distribution, using the current cardinality estimate for determining the mode of the distribution. We prove that the Huffman tree needs rebuilding only $O(\log n)$ times over a stream, roughly when cardinality doubles. The framework can be extended to other sketches with similar strongly concentrated distributions. We provide preliminary numerical evidence that suggests that HBS is practical and can potentially be competitive with state-of-the-art in practice.</description>
-    </item>
-    <item>
-      <title>DRESS and the WL Hierarchy: Climbing One Deletion at a Time</title>
-      <link>https://arxiv.org/abs/2602.21557</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2602.21557</guid>
-      <pubDate>Wed, 11 Mar 2026 00:00:00 -0000</pubDate>
-      <description>DRESS is a deterministic, parameter-free framework that iteratively refines the structural similarity of edges in a graph to produce a canonical fingerprint: a real-valued edge vector, obtained by converging a non-linear dynamical system to its unique fixed point. $Δ^k$-DRESS extends the framework by running DRESS on every $k$-vertex-deleted subgraph of $G$; it was introduced and empirically evaluated in the companion paper, where the CFI staircase showed that $Δ^k$-DRESS matches $(k{+}2)$-WL for $k = 0, 1, 2, 3$. This paper provides the theoretical justification. The main contributions are: (i) an unconditional proof that $Δ^k$-DRESS distinguishes every CFI$(K_{k+3})$ pair for all $k \geq 0$ (CFI Staircase Theorem), established via a new CFI Deck Separation theorem and the Virtual Pebble Lemma; and (ii) a conditional proof that $Δ^k$-DRESS $\geq$ $(k{+}2)$-WL for all graphs and all $k \geq 0$, assuming a single structural conjecture about the WL hierarchy (WL-Deck Separation).</description>
-    </item>
-    <item>
-      <title>DRESS: A Continuous Framework for Structural Graph Refinement</title>
-      <link>https://arxiv.org/abs/2602.20833</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2602.20833</guid>
-      <pubDate>Wed, 11 Mar 2026 00:00:00 -0000</pubDate>
-      <description>We introduce DRESS, a deterministic, parameter-free framework that iteratively refines the structural similarity of edges in a graph to produce a canonical fingerprint: a real-valued edge vector, obtained by converging a non-linear dynamical system to its unique fixed point. The fingerprint is isomorphism-invariant by construction, numerically stable (strictly bounded, precision-preserving, and mathematically well-posed), fast and embarrassingly parallel to compute: DRESS total runtime is $\mathcal{O}(I \cdot m \cdot d_{\max})$ for $I$ iterations to convergence, and convergence is guaranteed by Birkhoff contraction. We generalize the original equation to Motif-DRESS (arbitrary structural motifs) and Generalized-DRESS (abstract aggregation template), and introduce $Δ$-DRESS, which runs DRESS on each vertex-deleted subgraph to boost expressiveness. $Δ$-DRESS empirically separates all 7,983 graphs in a comprehensive Strongly Regular Graph benchmark, and on the tested CFI instances ($k = 0,1,2,3$), $k$-deletion ($Δ^k$-DRESS) empirically matches the $(k{+}2)$-WL boundary.</description>
-    </item>
-    <item>
-      <title>NP-membership for the boundary-boundary art-gallery problem</title>
-      <link>https://arxiv.org/abs/2511.01562</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2511.01562</guid>
-      <pubDate>Wed, 11 Mar 2026 00:00:00 -0000</pubDate>
-      <description>The boundary-boundary art-gallery problem asks, given a polygon $P$ representing an art-gallery, for a minimal set of guards that can see the entire boundary of $P$ (the wall of the art gallery), where the guards must be placed on the boundary. That is, for each point on the boundary, there should be a line segment connecting it to one of the guards that is contained in $P$. We show that this art-gallery variant is in NP, even if the polygon can have holes. In order to prove this, we develop a constraint-propagation procedure for continuous constraint satisfaction problems where each constraint involves at most 2 variables. The X-Y variant of the art-gallery problem is the one where the guards must lie in X and need to see all of Y. Each of X and Y can be either the vertices of the polygon, the boundary of the polygon, or the entire polygon, giving 9 different variants. Previously, it was known that X-vertex and vertex-Y variants are all NP-complete and that the point-point, point-boundary, and boundary-point variants are $\exists \mathbb{R}$-complete [Abrahamsen, Adamaszek, and Miltzow, JACM 2021][Stade, SoCG 2025]. However, the boundary-boundary variant was only known to lie somewhere between NP and $\exists \mathbb{R}$. The X-vertex and vertex-Y variants can be straightforwardly reduced to discrete set-cover instances. In contrast, we give example to show that a solution to an instance of the boundary-boundary art-gallery problem sometimes requires placing guards at irrational coordinates, so it unlikely that the problem can be easily discretized.</description>
-    </item>
-    <item>
-      <title>Transposition is Nearly Optimal for IID List Update</title>
-      <link>https://arxiv.org/abs/2603.10244</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2603.10244</guid>
-      <pubDate>Tue, 10 Mar 2026 00:00:00 -0000</pubDate>
-      <description>The list update problem is one of the oldest and simplest problems in online algorithms: A set of items must be maintained in a list while requests to these items arrive over time. Whenever an item is requested, the algorithm pays a cost equal to the position of the item in the list. In the i.i.d. model, where requests are drawn independently from a fixed distribution, the static ordering by decreasing access probabilities $p_1\ge p_2\ge \dots \ge p_n$ achieves the minimal expected access cost OPT$=\sum_{i=1}^n ip_i$. However, $p$ is typically unknown, and approximating it by tracking access frequencies creates undesirable overheads. We prove that the Transposition rule (swap the requested item with its predecessor) has expected access cost at most OPT$+1$ in its stationary distribution. This confirms a 50-year-old conjecture by Rivest up to an unavoidable additive constant. More abstractly, it yields a purely memoryless procedure to approximately sort probabilities via sampling. Our proof is based on a decomposition of excess cost, and its technical core is a "sign-eliminating" combinatorial injection to witness nonnegativity of a constrained multivariate polynomial.</description>
-    </item>
-    <item>
-      <title>bsort: A theoretically efficient non-comparison-based sorting algorithm for integer and floating-point numbers</title>
-      <link>https://arxiv.org/abs/2603.08929</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2603.08929</guid>
-      <pubDate>Mon, 09 Mar 2026 00:00:00 -0000</pubDate>
-      <description>This paper presents bsort, a non-comparison-based sorting algorithm for signed and unsigned integers, and floating-point values. The algorithm unifies these cases through an approach derived from binary quicksort, achieving $O(wn)$ runtime asymptotic behavior and $O(w)$ auxiliary space, where $w$ is the element word size. This algorithm is highly efficient for data types with small word sizes, where empirical analysis exhibits performance competitive with highly optimized hybrid algorithms from popular libraries.</description>
-    </item>
-    <item>
-      <title>Time warping with Hellinger elasticity</title>
-      <link>https://arxiv.org/abs/2603.08807</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2603.08807</guid>
-      <pubDate>Mon, 09 Mar 2026 00:00:00 -0000</pubDate>
-      <description>We consider a matching problem for time series with values in an arbitrary metric space, with the stretching penalty given by the Hellinger kernel. To optimize this matching, we introduce the Elastic Time Warping algorithm with a cubic computational complexity.</description>
-    </item>
-    <item>
-      <title>The Li-Chao Tree: Algorithm Specification and Analysis</title>
-      <link>https://arxiv.org/abs/2603.07948</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2603.07948</guid>
-      <pubDate>Mon, 09 Mar 2026 00:00:00 -0000</pubDate>
-      <description>The Li-Chao tree (LICT) was first introduced in lecture as an efficient data structure for dynamic lower envelope maintenance. In the years since, it has achieved widespread adoption within the competitive programming community, yet no formal specification has appeared in the peer-reviewed literature. This paper provides the definitive formalization of the Li-Chao tree, serving as both the official specification and an expansion of the original lecture. We present complete algorithmic specifications, establish formal correctness proofs, analyze theoretical complexity, and provide empirical performance characterization. The LICT offers distinct advantages in implementation simplicity, numerical stability, and extensibility to advanced variants such as persistence and line segments.</description>
-    </item>
-    <item>
-      <title>Beware of the Classical Benchmark Instances for the Traveling Salesman Problem with Time Windows</title>
-      <link>https://arxiv.org/abs/2512.01064</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2512.01064</guid>
-      <pubDate>Mon, 09 Mar 2026 00:00:00 -0000</pubDate>
-      <description>We propose a simple and exact method for the Traveling Salesman Problem with Time Windows and Makespan objective (\TSPTW-M) that solves all instances of the classical benchmark with $50$ or more customers in less than ten seconds each. Applying this algorithm as an off-the-shelf method, we also solve all but one of these instances for the Duration objective. Our main conclusion is that these instances alone are no longer representative for evaluating the TSPTW-M and its Duration variant: their structure can be exploited to yield results that seem outstanding at first glance. Additionally, caution is advised when designing hard training sets for machine learning algorithms.</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,55 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Local feasibility in Polyamorous Scheduling</title>
+      <link>http://arxiv.org/abs/2612.51152v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.51152v1</guid>
+      <pubDate>Thu, 31 Dec 2026 18:51:07 +0000</pubDate>
+      <description>In Polyamorous Scheduling, each edge $e$ of a graph has a positive integer deadline $f_e$. A schedule is a sequence of matchings in which each edge $e$ occurs at least once in every $f_e$ consecutive days. A finite block of matchings is locally valid if the same condition holds for every window contained in the block. Suppose each edge can occur on the middle day of some locally valid block. Different edges may use different blocks. How long must these blocks be to guarantee a schedule? When the poly density is at most $5/6$, the sharp bound for graphs with up to seven edges is 39 days. With eight edges no uniform bound exists. On a seven-cycle with suitable deadlines, a schedule on the integers allows a pendant edge to be inserted once, yet no such schedule allows two insertions. For bipartite graphs with at most eight edges, the sharp length is 15 days when the poly density is strictly below $5/6$. Allowing equality raises it to 105 days. A tree attains this bound. We prove the finite upper bounds with computer assistance. For graph classes closed under edge deletion and with a bounded number of edges, we characterise when a uniform test length exists at a given poly density bound. If no such length exists, the required length grows linearly with the largest allowed deadline.</description>
+    </item>
+    <item>
+      <title>Hamilton paths with prescribed ends and Hamilton cycles in bounded-composition graphs</title>
+      <link>http://arxiv.org/abs/2612.51064v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.51064v1</guid>
+      <pubDate>Thu, 31 Dec 2026 18:18:35 +0000</pubDate>
+      <description>A bounded-composition graph has as vertices the placements of a fixed number of indistinguishable balls in labeled bins of prescribed positive capacities, equivalently the combinations of a given size of a multiset. An edge moves one ball between bins. We prove the conjecture of Ruskey and Savage that every nonempty bounded-composition graph other than a path has a Hamilton cycle. With at least four bins, every pair of distinct vertices is joined by paths of every length from its distance to the order of the graph minus one. This strengthens a Hamilton-connectedness assertion of Knuth. With three bins, the pairs that cannot be the ends of a Hamilton path are precisely the pairs whose deletion disconnects the graph and nine specified pairs on four small graphs, together with their copies obtained by permuting the bins, exchanging balls with empty places and shifting coordinates. For any number of bins the attainable path lengths between fixed ends form an interval. Consequently, with at least three bins and a number of balls strictly between zero and the total capacity, every vertex lies on cycles of every length from three to the order of the graph; for three bins this is a theorem of Gordon, Orlovich and Werner. The theorems are also formalized in Lean 4.</description>
+    </item>
+    <item>
+      <title>Pinwheel density for large minimum periods and Bamboo Garden Trimming</title>
+      <link>http://arxiv.org/abs/2612.50834v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50834v1</guid>
+      <pubDate>Thu, 31 Dec 2026 16:32:28 +0000</pubDate>
+      <description>A pinwheel schedule assigns one task to each day. A task of integer period $p$ must occur in every block of $p$ days. The density is the sum of the reciprocal periods. For every fixed $C&gt;0$ and all sufficiently large integers $m$, some instances with minimum period $m$ and density below $1-C/m$ admit no schedule. Let $P_m$ be the infimum of the densities of infeasible instances with integer periods at least $m$. For lists of integer periods $p_i\in[m,2m]$ of density at most one, let $J(m)$ be the least integer $j\ge0$ such that replacing each $p_i$ by $p_i+j$ guarantees a schedule. We prove $\frac{\log m}{(\log\log\log m)^2}\ll J(m)\asymp m(1-P_m)\ll(\log m)^3$. The comparison also holds for the real-period density threshold. For the lower bound we count visits in overlapping windows. For the upper bound we vary the phases of periodic visits. In discrete Bamboo Garden Trimming we cut one bamboo per day to minimize the greatest height reached before cutting. For positive rational growth rates summing to one, each at most $1/m$, the supremum of the optimal height is $1+Θ(J(m)/m)$. For rational inputs we give a deterministic polynomial-time algorithm with approximation ratio $1+O(x\log^3(2/x))=1+o(\sqrt x)$ as the largest share $x$ of total growth tends to zero.</description>
+    </item>
+    <item>
+      <title>A Simple Walk for Matrix Spencer</title>
+      <link>http://arxiv.org/abs/2612.50742v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50742v1</guid>
+      <pubDate>Thu, 31 Dec 2026 15:47:22 +0000</pubDate>
+      <description>We present a simple polynomial-time algorithm for the Matrix Spencer problem, found by Astra 6.3 and communicated here by the author. Given symmetric matrices $A_1,\dots,A_n\in\mathbb{R}^{d\times d}$ with $\|A_i\|\le 1$, it finds signs $y_i\in\{\pm1\}$ such that $\|\sum_i y_iA_i\|=O(\sqrt{n\log(2+d/n)})$. The algorithm is a walk on fractional colorings, and its analysis only uses basic calculus and linear algebra.</description>
+    </item>
+    <item>
+      <title>A Simple Walk for Algorithmic Kadison--Singer</title>
+      <link>http://arxiv.org/abs/2612.50729v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50729v1</guid>
+      <pubDate>Thu, 31 Dec 2026 15:43:10 +0000</pubDate>
+      <description>We present a simple deterministic polynomial-time algorithm for the Kadison--Singer problem, found by Astra 6.3. Given vectors $v_1,\dots,v_n$ with $\sum_i v_iv_i^*=I$ and $\|v_i\|^2\le\varepsilon$, it finds signs $y_i\in\{\pm1\}$ such that $\|\sum_i y_iv_iv_i^*\|&lt;5\sqrt{\varepsilon}$. More generally, it gives a bound of $5\sqrt{\varepsilon\log_2(2r)}$ for matrices of rank $r$. The algorithm is a walk on fractional colorings, and its analysis only uses basic calculus and a trace argument.</description>
+    </item>
+    <item>
+      <title>Polarisation Does Not Change the Random $k$-SAT Threshold</title>
+      <link>http://arxiv.org/abs/2612.50366v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50366v1</guid>
+      <pubDate>Thu, 31 Dec 2026 12:27:06 +0000</pubDate>
+      <description>In polarised random $k$-SAT, each clause independently chooses a bias $p$ or $1-p$ with equal probability, and its literal signs are then independent with that bias. We prove that for every fixed $k\ge3$ the satisfiability threshold is the classical random $k$-SAT threshold, uniformly in $p\in[0,1]$. This resolves Conjectures 4 and 5 of Larsson Danielsson and Markström. We compare a fully polarised formula with two classical formulas on disjoint sets of variables to obtain a lower bound on the threshold. A second comparison, replacing one clause at a time, extends this bound to all $p$ and gives the matching upper bound. The argument extends to any distribution of clause biases with mean $1/2$ and shows that the limiting maximum number of satisfiable clauses per variable is also independent of the bias distribution.</description>
+    </item>
+    <item>
+      <title>Counting Contacts in Connected Partitions of Graphs</title>
+      <link>http://arxiv.org/abs/2612.49321v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49321v1</guid>
+      <pubDate>Wed, 30 Dec 2026 20:27:19 +0000</pubDate>
+      <description>In 1966, Bowen found the maximum sum of the degrees of $m$ vertices in a planar graph on $q$ vertices. In 1991, Erdős and Griggs asked how many vertices of such a graph can have degree at least $r$, and the answer is known for all large $q$. We solve both problems in a more general setting, where the vertices of a planar graph are divided into $q$ connected parts. A vertex has a contact with another part if it has a neighbor in this part, and we count contacts instead of neighbors. If every part is a single vertex, then the number of contacts of a vertex is its degree. For all $m,q\ge3$, we find the maximum total number of contacts of $m$ vertices. For $m\le q$, it is Bowen's maximum, and for $m\ge q$, it is $2m+4q-12$. For each fixed $r\ge3$ and all large $q$, we also find the maximum number of vertices with at least $r$ contacts. For $r\ge6$, it is the same as for degrees, but for $r\le5$, it increases from $q$ to $\lfloor(4q-12)/(r-2)\rfloor$. For every proper minor-closed class of graphs, we find the smallest integer $s\ge0$ such that any $m$ vertices have at most $sm+O(q)$ contacts in total. For graphs without a $K_t$ minor and $t\ge3$, it is $t-3$, although their average degree can be of order $t\sqrt{\log t}$.</description>
+    </item>
+    <item>
       <title>Good news for chordal partitions</title>
       <link>http://arxiv.org/abs/2612.48669v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.48669v1</guid>
@@ -6954,55 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2302.11290</guid>
       <pubDate>Tue, 06 Feb 2024 00:00:00 -0000</pubDate>
       <description>Two graphs $G$ and $H$ are homomorphism indistinguishable over a class of graphs $\mathcal{F}$ if for all graphs $F \in \mathcal{F}$ the number of homomorphisms from $F$ to $G$ is equal to the number of homomorphisms from $F$ to $H$. Many natural equivalence relations comparing graphs such as (quantum) isomorphism, spectral, and logical equivalences can be characterised as homomorphism indistinguishability relations over certain graph classes. Abstracting from the wealth of such instances, we show in this paper that equivalences w.r.t. any self-complementarity logic admitting a characterisation as homomorphism indistinguishability relation can be characterised by homomorphism indistinguishability over a minor-closed graph class. Self-complementarity is a mild property satisfied by most well-studied logics. This result follows from a correspondence between closure properties of a graph class and preservation properties of its homomorphism indistinguishability relation. Furthermore, we classify all graph classes which are in a sense finite (essentially profinite) and satisfy the maximality condition of being homomorphism distinguishing closed, i.e. adding any graph to the class strictly refines its homomorphism indistinguishability relation. Thereby, we answer various questions raised by Roberson (2022) on general properties of the homomorphism distinguishing closure.</description>
-    </item>
-    <item>
-      <title>On the Mod-6 Town Rules</title>
-      <link>https://arxiv.org/abs/2401.17112</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.17112</guid>
-      <pubDate>Fri, 02 Feb 2024 00:00:00 -0000</pubDate>
-      <description>This note presents an upper bound of $1.252 n$ on the size of a set system that satisfies the mod-6 town rules. Under these rules the sizes of the sets are not congruent to $0\bmod 6$ while the sizes of all pairwise intersections are congruent to $ 0\bmod 6$.</description>
-    </item>
-    <item>
-      <title>Manifolds from Partitions</title>
-      <link>https://arxiv.org/abs/2401.07435</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.07435</guid>
-      <pubDate>Fri, 02 Feb 2024 00:00:00 -0000</pubDate>
-      <description>If f maps a discrete d-manifold G onto a (k+1)-partite complex P then H(G,f,P),the set of simplices x in G such that f(x) contains at least one facet in P defines a (d-k)-manifold.</description>
-    </item>
-    <item>
-      <title>Convex quadratic sets and the complexity of mixed integer convex quadratic programming</title>
-      <link>https://arxiv.org/abs/2311.00099</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2311.00099</guid>
-      <pubDate>Fri, 02 Feb 2024 00:00:00 -0000</pubDate>
-      <description>In pure integer linear programming it is often desirable to work with polyhedra that are full-dimensional, and it is well known that it is possible to reduce any polyhedron to a full-dimensional one in polynomial time. More precisely, using the Hermite normal form, it is possible to map a non full-dimensional polyhedron to a full-dimensional isomorphic one in a lower-dimensional space, while preserving integer vectors. In this paper, we extend the above result simultaneously in two directions. First, we consider mixed integer vectors instead of integer vectors, by leveraging on the concept of "integer reflexive generalized inverse." Second, we replace polyhedra with convex quadratic sets, which are sets obtained from polyhedra by enforcing one additional convex quadratic inequality. We study structural properties of convex quadratic sets, and utilize them to obtain polynomial time algorithms to recognize full-dimensional convex quadratic sets, and to find an affine function that maps a non full-dimensional convex quadratic set to a full-dimensional isomorphic one in a lower-dimensional space, while preserving mixed integer vectors. We showcase the applicability and the potential impact of these results by showing that they can be used to prove that mixed integer convex quadratic programming is fixed parameter tractable with parameter the number of integer variables. Our algorithm unifies and extends the known polynomial time solvability of pure integer convex quadratic programming in fixed dimension and of convex quadratic programming.</description>
-    </item>
-    <item>
-      <title>Maximal planar graphs that embed as centers</title>
-      <link>https://arxiv.org/abs/2401.16831</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.16831</guid>
-      <pubDate>Tue, 30 Jan 2024 00:00:00 -0000</pubDate>
-      <description>A maximal planar graph is a graph which can be embedded in the plane such that every face of the graph is a triangle. The center of a graph is the subgraph induced by the vertices of minimum eccentricity. We introduce the notion of quasi-eccentric vertices, and use this to characterize maximal planar graphs that are the center of some planar graph. We also present some easier to check only necessary / only sufficient conditions for planar and maximal planar graphs to be the center of a planar graph. Finally, we use the aforementioned characterization to prove that all maximal planar graphs of order at most 8 are the center of some planar graph -- and this bound is sharp.</description>
-    </item>
-    <item>
-      <title>Discrete calculus with cubic cells on discrete manifolds</title>
-      <link>https://arxiv.org/abs/1906.07054</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1906.07054</guid>
-      <pubDate>Mon, 22 Jan 2024 00:00:00 -0000</pubDate>
-      <description>This work is thought as an operative guide to discrete exterior calculus (DEC), but at the same time with a rigorous exposition. We present a version of (DEC) on cubic cell, defining it for discrete manifolds. An example of how it works, it is done on the discrete torus, where usual Gauss and Stokes theorems are recovered.</description>
-    </item>
-    <item>
-      <title>The degree-diameter problem for plane graphs with pentagonal faces</title>
-      <link>https://arxiv.org/abs/2401.11187</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.11187</guid>
-      <pubDate>Sat, 20 Jan 2024 00:00:00 -0000</pubDate>
-      <description>The degree-diameter problem consists of finding the maximum number of vertices $n$ of a graph with diameter $d$ and maximum degree $Δ$. This problem is well studied, and has been solved for plane graphs of low diameter in which every face is bounded by a 3-cycle (triangulations), and plane graphs in which every face is bounded by a 4-cycle (quadrangulations). In this paper, we solve the degree diameter problem for plane graphs of diameter 3 in which every face is bounded by a 5-cycle (pentagulations). We prove that if $Δ\geq 8$, then $n \leq 3Δ- 1$ for such graphs. This bound is sharp for $Δ$ odd.</description>
-    </item>
-    <item>
-      <title>Local expressions of hereditary classes</title>
-      <link>https://arxiv.org/abs/2401.08796</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2401.08796</guid>
-      <pubDate>Tue, 16 Jan 2024 00:00:00 -0000</pubDate>
-      <description>A well-established research line in structural and algorithmic graph theory is characterizing graph classes by listing their minimal obstructions. When this list is finite for some class $\mathcal C$ we obtain a polynomial-time algorithm for recognizing graphs in $\mathcal C$, and from a logic point of view, having finitely many obstructions corresponds to being definable by a universal sentence. However, in many cases we study classes with infinite sets of minimal obstructions, and this might have neither algorithmic nor logic implications for such a class. Some decades ago, Skrien (1982) and Damaschke (1990) introduced finite expressions of graph classes by means of forbidden orientations and forbidden linear orderings, and recently, similar research lines appeared in the literature, such as expressions by forbidden circular orders, by forbidden tree-layouts, and by forbidden edge-coloured graphs. In this paper, we introduce local expressions of graph classes; a general framework for characterizing graph classes by forbidden equipped graphs. In particular, it encompasses all research lines mentioned above, and we provide some new examples of such characterizations. Moreover, we see that every local expression of a class $\mathcal C$ yields a polynomial-time certification algorithm for graphs in $\mathcal C$. Finally, from a logic point of view, we show that being locally expressible corresponds to being definable in the logic SNP introduced by Feder and Vardi (1999).</description>
     </item>
   </channel>
 </rss>

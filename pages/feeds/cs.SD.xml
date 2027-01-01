@@ -5,6 +5,34 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Inter-Frame RVQ Search with a Calibrated Spectral Proxy for Neural Audio Codecs</title>
+      <link>http://arxiv.org/abs/2612.50528v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50528v1</guid>
+      <pubDate>Thu, 31 Dec 2026 14:01:18 +0000</pubDate>
+      <description>After an audio encoder computes its features, residual vector quantization (RVQ) typically selects indices separately for each frame. The decoder synthesizes neighboring frames together. We study how to revise the indices of a frozen codec when the best choice at one frame depends on choices already made nearby. A small temporal network estimates the decoded log-Mel spectrum for ten candidate index tuples per frame. A small regression head uses local spectral errors and quantizer geometry to calibrate the predicted gain from each substitution. Groups of separated frames update in parallel, and the next group immediately uses the revised sequence. On 128 held-out speakers, three-stage DAC improves from 2.262 to 2.571 wideband PESQ at 2.584 kb/s. Delaying all updates to the end of each sweep yields 2.136 with the same 22 batched predictor calls. Across six codecs the paired 95% interval for the PESQ gain over native selection lies above zero in five cases. The original decoder and fixed-width index rate are unchanged.</description>
+    </item>
+    <item>
+      <title>Who Gets to Interrupt? A Measured-Latency Diagnostic Study of Simulated Audio-Visual Manipulation</title>
+      <link>http://arxiv.org/abs/2612.49881v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49881v1</guid>
+      <pubDate>Thu, 31 Dec 2026 06:22:52 +0000</pubDate>
+      <description>When a moving robot arm hears a nearby person speak or clap, inference latency consumes physical execution time under the prior command. Under this deadline pressure, native audio-visual policies and modular speech-separation cascades fail in opposite regimes rather than producing a clean winner. We introduce MidMotion, a simulated 50 Hz ManiSkill3 diagnostic harness and technical report that charges measured synchronous GPU latency directly to command availability. On a one-shot blind suite of 108 paired episodes across four held-out synthetic voices, a pretrained-specialist modular separation-with-fallback cascade (MOD-SEP-FB, train-split calibration only) reaches 92/108 (85.19%) strict success vs. 76/108 (70.37%) for a frozen native policy trained on non-overlapping audio (GRPO-V4), a confirmatory +14.81 pp gain (95% paired t-CI [+5.12, +24.51] pp, Holm p=0.0092). Yet closer diagnostics bound both paradigms: over unseparated MOD-CAS (88/108), separation-with-fallback adds a non-significant +3.70 pp (p=0.3482), and native policies lead single-speaker episodes (51-53/54 vs. 48/54). Offline counterfactual anchor-swap probes under small-scale fine-tuning stall at 19.4-33.3% exact pair accuracy despite 79.2-87.5% clean controls (registered INTERMEDIATE). On zero-retuning recorded human audio (Suite 3A, carrying a GPU-1 canary-halt deviation), modular separation leads hybrid cocktail switches (14/18 vs. 5/18) and avoids cough false pauses (0/3 vs. 2/3), whereas on composed real claps the modular heuristic detector fires on 0/9 episodes while native policies pause early and reach 8/9-9/9 (left ambiguous against generic impulsive braking by the cough false pauses). All closed-loop trials are simulated with single-seed frozen checkpoints and four held-out synthetic speakers in Suites 1-2 and hybrid Suite 3A operator speech.</description>
+    </item>
+    <item>
+      <title>Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter</title>
+      <link>http://arxiv.org/abs/2612.49429v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49429v1</guid>
+      <pubDate>Wed, 30 Dec 2026 22:30:42 +0000</pubDate>
+      <description>We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for days whose record is not on the site of the Assembly. Text and sound are paired by the date of the sitting and aligned with the CAWN Etalon Aligner (ECA), which uses no trained model and no GPU; every word and every letter has a start and an end. A whole day is laid on its sound first, and a day goes on only if at least 95% of its words outside voting find a place. We describe what was left out and why: 283.2 hours, of which the largest part is the speech of the chair, whose formulaic sentences in the record often differ from what was said. We report the checks that were run on the published set, the corrections of speaker data, and the limits of the set.</description>
+    </item>
+    <item>
+      <title>sori-metrics: dependency-free Rust implementations of the 2f model, ViSQOL v3 (audio mode) and Total NMR for objective music quality assessment</title>
+      <link>http://arxiv.org/abs/2612.50561v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50561v1</guid>
+      <pubDate>Wed, 30 Dec 2026 14:40:12 +0000</pubDate>
+      <description>Objective audio quality metrics sit inside the development loop of audio codecs, where every change is scored on a test set and paired differences of a few tenths of a point decide what is kept. Their reference implementations are Python or C++ tools that run as separate programs. We present sori-metrics, a Rust library with no dependencies and no unsafe code that computes three such metrics for music: the 2f model, which predicts a MUSHRA score from two model output variables of the ITU-R BS.1387 (PEAQ) ear model; a ViSQOL v3 audio-mode compatible MOS-LQO; and the BS.1387 noise-to-mask ratio Total NMR. It also provides the BSS Eval v4 image criteria and SI-SDR. The implementations were written from the published descriptions; choices the texts leave open were fixed by comparing outputs, not code, with the reference tools. On 23 public music items, 2f agrees with seabass-2f to a median of 0.011 MUSHRA points on 92 MP3 pairs (64-128 kbit/s) and 0.007 on 368 MP3, AAC and Opus pairs. ViSQOL agrees with visqol-python to a median of 0.0054 MOS on the same 368 pairs (Pearson 0.99983) and with Google's official C++ program to 0.0054 on 184 pairs (largest 0.053); visqol-python matches that program to within 0.005, and seven paired codec comparisons reach the same conclusions as with visqol-python. Against GstPEAQ on 152 pairs, Total NMR agrees to a median of 0.003 dB (largest 0.014 dB) and 2f to 0.003 MUSHRA points. Inputs are read in 10-second pieces, so a 3.5-minute stereo pair is scored in 18 MiB (2f) and 53 MiB (ViSQOL), and the library compiles to WebAssembly. A 3-minute pair takes 2.7 s (2f) and 7.9 s (ViSQOL) on one core.</description>
+    </item>
+    <item>
       <title>Stability at the free-space limit of FDTD schemes for the wave equation on arbitrary staircased domains</title>
       <link>http://arxiv.org/abs/2612.47179v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.47179v1</guid>
@@ -6975,34 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1804.01149</guid>
       <pubDate>Tue, 03 Apr 2018 00:00:00 -0000</pubDate>
       <description>Categorizing music files according to their genre is a challenging task in the area of music information retrieval (MIR). In this study, we compare the performance of two classes of models. The first is a deep learning approach wherein a CNN model is trained end-to-end, to predict the genre label of an audio signal, solely using its spectrogram. The second approach utilizes hand-crafted features, both from the time domain and the frequency domain. We train four traditional machine learning classifiers with these features and compare their performance. The features that contribute the most towards this multi-class classification task are identified. The experiments are conducted on the Audio set data set and we report an AUC value of 0.894 for an ensemble classifier which combines the two proposed approaches.</description>
-    </item>
-    <item>
-      <title>Speaker Verification in Emotional Talking Environments based on Three-Stage Framework</title>
-      <link>https://arxiv.org/abs/1804.00155</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1804.00155</guid>
-      <pubDate>Sat, 31 Mar 2018 00:00:00 -0000</pubDate>
-      <description>This work is dedicated to introducing, executing, and assessing a three-stage speaker verification framework to enhance the degraded speaker verification performance in emotional talking environments. Our framework is comprised of three cascaded stages: gender identification stage followed by an emotion identification stage followed by a speaker verification stage. The proposed framework has been assessed on two distinct and independent emotional speech datasets: our collected dataset and Emotional Prosody Speech and Transcripts dataset. Our results demonstrate that speaker verification based on both gender cues and emotion cues is superior to each of speaker verification based on gender cues only, emotion cues only, and neither gender cues nor emotion cues. The achieved average speaker verification performance based on the suggested methodology is very similar to that attained in subjective assessment by human listeners.</description>
-    </item>
-    <item>
-      <title>Modeling Singing F0 With Neural Network Driven Transition-Sustain Models</title>
-      <link>https://arxiv.org/abs/1803.04030</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1803.04030</guid>
-      <pubDate>Sun, 11 Mar 2018 00:00:00 -0000</pubDate>
-      <description>This study focuses on generating fundamental frequency (F0) curves of singing voice from musical scores stored in a midi-like notation. Current statistical parametric approaches to singing F0 modeling meet difficulties in reproducing vibratos and the temporal details at note boundaries due to the oversmoothing tendency of statistical models. This paper presents a neural network based solution that models a pair of neighboring notes at a time (the transition model) and uses a separate network for generating vibratos (the sustain model). Predictions from the two models are combined by summation after proper enveloping to enforce continuity. In the training phase, mild misalignment between the scores and the target F0 is addressed by back-propagating the gradients to the networks' inputs. Subjective listening tests on the NITech singing database show that transition-sustain models are able to generate F0 trajectories close to the original performance.</description>
-    </item>
-    <item>
-      <title>Age Group Classification with Speech and Metadata Multimodality Fusion</title>
-      <link>https://arxiv.org/abs/1803.00721</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1803.00721</guid>
-      <pubDate>Fri, 02 Mar 2018 00:00:00 -0000</pubDate>
-      <description>Children comprise a significant proportion of TV viewers and it is worthwhile to customize the experience for them. However, identifying who is a child in the audience can be a challenging task. Identifying gender and age from audio commands is a well-studied problem but is still very challenging to get good accuracy when the utterances are typically only a couple of seconds long. We present initial studies of a novel method which combines utterances with user metadata. In particular, we develop an ensemble of different machine learning techniques on different subsets of data to improve child detection. Our initial results show a 9.2\% absolute improvement over the baseline, leading to a state-of-the-art performance.</description>
-    </item>
-    <item>
-      <title>Convolutional Neural Network Achieves Human-level Accuracy in Music Genre Classification</title>
-      <link>https://arxiv.org/abs/1802.09697</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1802.09697</guid>
-      <pubDate>Tue, 27 Feb 2018 00:00:00 -0000</pubDate>
-      <description>Music genre classification is one example of content-based analysis of music signals. Traditionally, human-engineered features were used to automatize this task and 61% accuracy has been achieved in the 10-genre classification. However, it's still below the 70% accuracy that humans could achieve in the same task. Here, we propose a new method that combines knowledge of human perception study in music genre classification and the neurophysiology of the auditory system. The method works by training a simple convolutional neural network (CNN) to classify a short segment of the music signal. Then, the genre of a music is determined by splitting it into short segments and then combining CNN's predictions from all short segments. After training, this method achieves human-level (70%) accuracy and the filters learned in the CNN resemble the spectrotemporal receptive field (STRF) in the auditory system.</description>
     </item>
   </channel>
 </rss>

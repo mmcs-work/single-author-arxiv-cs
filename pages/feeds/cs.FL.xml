@@ -5,6 +5,20 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Online two-tape simulation of multitape Turing machines in $Θ(T\log T/\log\log T)$ time</title>
+      <link>http://arxiv.org/abs/2612.50605v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50605v1</guid>
+      <pubDate>Thu, 31 Dec 2026 14:39:00 +0000</pubDate>
+      <description>We show that the optimal online time for simulating $k$ tapes on $p$ tapes is $Θ(T\log T/\log\log T)$ for every fixed $k&gt;p\ge2$. This improves the $O(T\log T)$ upper bound of Hennie and Stearns (1966) and the $Ω(T(\log T)^{1/(p+1)})$ lower bound of Paul for $p+1$ tapes on $p$. Aanderaa had earlier ruled out real-time reduction by one tape. The upper bound is attained with two tapes, using linear space and with no knowledge of the horizon. The simulator predicts head displacements across blocks and charges failed predictions to orthogonal components of the motion. For the lower bound, balanced changes in pop rates make the positions in $p+1$ binary pushdown stores uncertain at every scale. The lower bound holds even if on every fixed input each reply tuple need only be correct with probability $1/2+γ$ for a fixed $γ&gt;0$. For the union of deterministic time classes over all finite tape counts, the upper bound gives $\mathsf{DTIME}(f)\subsetneq\mathsf{DTIME}(g)$ for arbitrary $f(n)\ge n$ and time-constructible $g$ with $f\log f/\log\log f=o(g)$. The upper and lower bounds and the deterministic time hierarchy are formally verified in Lean.</description>
+    </item>
+    <item>
+      <title>Causal-Switch Quantum Automata and an Exact Parity Law</title>
+      <link>http://arxiv.org/abs/2612.50285v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50285v1</guid>
+      <pubDate>Thu, 31 Dec 2026 11:34:10 +0000</pubDate>
+      <description>A stream of pairs of unknown quantum gates encodes a binary word. A commuting pair represents zero and an anticommuting pair represents one. Each gate can be used once. A causal-switch quantum automaton reads one pair at a time and stores the parity of the labels exactly on a single control qubit. How well can a circuit with arbitrary quantum memory do when its choice of the next gate is classical? If its best guaranteed success on one pair is $p^*$, its optimal worst-case success on the parity of $m$ pairs is $[1+(2p^*-1)^m]/2$. The result holds even when calls to different pairs are interleaved adaptively. We prove a general version for labelled blocks of finitely many channels without shared internal memory, allowing all combinations of block inputs. We then characterize the languages recognized with fixed memory. General quantum updates give exactly the regular languages at a uniform positive margin. With unitary updates and no further access to the probe, the two letters must act by permutations of the minimal automaton, and reading one then undoing zero must square to the identity. These conditions suffice for zero error. For a family of word problems on regular polygons with a prime number $p$ of vertices, the required quantum dimension is $Θ(\log p)$ at any fixed error tolerance strictly between zero and one half, even with resets. For switches with more than two gates we give a spectral criterion for exact recognition of group word problems.</description>
+    </item>
+    <item>
       <title>Orbit: State Tracking with Orthogonal and Triangular State-Space Models</title>
       <link>http://arxiv.org/abs/2612.47027v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.47027v1</guid>
@@ -6989,20 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1702.02240</guid>
       <pubDate>Sun, 05 Mar 2017 00:00:00 -0000</pubDate>
       <description>In this paper, the author aims to establish a mathematical model for a mimic computer. To this end, a novel automaton is proposed. First, a one-dimensional cellular automaton is used for expressing some dynamic changes in the structure of a computing unit, a sequential automaton is employed to describe some state transitions, a hierarchical automaton is employed to express the different granularities of some computing units, and a probabilistic automaton is used to depict some random changes of a computing unit. Second, the new automaton is obtained by combining the various types of automata mentioned above in the certain logical relationship. To the best of our knowledge, the new automaton model is the first automaton which can portray the operation semantics for a mimic computing system, and it can directly describe some behaviors of a mimic computer.</description>
-    </item>
-    <item>
-      <title>Towards a Theory of Complexity of Regular Languages</title>
-      <link>https://arxiv.org/abs/1702.05024</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1702.05024</guid>
-      <pubDate>Thu, 16 Feb 2017 00:00:00 -0000</pubDate>
-      <description>We survey recent results concerning the complexity of regular languages represented by their minimal deterministic finite automata. In addition to the quotient complexity of the language -- which is the number of its (left) quotients, and is the same as its state complexity -- we also consider the size of its syntactic semigroup and the quotient complexity of its atoms -- basic components of every regular language. We then turn to the study of the quotient/state complexity of common operations on regular languages: reversal, (Kleene) star, product (concatenation) and boolean operations. We examine relations among these complexity measures. We discuss several subclasses of regular languages defined by convexity. In many, but not all, cases there exist "most complex" languages, languages satisfying all these complexity measures.</description>
-    </item>
-    <item>
-      <title>Unveiling Eilenberg-type Correspondences: Birkhoff's Theorem for (finite) Algebras + Duality</title>
-      <link>https://arxiv.org/abs/1702.02822</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1702.02822</guid>
-      <pubDate>Thu, 09 Feb 2017 00:00:00 -0000</pubDate>
-      <description>The purpose of the present paper is to show that: Eilenberg-type correspondences = Birkhoff's theorem for (finite) algebras + duality. We consider algebras for a monad T on a category D and we study (pseudo)varieties of T-algebras. Pseudovarieties of algebras are also known in the literature as varieties of finite algebras. Two well-known theorems that characterize varieties and pseudovarieties of algebras play an important role here: Birkhoff's theorem and Birkhoff's theorem for finite algebras, the latter also known as Reiterman's theorem. We prove, under mild assumptions, a categorical version of Birkhoff's theorem for (finite) algebras to establish a one-to-one correspondence between (pseudo)varieties of T-algebras and (pseudo)equational T-theories. Now, if C is a category that is dual to D and B is the comonad on C that is the dual of T, we get a one-to-one correspondence between (pseudo)equational T-theories and their dual, (pseudo)coequational B-theories. Particular instances of (pseudo)coequational B-theories have been already studied in language theory under the name of "varieties of languages" to establish Eilenberg-type correspondences. All in all, we get a one-to-one correspondence between (pseudo)varieties of T-algebras and (pseudo)coequational B-theories, which will be shown to be exactly the nature of Eilenberg-type correspondences.</description>
     </item>
   </channel>
 </rss>

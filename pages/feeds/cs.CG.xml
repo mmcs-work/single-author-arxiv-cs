@@ -5,6 +5,27 @@
     <link>https://mmcs-work.github.io/single-author-arxiv-cs</link>
     <description>Single-author arXiv papers.</description>
     <item>
+      <title>Translation lattices and normal forms for tilings of the plane by regular polygons</title>
+      <link>http://arxiv.org/abs/2612.51025v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.51025v1</guid>
+      <pubDate>Thu, 31 Dec 2026 18:05:46 +0000</pubDate>
+      <description>Soto Sánchez, Weyrich, Medeiros e Sá and de Figueiredo have represented the periodic edge-to-edge tilings of the plane by regular polygons through small matrices of integers. The first two rows of such a matrix are translations that preserve the tiling, and the other rows are vertices, called seeds. We answer two questions about this representation. First, we determine which pairs of translations occur, by showing that one linear equation and five inequalities between the minors of the first two rows are necessary and sufficient. The proof constructs a tiling by triangles and squares with the prescribed translations. The number of seeds of such a tiling is a linear function of the minors. Second, we define a normal form of a matrix, which decides whether two matrices represent equivalent tilings, that is, tilings which differ by a similarity. If the matrix has $n$ seeds and entries of absolute value at most $M$, then the normal form is computed in $O(n\log n + \log M)$ operations with integers. The algorithm also decides whether a matrix represents a tiling and finds all symmetries of the tiling. An implementation with exact arithmetic was applied to $97648$ tilings.</description>
+    </item>
+    <item>
+      <title>A third component does not reduce the minimum length of an interior barrier for the square</title>
+      <link>http://arxiv.org/abs/2612.50654v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.50654v1</guid>
+      <pubDate>Thu, 31 Dec 2026 15:06:01 +0000</pubDate>
+      <description>A subset of the unit square is an interior barrier if it meets every line that meets the square. We prove that the least length of such a barrier with at most three components is $(2+\sqrt{3})/\sqrt{2}$, attained by the classical two-component construction. We also characterize all cases of equality. Every minimizer consists of two components of positive length and possibly one isolated point. If all three components are required to have positive length, the infimum is unchanged but is never attained.</description>
+    </item>
+    <item>
+      <title>Mayer-Vietoris and Stability of Planar Spline Dimensions</title>
+      <link>http://arxiv.org/abs/2612.49533v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.49533v1</guid>
+      <pubDate>Thu, 31 Dec 2026 01:09:25 +0000</pubDate>
+      <description>We develop a degree-wise sheaf and Mayer-Vietoris method for dimension defects of bivariate polynomial splines on a straight-line triangulated disk. Following Yuan's face-poset framework, we place truncated polynomial modules on triangles, edge quotients, and vertex quotients of the lower Alexandrov space. Global sections recover the ordinary spline space, and the construction remains meaningful without choosing a dual cell decomposition. For a cover of the form K = U union V by subcomplexes, the restriction-difference map controls gluing. Under the explicit hypothesis that the first cohomology of U and V vanishes in degree d, the kernel is the global spline space and the cokernel is the first obstruction group. With a dual-cell identification, this obstruction agrees degree by degree with the first homology of the Billera-Schenck-Stillman complex and hence with the Schumaker correction. We further filter a complex by boundary-directed pieces. The successive restriction cokernels give a filtration of the obstruction and bound the last nonzero correction. For the finite-length correction module, this last degree is its regularity and stabilization starts one degree later. The resulting statements reduce selected geometric jump questions to exact rank computations while keeping all acyclicity and duality assumptions visible. The cited Wu-Deng and Zheng-Deng-Wu families are used as benchmark examples; no classification of all jump loci is claimed.</description>
+    </item>
+    <item>
       <title>Bivariate Splines with Two Meeting Totally Interior Edges: A homological presentation and an exact Hilbert-function criterion</title>
       <link>http://arxiv.org/abs/2612.48648v1</link>
       <guid isPermaLink="true">http://arxiv.org/abs/2612.48648v1</guid>
@@ -6982,27 +7003,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/1509.08742</guid>
       <pubDate>Fri, 23 Oct 2015 00:00:00 -0000</pubDate>
       <description>Given a set of N points, we have discovered an algorithm that can separate these points from one another by n-dimensional planes. Each point is chosen at random and put into a set S and planes which separate them are determined and put into S. The algorithm gives a method of choosing points and planes which separate them, till all the points are separated. A proof is provided with a worked example. The algorithm is non iterative and always halts successfully and the algorithm strictly follows Shannon's principle of making optimal use of information as it advances stage by stage. It also has a restart facility and can take care of new points from where it left off.At some later stage if the dimension of the data is increased from n to n+r, the algorithm can still continue from where it left off, after some simple adjustments, and tackle the new data points which are of a higher dimension. and separate them. The computational complexity is O(n.N log(N)) + O(n3 log(N)), where N is the given number of points and n3 is the cube of n - the dimension of space. The algorithm is made possible because a new concept called Orientation Vector is used. This vector is a Hamming vector and is associated with each point and has been so devised that it has all the information necessary to ascertain if two points are separate or not when among a collection of planes.Its application to data retrieval problems in very large medical data bases is also given.</description>
-    </item>
-    <item>
-      <title>Spiral Unfoldings of Convex Polyhedra</title>
-      <link>https://arxiv.org/abs/1509.00321</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1509.00321</guid>
-      <pubDate>Mon, 19 Oct 2015 00:00:00 -0000</pubDate>
-      <description>The notion of a spiral unfolding of a convex polyhedron, resulting by flattening a special type of Hamiltonian cut-path, is explored. The Platonic and Archimedian solids all have nonoverlapping spiral unfoldings, although among generic polyhedra, overlap is more the rule than the exception. The structure of spiral unfoldings is investigated, primarily by analyzing one particular class, the polyhedra of revolution.</description>
-    </item>
-    <item>
-      <title>Semi-algebraic Ramsey numbers</title>
-      <link>https://arxiv.org/abs/1406.6550</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1406.6550</guid>
-      <pubDate>Sun, 18 Oct 2015 00:00:00 -0000</pubDate>
-      <description>Given a finite point set $P \subset \mathbb{R}^d$, a $k$-ary semi-algebraic relation $E$ on $P$ is the set of $k$-tuples of points in $P$, which is determined by a finite number of polynomial equations and inequalities in $kd$ real variables. The description complexity of such a relation is at most $t$ if the number of polynomials and their degrees are all bounded by $t$. The Ramsey number $R^{d,t}_k(s,n)$ is the minimum $N$ such that any $N$-element point set $P$ in $\mathbb{R}^d$ equipped with a $k$-ary semi-algebraic relation $E$, such that $E$ has complexity at most $t$, contains $s$ members such that every $k$-tuple induced by them is in $E$, or $n$ members such that every $k$-tuple induced by them is not in $E$. We give a new upper bound for $R^{d,t}_k(s,n)$ for $k\geq 3$ and $s$ fixed. In particular, we show that for fixed integers $d,t,s$, $R^{d,t}_3(s,n) \leq 2^{n^{o(1)}},$ establishing a subexponential upper bound on $R^{d,t}_3(s,n)$. This improves the previous bound of $2^{n^C}$ due to Conlon, Fox, Pach, Sudakov, and Suk, where $C$ is a very large constant depending on $d,t,$ and $s$. As an application, we give new estimates for a recently studied Ramsey-type problem on hyperplane arrangements in $\mathbb{R}^d$. We also study multi-color Ramsey numbers for triangles in our semi-algebraic setting, achieving some partial results.</description>
-    </item>
-    <item>
-      <title>Treetopes and their Graphs</title>
-      <link>https://arxiv.org/abs/1510.03152</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/1510.03152</guid>
-      <pubDate>Mon, 12 Oct 2015 00:00:00 -0000</pubDate>
-      <description>We define treetopes, a generalization of the three-dimensional roofless polyhedra (Halin graphs) to arbitrary dimensions. Like roofless polyhedra, treetopes have a designated base facet such that every face of dimension greater than one intersects the base in more than one point. We prove an equivalent characterization of the 4-treetopes using the concept of clustered planarity from graph drawing, and we use this characterization to recognize the graphs of 4-treetopes in polynomial time. This result provides one of the first classes of 4-polytopes, other than pyramids and stacked polytopes, that can be recognized efficiently from their graphs.</description>
     </item>
   </channel>
 </rss>
